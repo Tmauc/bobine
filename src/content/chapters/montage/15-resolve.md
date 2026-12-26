@@ -16,6 +16,7 @@ Blackmagic affiche actuellement la version 21. [Blackmagic, Resolve](https://www
 | Page | Pour |
 |---|---|
 | Media | Importer, synchroniser, vérifier les métadonnées |
+| Photo | Retoucher des photos (arrivée avec Resolve 21) |
 | Cut | Assemblage rapide |
 | Edit | Montage principal |
 | Fusion | Effets et animations par nœuds |
@@ -27,29 +28,30 @@ Blackmagic affiche actuellement la version 21. [Blackmagic, Resolve](https://www
 
 La version gratuite monte et finalise jusqu'en Ultra HD 3840 × 2160 à 60 i/s et accepte la plupart des formats 8 bits. [Blackmagic, Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
 
-| Fonction | Version | Fiabilité |
+| Fonction | Version | Source |
 |---|---|---|
-| Magic Mask, Smart Reframe, Speed Warp | Studio | Page officielle |
-| Voice Isolation, Music Remixer | Studio | Page officielle |
-| Depth Map, SuperScale, détection des coupes | Studio | Page officielle |
-| Réduction de bruit vidéo, grain, Film Look Creator | Studio | Page officielle |
-| Travail à plusieurs, HDR | Gratuit | Page officielle |
-| Transcription et sous-titres automatiques | Studio, à vérifier | Page officielle muette |
-| Surface Tracker | Studio | Légende d'une vidéo TikTok |
-| Flux optique, CST, Qualifier, Power Window, courbes | Gratuit, à vérifier | Savoir général |
+| Magic Mask, Smart Reframe, Speed Warp | Studio | Liste officielle |
+| Voice Isolation, Music Remixer | Studio | Manuel Resolve 21 |
+| Depth Map, SuperScale, détection des coupes | Studio | Liste officielle |
+| Réduction de bruit vidéo, grain, Film Look Creator | Studio | Liste officielle |
+| Travail à plusieurs, étalonnage HDR | Gratuit | Page officielle |
+| Masters Dolby Vision et HDR10+, scopes HDR | Studio | Liste officielle |
+| Transcription et sous-titres automatiques | Studio | Manuel Resolve 21, p. 723 et 1018 |
+| Surface Tracker | Studio | Manuel Resolve 21, p. 3775 |
+| Flux optique, CST, Qualifier, Power Window, courbes | Gratuit | Non marqués Studio dans le manuel |
 
-Sources officielles : [Blackmagic, Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio) [Blackmagic, Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
+Sources officielles : [Blackmagic, Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio) [Blackmagic, Resolve](https://www.blackmagicdesign.com/products/davinciresolve) [Fonctions Studio, Blackmagic (version 19)](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) [Manuel Resolve 21, p. 723](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Raccourcis de départ
 
-Réglages d'usine sur Mac, d'après le savoir général. Contrôle-les dans *DaVinci Resolve > Keyboard Customization*.
+Réglages d'usine sur Mac. [Manuel Resolve 21, p. 850, 964, 1099 et 1257](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Ils peuvent avoir été changés : contrôle-les dans *DaVinci Resolve > Keyboard Customization*.
 
 | Action | Touche |
 |---|---|
 | Reculer, arrêter, avancer | J, K, L |
 | Point d'entrée, de sortie | I, O |
 | Outil sélection, trim, lame | A, T, B |
-| Couper à la tête de lecture | Cmd + B |
+| Couper à la tête de lecture | Cmd + B (*Razor*) ou Cmd + \ (*Split Clip*) |
 | Aimantation | N |
 | Marqueur | M |
 | Activer ou désactiver un clip | D |
@@ -70,7 +72,7 @@ Réglages d'usine sur Mac, d'après le savoir général. Contrôle-les dans *DaV
 ## Montage
 
 ### Enlever les silences
-Media Pool, clic droit, *Audio Transcription*, puis suppression des silences dans la fenêtre de transcription. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7416333052772617478)
+Media Pool, clic droit, *Audio Transcription*, puis suppression des silences dans la fenêtre de transcription. Studio. [Manuel Resolve 21, p. 1018](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7416333052772617478)
 - **À éviter** sur une scène d'émotion : les silences y jouent un rôle.
 
 ### Recadrer en vertical
@@ -101,7 +103,7 @@ Clic droit dans le champ d'un Text+, *Character Level Styling*, puis réglages d
 Effet *Transform*, mode *Interactive - Canvas*, déplace les coins. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7441216368214641975)
 
 ### Texte ou logo sur un tissu
-Fusion, *Surface Tracker*, suivi avant puis arrière, mode *Softlight*. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7451977887411965190)
+Fusion, *Surface Tracker* (Studio), suivi avant puis arrière, mode *Softlight*. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7451977887411965190)
 
 ### Texte en négatif
 Titre au-dessus du clip, mode de fusion *Difference*. [TikTok @resolvedtools](https://www.tiktok.com/@resolvedtools/video/7432351554885225771)

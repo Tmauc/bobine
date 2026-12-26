@@ -1,4 +1,4 @@
-import { readDone, writeDone } from "./progress";
+import { setDone, watchDone, writeDone } from "./progress";
 
 /** Ticked chapters of a route. Nothing is stored until the reader ticks one. */
 export function mountProgress(): void {
@@ -18,15 +18,10 @@ export function mountProgress(): void {
       root.querySelector(`[data-clip="${box.value}"]`)?.toggleAttribute("data-done", box.checked);
   }
 
-  const saved = new Set(readDone(slug));
   for (const box of boxes) {
-    box.checked = saved.has(box.value);
     box.disabled = false;
     box.addEventListener("change", () => {
-      writeDone(
-        slug,
-        boxes.filter((item) => item.checked).map((item) => item.value),
-      );
+      setDone(slug, box.value, box.checked);
       paint();
     });
   }
@@ -36,5 +31,8 @@ export function mountProgress(): void {
     paint();
     boxes[0]?.focus();
   });
-  paint();
+  watchDone(slug, (done) => {
+    for (const box of boxes) box.checked = done.includes(box.value);
+    paint();
+  });
 }

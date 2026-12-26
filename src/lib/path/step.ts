@@ -1,4 +1,4 @@
-import { readDone, writeDone } from "./progress";
+import { setDone, watchDone } from "./progress";
 
 /** Opened from a route, a chapter shows its place there, its tick box and the next step. */
 export function mountStep(): void {
@@ -16,9 +16,10 @@ export function mountStep(): void {
     .map((part) => part.querySelector<HTMLInputElement>('input[type="checkbox"]'))
     .find(Boolean);
   if (!key || !box) return;
-  box.checked = readDone(slug).includes(key);
+  watchDone(slug, (done) => {
+    box.checked = done.includes(key);
+  });
   box.addEventListener("change", () => {
-    const others = readDone(slug).filter((item) => item !== key);
-    writeDone(slug, box.checked ? [...others, key] : others);
+    setDone(slug, key, box.checked);
   });
 }

@@ -21,3 +21,21 @@ export function writeDone(slug: string, done: readonly string[], storage?: Store
     // Storage can be blocked: the boxes still work for this visit.
   }
 }
+
+/** Changes one chapter only: another tab may have ticked others since this page opened. */
+export function setDone(slug: string, key: string, done: boolean, storage?: Store): void {
+  const others = readDone(slug, storage).filter((item) => item !== key);
+  writeDone(slug, done ? [...others, key] : others, storage);
+}
+
+/** Reports the ticked chapters now, after a change in another tab and on return to this page. */
+export function watchDone(slug: string, show: (done: readonly string[]) => void): void {
+  const report = () => {
+    show(readDone(slug));
+  };
+  window.addEventListener("storage", report);
+  window.addEventListener("pageshow", ({ persisted }) => {
+    if (persisted) report();
+  });
+  report();
+}

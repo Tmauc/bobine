@@ -22,7 +22,7 @@ Les **corrections locales** (*secondaries*, ou secondaires) modifient une zone p
 | **ColorSlice** | Densité et saturation soustractive par vecteur | Gratuit & Studio (19+) |
 | **Color Warper** | Déplacer des teintes en continu | Gratuit & Studio |
 
-La disponibilité de **Magic Mask** en version Studio uniquement est confirmée par [Blackmagic](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion).
+Le manuel marque `Magic Mask v2` et `Relight` comme réservés à Studio. [Manuel Resolve 21, p. 3339 et 3696](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Qualifier (sélecteur HSL)
 
@@ -46,15 +46,15 @@ Si le sujet ou la caméra bouge, ouvre la palette **Tracker** (mode **Window**),
 
 ## Magic Mask
 
-**Magic Mask** isole automatiquement personnes, visages ou objets grâce à l'IA ([Blackmagic](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion)). Dans **DaVinci Resolve 20**, **AI Magic Mask 2** ([Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)) fonctionne par points : Chloé clique sur le sujet (et ses reflets dans un miroir), affine au pinceau (`+` / `-`) et obtient un suivi plus stable que l'ancienne version [Chloé 3:00](https://youtu.be/Z2tyZq12pAY?t=180) [Chloé 3:20](https://youtu.be/Z2tyZq12pAY?t=200) [Chloé 3:40](https://youtu.be/Z2tyZq12pAY?t=220) [Chloé 4:20](https://youtu.be/Z2tyZq12pAY?t=260).
+**Magic Mask** isole automatiquement personnes, visages ou objets grâce à l'IA [Manuel Resolve 21, p. 3339](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Dans **DaVinci Resolve 20**, **AI Magic Mask 2** ([Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)) fonctionne par points : Chloé clique sur le sujet (et ses reflets dans un miroir), affine au pinceau (`+` / `-`) et obtient un suivi plus stable que l'ancienne version [Chloé 3:00](https://youtu.be/Z2tyZq12pAY?t=180) [Chloé 3:20](https://youtu.be/Z2tyZq12pAY?t=200) [Chloé 3:40](https://youtu.be/Z2tyZq12pAY?t=220) [Chloé 4:20](https://youtu.be/Z2tyZq12pAY?t=260).
 
-Dans **DaVinci Resolve 21**, le menu `...` de **AI Magic Mask 2** propose **Render Magic Mask in Place...** ([Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)). Chloé convertit ainsi son masque en *matte* (cache) externe lié par un câble bleu, pour le réutiliser sur d'autres nœuds sans re-tracker [Chloé 11:40](https://youtu.be/KGssBjxYZSk?t=700) [Chloé 12:20](https://youtu.be/KGssBjxYZSk?t=740).
+Dans **DaVinci Resolve 21**, le menu `...` de **AI Magic Mask 2** propose **Render in Place Magic Mask** ([Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)). Chloé convertit ainsi son masque en *matte* (cache) externe lié par un câble bleu, pour le réutiliser sur d'autres nœuds sans re-tracker [Chloé 11:40](https://youtu.be/KGssBjxYZSk?t=700) [Chloé 12:20](https://youtu.be/KGssBjxYZSk?t=740).
 
 ## Relighting (rééclairage)
 
 Le plugin **Relight** (catégorie **Resolve FX Refine**) simule une source lumineuse directionnelle ou ponctuelle. Chloé lui reproche toutefois un rendu parfois plastique et un calcul GPU lourd qui ralentit la lecture [Chloé 0:40](https://youtu.be/n1YLzhEoHCI?t=40) [Chloé 3:20](https://youtu.be/n1YLzhEoHCI?t=200). Elle utilise deux alternatives fluides :
 - **Relight global** : un nœud en clic droit > **Composite Mode** > **Luminosity**, puis palette **RGB Mixer** avec les icônes de liaison/compensation par canal actives (ajoutées dans Resolve 19) pour déplacer la lumière d'une dominante colorée à l'autre sans casser le naturel [Chloé 4:20](https://youtu.be/n1YLzhEoHCI?t=260) [Chloé 5:20](https://youtu.be/n1YLzhEoHCI?t=320) [Chloé 6:00](https://youtu.be/n1YLzhEoHCI?t=360).
-- **Relight local** : une **Power Window** circulaire associée aux roues **HDR**, menu `...` > **Gamma** > **Linear**, en montant doucement la roue **Light** (`Exp`) [Chloé 10:00](https://youtu.be/S9xcX00qeyM?t=600) [Chloé 4:20](https://youtu.be/srq8RDbZVs8?t=260).
+- **Relight local** : une **Power Window** circulaire associée aux roues **HDR**, clic droit sur le nœud > **Gamma** > **Linear**, en montant doucement la roue **Light** (`Exp`) [Chloé 10:00](https://youtu.be/S9xcX00qeyM?t=600) [Chloé 4:20](https://youtu.be/srq8RDbZVs8?t=260).
 
 ## ColorSlice et Color Warper
 

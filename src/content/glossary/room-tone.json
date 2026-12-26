@@ -2,7 +2,7 @@
   "slug": "son-d-ambiance-seul",
   "term": "Silence plateau",
   "termEn": "Room tone",
-  "definition": "Enregistrement d'une trentaine de secondes du lieu sans personne qui parle ni bouge, appelé aussi ambiance seule. À ne pas confondre avec le son seul (wild track), qui désigne tout son pris sans la caméra, réplique ou bruit. Au montage, il comble les trous entre deux phrases et rend les coupes de dialogue inaudibles. Sans lui, un silence numérique pur trahit chaque coupe.",
+  "definition": "Trente secondes environ du lieu enregistrées sans que personne ne parle ni ne bouge, appelées aussi ambiance seule. À ne pas confondre avec le son seul (wild track), tout son pris sans la caméra. Au montage, il comble les trous entre deux phrases et rend les coupes de dialogue inaudibles, là où un silence numérique pur les trahirait.",
   "example": "Après l'interview, tu demandes trente secondes de silence à tout le monde et tu laisses tourner le micro.",
   "related": ["ambience", "audio-fade", "sound-bridge"],
   "sources": []

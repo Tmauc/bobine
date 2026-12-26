@@ -2,7 +2,7 @@
   "slug": "zebra",
   "term": "Zébra",
   "termEn": "Zebra",
-  "definition": "Hachures que la caméra affiche sur les zones dont la luminosité dépasse un seuil choisi. Réglé vers 95 % en Rec.709, il prévient juste avant que l'image brûle. En Log, le maximum est souvent plus bas : le seuil se règle selon le profil. Certains opérateurs le règlent plus bas pour vérifier le niveau de la peau. Il n'apparaît jamais dans le fichier enregistré.",
+  "definition": "Hachures que la caméra affiche sur les zones dont la luminosité dépasse un seuil choisi. Réglé vers 95 % en Rec.709, il prévient juste avant que l'image brûle. En Log, le maximum est souvent plus bas, donc le seuil dépend du profil. Un seuil plus bas sert parfois à vérifier la peau. Il n'apparaît jamais dans le fichier enregistré.",
   "related": ["clipping", "false-color", "histogram"],
   "sources": []
 }

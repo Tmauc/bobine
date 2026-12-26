@@ -1,3 +1,4 @@
+import type { APIContext } from "astro";
 import { defineMiddleware } from "astro:middleware";
 import { isAdminAuthenticated } from "./lib/auth/adminAuth";
 import { applySecurityHeaders } from "./lib/security/headers";
@@ -27,12 +28,14 @@ function buildSafeSameOriginUrl(origin: string, rawPath: string, search: string)
   return target;
 }
 
+const isAdminRoute = (path: string) =>
+  path === "/admin" || path.startsWith("/admin/") || path.startsWith("/api/admin/");
+
 async function checkAdminGate(
-  request: Request,
-  url: URL,
+  { request, url, routePattern }: APIContext,
   flags: SecFlags,
 ): Promise<Response | null> {
-  if (!flags.isAdmin || PUBLIC_ADMIN_PATHS.has(url.pathname)) return null;
+  if (!flags.isAdmin || PUBLIC_ADMIN_PATHS.has(routePattern)) return null;
   const authed = await isAdminAuthenticated(request, readServerEnv(), flags.isHttps);
   if (authed) return null;
   if (flags.isApi) return Response.json({ error: "Unauthorized" }, { status: 401 });
@@ -41,15 +44,12 @@ async function checkAdminGate(
 
 export const onRequest = defineMiddleware(async (context, next) => {
   const { request, url } = context;
-  const isAdminPath =
-    url.pathname === "/admin" ||
-    url.pathname.startsWith("/admin/") ||
-    url.pathname.startsWith("/api/admin/");
   const flags: SecFlags = {
     isHttps: url.protocol === "https:",
     // /api/v1 is the public read-only dataset: cacheable and indexable like any static file.
     isApi: url.pathname.startsWith("/api/") && !url.pathname.startsWith("/api/v1/"),
-    isAdmin: isAdminPath,
+    // The address alone is not enough: Astro also serves /admin at /admin.html.
+    isAdmin: isAdminRoute(url.pathname) || isAdminRoute(context.routePattern),
   };
 
   if (flags.isApi && MUTATING_METHODS.has(request.method)) {
@@ -59,7 +59,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
     }
   }
 
-  const adminDeny = await checkAdminGate(request, url, flags);
+  const adminDeny = await checkAdminGate(context, flags);
   if (adminDeny) return finalizeResponse(adminDeny, flags);
 
   try {

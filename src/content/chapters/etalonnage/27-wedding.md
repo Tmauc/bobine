@@ -40,7 +40,7 @@ Compte une bonne journée, davantage si l'exposition a été manquée.
 
 ## 1. Ranger avant de toucher une roue
 
-Fixe d'abord ta [gestion des couleurs](/etalonnage/rcm-ou-cst). Puis fais **un groupe par caméra** : dans la page Color, sélectionne ses plans, clic droit sur une vignette, *Add into a New Group* (*Create New Group* dans le manuel). [Manuel Resolve 21, p. 3441](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La conversion va en *Group Pre-Clip*. Une seule fois pour tous les plans de l'appareil.
+Fixe d'abord ta [gestion des couleurs](/etalonnage/rcm-ou-cst). Puis fais **un groupe par caméra** : dans la page Color, sélectionne ses plans, clic droit sur une vignette, *Add Into New Group*. [Manuel Resolve 21, p. 3439](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La conversion va en *Group Pre-Clip*. Une seule fois pour tous les plans de l'appareil.
 
 Ensuite, repère tes scènes. Pose un drapeau d'une couleur par lieu et filtre la bande de vignettes avec le menu à droite du bouton *Clips* : *Flagged Clips* n'affiche que la couleur voulue. [Manuel Resolve 21, p. 3169](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

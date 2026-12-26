@@ -135,3 +135,16 @@ test("calculates from the keyboard and shares the numbers", async ({ page }) => 
   await first.getByLabel("Cadence").fill("0");
   await expect(first.locator("output")).toHaveText("?");
 });
+
+test("works inside a chapter without touching its address", async ({ page }) => {
+  const chapter = "/montage/la-page-edit-en-profondeur";
+  await page.goto(chapter);
+  const tool = page.locator("[data-tool=trim]");
+  await tool.scrollIntoViewIfNeeded();
+  await expect(tool).toHaveAttribute("data-ready", "");
+  await page.getByRole("slider", { name: "Ripple, fin de A" }).press("ArrowLeft");
+  await expect(tool.locator(".trim-notes li").nth(1)).toContainText("avance de 1 image");
+  expect(new URL(page.url()).search).toBe("");
+  const { violations } = await new AxeBuilder({ page }).withTags(TAGS).analyze();
+  expect(violations).toEqual([]);
+});

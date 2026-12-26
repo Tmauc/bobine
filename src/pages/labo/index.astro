@@ -1,30 +1,38 @@
 ---
-import GradeLab from "../../components/lab/GradeLab.astro";
 import PageBand from "../../components/site/PageBand.astro";
+import { isLabTool, labPath, labTools } from "../../config/navigation";
 import Layout from "../../layouts/Layout.astro";
+import "../../styles/lab-index.css";
 export const prerender = true;
 const description =
-  "Apprends en manipulant : étalonne une image, tire une coupe et regarde ce qui change.";
+  "Sept outils pour apprendre avec les mains : tire une coupe, écoute un raccord, lis un scope, rapproche deux plans.";
+const tools = Object.keys(labTools).filter(isLabTool);
 ---
 
 <Layout title="Labo de montage et d’étalonnage à manipuler" description={description}>
   <PageBand title="Labo" text={description} />
-  <GradeLab plates={["trio", "house", "city", "thom", "cliffs"]} />
-  <div class="pad lab-notes">
-    <h2>Ce que fait chaque roue</h2>
-    <p>
-      Le point part du centre et pousse une couleur, dans la même direction que sur le vecteurscope.
-      Le curseur sous la roue règle le niveau. Un double-clic remet la couleur au centre.
-    </p>
-    <p>
-      Les calculs sont simplifiés pour apprendre. Resolve n’utilise pas exactement les mêmes
-      formules, donc regarde toujours l’image et les scopes avant de livrer. La LUT attend une image
-      déjà convertie en sRGB.
-    </p>
-    <p>
-      Pour la suite, lis <a href="/etalonnage/lire-les-scopes">Lire les scopes</a>, ouvre l’
-      <a href="/labo/etalonneur">étalonneur en grand</a> ou essaie les
-      <a href="/labo/trim">quatre trims</a>.
-    </p>
-  </div>
+  <ul class="lab-index">
+    {tools.map((id, index) => (
+      <li>
+        <a href={labPath(id)}>
+          <picture>
+            <source type="image/avif" srcset={`/media/lab/${id}.avif`} />
+            <img
+              src={`/media/lab/${id}.jpg`}
+              alt=""
+              width="1440"
+              height="640"
+              loading={index === 0 ? "eager" : "lazy"}
+              fetchpriority={index === 0 ? "high" : undefined}
+              decoding="async"
+            />
+          </picture>
+          <span class="lab-index-text">
+            <b class="big-link">{labTools[id].title}</b>
+            <span>{labTools[id].text}</span>
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
 </Layout>

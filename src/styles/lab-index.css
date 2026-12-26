@@ -1,0 +1,59 @@
+/* The first tool runs edge to edge, the others take turns on each side. */
+.lab-index a {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: center;
+  border-top: var(--playhead) solid var(--well);
+  text-decoration: none;
+}
+.lab-index li:nth-child(odd) picture {
+  order: 1;
+}
+.lab-index li:nth-child(odd) a {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+}
+.lab-index li:first-child a {
+  grid-template-columns: minmax(0, 1fr);
+  border: 0;
+}
+.lab-index li:first-child picture {
+  order: 0;
+}
+.lab-index img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.lab-index-text {
+  display: grid;
+  gap: var(--sp-4);
+  padding: var(--sp-6) var(--gut);
+}
+.lab-index .big-link {
+  font-size: var(--fs-h2);
+}
+.lab-index li:first-child .lab-index-text {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 36ch);
+  align-items: end;
+  background: var(--surface);
+}
+.lab-index li:first-child .big-link {
+  font-size: var(--fs-h1);
+}
+.lab-index a:focus-visible {
+  outline-offset: -6px;
+}
+
+@media (max-width: 60rem) {
+  .lab-index a,
+  .lab-index li:nth-child(odd) a,
+  .lab-index li:first-child .lab-index-text {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lab-index li:nth-child(odd) picture {
+    order: 0;
+  }
+  .lab-index-text {
+    padding-block: var(--sp-4) var(--sp-6);
+  }
+}

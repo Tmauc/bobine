@@ -479,5 +479,32 @@
     "modifications": "Recadrage en 1200 × 630 avec le nom du site et un titre de rubrique sur un aplat de couleur",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "lab-screens",
+    "files": [
+      "/media/lab/trim.avif",
+      "/media/lab/trim.jpg",
+      "/media/lab/sound-cut.avif",
+      "/media/lab/sound-cut.jpg",
+      "/media/lab/rhythm.avif",
+      "/media/lab/rhythm.jpg",
+      "/media/lab/scopes.avif",
+      "/media/lab/scopes.jpg",
+      "/media/lab/match.avif",
+      "/media/lab/match.jpg",
+      "/media/lab/calculators.avif",
+      "/media/lab/calculators.jpg",
+      "/media/lab/grade.avif",
+      "/media/lab/grade.jpg"
+    ],
+    "title": "Tears of Steel, images dans les captures des outils du labo",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://mango.blender.org/sharing/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Captures des outils de ce site. Images recadrées, étalonnées ou annotées selon l’outil. La capture « Son et coupe » contient aussi la photo de forêt de Paul Gilmore, CC0 1.0",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
   }
 ]

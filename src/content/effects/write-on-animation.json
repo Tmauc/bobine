@@ -10,7 +10,7 @@
     "Ouvre le plan dans la page Fusion et ajoute un nœud Paint après MediaIn.",
     "Sélectionne l'outil Polyline Stroke puis trace chaque trait ou lettre à la souris ou au stylet.",
     "Règle la couleur et l'épaisseur du trait dans Stroke Controls.",
-    "Pose des keyframes sur Write On de 0 à 1 pour caler le tracé sur la voix ou la musique."
+    "Dans Stroke Controls, mets Stroke Animation sur Write On, puis déplace ses images clés pour caler le tracé sur la voix ou la musique."
   ],
   "avoid": "Tracer plus lentement que la voix : le spectateur a entendu l'idée et attend le dessin.",
   "difficulty": 2,

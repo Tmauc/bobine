@@ -8,11 +8,12 @@
   "shooting": "Garde de l'espace libre en haut et en bas si tu prévois du letterbox.",
   "steps": [
     "Page Edit : ajuste Inspector > Transform > Zoom pour adapter un plan horizontal en 9:16 ou vertical en 16:9.",
-    "Pour des bandes fixes, active Timeline > Output Blanking ou pose deux Solid Color noirs sur V2.",
+    "Tout le film est au format large ? Ne pose pas de bandes : donne à la timeline sa vraie forme dans Project Settings, par exemple 1920 × 804 ou 3840 × 1608 pour du 2,39. Le lecteur ajoute lui-même le noir qui manque.",
+    "Garde Timeline > Output Blanking, ou deux Solid Color noirs sur V2, pour une livraison en 16:9 imposée ou pour des bandes qui apparaissent en cours de film.",
     "Pour une bascule sur la musique, coupe ou anime Crop Top et Crop Bottom dans Inspector > Cropping.",
     "Vérifie que chaque visage reste entier entre les deux bandes."
   ],
-  "avoid": "Rogner les têtes ou laisser des bandes sans raison sur toute la vidéo.",
+  "avoid": "Graver des bandes dans un fichier 16:9 pour le web : sur un téléphone ou un écran large, l'image se retrouve entourée de noir des quatre côtés. Vérifie aussi que les têtes ne sont pas rognées.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

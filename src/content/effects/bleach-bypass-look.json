@@ -1,10 +1,10 @@
 {
   "slug": "rendu-pellicule-delavee",
   "type": "couleur",
-  "name": "Rendu pellicule délavée",
+  "name": "Traitement sans blanchiment",
   "nameEn": "Bleach bypass look",
-  "summary": "Une copie désaturée et contrastée, fusionnée par-dessus l'image, donne un rendu dur et peu coloré.",
-  "when": "Pour une scène tendue, métallique ou nostalgique.",
+  "summary": "Une copie désaturée et contrastée, fusionnée par-dessus l'image, donne un rendu dur : noirs profonds et couleurs éteintes, comme un film développé sans blanchiment.",
+  "when": "Pour une scène tendue, froide ou métallique.",
   "shooting": "",
   "steps": [
     "Page Color : sélectionne ton nœud et fais Option+L (Alt+L sous Windows) pour ajouter une branche de calque (Layer Mixer).",

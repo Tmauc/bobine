@@ -7,12 +7,13 @@
   "when": "Présenter une accroche discrète, une date ou un sous-titre au ton éditorial.",
   "shooting": "",
   "steps": [
-    "Sur la page Edit, ajoute un Text+ depuis Effects > Titles et saisis ton texte.",
-    "Dans l'Inspector du Text+, anime End de Write On de 0 à 1 avec deux keyframes linéaires.",
-    "Pour le curseur, ajoute un petit rectangle blanc dans Fusion ou un second caractère barre verticale.",
-    "Anime Opacity du curseur entre 0 et 100 % toutes les 8 à 12 images pour le faire clignoter."
+    "Sur la page Edit, ajoute un Text+ depuis Effects > Titles, saisis ton texte et aligne-le à gauche.",
+    "Dans l'Inspector du Text+, anime End de Write On de 0 à 1 avec deux keyframes linéaires. Les lettres arrivent une à une, sans curseur.",
+    "Pour un curseur qui suit les lettres, remets End à 1 sans keyframe et ouvre le titre dans la page Fusion. Clic droit dans Styled Text, puis choisis le modificateur Write de la famille Krokodove.",
+    "Dans l'onglet Modifiers, entre ton texte, active le curseur et anime l'écriture. Le manuel décrit ce curseur sans en détailler les réglages : cherche-les dans cet onglet.",
+    "Sans ce modificateur, garde le Write On et fais apparaître le curseur une fois la phrase finie : un second Text+ avec une barre verticale, posé après la dernière lettre, coupé toutes les 8 à 12 images pour clignoter."
   ],
-  "avoid": "Taper une phrase longue à vitesse réelle : le spectateur l'a devinée bien avant la fin.",
+  "avoid": "Ajouter la barre verticale à la fin du texte animé : Write On la cache jusqu'à la dernière lettre. Et une phrase longue tapée à vitesse réelle est devinée bien avant la fin.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

@@ -10,7 +10,7 @@
     "Sur la page Edit ou dans Fusion, crée un Text+ principal et duplique-le sur la piste supérieure.",
     "Décale la copie sur 2 à 5 images via Transform > Position X ou Y pour créer le bref écho.",
     "Donne une couleur contrastée à la copie puis coupe-la net dès le retour au centre.",
-    "Pose deux keyframes de couleur sur le Text+ principal pour basculer franchement du blanc au rouge."
+    "Pose deux keyframes de couleur sur deux images qui se suivent, sur le Text+ principal, pour basculer franchement du blanc au rouge."
   ],
   "avoid": "Placer l'écho sur les lettres au lieu d'à côté : le mot devient flou au moment où on le lit.",
   "difficulty": 2,

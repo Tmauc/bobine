@@ -10,7 +10,7 @@
     "Page Color, affiche le scope Waveform, Custom Curves ou Color Warper.",
     "Enregistre l'écran pendant que tu ajustes lentement un paramètre (ou filme ton écran de biais).",
     "Page Edit, place deux ou trois segments courts (0,5 à 1,5 s) en fin de séquence ou en insert.",
-    "Pour une capture plate inclinée, incline légèrement le clip dans Fusion avec un nœud Transform ou DVE."
+    "Pour une capture plate, incline le clip dans Fusion avec un nœud DVE et ses rotations X et Y, puis agrandis pour cacher les bords. Un Transform ne tourne l'image qu'à plat."
   ],
   "avoid": "Filmer tout l'écran de loin : à la taille d'un téléphone, on ne voit ni la courbe ni le geste.",
   "difficulty": 2,

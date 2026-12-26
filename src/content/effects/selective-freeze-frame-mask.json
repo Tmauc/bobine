@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : duplique le clip sur V2 exactement au-dessus de V1.",
     "Sur V2, fais un clic droit > Change Clip Speed > Freeze Frame à l'instant choisi.",
-    "Fais de V2 un Compound Clip, ouvre-le dans Fusion et trace un masque Polygon autour de la personne figée.",
+    "Fais de V2 un Compound Clip et ouvre-le dans Fusion : ajoute un nœud Polygon sans le brancher, affiche MediaIn1 dans le viewer, trace et ferme le contour de la personne figée. Relie-le seulement après à l'entrée masque de MediaIn1 : branché vide, il effacerait toute l'image.",
     "Ajoute un léger Soft Edge pour fondre le contour avec le fond animé de V1."
   ],
   "avoid": "Une caméra tenue à la main : l'image figée va dériver par rapport au décor.",

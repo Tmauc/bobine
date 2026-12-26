@@ -7,10 +7,10 @@
   "when": "Ajouter un léger accident optique sur un plan graphique ou architectural.",
   "shooting": "Optionnel : tiens un petit prisme en verre ou miroir près de l'objectif.",
   "steps": [
-    "Page Fusion : duplique MediaIn ou relie-le en parallèle vers un nœud Transform.",
-    "Décale légèrement l'image dans Transform pour créer le dédoublement.",
-    "Ajoute un masque Rectangle horizontal et applique un Gaussian Blur doux.",
-    "Relie le résultat via Merge au-dessus du plan principal avec Blend entre 0,3 et 0,5."
+    "Page Fusion : ajoute un nœud Transform puis un nœud Blur, tous deux alimentés par MediaIn1.",
+    "Décale légèrement l'image dans Transform pour créer le dédoublement, et règle un flou doux dans Blur.",
+    "Ajoute un Merge : MediaIn1 dans l'entrée orange, la sortie de Blur dans l'entrée verte. Relie le Merge à MediaOut1.",
+    "Relie un masque Rectangle horizontal, avec Soft Edge, à l'entrée masque bleue du Merge : le reflet ne garde que cette bande. Règle Blend entre 0,3 et 0,5."
   ],
   "avoid": "Faire passer la bande sur les yeux : c'est la première chose qu'on regarde. Garde-la sur un bord.",
   "difficulty": 1,

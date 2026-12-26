@@ -7,10 +7,11 @@
   "when": "Attirer l'œil sur un visage ou imiter le viseur d'une caméra.",
   "shooting": "",
   "steps": [
-    "Page Fusion : crée un Background vert avec un masque Rectangle, décoche Solid et règle Border Width vers 0,005, puis pose-le avec un Merge.",
-    "Ajoute une croix fine ou importe un PNG transparent d'interface autofocus.",
-    "Place un Tracker sur le visage et relie la position du cadre au suivi (ou utilise des keyframes).",
-    "Limite la durée à environ 0,3 s et ajoute un bip ou clic d'obturateur sur l'audio."
+    "Page Fusion, sur le plan : crée un Background vert et relie un Rectangle à son entrée masque. Décoche Solid et règle Border Width vers 0,005. Dimensionne et place ce cadre sur le visage.",
+    "Pour une croix fine ou une interface en PNG transparent, ajoute-la au cadre avec un Merge.",
+    "Ajoute un nœud Tracker : MediaIn1 dans l'entrée orange, le cadre dans l'entrée verte. Pose le motif de suivi sur le visage et lance le suivi.",
+    "Dans l'onglet Operation du Tracker, choisis Match Move, puis relie le Tracker à MediaOut1 : le cadre suit le visage.",
+    "Limite la durée à environ 0,3 s en coupant le plan sur Edit, et ajoute un bip ou clic d'obturateur sur l'audio."
   ],
   "avoid": "Un cadre qui suit parfaitement le visage : un vrai autofocus hésite, accroche, puis disparaît.",
   "difficulty": 2,

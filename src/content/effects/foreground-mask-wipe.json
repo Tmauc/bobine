@@ -9,8 +9,8 @@
   "steps": [
     "Page Edit : place le plan B sur V1 et le plan A avec le passant sur V2.",
     "Aligne le début de la traversée de l'obstacle avec le début de la révélation.",
-    "Ouvre V2 dans Fusion et trace un masque Polygon le long du bord du passant. En Color, une Power Window courbe marche aussi, avec Add Alpha Output dans le Node Editor.",
-    "Monte Soft Edge pour flouter le bord du masque et anime sa position image par image."
+    "Ouvre V2 dans Fusion : ajoute un nœud Polygon sans le brancher, affiche MediaIn1 dans le viewer, trace et ferme le contour de ce qui doit rester visible du plan A, passant compris. Relie-le seulement après à l'entrée masque de MediaIn1 : branché vide, il effacerait toute l'image. En Color, une Power Window courbe marche aussi, avec Add Alpha Output dans le Node Editor.",
+    "Monte un peu Soft Edge, puis avance image par image et ramène le bord du masque sur le dos du passant : le plan B apparaît derrière lui."
   ],
   "avoid": "Laisser un bord de masque trop dur ou en retard sur le mouvement de l'obstacle.",
   "difficulty": 3,

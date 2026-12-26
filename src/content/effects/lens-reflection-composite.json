@@ -7,10 +7,11 @@
   "when": "Afficher une idée ou un mot directement dans un reflet.",
   "shooting": "Filme un gros plan net sur les verres avec assez de contraste pour le suivi.",
   "steps": [
-    "Page Fusion : ajoute un Planar Tracker, suis le verre de lunettes, puis clique sur Create Planar Transform.",
-    "Fais passer ton Text+ ou ton graphique par le Planar Transform, puis pose-le sur MediaIn avec un Merge.",
-    "Masque le texte avec un nœud Polygon épousant la forme du verre et ajoute un léger Soft Edge.",
-    "Passe le Merge sur Screen ou Multiply, baisse Blend et ajoute un léger flou."
+    "Page Fusion : ajoute un Planar Tracker après MediaIn1, contourne le verre de lunettes, lance le suivi, puis clique sur Create Planar Transform.",
+    "Sur l'image de référence du suivi, fais passer ton Text+ dans un Corner Positioner et cale ses coins sur le verre.",
+    "Ajoute un Merge après le Corner Positioner, avec un Background transparent dessous. Trace un Polygon à la forme du verre, ferme-le, puis relie-le à l'entrée masque du Merge, avec un léger Soft Edge.",
+    "Fais passer ce Merge dans le Planar Transform : texte et masque suivent le verre. Pose le tout sur MediaIn1 avec un dernier Merge.",
+    "Passe ce dernier Merge sur Screen, baisse Blend et ajoute un léger flou."
   ],
   "avoid": "Un texte trop net et opaque qui fait autocollant posé sur le visage.",
   "difficulty": 3,

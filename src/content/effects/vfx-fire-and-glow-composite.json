@@ -7,9 +7,9 @@
   "when": "Attacher une énergie, une flamme ou un éclair à un geste.",
   "shooting": "Filme dans un éclairage modéré avec un geste lisible et sans fond brûlé.",
   "steps": [
-    "Page Fusion : importe tes vidéos de feu, éclairs et fumée sur fond noir.",
+    "Ouvre le plan dans la page Fusion et glisse tes vidéos de feu, d'éclairs et de fumée sur fond noir depuis le Media Pool.",
     "Relie-les au plan principal via des nœuds Merge passés en mode Screen ou Add.",
-    "Utilise un Tracker sur la main et connecte son suivi au Transform de chaque effet.",
+    "Ajoute un Tracker sur MediaIn1 et suis la main. Sur le Merge de chaque effet, clic droit sur Center, Connect To, puis Offset position du Tracker.",
     "Ajoute un SoftGlow et un Color Corrector chaud masqué autour du bras pour simuler la lumière."
   ],
   "avoid": "Oublier le reflet lumineux sur le sujet, ce qui trahit l'incrustation. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",

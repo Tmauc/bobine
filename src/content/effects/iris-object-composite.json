@@ -7,10 +7,11 @@
   "when": "Créer une accroche visuelle reliant le regard à un objet clé.",
   "shooting": "Filme un gros plan net de l'œil bien éclairé et l'objet bien de face.",
   "steps": [
-    "Page Fusion : ajoute un Tracker sur l'œil pour suivre les micro-mouvements du regard.",
-    "Importe ton objet, relie-le par Merge au plan de l'œil et fais suivre sa position au Tracker.",
-    "Découpe l'incrustation avec un masque Ellipse adouci (Soft Edge) calé sur l'iris.",
-    "Passe le Merge en Screen ou Overlay, règle Blend et anime Scale/Rotation si besoin."
+    "Page Fusion, sur le plan de l'œil : ajoute un nœud Tracker après MediaIn1, pose le motif sur l'iris et lance le suivi.",
+    "Glisse ton objet du Media Pool dans l'éditeur de nœuds, puis pose-le sur le plan de l'œil avec un Merge.",
+    "Relie un masque Ellipse adouci (Soft Edge) à l'entrée masque de l'objet et réduis l'objet à la taille de l'iris avec Size du Merge.",
+    "Sur le Merge, clic droit sur Center, Connect To, et choisis Offset position du Tracker : l'objet suit le regard.",
+    "Passe le Merge en Screen ou Overlay et règle Blend."
   ],
   "avoid": "Couvrir les cils ou le reflet blanc de l'œil, ce qui casse le réalisme.",
   "difficulty": 3,

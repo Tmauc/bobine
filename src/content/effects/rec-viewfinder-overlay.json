@@ -9,8 +9,8 @@
   "steps": [
     "Page Edit : ajoute une Fusion Composition au-dessus de toute la séquence sur V2.",
     "Dans Fusion, crée un Background rouge avec un masque Ellipse, et un nœud Text+ blanc écrit REC.",
-    "Assemble-les via Merge puis place l'ensemble en haut à gauche avec Transform.",
-    "Option : anime Blend de l'Ellipse par keyframes pour un clignotement régulier."
+    "Assemble-les via Merge, place l'ensemble en haut à gauche avec Transform, puis relie-le à MediaOut1.",
+    "Option : anime Level de l'Ellipse entre 0 et 1, par keyframes, pour un clignotement régulier."
   ],
   "avoid": "Placer l'indicateur trop gros ou trop près du bord où il sera rogné.",
   "difficulty": 1,

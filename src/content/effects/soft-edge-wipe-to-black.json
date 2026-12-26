@@ -8,9 +8,9 @@
   "shooting": "",
   "steps": [
     "Page Edit : glisse une Fusion Composition sur V2, sur la dernière seconde.",
-    "Dans la page Fusion, ajoute un Background noir relié à MediaOut1, puis un masque Polygon rectangulaire sur son entrée masque.",
+    "Dans la page Fusion, ajoute un Background noir relié à MediaOut1, puis un Rectangle sur son entrée masque. Règle Width et Height vers 1,5 pour déborder du cadre.",
     "Augmente Soft Edge pour adoucir la bordure.",
-    "Anime le masque avec des keyframes pour qu'il descende du haut jusqu'à tout couvrir, sur environ 25 images."
+    "Anime Center Y du Rectangle avec des keyframes : au-dessus du cadre au début, tout l'écran couvert à la fin, sur environ 25 images."
   ],
   "avoid": "Laisser un Soft Edge trop faible qui crée une barre noire dure peu esthétique.",
   "difficulty": 2,

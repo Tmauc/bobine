@@ -7,10 +7,10 @@
   "when": "Habiller une réplique ou un titre pop avec un style carnet découpé.",
   "shooting": "",
   "steps": [
-    "Sur la page Fusion, crée un nœud Background coloré ou importe une texture papier par bande ou par lettre.",
-    "Découpe chaque forme avec un nœud Polygon irrégulier pour imiter un bout de papier déchiré.",
+    "Page Edit : glisse une Fusion Composition sur la timeline et ouvre-la dans la page Fusion. Crée un Background coloré, ou importe une texture papier, par bande ou par lettre.",
+    "Découpe chaque forme avec un Polygon irrégulier, tracé et fermé, puis relié à l'entrée masque du papier, pour imiter un bout déchiré.",
     "Pose un Text+ sur chaque papier avec un Merge, Apply Mode Multiply si le papier est clair.",
-    "Anime l'apparition via des keyframes sur Opacity ou Blend, décalées de 2 à 4 images sur le son."
+    "Anime l'apparition de chaque papier avec Blend de son Merge, de 0 à 1 sur deux images qui se suivent, en décalant de 2 à 4 images sur le son."
   ],
   "avoid": "Multiplier les polices illisibles ou laisser trop d'éléments s'afficher en même temps.",
   "difficulty": 3,

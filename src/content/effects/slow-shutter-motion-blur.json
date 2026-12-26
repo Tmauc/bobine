@@ -7,12 +7,14 @@
   "when": "Suggérer la vitesse, l'énergie nocturne ou une sensation de rêve.",
   "shooting": "Règle une obturation lente (1/25 s à 1/10 s, avec filtre ND de jour) pour obtenir de vraies traînées.",
   "steps": [
-    "Pour simuler en post, ouvre le plan dans Color ou Edit.",
-    "Ajoute Effects > Directional Blur et règle Blur Angle dans le sens du mouvement.",
-    "Garde Blur Strength bas à moyen pour ne pas rendre le plan illisible.",
-    "Sinon, dans Inspector > Retime and Scaling, essaie Frame Blend sur un ralenti."
+    "Au tournage, c'est de loin le plus simple : caméra sur trépied et obturation lente. Le décor reste net, seul ce qui bouge s'étire.",
+    "Pour l'imiter gratuitement, prends un plan fixe. Page Edit : empile quatre copies du clip, image seule, sur V1 à V4.",
+    "Décale chaque copie d'une image par rapport à celle du dessous : V2 d'une image, V3 de deux, V4 de trois.",
+    "Dans Inspector > Composite, règle Opacity à 50 % sur V2, 33 % sur V3 et 25 % sur V4. Les quatre images pèsent alors autant, comme pendant une longue pose.",
+    "Coupe les quelques images du début et de la fin où les copies ne se recouvrent pas. Pour des traînées plus longues, ajoute des copies : 20 % sur V5, 17 % sur V6.",
+    "En Studio, Resolve FX Motion Trails fait la même chose en un effet : Trail Length pour le nombre de copies, Dropoff pour leur effacement."
   ],
-  "avoid": "L'ajouter à un plan fixe : sans mouvement, le flou ressemble à une mise au point ratée.",
+  "avoid": "Poser un Directional Blur sur toute l'image : le décor devient flou autant que le sujet. Et si la caméra bouge, tout le cadre se dédouble.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

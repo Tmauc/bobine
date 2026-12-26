@@ -7,13 +7,15 @@
   "when": "Guider le regard d'un sujet vers le décor ou ouvrir une scène.",
   "shooting": "Privilégie une grande ouverture et une mise au point manuelle en filmant, plus crédible qu'en post-production.",
   "steps": [
-    "Ouvre le clip dans la page Fusion pour simuler le flou en post-production.",
-    "Ajoute un nœud Defocus entre MediaIn et MediaOut.",
-    "Anime son paramètre de flou par keyframes, d'une forte valeur vers 0, sur une demi-seconde.",
-    "Pour basculer entre deux zones, relie un masque Polygon au Defocus et anime son flou.",
-    "Lisse la transition dans le panneau Spline en Ease Out."
+    "Ouvre le clip dans la page Fusion. Il faut un plan net partout, au premier plan comme au fond.",
+    "Ajoute un nœud Polygon sans le brancher, affiche MediaIn1, trace et ferme le contour du sujet au premier plan. Monte un peu Soft Edge.",
+    "Place deux nœuds Defocus à la suite entre MediaIn1 et MediaOut1. Nomme-les SUJET et FOND, puis relie le même Polygon à leur entrée masque bleue.",
+    "Sur FOND, onglet Settings, coche Apply Mask Inverted : ce nœud ne floute plus que le décor.",
+    "Au départ, règle Defocus Size à 0 sur SUJET et à une valeur visible sur FOND. Une demi-seconde plus tard, inverse les deux avec des images clés : le point passe du sujet au décor.",
+    "Lisse les deux courbes dans le panneau Spline. Pour ouvrir un plan du flou vers le net, un seul Defocus sans masque suffit, d'une forte valeur vers 0.",
+    "En Studio, Resolve FX CineFocus calcule la profondeur et évite le masque à la main."
   ],
-  "avoid": "Simuler une bascule sur un plan complexe aux contours fins, le masque se voit.",
+  "avoid": "Simuler une bascule sur des cheveux ou des feuillages : le masque se voit. Un seul Defocus masqué ne bascule pas, il floute une zone et laisse l'autre nette.",
   "difficulty": 3,
   "mustHave": 1,
   "studioOnly": false,

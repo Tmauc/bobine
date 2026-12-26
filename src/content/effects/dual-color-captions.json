@@ -8,8 +8,8 @@
   "shooting": "",
   "steps": [
     "Sur la page Edit, ajoute un Text+ depuis Effects > Titles et saisis la phrase en blanc avec un léger Drop Shadow.",
-    "Fais un clic droit dans le champ Text et active Character Level Styling.",
-    "Ouvre la page Fusion, va dans l'onglet Modifiers et sélectionne les mots à mettre en avant directement dans le viewer.",
+    "Ouvre le titre dans la page Fusion, fais un clic droit dans le champ Styled Text et choisis Character Level Styling.",
+    "Dans l'onglet Modifiers, sélectionne les mots à mettre en avant directement dans le viewer.",
     "Change leur couleur ou leur style en italique sans toucher au reste de la phrase."
   ],
   "avoid": "Colorer trop de mots par phrase, ce qui annule la hiérarchie.",

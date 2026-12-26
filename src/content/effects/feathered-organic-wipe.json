@@ -8,9 +8,9 @@
   "shooting": "Filme une zone claire ou mouvante (vague, fumée, feuillage) pour guider le bord du masque.",
   "steps": [
     "Page Edit : place le plan sortant sur V1 et le plan entrant texturé sur V2.",
-    "Ouvre la page Fusion sur V2 et ajoute un masque Polygon ou un Luma Keyer.",
-    "Monte fortement Soft Edge pour obtenir une lisière très diffuse.",
-    "Anime la position verticale du masque pour balayer tout le cadre."
+    "Ouvre la page Fusion sur V2 et ajoute un nœud Polygon sans le brancher. Trace une forme plus large que le cadre, avec un bord ondulé, et ferme-la.",
+    "Relie-la à l'entrée masque de MediaIn1 et monte fortement Soft Edge pour obtenir une lisière très diffuse.",
+    "Anime Center Y du masque : hors du cadre au début, tout le cadre couvert à la fin."
   ],
   "avoid": "Utiliser un bord trop net qui rend la découpe artificielle.",
   "difficulty": 3,

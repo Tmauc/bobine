@@ -9,8 +9,8 @@
   "steps": [
     "Page Edit : superpose un clip d'explosion sur fond noir en Composite Mode Screen ou Add.",
     "Ajoute un flash blanc très court (1 à 3 images) avec un Solid Color en fondu rapide.",
-    "Ouvre dans Fusion pour ajouter un léger Dent ou Displace sphérique sur le point d'impact.",
-    "Termine par un Transform incliné et un nœud Camera Shake sur 10 à 15 images."
+    "Pose un Adjustment Clip de 10 à 15 images au-dessus de tout, à partir de l'impact, et ouvre-le dans Fusion : il reçoit l'image complète, explosion comprise.",
+    "Ajoute un nœud Dent centré sur le point d'impact, puis un nœud Camera Shake. Mets Edges sur Mirror pour ne pas voir de bord noir."
   ],
   "avoid": "Faire durer la secousse plus que le bruit : l'œil comprend que l'image tremble sans raison.",
   "difficulty": 3,

@@ -8,10 +8,11 @@
   "shooting": "",
   "steps": [
     "Page Edit : duplique le plan sur la piste du dessus.",
-    "Ouvre la copie du haut sur la page Fusion et détoure le sujet : ajoute un nœud Polygon sans le brancher, affiche MediaIn1, trace et ferme le contour, puis relie-le à l'entrée masque de MediaIn1 et anime-le (branché vide, il efface l'image). En Studio, Magic Mask va plus vite.",
-    "Ouvre le plan du bas sur la page Fusion et ajoute un nœud Lens Distort en mode Distort. Le créateur utilise l'effet Lens Distortion d'Open FX, réservé à Studio.",
-    "Anime la force de la déformation : forte au début, nulle au milieu du plan (exemple sur son plan avec Lens Distortion : de -0,400 à 0).",
-    "Règle le traitement des bords (Edges, ou un léger zoom) pour ne pas laisser de noir."
+    "Ouvre la copie du haut sur la page Fusion : ajoute un nœud Polygon sans le brancher, affiche MediaIn1 dans le viewer, trace et ferme le contour du sujet. Relie-le seulement après à l'entrée masque de MediaIn1 : branché vide, il effacerait toute l'image. Déplace les points là où le sujet bouge. En Studio, Magic Mask va plus vite.",
+    "Ouvre le plan du bas sur la page Fusion et ajoute un nœud Lens Distort entre MediaIn1 et MediaOut1, Mode sur Distort. Choisis le modèle 3DE Classic, le plus simple à régler à la main. Le créateur utilise l'effet Lens Distortion d'Open FX, réservé à Studio.",
+    "Anime la distorsion : forte au début, nulle au milieu du plan (exemple sur son plan avec Lens Distortion : de -0,400 à 0).",
+    "Mets Edges sur Duplicate, ou agrandis un peu l'image, pour ne pas laisser de noir.",
+    "Regarde autour du sujet : il est aussi dans le plan du bas, et son double déformé peut dépasser. Réduis la force, ou efface-le du fond avec un nœud Paint en mode Clone si le plan est fixe."
   ],
   "avoid": "Laisser des bords noirs ou un détourage qui tremble : l'illusion tombe.",
   "difficulty": 3,

@@ -8,8 +8,8 @@
   "shooting": "Filme la fenêtre de face, bien stable, sans reflets gênants.",
   "steps": [
     "Page Edit : place le décor d'arrière-plan sur V1 et le plan de fenêtre sur V2.",
-    "Ouvre le plan V2 dans Fusion et trace l'ouverture avec un nœud Polygon.",
-    "Inverse le masque Polygon et règle Soft Edge vers 0,005 pour adoucir la coupe.",
+    "Ouvre le plan V2 dans Fusion, ajoute un nœud Polygon sans le brancher et trace l'ouverture jusqu'à fermer la forme.",
+    "Coche Invert sur le Polygon, relie-le à l'entrée masque de MediaIn1, puis règle Soft Edge vers 0,005 : la vitre devient transparente et laisse voir V1.",
     "Page Color : accorde la luminosité et la teinte entre la fenêtre et le décor."
   ],
   "avoid": "Des bords de masque tremblants ou un écart de lumière trop visible.",

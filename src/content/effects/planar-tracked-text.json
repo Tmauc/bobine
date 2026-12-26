@@ -7,13 +7,14 @@
   "when": "Intégrer une pensée, un titre ou une note dans le décor réel.",
   "shooting": "Filme une surface plane bien texturée avec des contrastes nets et peu de flou de mouvement.",
   "steps": [
-    "Ouvre le plan dans la page Fusion et ajoute un nœud Planar Tracker après MediaIn.",
-    "Dessine un contour autour de la surface plane puis lance le suivi avant et arrière.",
-    "Clique sur Create Planar Transform dans l'Inspector du Planar Tracker pour obtenir un nœud de suivi réutilisable.",
-    "Crée un nœud Text+, fais-le passer par le Planar Transform, puis pose-le sur MediaIn avec un Merge. Essaie Apply Mode Multiply pour un texte sombre.",
-    "Si la surface est fixe, remplace le suivi par un nœud Corner Positioner."
+    "Ouvre le plan dans la page Fusion et ajoute un nœud Planar Tracker après MediaIn1.",
+    "Place-toi sur une image où la surface est bien visible, clique sur Set pour en faire l'image de référence, et dessine un contour autour de la surface. Lance le suivi vers la fin, reviens à cette image, puis lance-le vers le début.",
+    "Clique sur Create Planar Transform dans l'Inspector du Planar Tracker. Ce nœud reproduit le mouvement de la surface, il ne couche pas le texte dessus.",
+    "Reviens à l'image de référence. Crée un nœud Text+, puis un Corner Positioner après lui : tire ses quatre coins sur la page ou le panneau pour donner la perspective au texte.",
+    "Dans l'ordre : Text+, Corner Positioner, Planar Transform, puis un Merge au-dessus de MediaIn1. Essaie Apply Mode Multiply pour un texte sombre sur du papier.",
+    "Lis le plan : le texte doit rester collé. Si la surface et la caméra sont immobiles, garde le Corner Positioner et passe-toi du suivi."
   ],
-  "avoid": "Suivre une surface lisse ou floue qui fait glisser le texte.",
+  "avoid": "Régler les coins sur une autre image que celle de référence : le texte se décale dès que le suivi s'applique. Une surface lisse ou floue le fait aussi glisser.",
   "difficulty": 3,
   "mustHave": 2,
   "studioOnly": false,

@@ -9,11 +9,11 @@
   "steps": [
     "Page Edit : pose un Adjustment Clip de 10 à 16 images à cheval sur la coupe (ou édite les deux clips).",
     "Ouvre la page Fusion et ajoute un nœud Transform entre MediaIn et MediaOut.",
-    "Anime Angle de 0° à 180° (ou +45° à +90° en sortie et -45° à 0° en entrée).",
-    "Coche Motion Blur dans l'onglet Settings du Transform et règle Edges sur Mirror pour éviter les coins noirs.",
+    "Anime Angle de 0° à 90° jusqu'à la dernière image avant la coupe. À l'image suivante, repars de -90° et reviens à 0° : le second plan arrive droit.",
+    "Coche Motion Blur dans l'onglet Settings du Transform, règle Edges sur Mirror et monte Size autour de la coupe pour éviter les coins noirs.",
     "Lisse les courbes dans le Spline Editor pour que le pic de vitesse tombe sur la coupe."
   ],
-  "avoid": "Tourner sans agrandir l'image : des triangles noirs apparaissent dans les coins.",
+  "avoid": "Tourner de 0° à 180° d'un seul trait : le second plan finit la tête en bas, puis saute quand l'effet s'arrête.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

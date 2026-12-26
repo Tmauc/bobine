@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : place le clip du sujet sur V2 et tes fonds courts (0,15 à 0,35 s) sur V1.",
     "Aligne chaque coupe de V1 sur les marqueurs du rythme audio.",
-    "Ouvre V2 dans Fusion et détoure le sujet avec un masque Polygon animé. C'est long mais gratuit.",
+    "Ouvre V2 dans Fusion : ajoute un nœud Polygon sans le brancher, affiche MediaIn1 dans le viewer, trace et ferme le contour du sujet. Relie-le seulement après à l'entrée masque de MediaIn1 : branché vide, il effacerait toute l'image. Corrige ensuite les points tout au long du plan. C'est long mais gratuit.",
     "En Studio, Magic Mask va plus vite : ajoute alors Add Alpha Output sur la page Color. Dans les deux cas, affine les bords."
   ],
   "avoid": "Garder des fonds trop longs ou un contour de sujet qui bave.",

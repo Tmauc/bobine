@@ -7,9 +7,9 @@
   "when": "Matérialiser le souffle d'un impact, d'une extinction ou d'un saut.",
   "shooting": "",
   "steps": [
-    "Page Fusion : crée une Ellipse non pleine (Border Width fin) reliée à un nœud FastNoise.",
+    "Page Fusion : crée un nœud Fast Noise et relie à son entrée masque une Ellipse dont tu décoches Solid, avec un Border Width fin. Tu obtiens un anneau.",
     "Anime Width, Height et Soft Edge de l'Ellipse par keyframes pour qu'elle s'élargisse vite.",
-    "Connecte le plan principal et cette carte dans un nœud Displace.",
+    "Ajoute un nœud Displace : le plan dans l'entrée orange, l'anneau dans l'entrée verte. Relie-le à MediaOut1.",
     "Ajoute un léger Prism Blur au moment du passage pour créer une fine frange colorée."
   ],
   "avoid": "Déformer sans impact visible au centre : l'onde semble sortir de nulle part.",

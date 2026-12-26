@@ -8,12 +8,12 @@
   "shooting": "",
   "steps": [
     "Page Edit, pose un marqueur (M) sur la coupe qui bascule vers le plan calme.",
-    "Coupe la piste musicale ou le riser exactement sur ce marqueur.",
-    "Page Fairlight : ajoute un effet Reverb sur la piste elle-même, pas sur le clip, pour que l'écho continue après la coupe.",
+    "Coupe la musique ou le riser exactement sur ce marqueur. Coupe aussi juste avant son dernier temps, et descends ce petit morceau sur une piste audio vide.",
+    "Page Fairlight : ajoute un effet Reverb sur cette piste, pas sur le clip, pour que l'écho continue après la coupe. Le reste de la musique, sur sa propre piste, reste sec.",
     "Règle une réverbe courte à moyenne et vérifie qu'elle déborde proprement après la coupe.",
     "Garde le piano calme ou l'impact sur une autre piste, pour qu'ils ne passent pas dans la réverbe."
   ],
-  "avoid": "Garder l'écho sous la première phrase du plan suivant : il brouille les consonnes.",
+  "avoid": "Poser la réverbe sur la piste de toute la musique : le morceau entier est noyé avant la coupe. Garder l'écho sous la phrase suivante brouille aussi les consonnes.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

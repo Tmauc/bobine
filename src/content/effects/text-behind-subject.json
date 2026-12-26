@@ -7,10 +7,11 @@
   "when": "Créer un effet de profondeur sur un titre d'ouverture avec un sujet visible.",
   "shooting": "Détache bien le sujet d'un fond simple ou contrasté pour faciliter le détourage.",
   "steps": [
-    "Sur la page Edit, place le clip sur V1, le titre Text+ sur V2 et une copie du clip sur V3.",
-    "En version gratuite, ouvre le clip V3 dans la page Fusion, ajoute un nœud Polygon sans le brancher, affiche MediaIn1, trace et ferme le contour du sujet, puis seulement relie-le à l'entrée masque de MediaIn1 et anime-le (branché vide, il efface toute l'image, manuel Resolve 21, p. 1382).",
+    "Sur la page Edit, place le clip sur V1, le titre Text+ sur V2 et une copie du clip sur V3, exactement au-dessus de V1.",
+    "En version gratuite, ouvre le clip V3 dans la page Fusion : ajoute un nœud Polygon sans le brancher, affiche MediaIn1 dans le viewer, trace et ferme le contour du sujet.",
+    "Relie-le seulement après à l'entrée masque de MediaIn1 : branché vide, il effacerait toute l'image. Le masque crée déjà ses images clés : avance dans le plan et déplace les points là où le sujet a bougé.",
     "En Studio, tu peux plutôt isoler le sujet avec Magic Mask sur la page Color. Fais alors un clic droit dans le Node Editor, Add Alpha Output, et relie la sortie clé du nœud à cette sortie.",
-    "Reviens sur la page Edit, place le texte derrière le sujet et adoucis le bord du masque."
+    "Reviens sur la page Edit : le texte passe derrière le sujet. Adoucis le bord du masque avec Soft Edge."
   ],
   "avoid": "Détourer un fond chargé ou des cheveux flous aux bords instables.",
   "difficulty": 3,

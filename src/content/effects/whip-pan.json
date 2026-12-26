@@ -7,13 +7,14 @@
   "when": "Dynamiser un changement de lieu ou d'angle entre deux séquences.",
   "shooting": "Fouette la caméra vite dans la même direction en fin de plan A et début de plan B.",
   "steps": [
-    "Page Edit : si le mouvement est filmé, coupe au pic de flou avec Blade (B).",
-    "Sinon, pose un Adjustment Clip de 6 à 12 images à cheval sur la coupe en V2.",
-    "Ajoute Effects > Open FX > Directional Blur et règle Blur Angle (0° horizontal, 90° vertical).",
-    "Anime Blur Strength avec des keyframes : 0 au bord, fort sur la coupe (vers 0,5 pour commencer), 0 à la sortie.",
-    "Lisse les keyframes en Ease In/Out et ajoute un son Whoosh sous la coupe."
+    "Page Edit : si le mouvement est filmé, coupe au pic de flou avec Blade (B). C'est le plus crédible.",
+    "Sinon, il faut fabriquer le balayage, pas seulement le flou. Le plus court : glisse la transition Push (Video Transitions, Motion) sur la coupe, règle-la entre 6 et 12 images, choisis Push Left ou Push Right et monte Motion Blur.",
+    "Pour garder la main sur la vitesse, pose plutôt un Adjustment Clip de 6 à 12 images à cheval sur la coupe et ouvre-le dans Fusion.",
+    "Ajoute un nœud Transform entre MediaIn1 et MediaOut1, mets Edges sur Mirror, puis anime Center X : de 0,5 vers 1,5 jusqu'à la coupe. À l'image suivante, repars de -0,5 et reviens à 0,5.",
+    "Dans l'onglet Settings du Transform, coche Motion Blur. Si le filé reste trop net, ajoute un nœud Directional Blur dont Length monte puis redescend au même moment.",
+    "Lisse le départ et l'arrivée dans le panneau Spline, puis pose un son Whoosh sous la coupe."
   ],
-  "avoid": "Enchaîner un filé vers la droite et un plan qui part vers la gauche : le mouvement se casse sur la coupe.",
+  "avoid": "Mettre un flou directionnel seul sur deux plans fixes : l'image se brouille sur place, rien ne balaie. Enchaîner un filé vers la droite et un plan qui part vers la gauche casse aussi le mouvement.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

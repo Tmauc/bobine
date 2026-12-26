@@ -8,9 +8,9 @@
   "shooting": "",
   "steps": [
     "Page Edit : superpose le plan entrant sur V2 au-dessus du plan sortant sur V1.",
-    "Ouvre la page Fusion sur V2 et ajoute 3 à 5 nœuds Rectangle (ou Polygon inclinés).",
+    "Ouvre la page Fusion sur V2 et ajoute 4 nœuds Rectangle. Place leur Center X à 0,125, 0,375, 0,625 et 0,875.",
     "Branche les masques en chaîne avec Paint Mode sur Add, puis le dernier sur l'entrée masque de MediaIn1.",
-    "Anime Width (de 0 à 0,25) ou Blend (de 0 à 1) de chaque bande en décalant leurs keyframes."
+    "Anime Width de 0 à 0,25 sur chaque bande, en décalant leurs keyframes : à la fin, les quatre couvrent tout l'écran."
   ],
   "avoid": "Laisser de fines fentes non couvertes entre les bandes à la fin de l'animation.",
   "difficulty": 3,

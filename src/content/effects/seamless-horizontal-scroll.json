@@ -7,10 +7,11 @@
   "when": "Relier plusieurs actions ou lieux en un flux continu sans coupe.",
   "shooting": "Filme des plans fixes larges à la même hauteur de caméra et même distance.",
   "steps": [
-    "Page Edit : regroupe tes plans dans un Compound Clip ou importe-les dans Fusion.",
-    "Dans Fusion, découpe chaque plan avec un masque Rectangle étroit de même hauteur.",
-    "Aligne les bandes côte à côte sur un Background avec des nœuds Merge et Transform.",
-    "Anime Center X sur un Transform global avec des keyframes pour un défilement régulier."
+    "Page Edit : glisse une Fusion Composition sur la timeline et ouvre-la. Depuis le Media Pool, glisse tes plans dans l'éditeur de nœuds.",
+    "Découpe chaque plan avec un masque Rectangle étroit de même hauteur.",
+    "Crée un Background plus large que l'écran : dans son onglet Image, décoche Auto Resolution et donne-lui la largeur de toute la frise. Aligne les bandes dessus avec un Merge par plan.",
+    "Ajoute un second Background à la taille de la timeline et pose la frise dessus avec un dernier Merge, relié à MediaOut1.",
+    "Anime Center X de ce dernier Merge avec des keyframes pour un défilement régulier."
   ],
   "avoid": "Un défilement trop rapide qui donne le tournis ou des horizons décalés.",
   "difficulty": 3,

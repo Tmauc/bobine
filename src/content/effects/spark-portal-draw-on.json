@@ -7,10 +7,10 @@
   "when": "Annoncer un portail, une transformation ou une montée de tension.",
   "shooting": "Prévois un fond plutôt sombre ou contrasté pour que les étincelles ressortent.",
   "steps": [
-    "Page Fusion : dessine un cercle avec un nœud Paint (Polyline Stroke) et anime Write On de 0 à 1.",
-    "Utilise ce tracé comme source d'un nœud pEmitter (Region sur Bitmap), relié à pTurbulence puis pRender.",
-    "Ajoute un SoftGlow jaune-orange sur le rendu de particules.",
-    "Détoure le sujet avec un masque Polygon animé pour le replacer devant l'anneau."
+    "Page Fusion : crée un Background transparent, ajoute un nœud Paint après lui et dessine un cercle avec Polyline Stroke. Mets Stroke Animation sur Write On et cale ses images clés de 0 à 1.",
+    "Ajoute pEmitter, pTurbulence puis pRender. Dans l'onglet Region de pEmitter, choisis Bitmap : une entrée apparaît, relie-lui le Paint.",
+    "Ajoute un Soft Glow jaune-orange sur le rendu de particules, puis pose le tout sur le plan avec un Merge.",
+    "Pour remettre le sujet devant, ajoute une copie de MediaIn1 dans un second Merge et détoure-la avec un Polygon fermé avant d'être branché."
   ],
   "avoid": "Multiplier les particules sans flou ni lueur, ce qui donne un rendu dur.",
   "difficulty": 3,

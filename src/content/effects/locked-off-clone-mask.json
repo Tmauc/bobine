@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : empile tes prises sur V1, V2 (et V3 si besoin), calées à l'image près.",
     "Sur V2, découpe le côté vide avec Inspector > Cropping (Left ou Right) et un léger Softness.",
-    "Si les sujets se rapprochent, ouvre V2 dans Fusion et trace un masque Polygon avec Soft Edge.",
+    "Si les sujets se rapprochent, ouvre V2 dans Fusion : ajoute un nœud Polygon sans le brancher, affiche MediaIn1 dans le viewer, trace et ferme le contour de la partie à garder. Relie-le seulement après à l'entrée masque de MediaIn1 : branché vide, il effacerait toute l'image. Monte un peu Soft Edge.",
     "Ajuste l'exposition d'une piste dans Color si la lumière a un peu bougé."
   ],
   "avoid": "Faire se croiser les ombres ou les bras des clones sur la ligne de masque.",

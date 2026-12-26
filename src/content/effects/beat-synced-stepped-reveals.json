@@ -8,7 +8,7 @@
   "shooting": "",
   "steps": [
     "Page Edit, zoome sur la piste audio et pose un marqueur (M) sur chaque coup de percussion.",
-    "Ouvre le clip dans Fusion (ou utilise Inspector > Cropping sur Edit) et anime l'ouverture du masque.",
+    "Ouvre le clip dans Fusion, relie un nœud Rectangle à l'entrée masque de MediaIn1 et anime sa largeur (Width). Sur Edit, Inspector > Cropping fait la même chose.",
     "Ajoute une keyframe par palier d'ouverture exactement au temps de chaque marqueur.",
     "Dans Fusion, sélectionne tes keyframes et applique Step In pour supprimer l'interpolation."
   ],

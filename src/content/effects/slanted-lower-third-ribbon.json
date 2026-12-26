@@ -7,8 +7,8 @@
   "when": "Créditer un créateur ou un intervenant avec un bandeau dynamique et lisible.",
   "shooting": "",
   "steps": [
-    "Dans la page Fusion, crée un nœud Background coloré et relie-lui un masque Rectangle incliné via Angle.",
-    "Place un nœud Text+ par-dessus et cale son centrage sur le ruban.",
+    "Page Edit : glisse une Fusion Composition au-dessus du plan et ouvre-la dans la page Fusion. Crée un Background coloré et relie-lui un masque Rectangle incliné via Angle.",
+    "Pose un nœud Text+ par-dessus avec un Merge, cale son centrage sur le ruban, puis relie le Merge à MediaOut1. Relie aussi le Rectangle à l'entrée masque du Text+, pour que le texte se découvre avec le ruban.",
     "Anime Height du masque Rectangle de 0 à sa valeur finale sur 6 à 10 images.",
     "Adoucis les courbes dans le panneau Spline puis inverse les keyframes pour refermer le bandeau."
   ],

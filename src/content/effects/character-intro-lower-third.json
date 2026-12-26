@@ -10,7 +10,7 @@
     "Sur la page Edit, place un ou deux Text+ près du sujet en alternant gauche et droite selon sa position.",
     "Ajoute un léger Drop Shadow ou un nœud Soft Glow discret en Fusion pour détacher le nom du fond.",
     "Pour ajouter une flèche, ouvre le plan dans Fusion et ajoute un nœud Paint en mode Polyline Stroke.",
-    "Dessine la courbe pointant la personne et anime Write On de 0 à 1 sur environ 8 images."
+    "Dessine la courbe pointant la personne. Dans Stroke Controls, mets Stroke Animation sur Write On, puis cale les deux images clés sur environ 8 images. Ajoute deux petits traits pour la pointe."
   ],
   "avoid": "Poser la flèche sur le visage ou changer de style à chaque personne.",
   "difficulty": 2,

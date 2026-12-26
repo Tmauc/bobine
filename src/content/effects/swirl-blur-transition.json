@@ -10,7 +10,7 @@
     "Page Edit : place un Adjustment Clip de 6 à 10 images à cheval sur la coupe.",
     "Ouvre la page Fusion sur l'Adjustment Clip et ajoute un nœud Vortex entre MediaIn et MediaOut.",
     "Anime l'angle du Vortex par keyframes : 0 au bord, pic sur la coupe, 0 à la sortie.",
-    "Ajoute un léger flou (Directional Blur ou Radial Blur) calé sur le même pic."
+    "Ajoute un nœud Directional Blur, Type sur Radial, dont Length monte et redescend sur le même pic."
   ],
   "avoid": "Laisser la torsion continuer après la coupe : on croit que le nouveau lieu est flou.",
   "difficulty": 2,

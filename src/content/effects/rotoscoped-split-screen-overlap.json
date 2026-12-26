@@ -9,7 +9,7 @@
   "steps": [
     "Page Fusion : assemble tes bandes de split-screen avec des nœuds Merge et masques Rectangle.",
     "Duplique le clip du sujet et relie-le dans un Merge au-dessus des autres bandes.",
-    "Détoure la partie qui dépasse avec un masque Polygon animé image par image.",
+    "Détoure la partie qui dépasse : trace et ferme un Polygon avant de le relier à l'entrée masque de cette copie, puis corrige-le image par image.",
     "Lie sa position X à l'animation de sa bande pour garder le même déplacement."
   ],
   "avoid": "Un décalage d'une seule image entre la bande et la partie détourée.",

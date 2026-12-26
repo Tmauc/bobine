@@ -11,7 +11,7 @@
     "Fais un clic droit sur ce clip figé, crée un Compound Clip, puis ouvre-le dans la page Fusion.",
     "Ajoute un nœud Paint entre MediaIn et MediaOut.",
     "Choisis l'outil Stroke ou PolylineStroke, prends une couleur vive comme le jaune et trace ton trait.",
-    "Anime la plage Write On du trait avec des keyframes, de 0 à 1, pour le dessiner à l'écran."
+    "Dans Stroke Controls, mets Stroke Animation sur Write On, puis cale les images clés de Write On, de 0 à 1, pour dessiner le trait à l'écran."
   ],
   "avoid": "Tracer trop de lignes en même temps ou choisir une couleur invisible sur le fond.",
   "difficulty": 2,

@@ -9,7 +9,7 @@
   "steps": [
     "Ouvre la page Edit et repère l'image exacte où l'obstacle couvre le cadre.",
     "Coupe le clip à cet instant avec Blade et colle le second plan juste après.",
-    "Si l'obstacle traverse en biais, ajoute un masque animé dans Fusion sur le bord qui passe.",
+    "Si l'obstacle traverse en biais, fais se chevaucher les deux plans : le premier sur V2, le second dessous sur V1. Dans Fusion, trace sur V2 un Polygon fermé autour de ce qui reste visible, relie-le à MediaIn1 et anime son bord.",
     "Harmonise la direction et la vitesse des deux plans autour du raccord."
   ],
   "avoid": "Couper quand l'obstacle ne couvre pas le cadre entier, le raccord se voit.",

@@ -17,7 +17,7 @@ Les **outils de mesure** (*scopes*) affichent objectivement les niveaux de lumin
 
 | Scope | Ce qu'il mesure | Quand l'ouvrir |
 |---|---|---|
-| **Forme d'onde** (*waveform*) | Luminosité de gauche à droite, graduée en 10 bits (`0 à 1023`) ou en IRE (`0 à 100`) | Contrôler l'exposition, les noirs, les blancs et les canaux superposés |
+| **Forme d'onde** (*waveform*) | Luminosité de gauche à droite, graduée de `0 à 1023` (10 bits) par défaut, en nits possible en HDR | Contrôler l'exposition, les noirs, les blancs et les canaux superposés |
 | **Parade RVB** (*RGB parade*) | Trois formes d'onde séparées : rouge, vert, bleu [Chloé 10:00](https://youtu.be/K96rqXEQfjs?t=600) | Repérer une dominante colorée dans les ombres ou hautes lumières |
 | **Vecteurscope** (*vectorscope*) | Teinte (angle) et saturation (distance du centre) | Vérifier la carnation [Chloé 11:00](https://youtu.be/YyjhW5eXYa8?t=660), l'harmonie [Chloé 1:40](https://youtu.be/vvzI6IIMD0g?t=100) et la saturation [Chloé 12:00](https://youtu.be/K96rqXEQfjs?t=720) |
 | **Histogramme** (*histogram*) | Répartition globale des pixels du noir au blanc | Repérer vite un signal comprimé ou écrêté |
@@ -28,7 +28,7 @@ Chloé préfère la forme d'onde, surtout pour débuter, parce qu'elle conserve 
 
 1. Ouvre la page **Color**, puis clique sur l'onglet **Scopes** en bas à droite.
 2. Choisis **Waveform** dans le menu déroulant en haut à droite de la palette. Active le mode **RGB** pour voir les trois canaux superposés.
-3. Bascule vers **Vectorscope** pour contrôler les couleurs. Ouvre le menu d'options (trois points ou icône de réglages) et coche **Show Skin Tone Indicator** (ligne de teinte de peau) et **Show 2x Zoom** [Chloé 11:20](https://youtu.be/YyjhW5eXYa8?t=680).
+3. Bascule vers **Vectorscope** pour contrôler les couleurs. Ouvre le menu d'options (trois points ou icône de réglages) et coche **Show Skin Tone Indicator** (ligne de teinte de peau) et **Show 2X Zoom** [Manuel Resolve 21, p. 3157](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 11:20](https://youtu.be/YyjhW5eXYa8?t=680).
 4. Pour une balance précise sur une zone neutre, passe en **Parade** afin de séparer nettement le rouge, le vert et le bleu.
 
 ## Repères utiles (et ce qui n'est pas une règle)
@@ -39,7 +39,7 @@ Sur le vecteurscope, deux lectures complètent les niveaux :
 - **La ligne de peau** (*skin tone indicator*, vers 10 h, 11 h / 123°) repère le couloir chromatique du sang sous la peau, quelle que soit la carnation. L'amas du visage s'aligne le long de cette ligne.
 - **La forme du nuage** révèle l'harmonie de couleur : un cône resserré indique des teintes analogues (voisines) [Chloé 1:40](https://youtu.be/vvzI6IIMD0g?t=100), tandis qu'une barre qui traverse le centre révèle des couleurs complémentaires (opposées) [Chloé 2:20](https://youtu.be/vvzI6IIMD0g?t=140). Plus la trace s'éloigne du centre, plus la saturation est forte [Chloé 12:20](https://youtu.be/K96rqXEQfjs?t=740).
 
-Les **valeurs IRE usuelles pour la peau** en SDR Rec.709 sont des repères de travail, jamais des normes officielles :
+Les **fourchettes IRE pour la peau** en SDR Rec.709 qui suivent circulent chez les étalonneurs. Nous ne les avons retrouvées dans aucune norme : prends-les comme un point de comparaison. L'UIT relève d'ailleurs des niveaux de peau très différents d'une région à l'autre en SDR. [BT.2408](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2408-9-2026-PDF-E.pdf)
 - Peaux claires : environ **60 à 70 IRE** (615 à 716 en 10 bits).
 - Peaux moyennes : environ **45 à 60 IRE** (460 à 615).
 - Peaux foncées : environ **30 à 45 IRE** (307 à 460).
@@ -48,10 +48,10 @@ En tournage **Log**, les constructeurs fixent le gris moyen (18 %) à des hauteu
 
 ## Les limites des scopes
 
-- **Pas de fausses couleurs natives** (*false color*) : Resolve n'intègre pas de scope *false color* standard dans la palette Scopes, il faut passer par une LUT, un DCTL ou un nœud dédié.
+- **Fausses couleurs** (*false color*) : les scopes peuvent se coloriser, mais pour peindre l'image elle-même selon l'exposition, l'effet `False Color` de Resolve est réservé à Studio. [Manuel Resolve 21, p. 3151 et 3619](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Les scopes ignorent la perception.** C'est la **relativité des couleurs** (*color relativity*) : Chloé montre sa main devant un fond blanc (elle paraît sombre) puis devant un fond noir (elle paraît très claire et contrastée), alors que le niveau réel n'a pas changé [Chloé 62:00](https://youtu.be/1M2uPbBnBoE?t=3720).
 - **Un scope plat n'est pas forcément faux** : un plan de nuit, de brouillard ou un contre-jour assumé ne remplit pas `0 à 1023`. Ne force jamais un plan sombre à toucher le haut du graphe.
-- **Environnement de lecture** : pour un étalonnage fiable, la norme SDR fixe le blanc de référence à `100 cd/m²` (nits), le point blanc à **D65** et l'éclairage de fond à `5 cd/m²` [ITU BT.2035](https://www.itu.int/rec/R-REC-BT.2035-0-201307-I/en).
+- **Environnement de lecture** : pour un étalonnage fiable, la norme SDR fixe le blanc de référence à `100 cd/m²` (nits), le point blanc à **D65** et le fond derrière l'écran autour de `10 %` de ce blanc [ITU BT.2035](https://www.itu.int/rec/R-REC-BT.2035-0-201307-I/en).
 
 ## Contrôle
 

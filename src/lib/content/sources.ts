@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from "astro:content";
+export { timecode } from "./timecode";
 type Source = CollectionEntry<"sources">["data"];
 export interface Reference {
   source: Source;
@@ -26,15 +27,6 @@ export function getSources() {
   return (cached ??= sourceIndex());
 }
 
-export function timecode(seconds: number) {
-  const tenths = Math.round(seconds * 10);
-  return (
-    String(Math.floor(tenths / 600)) +
-    ":" +
-    String(Math.floor(tenths / 10) % 60).padStart(2, "0") +
-    (tenths % 10 ? "," + String(tenths % 10) : "")
-  );
-}
 export function playerUrl({ source, start, end }: Reference) {
   const { hostname, pathname } = new URL(source.url);
   if (source.platform === "youtube" && hostname === "youtu.be" && /^\/[\w-]{11}$/.test(pathname)) {

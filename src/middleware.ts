@@ -47,7 +47,8 @@ export const onRequest = defineMiddleware(async (context, next) => {
     url.pathname.startsWith("/api/admin/");
   const flags: SecFlags = {
     isHttps: url.protocol === "https:",
-    isApi: url.pathname.startsWith("/api/"),
+    // /api/v1 is the public read-only dataset: cacheable and indexable like any static file.
+    isApi: url.pathname.startsWith("/api/") && !url.pathname.startsWith("/api/v1/"),
     isAdmin: isAdminPath,
   };
 

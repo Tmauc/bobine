@@ -1,0 +1,29 @@
+---
+import { Marked, Renderer } from "marked";
+import PageBand from "../../components/site/PageBand.astro";
+import Layout from "../../layouts/Layout.astro";
+import { AGENT_PROMPT, agentsDoc } from "../../lib/agents/guide";
+import "../../styles/reading.css";
+export const prerender = true;
+
+const { title, summary, body } = agentsDoc();
+const renderer = new Renderer();
+const code = renderer.code.bind(renderer);
+// Long command lines must scroll inside their own box on small screens.
+renderer.code = (token) =>
+  `<div class="scroll" role="region" aria-label="Commande" tabindex="0">${code(token)}</div>`;
+const html = await new Marked({ renderer }).parse(body);
+---
+
+<Layout title={title} description={summary}>
+  <PageBand title={title} text={summary}>
+    <button type="button" class="btn" data-copy={AGENT_PROMPT}>
+      Copier la phrase de départ
+    </button>
+  </PageBand>
+  <div class="reading prose" set:html={html} />
+</Layout>
+<script>
+  import { mountCopy } from "../../lib/dom/copy";
+  mountCopy();
+</script>

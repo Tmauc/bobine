@@ -8,6 +8,7 @@
   Permissions-Policy: microphone=(), camera=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=(), interest-cohort=()
   Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://www.youtube-nocookie.com https://www.tiktok.com; font-src 'self'; connect-src 'self'; upgrade-insecure-requests
   Content-Signal: search=yes, ai-input=yes, ai-train=no
+  Link: </llms.txt>; rel="describedby"
 
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
@@ -16,6 +17,64 @@
   Cache-Control: public, max-age=86400
   ! Cross-Origin-Resource-Policy
   Cross-Origin-Resource-Policy: cross-origin
+
+# Exact pages only: a slug placeholder would also match the Markdown twins. Those pages
+# advertise their twin with a link tag in the HTML.
+/
+  Link: </index.md>; rel="alternate"; type="text/markdown"
+
+/montage
+  Link: </montage.md>; rel="alternate"; type="text/markdown"
+
+/etalonnage
+  Link: </etalonnage.md>; rel="alternate"; type="text/markdown"
+
+/effets
+  Link: </effets.md>; rel="alternate"; type="text/markdown"
+
+/glossaire
+  Link: </glossaire.md>; rel="alternate"; type="text/markdown"
+
+/createurs
+  Link: </createurs.md>; rel="alternate"; type="text/markdown"
+
+/sources
+  Link: </sources.md>; rel="alternate"; type="text/markdown"
+
+/agents
+  Link: </agents.md>; rel="alternate"; type="text/markdown"
+
+# Read-only files for agents and programs: any origin may fetch them.
+/llms.txt
+  Access-Control-Allow-Origin: *
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin
+
+/llms-full.txt
+  Access-Control-Allow-Origin: *
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin
+
+/:scope/llms-full.txt
+  Access-Control-Allow-Origin: *
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin
+
+/api/v1/*
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin
+
+/.well-known/*
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin
+
+/.well-known/api-catalog
+  Content-Type: application/linkset+json
 
 # Markdown twins of the pages are for agents, not for search result pages.
 /*.md

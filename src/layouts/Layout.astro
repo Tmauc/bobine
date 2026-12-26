@@ -5,6 +5,7 @@ import SiteFooter from "../components/site/SiteFooter.astro";
 import SiteHeader from "../components/site/SiteHeader.astro";
 import displayFont from "@fontsource-variable/anybody/files/anybody-latin-standard-normal.woff2?url";
 import textFont from "@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2?url";
+import { markdownTwin } from "../lib/agents/urls";
 import { buildSiteJsonLd } from "../lib/seo/jsonLd";
 import "../styles/global.css";
 interface Props {
@@ -21,6 +22,7 @@ const path =
 const section = path.split("/")[1];
 const origin = SITE_CONFIG.defaultSiteUrl;
 const fullTitle = title.includes(SITE_CONFIG.name) ? title : title + " | " + SITE_CONFIG.name;
+const twin = noindex ? undefined : markdownTwin(path);
 const json = buildSiteJsonLd(origin, DEFAULT_LOCALE, path, fullTitle, description);
 ---
 
@@ -33,6 +35,8 @@ const json = buildSiteJsonLd(origin, DEFAULT_LOCALE, path, fullTitle, descriptio
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="describedby" type="text/plain" href="/llms.txt" />
+    {twin && <link rel="alternate" type="text/markdown" href={twin} />}
     {[displayFont, textFont].map((font) => (
       <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
     ))}

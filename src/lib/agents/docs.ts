@@ -1,0 +1,19 @@
+import { chapterDocs } from "./docs-chapters";
+import { effectDocs } from "./docs-effects";
+import { creatorDocs, termDocs } from "./docs-entries";
+import { featuresDoc } from "./docs-features";
+import { indexDocs } from "./docs-indexes";
+import { agentsDoc } from "./guide";
+import type { Library } from "./library";
+import type { Doc } from "./markdown";
+
+/** Every Markdown file the site publishes. */
+export function buildDocs(library: Library): Doc[] {
+  const entries = [
+    ...chapterDocs(library),
+    ...effectDocs(library),
+    ...termDocs(library),
+    ...creatorDocs(library),
+  ];
+  return [...indexDocs(library, entries), agentsDoc(), featuresDoc(library), ...entries];
+}

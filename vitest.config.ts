@@ -5,6 +5,7 @@ export default defineConfig({
     alias: {
       "cloudflare:workers": new URL("./tests/support/cloudflare-workers.ts", import.meta.url)
         .pathname,
+      "astro:content": new URL("./tests/support/astro-content.ts", import.meta.url).pathname,
     },
   },
   test: {

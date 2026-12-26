@@ -1,6 +1,6 @@
 export const guides = { montage: "Montage", etalonnage: "Étalonnage" };
 /** Main rubrics, each with its own colour in tokens.css. */
-export const sections = { ...guides, effets: "Effets", labo: "Labo" };
+export const sections = { ...guides, effets: "Effets", labo: "Labo", agents: "Agents" };
 export const references = {
   glossaire: "Glossaire",
   createurs: "Créateurs",

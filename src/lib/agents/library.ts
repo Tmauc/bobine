@@ -1,0 +1,28 @@
+import { getCollection, type CollectionEntry, type CollectionKey } from "astro:content";
+
+async function entries<K extends CollectionKey>(name: K) {
+  const list: CollectionEntry<K>[] = await getCollection(name);
+  return list
+    .map(({ id, data }) => ({ ...(data as CollectionEntry<K>["data"]), id }))
+    .sort((a, b) => a.id.localeCompare(b.id));
+}
+
+async function chapters() {
+  const list = await getCollection("chapters");
+  return list
+    .map(({ id, data, body }) => ({ ...data, id, body: body ?? "" }))
+    .sort((a, b) => a.guide.localeCompare(b.guide) || a.order - b.order);
+}
+
+/** Everything the machine side publishes, read from the content collections. */
+export async function loadLibrary() {
+  return {
+    chapters: await chapters(),
+    effects: await entries("effects"),
+    glossary: await entries("glossary"),
+    creators: await entries("creators"),
+    sources: await entries("sources"),
+    features: await entries("resolve-features"),
+  };
+}
+export type Library = Awaited<ReturnType<typeof loadLibrary>>;

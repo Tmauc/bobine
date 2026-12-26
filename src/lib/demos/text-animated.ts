@@ -27,7 +27,7 @@ export const animated: Record<string, Definition> = {
   ),
   "text-glow": titled(
     "Le titre s’allume sur un plan sombre et diffuse une lueur douce autour des lettres, comme une enseigne la nuit.",
-    "city",
+    "towers",
     { look: [0.3, 0.4] },
     (f) => {
       f.fx({ exposure: 0.3 });
@@ -42,7 +42,7 @@ export const animated: Record<string, Definition> = {
   ),
   "text-echo": titled(
     "Le titre se dédouble sur les côtés, change de couleur d’un coup, puis les copies rentrent dans le mot.",
-    "junkyard",
+    "garden",
     { zoom: 1.08 },
     (f) => {
       f.fx({ exposure: 0.45 });
@@ -58,7 +58,7 @@ export const animated: Record<string, Definition> = {
   ),
   "text-outline": titled(
     "Les lettres apparaissent d’abord en simple contour, puis une couleur pleine monte et les remplit.",
-    "rocket",
+    "wing",
     {},
     (f) => {
       f.fx({ exposure: 0.4 });

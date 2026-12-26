@@ -7,16 +7,7 @@ interface Props {
   share?: boolean;
 }
 const { share = false } = Astro.props;
-const reel: StillId[] = [
-  "walk",
-  "city",
-  "celia",
-  "rope",
-  "bridge",
-  "landing",
-  "thomClose",
-  "junkyard",
-];
+const reel: StillId[] = ["woods", "towers", "fawn", "sunset", "river", "pagoda", "koi", "garden"];
 const presets = { every: "Chaque temps", bar: "Chaque mesure", breathe: "Laisser respirer" };
 ---
 
@@ -83,9 +74,7 @@ const presets = { every: "Chaque temps", bar: "Chaque mesure", breathe: "Laisser
       </button>
     </div>
   </div>
-  <p class="tool-credit">
-    Images : (CC) Blender Foundation | mango.blender.org. Son CC0 : hornpipe2, via OpenGameArt.
-  </p>
+  <p class="tool-credit">Images : Mauc. Son CC0 : hornpipe2, via OpenGameArt.</p>
 </div>
 <script>
   import { startTools } from "../../lib/lab/start";

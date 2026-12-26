@@ -5,16 +5,16 @@ export interface Shot {
   readonly out: number;
 }
 export type Sequence = readonly Shot[];
-export const FPS = 24;
+export const FPS = 25;
 /** No shot shorter than this, so every image stays readable and every handle reachable. */
 export const SHORTEST = 18;
 export const GESTURES = ["ripple", "roll", "slip", "slide"] as const;
 export type Gesture = (typeof GESTURES)[number];
 
 export const START: Sequence = [
-  { length: 88, in: 24, out: 72 },
-  { length: 106, in: 20, out: 74 },
-  { length: 80, in: 14, out: 62 },
+  { length: 118, in: 50, out: 98 },
+  { length: 110, in: 8, out: 62 },
+  { length: 110, in: 40, out: 88 },
 ];
 
 /** One edge of one shot, and the direction it follows when the hand moves right. */

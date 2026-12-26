@@ -57,9 +57,9 @@ function retimed(
 ): Definition {
   return define(
     description,
-    ["walk"],
+    ["train"],
     (f) => {
-      f.shot("walk", { area: program, at: played(speed, f.t, duration), look: [0.4, 0.4] });
+      f.shot("train", { area: program, at: played(speed, f.t, duration), look: [0.5, 0.45] });
       const blur = Math.max(0, Math.abs(speed(f.t)) - 1) * 0.03 * f.strength;
       if (blur > 0) f.fx({ motion: [blur, 0] }, program);
       speedPanel(f, speed, range);
@@ -72,26 +72,26 @@ const ramp = (t: number) => 0.35 + 2.3 * ease(t, 0.28, 0.46) - 2.3 * ease(t, 0.5
 
 export const demos: Record<string, Definition> = {
   "speed-ramp": retimed(
-    "Un homme marche au ralenti, le mouvement accélère d’un coup, puis ralentit pour se poser. Sous l’image, la courbe de vitesse monte et redescend en douceur.",
+    "Le bord de mer défile au ralenti par la fenêtre d’un train, le mouvement accélère d’un coup, puis ralentit pour se poser. Sous l’image, la courbe de vitesse monte et redescend en douceur.",
     3.2,
     ramp,
     [0, 2.8],
   ),
   "speed-freeze": retimed(
-    "L’homme marche, l’image se fige net pendant une seconde, puis la marche reprend au même endroit. La courbe tombe à zéro pendant l’arrêt.",
+    "Le paysage défile, l’image se fige net pendant une seconde, puis le mouvement reprend au même endroit. La courbe tombe à zéro pendant l’arrêt.",
     3.6,
     (t) => (t > 0.36 && t < 0.68 ? 0 : 1),
     [0, 1.2],
   ),
   "speed-constant": define(
-    "La même marche deux fois : en haut à vitesse réelle, en bas deux fois plus vite. En bas, le décor défile plus vite pendant le même temps.",
-    ["walk"],
+    "Le même trajet deux fois : en haut à vitesse réelle, en bas deux fois plus vite. En bas, le décor défile plus vite pendant le même temps.",
+    ["train"],
     (f) => {
       const rows = [1, 2] as const;
       rows.forEach((speed, i) => {
         const y = i * 271;
         const area: Area = [0, y, 960, 269];
-        f.shot("walk", { area, at: f.time * speed, look: [0.4, 0.3] });
+        f.shot("train", { area, at: f.time * speed, look: [0.5, 0.4] });
         rect(f.c, i ? yellow : white, 0, y + 213, i ? 164 : 146, 56);
         const style = { size: 34, align: "left", color: black } as const;
         write(f.c, `${String(speed * 100)} %`, 18, y + 253, style);
@@ -100,12 +100,12 @@ export const demos: Record<string, Definition> = {
     { duration: 1.5, poster: 0.9 },
   ),
   "speed-stutter": define(
-    "La marche avance par à-coups réguliers : chaque image reste affichée un instant, comme une rafale de photos.",
-    ["walk"],
+    "Le trajet avance par à-coups réguliers : chaque image reste affichée un instant, comme une rafale de photos.",
+    ["train"],
     (f) => {
       const hold = 1 / 6;
       const step = Math.floor(f.time / hold + 1e-6);
-      f.shot("walk", { at: step * hold, zoom: 1.04 + 0.02 * noise(step) });
+      f.shot("train", { at: step * hold, zoom: 1.04 + 0.02 * noise(step) });
       const fresh = 1 - (f.time - step * hold) / hold;
       f.c.globalAlpha = 0.22 * fresh ** 3 * f.strength;
       rect(f.c, white);
@@ -113,7 +113,7 @@ export const demos: Record<string, Definition> = {
     { duration: 2.9 },
   ),
   "speed-reverse": retimed(
-    "La marche avance, puis se rejoue à l’envers jusqu’à la toute première image. La fin retombe sur le début, sans saut.",
+    "Le paysage défile, puis se rejoue à l’envers jusqu’à la toute première image. La fin retombe sur le début, sans saut.",
     4,
     (t) => (t < 0.5 ? 1 : -1),
     [-1.2, 1.2],

@@ -12,9 +12,9 @@ export const endings: Record<string, Definition> = {
       length: 6,
       cuts: [
         take("cliffs", 0),
-        ...run(["rope", "robot", "portrait"], 1.8, 0.4),
+        ...run(["sunset", "cliff", "fawn"], 1.8, 0.4),
         take("forest", 3),
-        ...run(["junkyard", "city", "trio"], 4.8, 0.4),
+        ...run(["garden", "towers", "lantern"], 4.8, 0.4),
       ],
       sounds: [music(0, 6)],
       overlay: (f, [, , w, h], cut) => {
@@ -31,7 +31,7 @@ export const endings: Record<string, Definition> = {
     "Juste après le temps fort, la dernière seconde coupe sur un plan calme et inattendu.",
     {
       length: 5.4,
-      cuts: [...run(["rope", "rocket", "robot", "junkyard"], 0, 0.9), take("forest", 3.6)],
+      cuts: [...run(["sunset", "wing", "cliff", "garden"], 0, 0.9), take("forest", 3.6)],
       sounds: [music(0, 3.6)],
       notes: [{ from: 3.6, to: 5.4, text: "Chute, sans musique" }],
       poster: 0.75,
@@ -42,11 +42,11 @@ export const endings: Record<string, Definition> = {
     {
       length: 6,
       cuts: [
-        ...run(["bridge", "robot"], 0, 0.9),
-        take("celia", 1.8, { push: 0 }),
+        ...run(["river", "cliff"], 0, 0.9),
+        take("fawnLive", 1.8, { push: 0 }),
         { start: 3.3 },
         ...run(
-          ["rope", "city", "junkyard", "rocket", "dunes", "trio", "cliffs", "house"],
+          ["sunset", "towers", "garden", "wing", "dunes", "lantern", "cliffs", "pagoda"],
           3.6,
           0.3,
         ),
@@ -66,7 +66,7 @@ export const endings: Record<string, Definition> = {
     "Un dernier plan sombre glisse doucement vers le noir pendant que le son s’efface.",
     {
       length: 5,
-      cuts: [take("house", 0), take("forest", 1.4)],
+      cuts: [take("pagoda", 0), take("forest", 1.4)],
       sounds: [
         effect("wind", 0, 5, [
           [0, 0.8],

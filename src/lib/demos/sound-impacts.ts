@@ -11,7 +11,7 @@ export const impacts: Record<string, Definition> = {
     "Le dialogue s’arrête net et la batterie démarre exactement sur le changement de plan.",
     {
       length: 4.5,
-      cuts: [take("trio", 0), take("rope", 2.1), take("city", 3.3)],
+      cuts: [take("lantern", 0), take("sunset", 2.1), take("towers", 3.3)],
       sounds: [voice(0, 1.9), music(2.1, 4.5)],
       notes: [{ from: 2.1, to: 4.5, text: "Drop sur la coupe" }],
       overlay: (f, [, , w, h]) => {
@@ -27,7 +27,7 @@ export const impacts: Record<string, Definition> = {
     "Un bruit d’impact tombe pile sur une coupure au noir. Un court silence, puis la musique et l’image repartent.",
     {
       length: 4.6,
-      cuts: [take("junkyard", 0), { start: 1.5 }, take("rocket", 2.6)],
+      cuts: [take("garden", 0), { start: 1.5 }, take("wing", 2.6)],
       sounds: [effect("impact", 1.5, 2.6), music(2.6, 4.6)],
       notes: [{ from: 1.5, to: 2.6, text: "Noir" }],
       poster: 0.3,
@@ -37,7 +37,7 @@ export const impacts: Record<string, Definition> = {
     "Un souffle monte pendant que les plans défilent, puis se décharge d’un coup sur un impact grave.",
     {
       length: 4.4,
-      cuts: [...run(["forest", "city", "house", "robot"], 0, 0.7), take("rocket", 2.8)],
+      cuts: [...run(["forest", "towers", "pagoda", "cliff"], 0, 0.7), take("wing", 2.8)],
       sounds: [
         effect("wind", 0, 2.8, [
           [0, 0.05],
@@ -57,7 +57,7 @@ export const impacts: Record<string, Definition> = {
     "Un souffle d’air est centré sur la coupe. Son point le plus fort tombe entre les deux plans.",
     {
       length: 3.4,
-      cuts: [take("bridge", 0), take("city", 1.7)],
+      cuts: [take("river", 0), take("towers", 1.7)],
       sounds: [
         {
           ...effect("whoosh", 1.1, 2.3, [

@@ -62,7 +62,7 @@ export const labTools = {
     slug: "raccord",
     title: "Raccord",
     seoTitle: "Raccorder deux plans : exercice avec mesure en direct",
-    text: "Deux plans de la même scène, dont un déréglé. Rapproche-les avec les roues et suis l’écart sur le gris et sur la peau.",
+    text: "Deux plans de la même scène, dont un déréglé. Rapproche-les avec les roues et suis l’écart sur la roche et sur l’eau.",
   },
   calculators: {
     slug: "calculateurs",

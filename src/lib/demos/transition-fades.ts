@@ -19,22 +19,22 @@ export const fades: Record<string, Definition> = {
   ),
   "transition-fade-in": define(
     "L’écran est noir, puis le premier plan apparaît doucement et continue de vivre une fois visible.",
-    ["rope"],
+    ["sunset"],
     (f) => {
-      f.shot("rope", { zoom: 1.12 - 0.08 * f.t, look: [0.55, 0.4] });
+      f.shot("sunset", { zoom: 1.12 - 0.08 * f.t, look: [0.55, 0.4] });
       f.c.globalAlpha = 1 - ease(f.t, 0.12, 0.7) * f.strength;
       rect(f.c, black);
     },
     { duration: 3.6, poster: 0.45 },
   ),
   "transition-dissolve": define(
-    "Sur un cadre fixe, les deux personnages s’effacent en transparence et réapparaissent plus loin dans leur dispute. Le décor, lui, ne bouge pas.",
-    ["wide"],
+    "Sur un cadre fixe, les carpes s’effacent en transparence et réapparaissent plus loin. Le bassin, lui, ne bouge pas.",
+    ["koi"],
     (f) => {
       const at = 0.1 + f.t * 0.9;
-      f.shot("wide", { at });
+      f.shot("koi", { at });
       f.c.globalAlpha = ease(f.t, 0.34, 0.66);
-      f.shot("wide", { at: at + 3.2 });
+      f.shot("koi", { at: at + 3.2 });
     },
     { duration: 3, poster: 0.5 },
   ),
@@ -45,7 +45,7 @@ export const fades: Record<string, Definition> = {
       cuts: [
         { shot: "forest", start: 0 },
         { start: 1.5 },
-        { shot: "city", start: 1.8, look: [0.3, 0.4] },
+        { shot: "towers", start: 1.8, look: [0.3, 0.4] },
       ],
       overlay: (f, [, , w, h]) => {
         write(f.c, "Avant l’aube", w / 2, h / 2 + 26, { size: 92, stretch: "expanded" });
@@ -56,11 +56,11 @@ export const fades: Record<string, Definition> = {
   ),
   "transition-screen": define(
     "L’image est d’abord vue sur l’écran d’un appareil photo. Une coupe franche la montre ensuite plein cadre, au même endroit de l’action.",
-    ["forest", "rope"],
+    ["forest", "sunset"],
     (f) => {
       const zoom = 1 + 0.05 * f.t;
       if (f.t >= 0.5) {
-        f.shot("rope", { zoom, look: [0.55, 0.45] });
+        f.shot("sunset", { zoom, look: [0.55, 0.45] });
         return;
       }
       f.shot("forest");
@@ -71,7 +71,7 @@ export const fades: Record<string, Definition> = {
         f.c.scale(push, push);
         f.c.translate(-480, -251);
         camera(f.c);
-        f.shot("rope", { area: cameraScreen, zoom, look: [0.55, 0.45] });
+        f.shot("sunset", { area: cameraScreen, zoom, look: [0.55, 0.45] });
         f.c.strokeStyle = white;
         f.c.lineWidth = 2;
         f.c.strokeRect(292, 148, 376, 206);

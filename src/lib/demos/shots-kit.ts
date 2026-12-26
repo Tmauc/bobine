@@ -4,17 +4,19 @@ import { beat } from "./waves";
 
 /** Framings that keep the subject visible in the wide strip above the timeline. */
 const framing: Partial<Record<ShotName, Omit<Cut, "start">>> = {
-  bridge: { look: [0.45, 0.3] },
-  city: { look: [0.3, 0.4] },
+  cliff: { look: [0.35, 0.45] },
   cliffs: { look: [0.6, 0.55] },
-  house: { look: [0.41, 0.55] },
-  junkyard: { look: [0.5, 0.35] },
-  portrait: { look: [0.5, 0.4] },
-  robot: { look: [0.4, 0.25] },
-  rope: { look: [0.57, 0.35] },
-  trio: { look: [0.35, 0.35] },
-  close: { look: [0.35, 0.45] },
-  celia: { look: [0.6, 0.45] },
+  fawn: { look: [0.55, 0.4] },
+  fawnLive: { look: [0.55, 0.4] },
+  garden: { look: [0.5, 0.62] },
+  koi: { look: [0.5, 0.62] },
+  lantern: { look: [0.6, 0.35] },
+  pagoda: { look: [0.55, 0.42] },
+  rapids: { look: [0.45, 0.58] },
+  river: { look: [0.45, 0.58] },
+  sunset: { look: [0.6, 0.45] },
+  towers: { look: [0.5, 0.45] },
+  wing: { look: [0.45, 0.6] },
 };
 
 export function take(shot: ShotName, start: number, more: Partial<Cut> = {}): Cut {

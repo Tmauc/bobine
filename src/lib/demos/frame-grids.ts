@@ -10,10 +10,10 @@ function tile(f: Frame, [shot, look, zoom = 1.05]: Tile, area: Area) {
 }
 
 const four: readonly Tile[] = [
-  ["bridge", 0.45],
-  ["rope", 0.55],
+  ["river", 0.45],
+  ["sunset", 0.55],
   ["dunes", 0.35],
-  ["city", 0.3],
+  ["towers", 0.3],
 ];
 
 /** Tiles arriving one by one from alternate sides. */
@@ -45,10 +45,10 @@ export const grids: Record<string, Definition> = {
   ),
   "frame-rows": define(
     "Trois bandes horizontales empilées bord à bord montrent trois plans en même temps.",
-    ["city", "dunes", "forest"],
+    ["towers", "dunes", "forest"],
     (f) => {
       const list: readonly Tile[] = [
-        ["city", 0.4],
+        ["towers", 0.4],
         ["dunes", 0.35],
         ["forest", 0.6],
       ];
@@ -58,12 +58,12 @@ export const grids: Record<string, Definition> = {
   ),
   "frame-columns": define(
     "Trois bandes verticales égales, côte à côte, se remplissent de gauche à droite.",
-    ["bridge", "rope", "portrait"],
+    ["waterfall", "sunset", "fawn"],
     (f) => {
       const list: readonly Tile[] = [
-        ["bridge", 0.31, 1.1],
-        ["rope", 0.59],
-        ["portrait", 0.5],
+        ["waterfall", 0.31, 1.1],
+        ["sunset", 0.59],
+        ["fawn", 0.5],
       ];
       tiles(f, list, (i) => [i * 321, 0, 318, 540], true);
     },
@@ -71,36 +71,36 @@ export const grids: Record<string, Definition> = {
   ),
   "frame-mosaic": define(
     "Sept rectangles de tailles différentes montrent la même scène sous plusieurs cadrages et remplissent tout l’écran.",
-    ["bridge", "robot"],
+    ["river", "cliff"],
     (f) => {
       const parts: readonly (readonly [Area, Tile])[] = [
         [
           [0, 0, 400, 330],
-          ["bridge", 0.32, 1.7],
+          ["river", 0.32, 1.7],
         ],
         [
           [400, 0, 330, 180],
-          ["bridge", 0.53, 2.6],
+          ["river", 0.53, 2.6],
         ],
         [
           [730, 0, 230, 330],
-          ["robot", 0.37, 1.5],
+          ["cliff", 0.37, 1.5],
         ],
         [
           [400, 180, 330, 150],
-          ["bridge", 0.4, 3.4],
+          ["river", 0.4, 3.4],
         ],
         [
           [0, 330, 270, 210],
-          ["robot", 0.65, 1.9],
+          ["cliff", 0.65, 1.9],
         ],
         [
           [270, 330, 400, 210],
-          ["bridge", 0.45, 1],
+          ["river", 0.45, 1],
         ],
         [
           [670, 330, 290, 210],
-          ["robot", 0.36, 2.7],
+          ["cliff", 0.36, 2.7],
         ],
       ];
       parts.forEach(([[x, y, w, h], entry], i) => {
@@ -112,13 +112,13 @@ export const grids: Record<string, Definition> = {
   ),
   "frame-sync": define(
     "Trois bandes attendent, figées. Au même instant, elles se mettent toutes en mouvement.",
-    ["walk", "landing", "wide"],
+    ["train", "rocks", "koi"],
     (f) => {
       const go = Math.max(0, f.t - 0.42) * 4;
       const list = [
-        ["walk", 0.38],
-        ["landing", 0.5],
-        ["wide", 0.6],
+        ["train", 0.38],
+        ["rocks", 0.5],
+        ["koi", 0.6],
       ] as const;
       list.forEach(([shot, look], i) => {
         const zoom = 1.05 + 0.1 * decay(f.t, 0.42, 0.7);

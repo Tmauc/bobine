@@ -1,8 +1,8 @@
 import { boat, coast } from "./coast";
-import { circle, rect, yellow } from "./drawing";
+import { black, circle, rect, yellow } from "./drawing";
 import { edit } from "./edit";
 import { define, type Definition } from "./model";
-import { smear, tram } from "./scenery";
+import { smear } from "./scenery";
 import { ease, noise, out, pulse, wobble } from "./timing";
 
 /** Transitions relying on a third picture, on a passing object or on movement. */
@@ -10,9 +10,9 @@ import { ease, noise, out, pulse, wobble } from "./timing";
 export const bridges: Record<string, Definition> = {
   "transition-blur-in": define(
     "La vidéo s’ouvre sur un filé latéral illisible, qui se fige en une image nette en moins d’une demi-seconde.",
-    ["bridge"],
+    ["river"],
     (f) => {
-      f.shot("bridge", { zoom: 1.03 + 0.05 * f.t, look: [0.45, 0.4] });
+      f.shot("river", { zoom: 1.03 + 0.05 * f.t, look: [0.45, 0.4] });
       const rush = 1 - out(f.t, 0, 0.24);
       if (rush > 0.004) f.fx({ motion: [0.8 * rush, 0], offset: [-0.7 * rush, 0] });
     },
@@ -20,38 +20,38 @@ export const bridges: Record<string, Definition> = {
   ),
   "transition-blur-bridge": define(
     "Un très court plan filmé en vitesse, tout en traînées, sert de passerelle entre deux plans nets.",
-    ["bridge", "walk", "city"],
+    ["river", "train", "towers"],
     (f) => {
       if (f.t > 0.42 && f.t < 0.58) {
-        f.shot("walk", { at: (f.t - 0.42) * 9, zoom: 1.4 });
+        f.shot("train", { at: (f.t - 0.42) * 9, zoom: 1.4 });
         f.fx({ motion: [0.42, 0.03], offset: [(f.t - 0.5) * 2, 0] });
-      } else if (f.t < 0.5) f.shot("bridge", { zoom: 1.03 + 0.05 * f.t, look: [0.45, 0.4] });
-      else f.shot("city", { zoom: 1.03 + 0.05 * f.t, look: [0.3, 0.4] });
+      } else if (f.t < 0.5) f.shot("river", { zoom: 1.03 + 0.05 * f.t, look: [0.45, 0.4] });
+      else f.shot("towers", { zoom: 1.03 + 0.05 * f.t, look: [0.3, 0.4] });
     },
     { duration: 2.8, poster: 0.5 },
   ),
   "transition-insert": edit(
-    "Un très gros plan de la main mécanique s’intercale entre deux moments du même plan fixe. Il cache le saut dans le temps.",
+    "Un très gros plan de l’eau s’intercale entre deux moments du même plan fixe. Il cache le saut dans le temps.",
     {
       length: 3.9,
       cuts: [
-        { shot: "wide", start: 0, look: [0.5, 0.35], push: 0 },
-        { shot: "bridge", start: 1.6, look: [0.39, 0.4], zoom: 4.2 },
-        { shot: "wide", start: 2.3, at: 3.2, look: [0.5, 0.35], push: 0 },
+        { shot: "koi", start: 0, look: [0.5, 0.6], push: 0 },
+        { shot: "river", start: 1.6, look: [0.35, 0.68], zoom: 2.8 },
+        { shot: "koi", start: 2.3, at: 3.2, look: [0.5, 0.6], push: 0 },
       ],
       notes: [{ from: 1.6, to: 2.3, text: "Insert" }],
       poster: 0.5,
     },
   ),
   "transition-tripod": define(
-    "Le cadre ne bouge pas. Un tram passe devant, et à sa sortie les deux personnages ont changé de posture.",
-    ["wide"],
+    "Le cadre ne bouge pas. Une masse sombre et floue passe tout près de l’objectif, et à sa sortie les carpes ont changé de place.",
+    ["koi"],
     (f) => {
       const x = 960 - ease(f.t, 0.15, 0.85) * (960 + 1160);
       const late = x + 1160 < 960 || x <= 0;
-      f.shot("wide", { at: late ? 3.2 + f.t : f.time * 0.4, look: [0.5, 0.4] });
+      f.shot("koi", { at: late ? 3.2 + f.t : f.time * 0.4, look: [0.5, 0.4] });
       smear(f, 60 * pulse(f.t, 0.5, 0.36), (c) => {
-        tram(c, x, 1160, 640);
+        rect(c, black, x, -20, 1160, 580);
       });
     },
     { duration: 3, poster: 0.36 },
@@ -68,9 +68,9 @@ export const bridges: Record<string, Definition> = {
   ),
   "transition-liquid": define(
     "Une nappe d’eau et de bulles monte sur l’image, la déforme, puis se dissipe dans le plan suivant.",
-    ["trio", "cliffs"],
+    ["lantern", "cliffs"],
     (f) => {
-      f.shot(f.t < 0.5 ? "trio" : "cliffs", { zoom: 1.03 + 0.05 * f.t, look: [0.4, 0.45] });
+      f.shot(f.t < 0.5 ? "lantern" : "cliffs", { zoom: 1.03 + 0.05 * f.t, look: [0.4, 0.45] });
       const wet = pulse(f.t, 0.5, 0.4);
       if (wet <= 0) return;
       const drift = f.time * 0.5;

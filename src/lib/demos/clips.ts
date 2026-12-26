@@ -1,7 +1,7 @@
 import type { Clip, Film } from "./media";
 
-const width = 768;
-const height = 320;
+const width = 640;
+const height = 360;
 let queue: Promise<unknown> = Promise.resolve();
 
 /** Emptying a canvas frees its memory now, the garbage collector may wait for minutes. */

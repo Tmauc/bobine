@@ -12,7 +12,7 @@ const height = 640;
 /** Address and gesture that show each tool at work rather than at rest. */
 const states = {
   trim: [
-    "?plans=24-72_38-92_14-62&geste=slip",
+    "?plans=50-98_30-84_40-88&geste=slip",
     (page) => page.locator("[data-handle=slip-1]").press("Shift+ArrowLeft"),
   ],
   "sound-cut": ["?decalage=-18"],

@@ -19,25 +19,25 @@ const landed = { land: [0.5, 0.5], push: 0 } as const;
 /** Hard cuts: nothing hides them, the pictures on both sides do the work. */
 export const cuts: Record<string, Definition> = {
   "transition-action": edit(
-    "Un homme descend le long d’une corde en plan large. La coupe tombe pendant la descente et ses bottes touchent le sol en gros plan. Le geste continue d’un plan à l’autre.",
+    "Le faon commence à baisser la tête en plan large. La coupe tombe pendant le geste et la tête finit de descendre en plan serré. Le geste continue d’un plan à l’autre.",
     {
       length: 3.6,
       cuts: [
-        { shot: "descent", start: 0, at: 0.2, push: 0 },
-        { shot: "landing", start: 1.7, at: 0, push: 0 },
+        { shot: "fawnLive", start: 0, at: 1.2, push: 0 },
+        { shot: "fawnLive", start: 1.7, at: 2.9, zoom: 2, look: [0.62, 0.6], push: 0 },
       ],
       notes: [{ from: 1.2, to: 2.2, text: "Le geste traverse la coupe" }],
       poster: 0.5,
     },
   ),
   "transition-shape": edit(
-    "Trois visages se suivent en coupe franche. Le cercle ne bouge pas : chaque visage garde la même place et la même taille.",
+    "La tête du faon, la fenêtre de la lanterne et le soleil se suivent en coupe franche. Le cercle ne bouge pas : chaque forme garde la même place et la même taille.",
     {
       length: 3.6,
       cuts: [
-        { shot: "close", start: 0, look: [0.42, 0.47], zoom: 1.42, ...landed },
-        { shot: "celia", start: 1.2, look: [0.57, 0.5], zoom: 1.5, ...landed },
-        { shot: "portrait", start: 2.4, look: [0.5, 0.42], zoom: 1.04, ...landed },
+        { shot: "fawn", start: 0, look: [0.547, 0.29], zoom: 1.9, ...landed },
+        { shot: "lantern", start: 1.2, look: [0.655, 0.36], zoom: 1.6, ...landed },
+        { shot: "sunset", start: 2.4, look: [0.69, 0.33], zoom: 1.7, ...landed },
       ],
       overlay: (f, [, , w, h]) => {
         target(f, w / 2, h / 2, 128, 178);
@@ -50,18 +50,18 @@ export const cuts: Record<string, Definition> = {
     {
       length: 3.2,
       cuts: [
-        { shot: "house", start: 0, look: [0.413, 0.5] },
-        { shot: "house", start: 1.6, look: [0.413, 0.45], zoom: 2.9 },
+        { shot: "pagoda", start: 0, look: [0.55, 0.45] },
+        { shot: "pagoda", start: 1.6, look: [0.55, 0.36], zoom: 2.9 },
       ],
       notes: [{ from: 1.6, to: 3.2, text: "Même axe, cadre serré" }],
       poster: 0.55,
     },
   ),
   "transition-jump": edit(
-    "Le pont reste fixe. À chaque coupe franche, les deux personnages changent de posture d’un coup.",
+    "Le bassin reste fixe. À chaque coupe franche, les carpes changent de place d’un coup.",
     {
       length: 4,
-      cuts: [0, 1.5, 2.5, 4].map((at, i) => ({ shot: "wide", start: i, at, push: 0 })),
+      cuts: [0, 1.5, 2.5, 4].map((at, i) => ({ shot: "koi", start: i, at, push: 0 })),
       notes: [{ from: 0, to: 4, text: "Même cadre, le temps saute" }],
     },
   ),

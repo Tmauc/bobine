@@ -6,13 +6,13 @@ import { ease, index } from "./timing";
 
 export const shapes: Record<string, Definition> = {
   "frame-guides": define(
-    "Trois plans se suivent en coupe franche. Les repères ne bougent pas : le regard du sujet tombe chaque fois au même croisement.",
-    ["close", "rope", "junkyard"],
+    "Trois plans se suivent en coupe franche. Les repères ne bougent pas : le sujet tombe chaque fois au même croisement.",
+    ["fawnLive", "sunset", "garden"],
     (f) => {
       const views = [
-        { shot: "close", look: [0.35, 0.42], zoom: 1.12 },
-        { shot: "rope", look: [0.575, 0.36], zoom: 1.35 },
-        { shot: "junkyard", look: [0.48, 0.27], zoom: 1.7 },
+        { shot: "fawnLive", look: [0.545, 0.29], zoom: 1.5 },
+        { shot: "sunset", look: [0.69, 0.33], zoom: 2.1 },
+        { shot: "garden", look: [0.52, 0.5], zoom: 1.7 },
       ] as const;
       const view = views[index(f.t, 3)] ?? views[0];
       f.shot(view.shot, { ...view, land: [0.36, 0.4], at: f.time });

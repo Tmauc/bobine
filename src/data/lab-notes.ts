@@ -11,8 +11,8 @@ interface Notes {
 export const labNotes: Record<LabToolId, Notes> = {
   trim: {
     tries: [
-      "Avec le roll, coupe à l’instant où les pieds touchent le sol. La durée totale ne change pas.",
-      "Avec le slip, fais commencer B plus tard : tu passes des pieds au visage sans toucher au reste.",
+      "Avec le roll, coupe à l’instant où le tronc cache toute l’image. La durée totale ne change pas.",
+      "Avec le slip, fais commencer B plus tard : le mur s’écarte et tu arrives droit sur le lac, sans toucher au reste.",
       "Avec le ripple, raccourcis A de dix images et regarde B et C avancer.",
       "Avec le slide, déplace B. Son contenu est le même, mais A et C changent de longueur.",
     ],
@@ -68,10 +68,10 @@ export const labNotes: Record<LabToolId, Notes> = {
     tries: [
       "Règle d’abord le niveau avec le curseur des lumières, puis la couleur avec Température et Teinte.",
       "Compare les deux parades : leurs pieds et leurs sommets doivent se ressembler, sans être identiques.",
-      "Ferme les yeux deux secondes, rouvre-les et regarde les deux visages. Ton œil a le dernier mot.",
+      "Ferme les yeux deux secondes, rouvre-les et regarde l’eau des deux plans. Ton œil a le dernier mot.",
     ],
     limits:
-      "L’écart est mesuré sur la moitié la plus claire de chaque cadre blanc, en points sur 100. Il ne tombe pas à zéro, même sur les plans d’origine : ce sont deux visages et deux axes de caméra. Ce n’est pas une note.",
+      "L’écart est mesuré sur la moitié la plus claire de chaque cadre blanc, en points sur 100. Il ne tombe pas à zéro, même sur les plans d’origine : ce sont deux cadrages de la même rivière, et l’eau n’y a pas la même profondeur. Ce n’est pas une note.",
     chapters: [
       ["/etalonnage/raccorder-les-plans", "Raccorder les plans"],
       ["/etalonnage/la-correction-primaire", "La correction primaire"],

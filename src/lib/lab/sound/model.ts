@@ -42,7 +42,7 @@ export function describeCut(offset: number): string {
   const count = Math.abs(offset);
   const gap = `${count} image${count > 1 ? "s" : ""}, soit ${decimal(count / FPS, 2)} s,`;
   return offset < 0
-    ? `Coupe en J : tu entends les tambours ${gap} avant de voir la décharge. Le son annonce le plan.`
+    ? `Coupe en J : tu entends les tambours ${gap} avant de voir le jardin. Le son annonce le plan.`
     : `Coupe en L : tu entends encore la forêt ${gap} après avoir quitté son image. Le son retient le plan.`;
 }
 

@@ -7,11 +7,11 @@ import { ease, out, snap, track, wobble } from "./timing";
 
 export const marks: Record<string, Definition> = {
   "image-annotation": define(
-    "Le plan se fige. Un cercle puis une flèche se dessinent à main levée autour de la main mécanique.",
-    ["wide"],
+    "Le plan se fige. Un cercle puis une flèche se dessinent à main levée autour de la tête d’une carpe.",
+    ["koi"],
     (f) => {
       const freeze = 0.34;
-      f.shot("wide", { at: 1.2 + Math.min(f.t, freeze) * 3.6, zoom: 1.12, look: [0.5, 0.45] });
+      f.shot("koi", { at: 1.2 + Math.min(f.t, freeze) * 3.6, zoom: 1.12, look: [0.5, 0.45] });
       if (f.t < freeze) return;
       f.fx({ saturation: 0.35, exposure: 0.8 });
       const { c } = f;
@@ -23,7 +23,7 @@ export const marks: Record<string, Definition> = {
       const turn = ease(f.t, 0.4, 0.66) * 6.9;
       for (let a = 0; a <= turn; a += 0.08) {
         const r = 1 + 0.05 * wobble(a * 1.4);
-        c.lineTo(424 + Math.cos(a - 1) * 86 * r, 122 + Math.sin(a - 1) * 78 * r);
+        c.lineTo(404 + Math.cos(a - 1) * 92 * r, 134 + Math.sin(a - 1) * 78 * r);
       }
       c.stroke();
       const line = out(f.t, 0.68, 0.82);
@@ -44,28 +44,28 @@ export const marks: Record<string, Definition> = {
     { duration: 3.8, poster: 0.95 },
   ),
   "image-autofocus": define(
-    "Un carré vert cherche le visage, s’y verrouille et le suit. L’image devient nette au même instant.",
-    ["close"],
+    "Un carré vert cherche la tête du faon, s’y verrouille et la suit. L’image devient nette au même instant.",
+    ["fawnLive"],
     (f) => {
-      f.shot("close", { at: f.time * 0.8 });
+      f.shot("fawnLive", { at: f.time * 0.8 });
       const lock = out(f.t, 0.3, 0.42);
       if (lock < 1) f.fx({ defocus: 0.035 * (1 - lock) });
       const { c } = f;
-      const x = 345 + 45 * ease(f.t, 0.4, 0.95) + 50 * (1 - lock);
-      const size = 300 + 90 * (1 - lock);
+      const x = 526 + 14 * ease(f.t, 0.4, 0.95) + 50 * (1 - lock);
+      const size = 190 + 90 * (1 - lock);
       if (f.t < 0.1 || (lock === 1 && f.t < 0.52 && Math.floor(f.t * 50) % 2)) return;
       c.strokeStyle = lock === 1 ? green : white;
       c.lineWidth = 5;
-      c.strokeRect(x - size / 2, 255 - size / 2, size, size);
+      c.strokeRect(x - size / 2, 150 - size / 2 + 40 * (1 - lock), size, size);
     },
     { duration: 3, poster: 0.65 },
   ),
   "image-switch": define(
     "Un interrupteur glisse vers la droite. À l’instant où il bascule, l’image grise devient étalonnée.",
-    ["houseLog", "house"],
+    ["pagodaLog", "pagoda"],
     (f) => {
       const on = snap(f.t, 0.36, 0.5);
-      f.shot(on < 0.5 ? "houseLog" : "house", { zoom: 1.04, look: [0.41, 0.5] });
+      f.shot(on < 0.5 ? "pagodaLog" : "pagoda", { zoom: 1.04, look: [0.41, 0.5] });
       const { c } = f;
       c.fillStyle = on < 0.5 ? "#555555" : cyan;
       c.beginPath();
@@ -80,9 +80,9 @@ export const marks: Record<string, Definition> = {
   ),
   "image-rec": define(
     "Un point rouge clignote à côté du mot REC en haut du cadre. Des coins blancs dessinent un viseur et le compteur avance.",
-    ["walk"],
+    ["train"],
     (f) => {
-      f.shot("walk", { at: f.time });
+      f.shot("train", { at: f.time });
       const { c } = f;
       layer(c, () => {
         c.strokeStyle = white;
@@ -111,17 +111,17 @@ export const marks: Record<string, Definition> = {
     { duration: 3 },
   ),
   "image-mosaic": define(
-    "Un carré de gros pixels cache la main mécanique et la suit pendant qu’elle bouge.",
-    ["wide"],
+    "Un carré de gros pixels cache la tête d’une carpe et la suit pendant qu’elle nage.",
+    ["koi"],
     (f) => {
-      f.shot("wide", { at: 2.35 + f.time * 0.55, zoom: 1.7, look: [0.55, 0.42] });
+      f.shot("koi", { at: 2 + f.time * 0.3, zoom: 1.5, look: [0.5, 0.33] });
       const size = 192;
       const [centerX, centerY] = track(f.t, [
-        [0, 262, 62],
-        [0.13, 257, 70],
-        [0.38, 230, 137],
-        [0.64, 150, 215],
-        [1, 115, 245],
+        [0, 135, 165],
+        [0.15, 185, 180],
+        [0.5, 305, 210],
+        [0.85, 462, 262],
+        [1, 530, 286],
       ]);
       const x = centerX - size / 2;
       const y = centerY - size / 2;

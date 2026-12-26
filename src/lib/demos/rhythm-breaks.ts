@@ -10,9 +10,9 @@ export const breaks: Record<string, Definition> = {
     {
       length: 6,
       cuts: [
-        ...run(["rope", "city", "portrait", "robot"], 0, 0.3),
+        ...run(["sunset", "towers", "fawn", "cliff"], 0, 0.3),
         take("cliffs", 1.2),
-        ...run(["junkyard", "trio", "house", "bridge"], 3, 0.3),
+        ...run(["garden", "lantern", "pagoda", "river"], 3, 0.3),
         take("dunes", 4.2),
       ],
       sounds: [music(0, 6)],
@@ -29,7 +29,7 @@ export const breaks: Record<string, Definition> = {
     {
       length: 6,
       cuts: [
-        ...run(["rope", "city", "robot", "portrait", "junkyard", "trio", "house"], 0, 0.3),
+        ...run(["sunset", "towers", "cliff", "fawn", "garden", "lantern", "pagoda"], 0, 0.3),
         take("forest", 2.1),
       ],
       sounds: [
@@ -49,7 +49,7 @@ export const breaks: Record<string, Definition> = {
     {
       length: 6,
       cuts: [
-        ...run(["bridge", "rope", "robot", "trio", "junkyard"], 0, 0.75),
+        ...run(["river", "sunset", "cliff", "lantern", "garden"], 0, 0.75),
         take("cliffs", 3.75),
       ],
       sounds: [music(0, 6)],
@@ -79,20 +79,20 @@ export const breaks: Record<string, Definition> = {
     {
       length: 5.4,
       cuts: [
-        take("bridge", 0),
-        take("robot", 0.6),
-        take("bridge", 1.2, { zoom: 2.4, look: [0.53, 0.25] }),
-        take("house", 1.8),
-        take("trio", 2.4),
-        take("house", 3, { zoom: 2.8, look: [0.41, 0.45] }),
+        take("river", 0),
+        take("cliff", 0.6),
+        take("river", 1.2, { zoom: 2.2, look: [0.35, 0.68] }),
+        take("pagoda", 1.8),
+        take("lantern", 2.4),
+        take("pagoda", 3, { zoom: 2.6, look: [0.49, 0.58] }),
         take("cliffs", 3.6),
         take("dunes", 4.2),
         take("forest", 4.8),
       ],
       sounds: [music(0, 5.4)],
       notes: [
-        { from: 0, to: 1.8, text: "Le pont" },
-        { from: 1.8, to: 3.6, text: "La maison" },
+        { from: 0, to: 1.8, text: "La rivière" },
+        { from: 1.8, to: 3.6, text: "Les temples" },
         { from: 3.6, to: 5.4, text: "Dehors" },
       ],
       poster: 0.4,

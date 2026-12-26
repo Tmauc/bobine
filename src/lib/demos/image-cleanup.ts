@@ -5,7 +5,7 @@ import { ease, wobble } from "./timing";
 
 /** A drawn microphone on a free still: the untouched still is the clean result. */
 
-const onCollar = { look: [0.33, 0.8], zoom: 2.1 } as const;
+const atFeet = { look: [0.33, 0.8], zoom: 2.1 } as const;
 const mic = { x: 480, y: 286 };
 
 function lavalier(c: Context) {
@@ -42,19 +42,19 @@ function drift(f: Frame, paint: () => void) {
 
 export const cleanup: Record<string, Definition> = {
   "image-cleanup": define(
-    "Un petit micro noir pend sur le col d’un tee-shirt. Une fenêtre en pointillés l’entoure et le suit. Le micro et son fil s’effacent, le tissu du col reste. Une vignette garde l’image d’avant.",
-    ["thomStill"],
+    "Un petit micro noir traîne devant les pattes d’un faon. Une fenêtre en pointillés l’entoure et le suit. Le micro et son fil s’effacent, l’herbe et les feuilles restent. Une vignette garde l’image d’avant.",
+    ["fawn"],
     (f) => {
       const { c, t } = f;
       const before = f.sheet((sheet) => {
-        sheet.shot("thomStill", onCollar);
+        sheet.shot("fawn", atFeet);
         lavalier(sheet.c);
       });
       drift(f, () => {
         c.drawImage(before, 0, 0, 960, 540);
         const wiped = 540 * ease(t, 0.42, 0.66);
         clip(c, 0, 0, 960, wiped, () => {
-          f.shot("thomStill", onCollar);
+          f.shot("fawn", atFeet);
         });
         if (t < 0.14 || t > 0.7) return;
         c.globalAlpha = ease(t, 0.14, 0.22) * (1 - ease(t, 0.64, 0.7));

@@ -66,7 +66,7 @@ function walker(c: Context, x: number, pace: number) {
 export const passer: Record<string, Definition> = {
   "image-passer": define(
     "Une rue dessinée, avec une affiche floutée au mur. Au premier passage, le flou est posé par-dessus tout et avale le passant. Au second, le passant repasse devant le flou : il reste net et l’affiche reste cachée.",
-    ["portrait"],
+    ["fawn"],
     (f) => {
       const { c, t } = f;
       const fixed = t >= 0.5;
@@ -79,7 +79,7 @@ export const passer: Record<string, Definition> = {
         street(c);
         rect(c, white, x - 14, y - 14, w + 28, h + 28);
       });
-      f.shot("portrait", { area: [x + pan, y, w, h], look: [0.5, 0.4] });
+      f.shot("fawn", { area: [x + pan, y, w, h], look: [0.5, 0.4] });
       const hide = () => {
         f.fx({ defocus: 0.055 }, [x + pan - 14, y - 14, w + 28, h + 28]);
       };

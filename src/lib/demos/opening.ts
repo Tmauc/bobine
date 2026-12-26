@@ -11,13 +11,13 @@ import { ease } from "./timing";
 
 export const demos: Record<string, Definition> = {
   "opening-action": edit(
-    "La vidéo démarre en plein mouvement, sur l’homme suspendu à sa corde. Pas de titre, pas de fondu, pas d’attente.",
+    "La vidéo démarre en plein mouvement, à la fenêtre d’un train lancé. Pas de titre, pas de fondu, pas d’attente.",
     {
       length: 4,
       cuts: [
-        take("rope", 0, { push: 0.22 }),
-        take("descent", 1.3, { push: 0 }),
-        take("landing", 2.9, { push: 0 }),
+        take("train", 0, { at: 0.6, push: 0 }),
+        take("rapids", 1.3, { push: 0 }),
+        take("rocks", 2.9, { push: 0 }),
       ],
       sounds: [effect("whoosh", 0, 1.3), effect("impact", 2.9, 4)],
       notes: [{ from: 0, to: 1.3, text: "Première image, déjà l’action" }],
@@ -28,7 +28,7 @@ export const demos: Record<string, Definition> = {
     "Le premier plan vit une seconde et demie sans aucun texte. Le titre arrive ensuite, reste un moment et repart.",
     {
       length: 5,
-      cuts: [take("dunes", 0), take("junkyard", 4.2)],
+      cuts: [take("dunes", 0), take("garden", 4.2)],
       overlay: (f, area) => {
         const show = ease(f.time, 1.5, 1.9) - ease(f.time, 3.6, 4);
         if (show <= 0) return;
@@ -48,7 +48,7 @@ export const demos: Record<string, Definition> = {
     {
       length: 4.1,
       cuts: [
-        ...(["rope", "city", "portrait", "rocket", "junkyard"] as const).flatMap((shot, i) => [
+        ...(["sunset", "towers", "fawn", "wing", "garden"] as const).flatMap((shot, i) => [
           take(shot, i * 0.5),
           { start: i * 0.5 + 0.3 },
         ]),
@@ -66,7 +66,11 @@ export const demos: Record<string, Definition> = {
     "Les deux premiers plans affichent d’abord la durée du voyage, puis le lieu. Le rythme s’accélère ensuite.",
     {
       length: 5.4,
-      cuts: [take("dunes", 0), take("cliffs", 1.5), ...run(["bridge", "city", "rope", "robot"], 3)],
+      cuts: [
+        take("dunes", 0),
+        take("cliffs", 1.5),
+        ...run(["river", "towers", "sunset", "cliff"], 3),
+      ],
       sounds: [music(0, 5.4)],
       overlay: (f, area, cut) => {
         const text = ["72 heures", "au bord de l’eau"][cut];
@@ -79,15 +83,15 @@ export const demos: Record<string, Definition> = {
     },
   ),
   "opening-motif": edit(
-    "Quatre plans du même motif, un visage au centre, se suivent en moins de deux secondes. Seul le visage change.",
+    "Quatre plans du même motif, une forme claire au centre, se suivent en moins de deux secondes : une tête de faon, le soleil, une lanterne, un autre soleil.",
     {
       length: 3,
       cuts: [
-        take("portrait", 0, { zoom: 1.05 }),
-        take("rope", 0.45, { look: [0.585, 0.33], zoom: 2.3 }),
-        take("celia", 0.9, { look: [0.57, 0.5], zoom: 1.4, push: 0 }),
-        take("close", 1.35, { look: [0.34, 0.47], zoom: 1.35, push: 0 }),
-        take("bridge", 1.8),
+        take("fawn", 0, { look: [0.547, 0.3], zoom: 1.9 }),
+        take("sunset", 0.45, { look: [0.69, 0.33], zoom: 1.9 }),
+        take("lantern", 0.9, { look: [0.655, 0.36], zoom: 1.7 }),
+        take("dunes", 1.35, { look: [0.38, 0.4], zoom: 1.6 }),
+        take("river", 1.8),
       ],
       sounds: [music(0, 3)],
       notes: [{ from: 0, to: 1.8, text: "Même motif, au centre" }],
@@ -98,7 +102,7 @@ export const demos: Record<string, Definition> = {
     "Un gros bouton de lecture s’enfonce sur un écran. Au même instant, le premier plan et la musique partent.",
     {
       length: 4.2,
-      cuts: [{ start: 0 }, ...run(["rope", "city", "rocket", "dunes", "junkyard"], 1.2)],
+      cuts: [{ start: 0 }, ...run(["sunset", "towers", "wing", "dunes", "garden"], 1.2)],
       sounds: [effect("impact", 1, 1.2), music(1.2, 4.2)],
       overlay: (f, [, , w, h], cut) => {
         if (cut > 0) return;

@@ -46,7 +46,7 @@ function sketch(c: Context, strokes: readonly Stroke[], t: number, color: string
 export const drawn: Record<string, Definition> = {
   "text-handwriting": titled(
     "Un mot manuscrit puis un petit soleil se dessinent trait par trait, comme tracés au feutre sur l’image.",
-    "bridge",
+    "river",
     { look: [0.45, 0.4], zoom: 1.1 },
     (f) => {
       f.fx({ exposure: 0.55, defocus: 0.008 });
@@ -56,17 +56,17 @@ export const drawn: Record<string, Definition> = {
     { poster: 0.95 },
   ),
   "text-person": titled(
-    "Une flèche dessinée part du prénom et pointe vers la personne. Son rôle s’affiche dessous.",
-    "robot",
+    "Une flèche dessinée part du prénom et pointe vers le faon. Son rôle s’affiche dessous.",
+    "fawn",
     { look: [0.45, 0.4] },
     (f) => {
       f.fx({ exposure: 0.8 });
       const show = out(f.t, 0.08, 0.26);
       layer(f.c, () => {
         f.c.globalAlpha = show;
-        write(f.c, "Thom", 44, 118, { size: 74, align: "left" });
+        write(f.c, "Kiko", 44, 118, { size: 74, align: "left" });
         f.c.globalAlpha = ease(f.t, 0.55, 0.7);
-        write(f.c, "pilote", 46, 162, { size: 34, face: "text", weight: 600, align: "left" });
+        write(f.c, "guetteur", 46, 162, { size: 34, face: "text", weight: 600, align: "left" });
       });
       const arrow: readonly Stroke[] = [
         ["M150 190C166 244 212 262 274 236", 135],

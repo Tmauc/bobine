@@ -18,7 +18,7 @@ export const palettes: Record<string, Definition> = {
     "Des plans de jour très clairs et des plans de nuit sombres alternent à chaque coupe.",
     {
       length: 4.8,
-      cuts: run(["bridge", "city", "dunes", "house", "robot", "forest"], 0, 0.8),
+      cuts: run(["river", "towers", "dunes", "pagoda", "cliff", "forest"], 0, 0.8),
       overlay: (f, area, cut) => {
         if (cut % 2) f.fx(night, area);
       },
@@ -29,9 +29,9 @@ export const palettes: Record<string, Definition> = {
     "Les plans se suivent du plus clair au plus sombre, de la fin du jour à la nuit noire.",
     {
       length: 5.2,
-      cuts: run(["dunes", "cliffs", "city", "forest"], 0, 1.3),
+      cuts: run(["dunes", "cliffs", "dusk", "towers"], 0, 1.3),
       overlay: (f, area, cut) => {
-        const dark = [0, 0.1, 0.45, 1][cut] ?? 0;
+        const dark = [0, 0.1, 0.1, 0.4][cut] ?? 0;
         f.fx({ exposure: 1 - 0.62 * dark, gain: [1 - 0.3 * dark, 1 - 0.15 * dark, 1] }, area);
       },
       poster: 0.6,
@@ -41,7 +41,7 @@ export const palettes: Record<string, Definition> = {
     "Trois plans froids, puis trois plans chauds : les images sont rangées par couleur dominante.",
     {
       length: 5.4,
-      cuts: run(["city", "forest", "junkyard", "dunes", "rope", "trio"], 0, 0.9),
+      cuts: run(["dusk", "forest", "lake", "dunes", "sunset", "lantern"], 0, 0.9),
       notes: [
         { from: 0, to: 2.7, text: "Bloc froid" },
         { from: 2.7, to: 5.4, text: "Bloc chaud" },
@@ -50,12 +50,12 @@ export const palettes: Record<string, Definition> = {
     },
   ),
   "structure-contrast": edit(
-    "Une coupe franche passe d’une nuit sombre à un désert en plein soleil. Le choc vient de l’écart de lumière.",
+    "Une coupe franche passe d’une ville vue d’avion la nuit à un désert en plein soleil. Le choc vient de l’écart de lumière.",
     {
       length: 3.6,
-      cuts: [take("city", 0), take("dunes", 1.8)],
+      cuts: [take("nightFlight", 0), take("dunes", 1.8)],
       overlay: (f, area, cut) => {
-        f.fx(cut ? { exposure: 1.12 } : { ...night, exposure: 0.42 }, area);
+        f.fx(cut ? { exposure: 1.12 } : { ...night, exposure: 0.85 }, area);
       },
       notes: [{ from: 1.8, to: 3.6, text: "Du noir au plein jour" }],
       poster: 0.55,
@@ -65,7 +65,7 @@ export const palettes: Record<string, Definition> = {
     "Trois lieux différents partagent la même lumière dorée. La couleur commune relie les plans à travers les coupes.",
     {
       length: 3.6,
-      cuts: run(["cliffs", "rope", "dunes"], 0, 1.2),
+      cuts: run(["cliffs", "sunset", "wingSunset"], 0, 1.2),
       overlay: (f, area) => {
         f.fx({ gain: [1.1, 0.94, 0.68], contrast: 1.1 }, area);
       },

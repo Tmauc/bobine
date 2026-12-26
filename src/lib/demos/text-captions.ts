@@ -13,7 +13,7 @@ const bold = { size: 74 } as const;
 export const captions: Record<string, Definition> = {
   "text-captions": titled(
     "Des groupes de un à quatre mots s’affichent en grand et se remplacent d’un coup, au rythme de la voix.",
-    "close",
+    "fawnLive",
     {},
     (f) => {
       f.fx({ exposure: 0.8 });
@@ -24,7 +24,7 @@ export const captions: Record<string, Definition> = {
   ),
   "text-keyword": titled(
     "Le sous-titre est blanc. Les mots importants ressortent en jaune ou en italique.",
-    "thom",
+    "rapids",
     { look: [0.4, 0.5] },
     (f) => {
       const accent: Lettering = { color: yellow };
@@ -60,7 +60,7 @@ export const captions: Record<string, Definition> = {
   ),
   "text-one-word": titled(
     "Un seul mot s’affiche au centre. Le suivant le remplace en coupe sèche, sur chaque temps.",
-    "city",
+    "towers",
     { look: [0.3, 0.4], zoom: 1.1 },
     (f) => {
       f.fx({ exposure: 0.6 });
@@ -72,10 +72,10 @@ export const captions: Record<string, Definition> = {
   ),
   "text-beat": define(
     "Chaque mot apparaît avec un plan, sur une frappe de la musique, grossit d’un rien puis cède la place.",
-    ["rope", "city", "junkyard", "dunes"],
+    ["sunset", "towers", "garden", "dunes"],
     (f) => {
       const step = Math.min(3, Math.floor(f.time / beat + 1e-6));
-      const shot = (["rope", "city", "junkyard", "dunes"] as const)[step] ?? "rope";
+      const shot = (["sunset", "towers", "garden", "dunes"] as const)[step] ?? "sunset";
       f.shot(shot, { zoom: 1.04, look: [0.5, 0.4] });
       f.fx({ exposure: 0.62 });
       const hit = out(f.time - step * beat, 0, 0.2);
@@ -84,13 +84,13 @@ export const captions: Record<string, Definition> = {
     { duration: beat * 4, poster: 0.9 },
   ),
   "text-adaptive": define(
-    "Le sous-titre change de hauteur d’un plan à l’autre pour rester dans une zone vide, sans jamais couvrir le visage.",
-    ["rope", "dunes", "robot"],
+    "Le sous-titre change de hauteur d’un plan à l’autre pour rester dans une zone vide, sans jamais couvrir le sujet.",
+    ["sunset", "dunes", "fawn"],
     (f) => {
       const list: readonly (readonly [ShotName, string, number, number])[] = [
-        ["robot", "Il lève la tête", 640, 484],
+        ["fawn", "Il lève la tête", 640, 494],
         ["dunes", "rien à l’horizon", 480, 150],
-        ["rope", "et soudain", 480, 494],
+        ["sunset", "et soudain", 480, 494],
       ];
       const entry = list[index(f.t, 3)];
       if (!entry) return;
@@ -103,7 +103,7 @@ export const captions: Record<string, Definition> = {
   ),
   "text-band": titled(
     "Un rectangle sombre à moitié transparent se glisse derrière le texte. La phrase devient lisible et l’image reste visible.",
-    "bridge",
+    "river",
     { look: [0.45, 0.4] },
     (f) => {
       f.c.globalAlpha = 0.72 * f.strength;

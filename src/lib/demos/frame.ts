@@ -42,7 +42,7 @@ export const demos: Record<string, Definition> = {
   ),
   "frame-bars": framed(
     "Deux bandes noires glissent en haut et en bas. Le cadre passe du format 16:9 à un format large de cinéma.",
-    "bridge",
+    "river",
     { look: [0.45, 0.4] },
     ({ c, t }) => {
       const height = 69 * snap(t, 0.12, 0.6);
@@ -52,7 +52,7 @@ export const demos: Record<string, Definition> = {
   ),
   "frame-square": framed(
     "Le cadre se resserre par les côtés, du 16:9 au 4:3, puis au carré.",
-    "trio",
+    "lantern",
     { look: [0.33, 0.45] },
     ({ c, t }) => {
       const side = 120 * snap(t, 0.1, 0.4) + 90 * snap(t, 0.55, 0.85);
@@ -62,9 +62,9 @@ export const demos: Record<string, Definition> = {
     },
   ),
   "frame-doorway": framed(
-    "Tout le décor sombre s’efface autour de l’ouverture éclairée de la maison. L’homme est encadré par les murs, un cadre dans le cadre.",
-    "house",
-    { look: [0.41, 0.5], zoom: 1.02 },
+    "Tout le décor s’assombrit autour de la lanterne allumée. Les piliers et le toit du temple l’entourent, un cadre dans le cadre.",
+    "lanternWide",
+    { look: [0.5, 0.5], zoom: 1.02 },
     (f) => {
       const show = ease(f.t, 0.2, 0.55) - ease(f.t, 0.88, 1);
       const { c } = f;
@@ -73,19 +73,19 @@ export const demos: Record<string, Definition> = {
         c.fillStyle = black;
         c.beginPath();
         c.rect(0, 0, 960, 540);
-        c.rect(362, 128, 354, 356);
+        c.rect(236, 96, 300, 380);
         c.fill("evenodd");
         c.globalAlpha = show;
         c.strokeStyle = yellow;
         c.lineWidth = 5;
-        c.strokeRect(362, 128, 354, 356);
+        c.strokeRect(236, 96, 300, 380);
       });
     },
     { poster: 0.75 },
   ),
   "frame-foreground": framed(
     "Des feuillages sombres et flous bordent le cadre, tout près de l’objectif. Ils bougent plus vite que le sujet net au fond.",
-    "bridge",
+    "river",
     { look: [0.45, 0.4], zoom: 1.08 },
     (f) => {
       const small = 1 / 18;

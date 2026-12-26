@@ -1,13 +1,13 @@
 import type { StillId } from "./stills";
 
-/** Chapters whose subject a film frame really shows, two frames standing for a cut. */
+/** Chapters whose subject a frame really shows, two frames standing for a cut. */
 const frames: Partial<Record<string, readonly StillId[]>> = {
-  "editing/3": ["bridge"],
-  "editing/4": ["walk", "thomClose"],
-  "editing/12": ["descent", "landing"],
-  "grading/3": ["houseLog", "house"],
-  "grading/8": ["celia", "thom"],
-  "grading/15": ["city", "rope"],
+  "editing/3": ["garden"],
+  "editing/4": ["river", "rocks"],
+  "editing/12": ["fawn", "fawnDown"],
+  "grading/3": ["pagodaLog", "pagoda"],
+  "grading/8": ["river", "rocks"],
+  "grading/15": ["dusk", "sunset"],
 };
 /** Drawings made for an opening, where no frame fits and no diagram of the chapter tells it. */
 const drawings: Partial<Record<string, string>> = {

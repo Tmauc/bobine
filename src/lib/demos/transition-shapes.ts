@@ -58,7 +58,7 @@ function softDisc(c: Context, x: number, y: number, r: number, core: number) {
 export const shapes: Record<string, Definition> = {
   "transition-iris": reveal(
     "Un cercle aux bords doux s’ouvre au centre et laisse entrer le plan suivant jusqu’à remplir l’image.",
-    ["portrait"],
+    ["fawn"],
     ["dunes"],
     (f) => {
       masked(f, "dunes", (c) => {
@@ -84,8 +84,8 @@ export const shapes: Record<string, Definition> = {
   ),
   "transition-rectangle": reveal(
     "Le nouveau plan arrive dans un petit rectangle central, puis saute en trois paliers secs jusqu’au plein écran.",
-    ["house", { look: [0.41, 0.5] }],
-    ["rope", { look: [0.55, 0.45] }],
+    ["pagoda", { look: [0.55, 0.45] }],
+    ["sunset", { look: [0.55, 0.45] }],
     (f, next) => {
       const size = [0.26, 0.5, 0.74, 1][index((f.t - 0.2) / 0.5, 4)] ?? 0;
       if (f.t < 0.2) return;
@@ -94,8 +94,8 @@ export const shapes: Record<string, Definition> = {
   ),
   "transition-cross": reveal(
     "Une bande verticale du nouveau plan s’ouvre, puis une bande horizontale. Elles forment une croix qui s’élargit jusqu’à remplir l’image.",
-    ["junkyard"],
-    ["city", { look: [0.3, 0.4] }],
+    ["garden"],
+    ["towers", { look: [0.5, 0.45] }],
     (f, next) => {
       const tall = out(f.t, 0.15, 0.4) * 190 + snap(f.t, 0.55, 0.9) * 770;
       const wide = out(f.t, 0.35, 0.6) * 130 + snap(f.t, 0.6, 0.9) * 410;
@@ -111,8 +111,8 @@ export const shapes: Record<string, Definition> = {
   ),
   "transition-bands": reveal(
     "Six bandes verticales du nouveau plan tombent l’une après l’autre, par à-coups, jusqu’à recouvrir tout l’ancien.",
-    ["bridge", { look: [0.45, 0.5] }],
-    ["rope"],
+    ["river", { look: [0.45, 0.5] }],
+    ["sunset"],
     (f, next) => {
       const areas = [0, 3, 1, 5, 2, 4].map((slot, i): Area => {
         const height = 540 * out(f.t, 0.16 + i * 0.09, 0.32 + i * 0.09);

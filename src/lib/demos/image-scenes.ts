@@ -32,9 +32,9 @@ export const scenes: Record<string, Definition> = {
   ),
   "image-day-night": define(
     "Un plan fixe de jour passe en version de nuit pendant quelques images, revient au jour, puis recommence.",
-    ["bridge"],
+    ["river"],
     (f) => {
-      f.shot("bridge", { zoom: 1.03 });
+      f.shot("river", { zoom: 1.03 });
       const night = [0.24, 0.32, 0.56, 0.6, 0.66].findLastIndex((at) => f.t >= at);
       if (night % 2 !== 0 && f.t >= 0.24) return;
       if (f.t < 0.24 || f.t > 0.78) return;

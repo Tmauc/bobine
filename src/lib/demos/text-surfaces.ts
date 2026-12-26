@@ -33,10 +33,10 @@ export const surfaces: Record<string, Definition> = {
   ),
   "text-highlight": define(
     "Une page imprimée apparaît un court instant. Le mot prononcé se fait surligner en jaune, puis on revient au plan.",
-    ["trio"],
+    ["lantern"],
     (f) => {
       if (f.t < 0.2 || f.t > 0.84) {
-        f.shot("trio", { zoom: 1.04 + 0.05 * f.t, look: [0.35, 0.4] });
+        f.shot("lantern", { zoom: 1.04 + 0.05 * f.t, look: [0.35, 0.4] });
         return;
       }
       rect(f.c, "#f3efe6");

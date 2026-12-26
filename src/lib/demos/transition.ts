@@ -43,9 +43,9 @@ function travel(t: number, side: -1 | 1, start = 0.32, end = 0.68) {
 
 export const demos: Record<string, Definition> = {
   "transition-whip": through(
-    "Le pont d’Amsterdam part vers la gauche dans un flou latéral de plus en plus fort. La coupe tombe au plus fort du flou, puis la ville bleue se stabilise.",
-    ["bridge", { look: [0.45, 0.4] }],
-    ["city", { look: [0.35, 0.4] }],
+    "La rivière part vers la gauche dans un flou latéral de plus en plus fort. La coupe tombe au plus fort du flou, puis les tours se stabilisent.",
+    ["river", { look: [0.45, 0.4] }],
+    ["towers", { look: [0.35, 0.4] }],
     (t, side, strength) => ({
       offset: [travel(t, side) * 1.7, 0],
       motion: [pulse(t, 0.5, 0.16) * 0.62 * strength, 0],
@@ -54,8 +54,8 @@ export const demos: Record<string, Definition> = {
   ),
   "transition-zoom-blur": through(
     "L’image fonce vers le centre avec un flou étiré en rayons, coupe, puis le plan suivant finit le même mouvement et se pose.",
-    ["house", { look: [0.41, 0.6] }],
-    ["trio", { look: [0.28, 0.4] }],
+    ["pagoda", { look: [0.41, 0.6] }],
+    ["lantern", { look: [0.28, 0.4] }],
     (t, side, strength) => ({
       zoom: Math.exp(travel(t, side, 0.3, 0.7) * 1.5),
       radial: pulse(t, 0.5, 0.17) * 1.1 * strength,
@@ -63,8 +63,8 @@ export const demos: Record<string, Definition> = {
   ),
   "transition-spin": through(
     "Le cadre pivote d’un coup autour de son centre avec un flou de rotation, puis le nouveau plan termine le tour.",
-    ["junkyard"],
-    ["rope"],
+    ["garden"],
+    ["sunset"],
     (t, side, strength) => ({
       angle: travel(t, side, 0.3, 0.7) * 3,
       spin: pulse(t, 0.5, 0.17) * 0.9 * strength,
@@ -83,8 +83,8 @@ export const demos: Record<string, Definition> = {
   ),
   "transition-kaleidoscope": through(
     "La vue se replie en facettes miroirs qui tournent, puis s’ouvre sur le plan suivant.",
-    ["city", { look: [0.25, 0.4] }],
-    ["rope"],
+    ["towers", { look: [0.25, 0.4] }],
+    ["sunset"],
     (t, side) => {
       const inside = Math.abs(t - 0.5) < 0.2;
       return {
@@ -98,8 +98,8 @@ export const demos: Record<string, Definition> = {
   ),
   "transition-glitch": through(
     "Des bandes horizontales se décalent et les couleurs rouge et bleue se séparent pendant quelques images sur la coupe.",
-    ["portrait"],
-    ["junkyard"],
+    ["fawn"],
+    ["garden"],
     (t, _side, strength) => {
       const step = Math.floor(t * 34);
       const power = pulse(t, 0.5, 0.15) * (0.55 + 0.45 * noise(step));
@@ -118,10 +118,10 @@ export const demos: Record<string, Definition> = {
   ),
   "transition-flash": define(
     "La fin du plan s’éclaire jusqu’au blanc en quelques images. Le blanc tombe sur la coupe et le plan suivant apparaît aussitôt.",
-    ["rope", "robot"],
+    ["sunset", "cliff"],
     (f) => {
       const { c, t, strength } = f;
-      takeShot(f, t < 0.5 ? ["rope"] : ["robot", { look: [0.45, 0.4] }]);
+      takeShot(f, t < 0.5 ? ["sunset"] : ["cliff", { look: [0.45, 0.4] }]);
       const rise = pulse(t, 0.5, 0.09);
       const burn = (t < 0.5 ? rise : decay(t, 0.5, 0.66)) * strength;
       if (burn < 0.005) return;

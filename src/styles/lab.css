@@ -10,7 +10,7 @@
 }
 .lab-frame {
   position: relative;
-  aspect-ratio: 2.4;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
 }
 .lab-poster,

@@ -12,8 +12,8 @@ export const hooks: Record<string, Definition> = {
     {
       length: 5.1,
       cuts: [
-        take("close", 0, { push: 0 }),
-        ...run(["rope", "city", "rocket", "junkyard", "robot"], 2.1),
+        take("fawnLive", 0, { push: 0 }),
+        ...run(["sunset", "towers", "wing", "garden", "cliff"], 2.1),
       ],
       sounds: [voice(0.3, 1.8), music(2.1, 5.1), ambience(0, 2.1, [[0, 0.7]])],
       notes: [
@@ -28,9 +28,9 @@ export const hooks: Record<string, Definition> = {
     {
       length: 5.4,
       cuts: [
-        take("city", 0),
-        take("rocket", 1.5),
-        ...run(["rope", "junkyard", "robot", "dunes"], 3),
+        take("towers", 0),
+        take("wing", 1.5),
+        ...run(["sunset", "garden", "cliff", "dunes"], 3),
       ],
       sounds: [
         { ...voice(0.3, 2.7, [[0.3, 0.38]]), filter: "radio" },
@@ -50,8 +50,8 @@ export const hooks: Record<string, Definition> = {
     {
       length: 5.7,
       cuts: [
-        take("thom", 0, { look: [0.32, 0.45], push: 0 }),
-        ...run(["bridge", "city", "house", "rope", "cliffs", "dunes"], 2.1),
+        take("rapids", 0, { push: 0 }),
+        ...run(["river", "towers", "pagoda", "sunset", "cliffs", "dunes"], 2.1),
       ],
       sounds: [voice(0.1, 2.1), music(2.1, 5.7)],
       notes: [
@@ -66,9 +66,9 @@ export const hooks: Record<string, Definition> = {
     {
       length: 5.6,
       cuts: [
-        take("wide", 0, { at: 0.6, look: [0.5, 0.35], push: 0 }),
-        take("celia", 1.8, { push: 0 }),
-        take("city", 3.6),
+        take("rapids", 0, { push: 0 }),
+        take("fawnLive", 1.8, { look: [0.55, 0.3], zoom: 2, push: 0 }),
+        take("towers", 3.6),
       ],
       sounds: [voice(0.2, 1.7), music(3.6, 5.6)],
       notes: [
@@ -83,7 +83,7 @@ export const hooks: Record<string, Definition> = {
     {
       length: 4.8,
       cuts: [
-        ...run(["houseLog", "houseLog", "houseLog"], 0, 0.9).map((cut, i) => ({
+        ...run(["pagodaLog", "pagodaLog", "pagodaLog"], 0, 0.9).map((cut, i) => ({
           ...cut,
           look: (
             [
@@ -94,7 +94,7 @@ export const hooks: Record<string, Definition> = {
           )[i],
           zoom: [2, 2.4, 1.3][i],
         })),
-        take("house", 2.7),
+        take("pagoda", 2.7),
       ],
       sounds: [ambience(0, 2.7), music(2.7, 4.8)],
       notes: [
@@ -109,9 +109,9 @@ export const hooks: Record<string, Definition> = {
     {
       length: 4.4,
       cuts: [
-        take("landing", 0, { push: 0 }),
+        take("rocks", 0, { push: 0 }),
         { start: 1.1 },
-        ...run(["rope", "rocket", "city", "junkyard", "dunes"], 1.4),
+        ...run(["sunset", "wing", "towers", "garden", "dunes"], 1.4),
       ],
       sounds: [effect("impact", 1.1, 1.4), music(1.4, 4.4)],
       overlay: (f, [, , w, h]) => {

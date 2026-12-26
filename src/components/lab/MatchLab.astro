@@ -8,8 +8,8 @@ interface Props {
   share?: boolean;
 }
 const { share = false } = Astro.props;
-const reference = still("thom");
-const patches = { grey: "Gris de la main", skin: "Peau de la joue" };
+const reference = still("river");
+const patches = { grey: "Gris du rocher", water: "Vert de l’eau" };
 const place = ([x, y, width, height]: readonly number[]) =>
   `left:${(x ?? 0) * 100}%;top:${(y ?? 0) * 100}%;width:${(width ?? 0) * 100}%;height:${(height ?? 0) * 100}%`;
 ---
@@ -29,7 +29,7 @@ const place = ([x, y, width, height]: readonly number[]) =>
     </figure>
     <figure>
       <div class="match-frame">
-        <span class="sr-only">{still("celia").alt}</span>
+        <span class="sr-only">{still("rocks").alt}</span>
         <canvas class="match-view" aria-hidden="true"></canvas>
         {Object.values(AREAS.target).map((area) => (
           <i style={place(area)} aria-hidden="true" />
@@ -76,7 +76,7 @@ const place = ([x, y, width, height]: readonly number[]) =>
       Montrer un réglage
     </button>
   </GradeDesk>
-  <p class="tool-credit">Images : (CC) Blender Foundation | mango.blender.org</p>
+  <p class="tool-credit">Images : Mauc</p>
 </div>
 <script>
   import { startTools } from "../../lib/lab/start";

@@ -51,7 +51,7 @@ export const demos: Record<string, Definition> = {
   ),
   "text-build": titled(
     "Les mots du titre s’ajoutent un par un, chacun directement à sa place finale, au rythme de la musique.",
-    "city",
+    "towers",
     { look: [0.3, 0.4] },
     (f) => {
       f.fx({ exposure: 0.58 });
@@ -77,14 +77,14 @@ export const demos: Record<string, Definition> = {
     },
   ),
   "text-behind": define(
-    "Un titre immense passe derrière la tête de l’homme. Les lettres disparaissent derrière ses cheveux et ressortent de l’autre côté.",
-    ["portrait"],
+    "Un titre immense passe derrière le faon. Les lettres disparaissent derrière lui et ressortent de l’autre côté.",
+    ["fawn"],
     (f) => {
       const view = { zoom: 1.02 };
-      f.shot("portrait", view);
+      f.shot("fawn", view);
       const x = 480 + 240 * (1 - out(f.t, 0.05, 0.5)) - 12 * f.t;
-      write(f.c, "PANIQUE", x, 270, { size: 168, stretch: "semi-expanded", color: yellow });
-      f.shot("portrait", { ...view, mask: "portrait" });
+      write(f.c, "SAUVAGE", x, 270, { size: 168, stretch: "semi-expanded", color: yellow });
+      f.shot("fawn", { ...view, mask: "fawn" });
     },
     { duration: 3.4, poster: 0.7 },
   ),
@@ -113,7 +113,7 @@ export const demos: Record<string, Definition> = {
   ),
   "text-fonts": titled(
     "Le titre ne bouge pas, sauf un mot : il change de police plusieurs fois par seconde, tantôt plein, tantôt en contour.",
-    "junkyard",
+    "garden",
     { zoom: 1.1 },
     (f) => {
       f.fx({ exposure: 0.5 });

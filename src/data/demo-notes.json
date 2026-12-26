@@ -19,7 +19,7 @@
   "desaturation-progressive-trackee": "Toute l’image perd ses couleurs, pas un seul objet.",
   "ecarter-des-couleurs-proches": "Déplacement calculé par notre code, avec un seul clic et sans la grille du Color Warper.",
   "ecran-scinde-video-et-timeline": "L’image est au-dessus de la timeline, avec notre dessin de timeline et non l’interface de Resolve.",
-  "effacer-un-micro-cravate": "Le micro est dessiné sur une image qui n’en avait pas : le tissu retrouvé est donc le vrai, plus propre qu’un remplissage calculé.",
+  "effacer-un-micro-cravate": "Le micro est dessiné sur une image qui n’en avait pas : l’herbe retrouvée est donc la vraie, plus propre qu’un remplissage calculé. Sur un col, le geste est le même.",
   "emulation-pellicule-par-lut": "Look calculé par notre shader, pas par une LUT.",
   "flash-de-trainees-lumineuses": "Lampes d’intérieur à la place de néons. Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles.",
   "flash-jour-nuit-sur-plan-fixe": "La nuit est simulée par l’étalonnage.",
@@ -46,7 +46,7 @@
   "rafale-flash-avec-ecrans-noirs": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles.",
   "recolorer-un-objet-sans-teinter-les-blancs": "Déplacement calculé par notre code, plus simple que Chroma Warp.",
   "reeclairer-seulement-le-sujet": "Le masque est un détourage à la main, pas une carte de profondeur calculée.",
-  "regler-les-zones-hdr-sur-un-visage": "La zone est repérée sur la luminosité de l’image, sans les unités de la palette HDR. Le jaune sert de repère, Resolve ne l’affiche pas ainsi.",
+  "regler-les-zones-hdr-sur-un-visage": "Montré sur une lanterne : sur un visage, le geste est le même. La zone est repérée sur la luminosité de l’image, sans les unités de la palette HDR. Le jaune sert de repère, Resolve ne l’affiche pas ainsi.",
   "remplacement-de-ciel-par-paliers": "Scène dessinée, la lumière du décor change avec le ciel.",
   "rendu-pellicule-delavee": "Fusion Overlay calculée par notre code, pas par Resolve.",
   "revelation-par-glissement-hors-cache": "Le cache est dessiné.",
@@ -64,7 +64,7 @@
   "transition-main-devant-l-objectif": "La main est une silhouette dessinée.",
   "transition-par-objet-detoure": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles.",
   "trouver-la-dominante-en-saturant": "La dominante verte a été ajoutée exprès.",
-  "unifier-un-teint-de-peau": "Teintes calculées par notre code. Le visage est détouré à la main à la place du Qualifier.",
+  "unifier-un-teint-de-peau": "Montré sur le pelage d’un faon, dont nous avons dispersé les teintes exprès. Teintes calculées par notre code. Le faon est détouré à la main à la place du Qualifier.",
   "voix-filtree-radio-en-ouverture": "Voix synthétique, sans paroles.",
   "volet-naturel-de-premier-plan": "L’obstacle passe devant une caméra fixe."
 }

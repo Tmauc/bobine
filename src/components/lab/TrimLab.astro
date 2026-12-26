@@ -6,9 +6,9 @@ interface Props {
 }
 const { share = false } = Astro.props;
 const shots = [
-  { name: "La descente", file: "match-cut-rope-descent" },
-  { name: "Le sol", file: "match-cut-rope-landing" },
-  { name: "La rue", file: "match-cut-house-reverse" },
+  { name: "Le tronc", file: "vlog-deer" },
+  { name: "Le lac", file: "vlog-sunset" },
+  { name: "Le faon", file: "vlog-fawn" },
 ];
 const pictures = [
   { shot: 0, label: "dernière image" },
@@ -70,7 +70,7 @@ const handles = {
       <figure class="trim-picture" data-shot={shot}>
         <video
           data-file={`/media/clips/${shots[shot]?.file}`}
-          poster={`/media/images/clip-${shots[shot]?.file}-1280.jpg`}
+          poster={`/media/images/${shots[shot]?.file}-1280.jpg`}
           muted
           playsinline
           preload="none"
@@ -146,7 +146,7 @@ const handles = {
       Tire une poignée, ou sélectionne-la et utilise les flèches. Maj avance de cinq images.
     </p>
   </div>
-  <p class="tool-credit">Images : (CC) Blender Foundation | mango.blender.org</p>
+  <p class="tool-credit">Images : Mauc</p>
 </div>
 <script>
   import { startTools } from "../../lib/lab/start";

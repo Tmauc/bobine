@@ -19,8 +19,8 @@ function onScope([x, y, w, h]: Area, [cb, cr]: Chroma, zoom = 2) {
 }
 
 const click: Chroma = [-0.03, 0.045];
-const blue: Chroma = [0.1, -0.125];
-const red: Chroma = [-0.05, 0.17];
+const red: Chroma = [-0.11, 0.2];
+const blue: Chroma = [0.14, -0.06];
 const stroke = (t: number) => ease(t, 0.12, 0.34);
 const pin = (t: number) => ease(t, 0.46, 0.6);
 
@@ -46,15 +46,15 @@ export const hues: Record<string, Definition> = {
     },
   ),
   "grade-recolor": study(
-    "La veste bleue vire au rouge, mais le ciel, la rue et les gris se teintent aussi. Une épingle se pose au centre du vectorscope : les gris redeviennent neutres et seule la veste reste rouge.",
-    "bridge",
+    "Le toit rouge vire au bleu, mais les nuages et les gris se teintent aussi. Une épingle se pose au centre du vectorscope : les gris redeviennent neutres et le toit reste bleu.",
+    "pagoda",
     {
-      view: { look: [0.57, 0.35], zoom: 1.1 },
-      grade: (t) => chromaStroke({ from: blue, to: red, pin: pin(t), amount: stroke(t) }),
+      view: { look: [0.45, 0.45], zoom: 1 },
+      grade: (t) => chromaStroke({ from: red, to: blue, pin: pin(t), amount: stroke(t) }),
       panel(f, before) {
         vectors(f, before);
-        const [x, y] = onScope(below, blue);
-        const [endX, endY] = onScope(below, red);
+        const [x, y] = onScope(below, red);
+        const [endX, endY] = onScope(below, blue);
         const { c, t } = f;
         layer(c, () => {
           c.strokeStyle = yellow;

@@ -10,9 +10,9 @@ export const entries: Record<string, Definition> = {
     {
       length: 5.4,
       cuts: [
-        take("bridge", 0),
-        take("robot", 1.4),
-        ...run(["rope", "city", "junkyard", "dunes"], 3),
+        take("river", 0),
+        take("cliff", 1.4),
+        ...run(["sunset", "towers", "garden", "dunes"], 3),
       ],
       sounds: [
         music(3, 5.4),
@@ -30,7 +30,7 @@ export const entries: Record<string, Definition> = {
     "Une courte phrase lance la vidéo sur un fond discret. La musique complète démarre juste après, avec les images rythmées.",
     {
       length: 5.1,
-      cuts: [take("close", 0), ...run(["rope", "city", "robot", "junkyard", "dunes"], 2.1)],
+      cuts: [take("fawnLive", 0), ...run(["sunset", "towers", "cliff", "garden", "dunes"], 2.1)],
       sounds: [voice(0.1, 1.9), music(0, 2.1, [[0, 0.15]]), music(2.1, 5.1)],
       notes: [
         { from: 0, to: 2.1, text: "Accroche parlée" },
@@ -43,7 +43,7 @@ export const entries: Record<string, Definition> = {
     "La musique enfle pendant tout un plan long et atteint son sommet quand le nouveau lieu apparaît.",
     {
       length: 5.4,
-      cuts: [take("house", 0, { push: 0.09 }), take("dunes", 3.6)],
+      cuts: [take("pagoda", 0, { push: 0.09 }), take("dunes", 3.6)],
       sounds: [
         music(0, 5.4, [
           [0, 0.08],
@@ -59,7 +59,7 @@ export const entries: Record<string, Definition> = {
     "La musique s’arrête brutalement sur la coupe. Seul un écho léger s’éteint doucement sur le plan suivant.",
     {
       length: 4.8,
-      cuts: [...run(["rope", "city", "robot"], 0, 0.8), take("forest", 2.4)],
+      cuts: [...run(["sunset", "towers", "cliff"], 0, 0.8), take("forest", 2.4)],
       sounds: [
         music(0, 2.4),
         {
@@ -77,7 +77,7 @@ export const entries: Record<string, Definition> = {
     "La musique disparaît. Il ne reste qu’un battement sourd et régulier, juste avant que tout bascule.",
     {
       length: 5.4,
-      cuts: [take("junkyard", 0), take("celia", 1.2, { push: 0.1 }), take("rocket", 4.2)],
+      cuts: [take("garden", 0), take("fawnLive", 1.2, { push: 0.1 }), take("wing", 4.2)],
       sounds: [
         music(0, 1.2),
         music(4.2, 5.4),
@@ -94,14 +94,14 @@ export const entries: Record<string, Definition> = {
     },
   ),
   "sound-reaction": edit(
-    "L’annonce se termine et l’image passe à l’homme qui l’a entendue. Pas de musique sur cette coupe, seulement le lieu. Elle n’entre qu’une seconde plus tard, quand son regard baisse.",
+    "L’annonce se termine sur la rivière et l’image passe au faon. Pas de musique sur cette coupe, seulement le lieu. Elle n’entre qu’une seconde plus tard, quand il baisse la tête.",
     {
       length: 4.2,
-      cuts: [take("celia", 0), take("close", 1.7)],
+      cuts: [take("rapids", 0), take("fawnLive", 1.7, { at: 1.6 })],
       sounds: [voice(0.1, 1.5), ambience(0, 4.2, [[0, 0.3]]), music(2.7, 4.2)],
       notes: [
         { from: 1.7, to: 2.7, text: "Sans musique" },
-        { from: 2.7, to: 4.2, text: "Il encaisse" },
+        { from: 2.7, to: 4.2, text: "Il baisse la tête" },
       ],
       poster: 0.7,
     },

@@ -3,10 +3,10 @@ import { decimal } from "../dom";
 
 /** A measured area: left, top, width, height, as fractions of the picture. */
 type Area = readonly [number, number, number, number];
-export type Patch = "grey" | "skin";
+export type Patch = "grey" | "water";
 export const AREAS: Record<"reference" | "target", Record<Patch, Area>> = {
-  reference: { grey: [0.53, 0.72, 0.06, 0.12], skin: [0.33, 0.4, 0.05, 0.15] },
-  target: { grey: [0.21, 0.5, 0.08, 0.12], skin: [0.6, 0.5, 0.1, 0.15] },
+  reference: { grey: [0.7, 0.88, 0.12, 0.1], water: [0.3, 0.62, 0.15, 0.1] },
+  target: { grey: [0.28, 0.28, 0.1, 0.12], water: [0.9, 0.05, 0.08, 0.1] },
 };
 
 const neutral = LOOK_PRESETS.neutral;
@@ -30,7 +30,7 @@ export function solve(fault: Look): Look {
   };
 }
 
-/** Mean of the brighter half of an area, so hollows and lashes do not weigh in. RGB from 0 to 1. */
+/** Mean of the brighter half of an area, so hollows do not weigh in. RGB from 0 to 1. */
 export function average(pixels: readonly RGB[], look: Look = neutral): RGB {
   const grade = createGradeTransform(look);
   const sorted = pixels.map(grade).sort((a, b) => luma(b) - luma(a));

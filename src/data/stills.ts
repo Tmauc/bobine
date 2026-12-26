@@ -1,27 +1,38 @@
 /** Licensed stills in public/media/images, with the focal point used when a frame is cropped. */
-const film = "tos-";
-const clip = "clip-";
+/** Filmed by the author of the site. */
+const vlog = "vlog-";
 const table = {
   desert: ["desert-dunes-sunset", 853, "Des dunes au coucher du soleil", "30% 60%"],
   forest: ["misty-dark-forest", 720, "Une forêt sombre prise dans la brume", "70% 60%"],
   cliffs: ["sunset-sea-cliffs", 833, "Des rochers sur une plage au couchant", "80% 50%"],
-  factory: [film + "00-1c-rocket-factory", 533, "Une fusée décolle d’un chantier", "52% 40%"],
-  bridge: [film + "01-2a-amsterdam-bridge", 533, "Deux personnes sur un pont", "42% 40%"],
-  city: [film + "03-1a-blue-city", 533, "Une ville bleue sous les nuages", "42% 50%"],
-  house: [film + "04-2b-ivy-house-graded", 533, "Une maison couverte de lierre", "42% 50%"],
-  houseLog: [film + "04-2b-ivy-house-log", 533, "La même maison, en log", "42% 50%"],
-  trio: [film + "04-3e-warm-trio", 533, "Trois personnes dans un salon", "38% 40%"],
-  scream: [film + "04-5h-magenta-portrait", 533, "Un homme crie, éclairé en rose", "50% 45%"],
-  robot: [film + "05-6a-bridge-robot", 533, "Un homme face à un robot géant", "42% 40%"],
-  rope: [film + "07-3f-golden-backlight", 533, "Un homme suspendu à une corde", "56% 35%"],
-  junkyard: [film + "09-1a-robot-junkyard", 533, "Un homme assis sur des robots", "50% 45%"],
-  reverse: [clip + "match-cut-house-reverse", 534, "Un homme de dos face à la rue", "46% 40%"],
-  descent: [clip + "match-cut-rope-descent", 534, "Une descente en rappel, de loin", "56% 50%"],
-  landing: [clip + "match-cut-rope-landing", 534, "Une corde se pose au sol", "60% 60%"],
-  thomClose: [clip + "scene-closeup-bridge", 534, "Un visage en gros plan", "38% 40%"],
-  celia: [clip + "shot-reverse-celia", 534, "Une femme regarde quelqu’un", "62% 40%"],
-  thom: [clip + "shot-reverse-thom", 534, "Un homme écoute, contrechamp", "32% 40%"],
-  walk: [clip + "tracking-bridge-walk", 534, "Une marche sur un pont", "50% 45%"],
+  wing: [vlog + "wing", 720, "Une aile d’avion au-dessus des nuages", "45% 60%"],
+  wingSunset: [vlog + "wing-sunset", 720, "Une aile d’avion au couchant", "50% 50%"],
+  pagoda: [vlog + "pagoda", 720, "Une pagode rouge sous un ciel bleu", "55% 45%"],
+  pagodaLog: [vlog + "pagoda-log", 720, "La même pagode, en S-Log3", "55% 45%"],
+  lantern: [vlog + "lantern", 720, "Une lanterne de pierre allumée, la nuit", "62% 40%"],
+  lanternWide: [
+    vlog + "lantern-wide",
+    720,
+    "Une lanterne allumée entre les piliers d’un temple",
+    "45% 45%",
+  ],
+  fawn: [vlog + "fawn", 720, "Un jeune cerf regarde vers nous", "52% 40%"],
+  fawnDown: [vlog + "fawn-down", 720, "Le même cerf, la tête dans l’herbe", "55% 55%"],
+  koi: [vlog + "koi", 720, "Des carpes vues de haut", "50% 60%"],
+  garden: [vlog + "garden", 720, "Un jardin de pierres sous la pluie", "60% 50%"],
+  woods: [vlog + "woods", 720, "Le soleil entre des troncs sombres", "45% 50%"],
+  train: [vlog + "train", 720, "Une plage vue d’un train", "50% 50%"],
+  waterfall: [vlog + "waterfall", 1280, "Une cascade, filmée à la verticale", "50% 60%"],
+  sunset: [vlog + "sunset", 720, "Un lac au soleil couchant", "65% 45%"],
+  river: [vlog + "river", 720, "Une rivière turquoise, plan large", "45% 60%"],
+  rocks: [vlog + "rocks", 720, "Des rochers au bord de la même rivière", "45% 50%"],
+  cliff: [vlog + "cliff", 720, "Une falaise au soleil, vue d’une grotte", "45% 50%"],
+  lake: [vlog + "lake", 720, "Un lac sous de gros nuages", "50% 45%"],
+  dusk: [vlog + "dusk", 720, "Un lac juste après le coucher du soleil", "50% 60%"],
+  duskLog: [vlog + "dusk-log", 720, "Le même lac, en S-Log3", "50% 60%"],
+  poppies: [vlog + "poppies", 720, "Des coquelicots sur un toit de tuiles", "55% 45%"],
+  towers: [vlog + "towers", 720, "Des tours éclairées, la nuit", "50% 45%"],
+  nightFlight: [vlog + "night-flight", 720, "Les lumières d’une ville, vues d’avion", "50% 50%"],
 } as const;
 
 export type StillId = keyof typeof table;
@@ -29,8 +40,6 @@ export type StillId = keyof typeof table;
 export function still(id: StillId) {
   const [file, height, alt, focus] = table[id];
   const base = "/media/images/" + file;
-  const wide = !file.startsWith(clip);
-  const srcset = (type: string) =>
-    [`${base}-1280.${type} 1280w`, ...(wide ? [`${base}-1920.${type} 1920w`] : [])].join(", ");
+  const srcset = (type: string) => `${base}-1280.${type} 1280w, ${base}-1920.${type} 1920w`;
   return { src: base + "-1280.jpg", avif: srcset("avif"), jpg: srcset("jpg"), height, alt, focus };
 }

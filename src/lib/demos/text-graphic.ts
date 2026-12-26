@@ -58,7 +58,7 @@ export const graphic: Record<string, Definition> = {
   ),
   "text-banner": titled(
     "Un ruban incliné s’ouvre depuis un trait fin, affiche un nom, puis se referme.",
-    "bridge",
+    "river",
     { look: [0.45, 0.4] },
     (f) => {
       const open = out(f.t, 0.22, 0.42) - ease(f.t, 0.86, 0.97);
@@ -69,7 +69,7 @@ export const graphic: Record<string, Definition> = {
         const height = 6 + 98 * open;
         clip(f.c, -330 * drawn, -height / 2, 660 * drawn, height, () => {
           rect(f.c, yellow, -400, -60, 800, 120);
-          write(f.c, "Celia, mécanicienne", 0, 20, { size: 56, color: black });
+          write(f.c, "La rivière, au matin", 0, 20, { size: 56, color: black });
         });
       });
     },
@@ -77,7 +77,7 @@ export const graphic: Record<string, Definition> = {
   ),
   "text-kinetic": titled(
     "Les mots apparaissent un par un à des endroits différents du cadre, avec des tailles différentes.",
-    "rope",
+    "sunset",
     { look: [0.5, 0.4] },
     (f) => {
       f.fx({ exposure: 0.55 });

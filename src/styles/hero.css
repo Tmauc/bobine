@@ -37,7 +37,7 @@
 
 /* The picture covers its frame, and the waveform below shares its exact width and offset. */
 .hero-pic {
-  --stage: max(100cqw, (100cqh - var(--wave)) * 2.4);
+  --stage: max(100cqw, (100cqh - var(--wave)) * 16 / 9);
   --shift: calc((100cqw - var(--stage)) * 0.42);
   container-type: size;
   position: relative;
@@ -50,9 +50,9 @@
 .hero-stage {
   position: absolute;
   left: var(--shift);
-  bottom: calc(var(--wave) + (100cqh - var(--wave) - var(--stage) / 2.4) * 0.45);
+  bottom: calc(var(--wave) + (100cqh - var(--wave) - var(--stage) * 9 / 16) * 0.45);
   width: var(--stage);
-  aspect-ratio: 2.4;
+  aspect-ratio: 16 / 9;
 }
 .hero-stage :is(img, canvas) {
   position: absolute;

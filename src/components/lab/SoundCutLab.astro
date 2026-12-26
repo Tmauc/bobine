@@ -9,7 +9,7 @@ interface Props {
 const { share = false } = Astro.props;
 const shots = [
   { key: "a", name: "La forêt", sound: "Ambiance", picture: still("forest") },
-  { key: "b", name: "La décharge", sound: "Tambours", picture: still("junkyard") },
+  { key: "b", name: "Le jardin", sound: "Tambours", picture: still("garden") },
 ];
 const labels = { j: "Coupe en J", straight: "Coupe franche", l: "Coupe en L" };
 ---
@@ -87,8 +87,8 @@ const labels = { j: "Coupe en J", straight: "Coupe franche", l: "Coupe en L" };
     </p>
   </div>
   <p class="tool-credit">
-    Sons CC0 : TinyWorlds et hornpipe2, via OpenGameArt. Image de la décharge : (CC) Blender
-    Foundation | mango.blender.org. Détail dans les <a href="/credits">crédits</a>.
+    Sons CC0 : TinyWorlds et hornpipe2, via OpenGameArt. Image du jardin : Mauc. Détail dans les{" "}
+    <a href="/credits">crédits</a>.
   </p>
 </div>
 <script>

@@ -1,7 +1,7 @@
 import sharp from "sharp";
 import { beforeAll, describe, expect, it } from "vitest";
 import { still } from "../../src/data/stills";
-import { createGradeTransform, VECTORSCOPE_SKIN_LINE, type RGB } from "../../src/lib/grade";
+import { createGradeTransform, type RGB } from "../../src/lib/grade";
 import {
   EXERCISES,
   lookOf,
@@ -128,14 +128,14 @@ describe("scope exercises tell the truth", () => {
     expect(degrees({ x, y })).toBeGreaterThan(102);
     expect(degrees({ x, y })).toBeLessThan(175);
   });
-  it("9: pushes the face to the green side of the skin line", async () => {
-    const { start, end } = VECTORSCOPE_SKIN_LINE;
-    const line = degrees({ x: end.x - start.x, y: end.y - start.y });
+  it("9: pushes a neutral grey to the green", async () => {
     const [exercise] = EXERCISES.slice(8);
     if (!exercise) throw new Error("Missing exercise");
     const before = chroma(await measure({ ...exercise, look: {} }));
-    expect(degrees(chroma(shot(9))) - line).toBeGreaterThan(12);
-    expect(Math.abs(degrees(before) - line)).toBeLessThan(8);
+    const after = chroma(shot(9));
+    expect(Math.hypot(before.x, before.y)).toBeLessThan(5);
+    expect(Math.hypot(after.x, after.y)).toBeGreaterThan(8);
+    expect(Math.abs(degrees(after) + 131)).toBeLessThan(25);
   });
   it("10: is dark with nothing lost", () => {
     const lumas = shot(10).map(({ luma }) => luma);

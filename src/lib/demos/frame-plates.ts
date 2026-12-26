@@ -9,15 +9,15 @@ import { ease, index, noise, out, snap } from "./timing";
 export const plates: Record<string, Definition> = {
   "frame-frieze": define(
     "Plusieurs plans verticaux placés côte à côte défilent vers la gauche, en continu, comme une frise.",
-    ["bridge", "rope", "dunes", "portrait", "city", "junkyard"],
+    ["river", "sunset", "dunes", "fawn", "towers", "garden"],
     (f) => {
       const list: readonly (readonly [ShotName, number])[] = [
-        ["bridge", 0.3],
-        ["rope", 0.58],
+        ["river", 0.3],
+        ["sunset", 0.58],
         ["dunes", 0.3],
-        ["portrait", 0.5],
-        ["city", 0.22],
-        ["junkyard", 0.48],
+        ["fawn", 0.5],
+        ["towers", 0.22],
+        ["garden", 0.48],
       ];
       rect(f.c, black);
       const loop = list.length * 262;
@@ -56,12 +56,12 @@ export const plates: Record<string, Definition> = {
   ),
   "frame-archive": define(
     "Sur un large fond blanc, des images de formats différents se succèdent au centre, comme des tirages d’archives.",
-    ["forest", "rope", "trio", "dunes"],
+    ["forest", "sunset", "lantern", "dunes"],
     (f) => {
       const items = [
         ["forest", 560, 236],
-        ["rope", 300, 390],
-        ["trio", 380, 380],
+        ["sunset", 300, 390],
+        ["lantern", 380, 380],
         ["dunes", 620, 350],
       ] as const;
       const i = index(f.t / 0.84, 4);
@@ -71,16 +71,16 @@ export const plates: Record<string, Definition> = {
       const width = w + (960 - w) * open;
       const height = h + (540 - h) * open;
       const area: Area = [480 - width / 2, 270 - height / 2, width, height];
-      f.shot(shot, { area, look: [shot === "trio" ? 0.3 : 0.5, 0.45], zoom: 1.04 });
+      f.shot(shot, { area, look: [shot === "lantern" ? 0.3 : 0.5, 0.45], zoom: 1.04 });
     },
     { duration: 3.8, poster: 0.3 },
   ),
   "frame-collage": define(
     "Des images de formats variés s’empilent en rafale sur un fond sombre, chacune un peu tournée, comme des tirages jetés sur une table.",
-    ["forest", "rope", "bridge", "city", "trio", "dunes", "junkyard"],
+    ["forest", "sunset", "river", "towers", "lantern", "dunes", "poppies"],
     (f) => {
       rect(f.c, "#2a2724");
-      const list = ["forest", "rope", "bridge", "city", "trio", "dunes", "junkyard"] as const;
+      const list = ["forest", "sunset", "river", "towers", "lantern", "dunes", "poppies"] as const;
       list.forEach((shot, i) => {
         const land = out(f.t, 0.04 + i * 0.11, 0.12 + i * 0.11);
         if (land <= 0) return;
@@ -99,13 +99,13 @@ export const plates: Record<string, Definition> = {
   ),
   "frame-end-freeze": define(
     "La dernière action se fige, rapetisse sur fond noir et laisse la place au nom et aux informations de fin.",
-    ["walk"],
+    ["train"],
     (f) => {
       const small = snap(f.t, 0.42, 0.68);
       const w = 960 - 500 * small;
       const h = 540 - 281 * small;
       const area: Area = [56 * small, 140 * small, w, h];
-      f.shot("walk", { area, at: Math.min(f.t, 0.38) * 4 });
+      f.shot("train", { area, at: Math.min(f.t, 0.38) * 4 });
       const show = ease(f.t, 0.68, 0.82);
       if (show <= 0) return;
       f.c.globalAlpha = show;
@@ -122,8 +122,8 @@ export const plates: Record<string, Definition> = {
         align: "left",
         color: "#ababab",
       } as const;
-      write(f.c, "Un film court de rue", 562, 296, style);
-      write(f.c, "Tourné à Amsterdam", 562, 334, style);
+      write(f.c, "Un carnet de voyage", 562, 296, style);
+      write(f.c, "Tourné au Japon", 562, 334, style);
     },
     { duration: 3.6, poster: 0.95 },
   ),

@@ -9,7 +9,7 @@ import { titled } from "./titles";
 export const counters: Record<string, Definition> = {
   "text-countdown": titled(
     "Un chiffre énorme descend de quatre à un, en coupe sèche, sous une ligne de titre qui ne bouge pas.",
-    "rocket",
+    "wing",
     {},
     (f) => {
       f.fx({ exposure: 0.5 });
@@ -20,11 +20,11 @@ export const counters: Record<string, Definition> = {
   ),
   "text-shot-count": define(
     "Un petit compteur en fraction reste dans le coin et avance d’une unité à chaque changement de plan.",
-    ["bridge", "house", "cliffs", "rope", "forest"],
+    ["river", "pagoda", "cliffs", "sunset", "forest"],
     (f) => {
-      const shots = ["bridge", "house", "cliffs", "rope", "forest"] as const;
+      const shots = ["river", "pagoda", "cliffs", "sunset", "forest"] as const;
       const i = index(f.t, 5);
-      f.shot(shots[i] ?? "bridge", { zoom: 1.03 + 0.04 * f.t, look: [0.45, 0.45] });
+      f.shot(shots[i] ?? "river", { zoom: 1.03 + 0.04 * f.t, look: [0.45, 0.45] });
       rect(f.c, white, 806, 0, 154, 82);
       write(f.c, `${String(i + 1)}/5`, 883, 58, { size: 54, color: black });
     },

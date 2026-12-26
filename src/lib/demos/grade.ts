@@ -15,19 +15,19 @@ const teal: Effect = {
 
 export const demos: Record<string, Definition> = {
   "grade-teal-orange": compare(
-    "À droite de la ligne, les ombres virent au bleu-vert et les lumières restent chaudes. Le visage se détache du fond.",
-    "robot",
+    "À droite de la ligne, les ombres virent au bleu-vert et les lumières restent chaudes. La falaise au soleil se détache de la grotte.",
+    "cliff",
     teal,
     { look: [0.37, 0.4], zoom: 1.15 },
   ),
   "grade-matte": compare(
     "Les noirs deviennent gris doux et le contraste baisse. L’image prend un aspect mat, un peu passé.",
-    "junkyard",
+    "garden",
     { lift: [0.15, 0.145, 0.16], contrast: 0.84, saturation: 0.78, gain: [0.98, 0.95, 0.9] },
   ),
   "grade-film": compare(
     "Des noirs denses, des lumières chaudes, un léger halo et du grain donnent à toute l’image une palette de pellicule.",
-    "bridge",
+    "river",
     {
       contrast: 1.2,
       saturation: 0.82,
@@ -47,7 +47,7 @@ export const demos: Record<string, Definition> = {
   ),
   "grade-warm": compare(
     "Les ombres restent profondes et neutres. Les lumières et les tons moyens prennent une chaleur ambrée.",
-    "junkyard",
+    "garden",
     { gain: [1.16, 0.99, 0.74], contrast: 1.22, lights: [0.05, 0.02, -0.04] },
   ),
   "grade-silhouette": compare(

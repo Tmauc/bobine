@@ -7,8 +7,6 @@ import { endings } from "./structure-endings";
 import { palettes } from "./structure-light";
 import { parts } from "./structure-parts";
 
-const wideThenClose = { look: [0.41, 0.5] } as const;
-
 function tag(f: Frame, text: string, height: number) {
   rect(f.c, white, 0, height - 66, 148, 66);
   write(f.c, text, 24, height - 18, { size: 42, align: "left", color: black });
@@ -23,7 +21,7 @@ export const demos: Record<string, Definition> = {
       length: 5.4,
       cuts: [
         take("cliffs", 0),
-        ...run(["bridge", "house", "rope", "city"], 1.2, 0.75),
+        ...run(["river", "pagoda", "sunset", "towers"], 1.2, 0.75),
         take("cliffs", 4.2),
       ],
       notes: [
@@ -34,14 +32,14 @@ export const demos: Record<string, Definition> = {
     },
   ),
   "structure-scale": edit(
-    "Quatre cadrages de la même scène, du plus large au plus serré. À chaque coupe, on se rapproche de l’homme.",
+    "Quatre cadrages de la même scène, du plus large au plus serré. À chaque coupe, on se rapproche du toit de la pagode.",
     {
       length: 4.8,
       cuts: [
-        take("house", 0, wideThenClose),
-        take("house", 1.2, { look: [0.4, 0.55], zoom: 1.75 }),
-        take("house", 2.4, { look: [0.413, 0.5], zoom: 3 }),
-        take("trio", 3.6, { look: [0.27, 0.36], zoom: 2.1 }),
+        take("pagoda", 0),
+        take("pagoda", 1.2, { look: [0.5, 0.5], zoom: 1.6 }),
+        take("pagoda", 2.4, { look: [0.49, 0.58], zoom: 2.6 }),
+        take("pagoda", 3.6, { look: [0.485, 0.62], zoom: 4.2 }),
       ],
       notes: [
         { from: 0, to: 1.2, text: "Large" },
@@ -57,10 +55,10 @@ export const demos: Record<string, Definition> = {
     {
       length: 4.8,
       cuts: [
-        take("bridge", 0),
-        take("bridge", 1.2, { look: [0.39, 0.4], zoom: 4 }),
-        take("house", 2.4),
-        take("house", 3.6, { look: [0.27, 0.62], zoom: 4.4 }),
+        take("river", 0),
+        take("river", 1.2, { look: [0.35, 0.68], zoom: 2.8 }),
+        take("pagoda", 2.4),
+        take("pagoda", 3.6, { look: [0.485, 0.62], zoom: 3.8 }),
       ],
       notes: [
         { from: 1.2, to: 2.4, text: "Détail" },
@@ -70,13 +68,13 @@ export const demos: Record<string, Definition> = {
     },
   ),
   "structure-dialogue": edit(
-    "Une conversation passe du plan large au visage de l’homme, puis à celui de la femme, en coupes franches.",
+    "Le découpage d’une conversation, sans acteur : le faon en plan large, sa tête de près, puis la rivière qui lui fait face, en coupes franches.",
     {
       length: 6,
       cuts: [
-        take("wide", 0, { at: 1, look: [0.5, 0.35] }),
-        take("thom", 2, { look: [0.32, 0.45], push: 0 }),
-        take("celia", 4, { push: 0 }),
+        take("fawnLive", 0, { push: 0 }),
+        take("fawnLive", 2, { look: [0.55, 0.3], zoom: 2.2, push: 0 }),
+        take("rapids", 4, { push: 0 }),
       ],
       sounds: [voice(0.3, 5.7)],
       notes: [
@@ -88,44 +86,48 @@ export const demos: Record<string, Definition> = {
     },
   ),
   "structure-angles": edit(
-    "L’homme sort de la maison, vu de face en plan large. La coupe passe dans son dos pendant qu’il avance, et la marche continue.",
+    "La même rivière sous deux angles : le courant en plan large, puis les rochers au bord de l’eau. La coupe ne casse pas le mouvement.",
     {
       length: 4,
-      cuts: [take("doorway", 0, { push: 0, look: [0.45, 0.5] }), take("garden", 2, { push: 0 })],
-      notes: [{ from: 1.4, to: 2.6, text: "Même geste, autre angle" }],
+      cuts: [take("rapids", 0, { push: 0 }), take("rocks", 2, { push: 0 })],
+      notes: [{ from: 1.4, to: 2.6, text: "Même courant, autre angle" }],
       poster: 0.55,
     },
   ),
   "structure-action": edit(
-    "Une seule action découpée en cinq plans courts, vus de plus ou moins loin : la descente en large, la descente de plus près, les bottes au sol, la corde, l’arrivée.",
+    "Une seule action découpée en cinq plans courts, vus de plus ou moins loin : le faon regarde, sa tête de près, il se penche, son museau dans l’herbe, puis le plan large.",
     {
       length: 5,
       cuts: [
-        take("descent", 0, { push: 0 }),
-        take("descent", 1, { at: 0.5, zoom: 2.4, push: 0 }),
-        take("landing", 2, { push: 0, zoom: 1.9, look: [0.7, 0.6] }),
-        take("landing", 3, { at: 0.9, push: 0 }),
-        take("landing", 4, { at: 2, push: 0 }),
+        take("fawnLive", 0, { at: 0.6, push: 0 }),
+        take("fawnLive", 1, { at: 1.4, zoom: 2.3, look: [0.55, 0.3], push: 0 }),
+        take("fawnLive", 2, { at: 2.4, zoom: 1.4, push: 0 }),
+        take("fawnLive", 3, { at: 3.3, zoom: 2.4, look: [0.64, 0.72], push: 0 }),
+        take("fawnLive", 4, { at: 3.7, push: 0 }),
       ],
       poster: 0.3,
     },
   ),
   "structure-motif": edit(
-    "Le même plan de lampe revient trois fois entre d’autres images, comme un refrain visuel.",
+    "Le même plan de lanterne revient trois fois entre d’autres images, comme un refrain visuel.",
     {
       length: 5.4,
-      cuts: run(["house", "bridge", "city", "house", "rope", "dunes", "house"], 0, 0.77).map(
-        (cut) => (cut.shot === "house" ? { ...cut, look: [0.27, 0.62] as const, zoom: 3 } : cut),
+      cuts: run(
+        ["lantern", "river", "towers", "lantern", "sunset", "dunes", "lantern"],
+        0,
+        0.77,
+      ).map((cut) =>
+        cut.shot === "lantern" ? { ...cut, look: [0.655, 0.38] as const, zoom: 1.7 } : cut,
       ),
       notes: [0, 2.31, 4.62].map((from) => ({ from, to: from + 0.77, text: "Refrain" })),
       poster: 0.5,
     },
   ),
   "structure-day": edit(
-    "La journée se déroule dans l’ordre : la brume du matin, la rue en plein jour, le coucher du soleil, puis la maison éclairée le soir.",
+    "La journée se déroule dans l’ordre : la brume du matin, la rivière en plein jour, le coucher du soleil, puis les lanternes allumées la nuit.",
     {
       length: 5.6,
-      cuts: run(["forest", "bridge", "cliffs", "house"], 0, 1.4),
+      cuts: run(["forest", "river", "cliffs", "lantern"], 0, 1.4),
       overlay: (f, [, , , height], cut) => {
         tag(f, ["7 h", "14 h", "20 h", "23 h"][cut] ?? "", height);
       },

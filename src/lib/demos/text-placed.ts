@@ -8,8 +8,8 @@ import { titled } from "./titles";
 
 export const placed: Record<string, Definition> = {
   "text-around": titled(
-    "Trois groupes de mots apparaissent tour à tour autour du visage, sans jamais le couvrir.",
-    "portrait",
+    "Trois groupes de mots apparaissent tour à tour autour du faon, sans jamais le couvrir.",
+    "fawn",
     { zoom: 1 },
     (f) => {
       f.fx({ exposure: 0.8 });
@@ -32,11 +32,11 @@ export const placed: Record<string, Definition> = {
   ),
   "text-credits": titled(
     "Le titre occupe le centre comme sur une affiche. Deux petits blocs de noms s’alignent en bas, de chaque côté.",
-    "house",
+    "pagoda",
     { look: [0.41, 0.5] },
     (f) => {
       f.fx({ exposure: 0.42 });
-      write(f.c, "La dernière lampe", 480, 270, { size: 88 });
+      write(f.c, "Le dernier temple", 480, 270, { size: 88 });
       f.c.globalAlpha = ease(f.t, 0.3, 0.55);
       const small = { size: 25, face: "text", weight: 600 } as const;
       write(f.c, "Un film de", 60, 452, { ...small, align: "left", color: "#ababab" });
@@ -47,10 +47,10 @@ export const placed: Record<string, Definition> = {
   ),
   "text-editorial": define(
     "Un bloc de titre sur trois lignes, aligné à gauche, reste immobile pendant que les plans défilent vite derrière.",
-    ["bridge", "city", "rope", "junkyard", "dunes", "robot"],
+    ["river", "towers", "sunset", "garden", "dunes", "cliff"],
     (f) => {
-      const shots = ["bridge", "city", "rope", "junkyard", "dunes", "robot"] as const;
-      f.shot(shots[index(f.t, 6)] ?? "bridge", { zoom: 1.04, look: [0.5, 0.4] });
+      const shots = ["river", "towers", "sunset", "garden", "dunes", "cliff"] as const;
+      f.shot(shots[index(f.t, 6)] ?? "river", { zoom: 1.04, look: [0.5, 0.4] });
       f.fx({ exposure: 0.58 });
       const style = { size: 100, align: "left", stretch: "condensed" } as const;
       write(f.c, "Carnet", 52, 296, style);

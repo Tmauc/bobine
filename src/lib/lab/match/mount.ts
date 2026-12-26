@@ -21,9 +21,9 @@ import {
   type Patch,
 } from "./model";
 
-const PATCHES = ["grey", "skin"] as const satisfies readonly Patch[];
+const PATCHES = ["grey", "water"] as const satisfies readonly Patch[];
 
-async function load(id: "thom" | "celia") {
+async function load(id: "river" | "rocks") {
   const image = new Image();
   image.src = still(id).src;
   await image.decode();
@@ -68,16 +68,16 @@ const css = (colour: RGB) => `rgb(${colour.map((value) => Math.round(value * 255
 
 async function start(root: HTMLElement): Promise<void> {
   const parade = (name: string) => part(root, `[data-scope=${name}]`, HTMLCanvasElement);
-  const [reference, target] = await Promise.all([load("thom"), load("celia")]);
+  const [reference, target] = await Promise.all([load("river"), load("rocks")]);
   const { width, height } = target.canvas;
   const original = target.getImageData(0, 0, width, height);
   const wanted = {
     grey: average(pixelsOf(reference, AREAS.reference.grey)),
-    skin: average(pixelsOf(reference, AREAS.reference.skin)),
+    water: average(pixelsOf(reference, AREAS.reference.water)),
   };
   const untouched = {
     grey: average(pixelsOf(target, AREAS.target.grey)),
-    skin: average(pixelsOf(target, AREAS.target.skin)),
+    water: average(pixelsOf(target, AREAS.target.water)),
   };
   createScopePainter({ parade: parade("reference") })(
     analyzeScopes(
@@ -90,7 +90,7 @@ async function start(root: HTMLElement): Promise<void> {
     onScopes: createScopePainter({ parade: parade("target") }),
   });
   const cases = parts(root, "[data-case]");
-  let samples: Record<Patch, RGB[]> = { grey: [], skin: [] };
+  let samples: Record<Patch, RGB[]> = { grey: [], water: [] };
   let current = 0;
 
   function show(look: Look): void {
@@ -121,7 +121,7 @@ async function start(root: HTMLElement): Promise<void> {
     spoil(target, original, fault.look);
     samples = {
       grey: pixelsOf(target, AREAS.target.grey),
-      skin: pixelsOf(target, AREAS.target.skin),
+      water: pixelsOf(target, AREAS.target.water),
     };
     renderer.setSource(target.canvas);
     show(LOOK_PRESETS.neutral);

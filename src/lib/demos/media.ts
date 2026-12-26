@@ -15,7 +15,7 @@ export interface Clip {
 }
 
 const still = (file: string) => `/media/images/${file}-1280.jpg`;
-const clip = (file: string, from: number, length: number, fps = 24): Clip => ({
+const clip = (file: string, from: number, length: number, fps = 25): Clip => ({
   file: `/media/clips/${file}`,
   from,
   length,
@@ -26,27 +26,31 @@ export const shots = {
   dunes: still("desert-dunes-sunset"),
   forest: still("misty-dark-forest"),
   cliffs: still("sunset-sea-cliffs"),
-  rocket: still("tos-00-1c-rocket-factory"),
-  bridge: still("tos-01-2a-amsterdam-bridge"),
-  city: still("tos-03-1a-blue-city"),
-  house: still("tos-04-2b-ivy-house"),
-  houseLog: still("tos-04-2b-ivy-house-log"),
-  trio: still("tos-04-3e-warm-trio"),
-  portrait: still("tos-04-5h-magenta-portrait"),
-  robot: still("tos-05-6a-bridge-robot"),
-  rope: still("tos-07-3f-golden-backlight"),
-  junkyard: still("tos-09-1a-robot-junkyard"),
-  thomStill: still("clip-shot-reverse-thom"),
-  celiaStill: still("clip-shot-reverse-celia"),
-  walk: clip("tracking-bridge-walk", 0, 3),
-  wide: clip("scene-wide-bridge", 0, 4.9, 12),
-  close: clip("scene-closeup-bridge", 0, 2.5),
-  thom: clip("shot-reverse-thom", 0, 2.5),
-  celia: clip("shot-reverse-celia", 0, 2.1),
-  descent: clip("match-cut-rope-descent", 1.6, 2),
-  landing: clip("match-cut-rope-landing", 0, 3),
-  doorway: clip("match-cut-house-wide", 2.2, 2.2),
-  garden: clip("match-cut-house-reverse", 0, 2.4),
+  wing: still("vlog-wing"),
+  wingSunset: still("vlog-wing-sunset"),
+  pagoda: still("vlog-pagoda"),
+  pagodaLog: still("vlog-pagoda-log"),
+  lantern: still("vlog-lantern"),
+  lanternWide: still("vlog-lantern-wide"),
+  fawn: still("vlog-fawn"),
+  garden: still("vlog-garden"),
+  woods: still("vlog-woods"),
+  waterfall: still("vlog-waterfall"),
+  river: still("vlog-river"),
+  sunset: still("vlog-sunset"),
+  cliff: still("vlog-cliff"),
+  lake: still("vlog-lake"),
+  dusk: still("vlog-dusk"),
+  poppies: still("vlog-poppies"),
+  towers: still("vlog-towers"),
+  nightFlight: still("vlog-night-flight"),
+  fawnLive: clip("vlog-fawn", 0, 4.8, 12.5),
+  herd: clip("vlog-deer", 1.4, 3.4),
+  koi: clip("vlog-koi", 0, 4.8, 12.5),
+  train: clip("vlog-train", 0, 3.6),
+  reveal: clip("vlog-sunset", 0, 3.2),
+  rapids: clip("vlog-river", 0.4, 2.8),
+  rocks: clip("vlog-rocks", 0, 2.8),
 } as const satisfies Record<string, string | Clip>;
 export type ShotName = keyof typeof shots;
 
@@ -87,7 +91,7 @@ function keepStill(path: string): Promise<Film> {
 export function loadPoster(name: ShotName): Promise<Film> {
   const source: string | Clip = shots[name];
   return keepStill(
-    typeof source === "string" ? source : still(source.file.replace("/media/clips/", "clip-")),
+    typeof source === "string" ? source : still(source.file.replace("/media/clips/", "")),
   );
 }
 

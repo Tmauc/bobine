@@ -13,25 +13,25 @@ import type { Definition } from "./model";
 
 export const demos: Record<string, Definition> = {
   "image-halation": compare(
-    "Une ligne blanche traverse l’image. À droite de la ligne, un halo chaud déborde autour des lampes et adoucit leurs contours.",
-    "house",
+    "Une ligne blanche traverse l’image. À droite de la ligne, un halo chaud déborde autour de la lanterne et adoucit ses contours.",
+    "lantern",
     { glow: 1.15, threshold: 0.62, glowTint: [1, 0.52, 0.22] },
-    { zoom: 1.55, look: [0.38, 0.62] },
+    { zoom: 1.55, look: [0.62, 0.35] },
   ),
   "image-vignette": compare(
     "Les bords et les coins de l’image s’assombrissent doucement à droite de la ligne. Le regard revient vers le centre.",
-    "portrait",
+    "fawn",
     { vignette: 0.68 },
   ),
   "image-fringe": compare(
     "De fines franges rouges et bleues dédoublent les contours contrastés, de plus en plus fort vers les bords du cadre.",
-    "junkyard",
+    "garden",
     { fringe: 0.55 },
   ),
   "image-rays": compare(
-    "Des faisceaux de lumière partent des fenêtres éclairées et montent en diagonale à travers l’image.",
-    "rope",
-    { rays: 2.6, center: [0.95, 0.12], threshold: 0.5, glowTint: [1, 0.84, 0.55], exposure: 0.82 },
+    "Des faisceaux de lumière partent du soleil couchant et s’étirent à travers l’image.",
+    "sunset",
+    { rays: 1.5, center: [0.66, 0.32], threshold: 0.86, glowTint: [1, 0.8, 0.5], exposure: 0.72 },
   ),
   ...cameraMoves,
   ...cleanup,

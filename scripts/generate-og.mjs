@@ -12,11 +12,11 @@ const font = (name, file) =>
   )})}`;
 const photo = (name) => data(`public/media/images/${name}-1280.jpg`, "image/jpeg");
 const cards = {
-  montage: ["Montage", "editing", "tos-01-2a-amsterdam-bridge", "42% 40%"],
-  etalonnage: ["Étalonnage", "grading", "tos-04-3e-warm-trio", "34% 40%"],
-  effets: ["Effets", "effects", "tos-07-3f-golden-backlight", "56% 35%"],
-  labo: ["Labo", "lab", "tos-09-1a-robot-junkyard", "50% 45%"],
-  agents: ["Agents", "agents", "tos-05-6a-bridge-robot", "56% 40%"],
+  montage: ["Montage", "editing", "vlog-sunset", "60% 45%"],
+  etalonnage: ["Étalonnage", "grading", "vlog-lantern", "60% 35%"],
+  effets: ["Effets", "effects", "vlog-fawn", "50% 30%"],
+  labo: ["Labo", "lab", "vlog-garden", "50% 45%"],
+  agents: ["Agents", "agents", "vlog-towers", "50% 45%"],
 };
 const style = `${font("Anybody", "anybody/files/anybody-latin-standard")}${tokens}
 *{box-sizing:border-box;margin:0}body{width:1200px;height:630px;overflow:hidden;background:var(--page);color:var(--on-flat);display:grid}
@@ -27,8 +27,8 @@ const name = `<p class="name">${SITE_CONFIG.name}</p>`;
 
 function home() {
   const half = (plate, side) =>
-    `<div class="shot" style="position:absolute;inset:0 0 200px;background:url(${photo(plate)}) 42% 45%/cover;clip-path:inset(0 ${side})"></div>`;
-  return `<body style="grid-template-rows:1fr 200px">${half("tos-04-2b-ivy-house-log", "54% 0 0")}${half("tos-04-2b-ivy-house-graded", "0 0 46%")}<span></span>
+    `<div class="shot" style="position:absolute;inset:0 0 200px;background:url(${photo(plate)}) 55% 40%/cover;clip-path:inset(0 ${side})"></div>`;
+  return `<body style="grid-template-rows:1fr 200px">${half("vlog-pagoda-log", "54% 0 0")}${half("vlog-pagoda", "0 0 46%")}<span></span>
 <div class="words"><div style="background:var(--editing)"><b>Monter</b></div><div style="background:var(--grading)"><b>Étalonner</b></div></div><i class="head"></i>${name}</body>`;
 }
 function section([title, colour, plate, focus]) {

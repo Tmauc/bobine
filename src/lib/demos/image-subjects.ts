@@ -28,23 +28,23 @@ export const subjects: Record<string, Definition> = {
     { duration: 3.6, poster: 0.75 },
   ),
   "image-backgrounds": define(
-    "Une femme détourée reste au premier plan tandis que quatre fonds défilent en coupes franches derrière elle.",
-    ["bridge", "dunes", "forest", "cliffs"],
+    "Un faon détouré reste au premier plan tandis que quatre fonds défilent en coupes franches derrière lui.",
+    ["fawn", "dunes", "forest", "cliffs"],
     (f) => {
       const scene = index(f.t, 5);
-      const view = { zoom: 1.55 + 0.05 * f.t, look: [0.535, 0.36], land: [0.52, 0.52] } as const;
-      const back = (["bridge", "dunes", "forest", "cliffs", "bridge"] as const)[scene] ?? "bridge";
-      f.shot(back, back === "bridge" ? view : { zoom: 1.1 + 0.05 * f.t });
-      if (back !== "bridge") f.shot("bridge", { ...view, mask: "celia" });
+      const view = { zoom: 1.25 + 0.05 * f.t, look: [0.45, 0.5], land: [0.5, 0.55] } as const;
+      const back = (["fawn", "dunes", "forest", "cliffs", "fawn"] as const)[scene] ?? "fawn";
+      f.shot(back, back === "fawn" ? view : { zoom: 1.1 + 0.05 * f.t });
+      if (back !== "fawn") f.shot("fawn", { ...view, mask: "fawn" });
     },
     { duration: 3.2, poster: 0.3 },
   ),
   "image-sandwich": define(
-    "Un rectangle s’ouvre entre le fond et la femme détourée. La nouvelle scène grandit derrière elle, puis prend tout l’écran.",
-    ["bridge", "cliffs"],
+    "Un rectangle s’ouvre entre le fond et le faon détouré. La nouvelle scène grandit derrière lui, puis prend tout l’écran.",
+    ["fawn", "cliffs"],
     (f) => {
-      const view = { zoom: 1.5, look: [0.535, 0.36], land: [0.52, 0.52] } as const;
-      f.shot("bridge", view);
+      const view = { zoom: 1.25, look: [0.45, 0.5], land: [0.5, 0.55] } as const;
+      f.shot("fawn", view);
       const open = 0.56 * out(f.t, 0.15, 0.42) + 0.44 * snap(f.t, 0.55, 0.78);
       if (open <= 0) return;
       clip(f.c, 480 - 480 * open, 270 - 270 * open, 960 * open, 540 * open, () => {
@@ -53,34 +53,34 @@ export const subjects: Record<string, Definition> = {
       const leave = snap(f.t, 0.68, 0.95);
       layer(f.c, () => {
         f.c.translate(0, leave * 620);
-        f.shot("bridge", { ...view, mask: "celia" });
+        f.shot("fawn", { ...view, mask: "fawn" });
       });
     },
     { duration: 3.2, poster: 0.48 },
   ),
   "image-overflow": define(
-    "L’écran est partagé en deux. Le bras de la femme dépasse de sa moitié et recouvre l’image voisine.",
-    ["bridge", "forest"],
+    "L’écran est partagé en deux. L’arrière du faon dépasse de sa moitié et recouvre l’image voisine.",
+    ["fawn", "forest"],
     (f) => {
       const slide = 1 - out(f.t, 0.08, 0.35);
-      const view = { zoom: 1.35, look: [0.5, 0.36], land: [0.62 + slide * 0.2, 0.5] } as const;
+      const view = { zoom: 1.25, look: [0.5, 0.5], land: [0.66 + slide * 0.2, 0.52] } as const;
       f.shot("forest", { area: [0, 0, 478, 540], look: [0.7, 0.5] });
       clip(f.c, 482, 0, 478, 540, () => {
-        f.shot("bridge", view);
+        f.shot("fawn", view);
       });
       const over = 482 - 400 * ease(f.t, 0.4, 0.62);
       clip(f.c, over, 0, 960 - over, 540, () => {
-        f.shot("bridge", { ...view, mask: "celia" });
+        f.shot("fawn", { ...view, mask: "fawn" });
       });
     },
     { duration: 3, poster: 0.75 },
   ),
   "image-embers": define(
-    "Un anneau lumineux se dessine en cercle derrière la femme et projette des étincelles qui tournent.",
-    ["bridge"],
+    "Un anneau lumineux se dessine en cercle derrière le faon et projette des étincelles qui tournent.",
+    ["fawn"],
     (f) => {
-      const view = { zoom: 1.35, look: [0.535, 0.34], land: [0.5, 0.52] } as const;
-      f.shot("bridge", view);
+      const view = { zoom: 1.12, look: [0.46, 0.48], land: [0.5, 0.52] } as const;
+      f.shot("fawn", view);
       f.fx({ exposure: 0.42, gain: [0.8, 0.85, 1.1], saturation: 0.7 });
       const { c } = f;
       const turn = ease(f.t, 0.1, 0.6) * Math.PI * 2;
@@ -104,7 +104,7 @@ export const subjects: Record<string, Definition> = {
       });
       f.fx({ glow: 1.2, threshold: 0.55, glowTint: [1, 0.6, 0.25] });
       const front = f.sheet((sheet) => {
-        sheet.shot("bridge", { ...view, mask: "celia" });
+        sheet.shot("fawn", { ...view, mask: "fawn" });
         sheet.c.globalCompositeOperation = "source-atop";
         rect(sheet.c, `rgba(10,12,24,${0.5 - 0.1 * decay(f.t, 0.6, 1)})`);
       });
@@ -113,14 +113,14 @@ export const subjects: Record<string, Definition> = {
     { duration: 3.4, poster: 0.7 },
   ),
   "image-silhouette": define(
-    "Une femme détourée, assombrie jusqu’à la silhouette, se détache devant un coucher de soleil très flou qui remplace le décor d’origine.",
-    ["cliffs", "bridge"],
+    "Un faon détouré, assombri jusqu’à la silhouette, se détache devant un coucher de soleil très flou qui remplace le décor d’origine.",
+    ["cliffs", "fawn"],
     (f) => {
       f.shot("cliffs", { zoom: 1.5 + 0.1 * f.t, look: [0.4, 0.5] });
       f.fx({ defocus: 0.06, saturation: 1.4, exposure: 1.2 });
       const dark = f.sheet((sheet) => {
         const land = [0.62 - 0.2 * ease(f.t), 0.52] as const;
-        sheet.shot("bridge", { zoom: 1.6, look: [0.535, 0.36], land, mask: "celia" });
+        sheet.shot("fawn", { zoom: 1.3, look: [0.46, 0.5], land, mask: "fawn" });
         sheet.c.globalCompositeOperation = "source-atop";
         rect(sheet.c, "rgba(16,8,10,0.86)");
       });

@@ -9,10 +9,10 @@ import { mixes } from "./sound-mixes";
 
 export const demos: Record<string, Definition> = {
   "sound-j-cut": edit(
-    "On voit encore la femme qui écoute, mais la voix de l’homme a déjà commencé. L’image ne le rejoint qu’ensuite. Sur la timeline, le son dépasse avant la coupe.",
+    "On voit encore le faon, mais la voix du plan suivant a déjà commencé. La rivière n’arrive qu’ensuite. Sur la timeline, le son dépasse avant la coupe.",
     {
       length: 4,
-      cuts: [take("celia", 0), take("thom", 2, { look: [0.32, 0.45] })],
+      cuts: [take("fawnLive", 0), take("rapids", 2)],
       sounds: [
         ambience(0, 1.2, [
           [0, 0.6],
@@ -25,10 +25,10 @@ export const demos: Record<string, Definition> = {
     },
   ),
   "sound-l-cut": edit(
-    "L’homme parle, puis l’image passe à la femme pendant qu’on l’entend encore. Sur la timeline, le son déborde après la coupe.",
+    "La voix commence sur la rivière, puis l’image passe au faon pendant qu’on l’entend encore. Sur la timeline, le son déborde après la coupe.",
     {
       length: 4,
-      cuts: [take("thom", 0, { look: [0.32, 0.45] }), take("celia", 2)],
+      cuts: [take("rapids", 0), take("fawnLive", 2)],
       sounds: [
         voice(0, 2.9),
         ambience(2.9, 4, [
@@ -44,7 +44,7 @@ export const demos: Record<string, Definition> = {
     "Quand la voix parle, la musique descend et reste discrète. Dès que la voix se tait, la musique remonte.",
     {
       length: 6,
-      cuts: [take("cliffs", 0), take("trio", 1.4), take("dunes", 4.6)],
+      cuts: [take("cliffs", 0), take("lantern", 1.4), take("dunes", 4.6)],
       sounds: [
         voice(1.4, 4.4),
         music(0, 6, [
@@ -64,9 +64,9 @@ export const demos: Record<string, Definition> = {
     {
       length: 5.4,
       cuts: [
-        take("rope", 0, { push: 0.08 }),
-        take("rope", 1.8, { push: 0, zoom: 1.15 }),
-        take("junkyard", 3.6, { push: 0.08 }),
+        take("sunset", 0, { push: 0.08 }),
+        take("sunset", 1.8, { push: 0, zoom: 1.15 }),
+        take("garden", 3.6, { push: 0.08 }),
       ],
       sounds: [voice(1.9, 3.4), music(0, 1.8), music(3.6, 5.4)],
       notes: [{ from: 1.8, to: 3.6, text: "Image figée, voix seule" }],

@@ -42,10 +42,10 @@ test("trims from the keyboard, shows the new frames and shares the result", asyn
       .locator("video")
       .nth(1)
       .evaluate((v: HTMLVideoElement) => v.currentTime);
-  await expect.poll(time).toBeCloseTo(26.5 / 24, 2);
-  await expect(page).toHaveURL(/plans=24-78_26-74_14-62&geste=roll/);
+  await expect.poll(time).toBeCloseTo(14.5 / 25, 2);
+  await expect(page).toHaveURL(/plans=50-104_14-62_40-88&geste=roll/);
   await page.reload();
-  await expect(page.locator(".trim-notes li small").first()).toHaveText("2,25 s");
+  await expect(page.locator(".trim-notes li small").first()).toHaveText("2,16 s");
 });
 
 test("ripples with the pointer and plays the sequence", async ({ page }) => {
@@ -168,13 +168,13 @@ test("marks the clipped pixels cited in the scope correction", async ({ page }) 
 
 test("matches the second shot and reads the gap live", async ({ page }) => {
   await open(page, "/labo/raccord");
-  const skin = page.locator("[data-patch=skin] b");
-  await expect(skin).toContainText("trop sombre");
-  const before = await skin.textContent();
+  const water = page.locator("[data-patch=water] b");
+  await expect(water).toContainText("trop sombre");
+  const before = await water.textContent();
   await page.getByRole("slider", { name: "Température" }).press("ArrowRight");
-  await expect(skin).not.toHaveText(before ?? "");
+  await expect(water).not.toHaveText(before ?? "");
   await page.getByRole("button", { name: "Montrer un réglage" }).click();
-  await expect(skin).toHaveText("Écart d’origine retrouvé");
+  await expect(water).toHaveText("Écart d’origine retrouvé");
 });
 
 test("calculates from the keyboard and shares the numbers", async ({ page }) => {

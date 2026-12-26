@@ -37,13 +37,13 @@ test("a clip is erased once no demo shows it", async ({ page }, info) => {
     const { loadFilm, releaseFilm } = (await import(
       path
     )) as typeof import("../../src/lib/demos/media");
-    const used = await loadFilm("celia");
-    await loadFilm("celia");
-    const gone = await loadFilm("close");
-    const last = await loadFilm("walk");
-    for (const name of ["celia", "close", "walk"] as const) releaseFilm(name);
+    const used = await loadFilm("fawnLive");
+    await loadFilm("fawnLive");
+    const gone = await loadFilm("koi");
+    const last = await loadFilm("train");
+    for (const name of ["fawnLive", "koi", "train"] as const) releaseFilm(name);
     await Promise.resolve();
     return [used, gone, last].map(({ frames }) => (frames[0] as HTMLCanvasElement).width);
   });
-  expect(widths).toEqual([768, 0, 768]);
+  expect(widths).toEqual([640, 0, 640]);
 });

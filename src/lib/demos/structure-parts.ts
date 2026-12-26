@@ -12,12 +12,12 @@ export const parts: Record<string, Definition> = {
       length: 6,
       cuts: [
         { start: 0 },
-        ...run(["bridge", "robot", "wide"], 0.75, 0.75),
+        ...run(["river", "cliff", "koi"], 0.75, 0.75),
         { start: 3 },
-        ...run(["house", "trio", "doorway"], 3.75, 0.75),
+        ...run(["pagoda", "lantern", "garden"], 3.75, 0.75),
       ],
       overlay: (f, [, , w, h], cut) => {
-        const text = cut === 0 ? "Le pont" : cut === 4 ? "La maison" : "";
+        const text = cut === 0 ? "La rivière" : cut === 4 ? "Les temples" : "";
         if (text) write(f.c, text, w / 2, h / 2 + 28, { size: 96, stretch: "semi-expanded" });
       },
       notes: [
@@ -31,11 +31,7 @@ export const parts: Record<string, Definition> = {
     "Un plan large titré, quelques plans plus proches, puis un plan large de sortie. Tout tient en quelques secondes.",
     {
       length: 6,
-      cuts: [
-        take("city", 0),
-        ...run(["robot", "junkyard", "portrait"], 1.6, 0.9),
-        take("dunes", 4.3),
-      ],
+      cuts: [take("towers", 0), ...run(["cliff", "garden", "fawn"], 1.6, 0.9), take("dunes", 4.3)],
       sounds: [music(0, 6)],
       overlay: (f, area, cut) => {
         if (cut > 0) return;
@@ -50,7 +46,7 @@ export const parts: Record<string, Definition> = {
     "La même phrase reste affichée, immobile, pendant que quatre plans changent derrière elle.",
     {
       length: 4.8,
-      cuts: run(["forest", "city", "junkyard", "cliffs"], 0, 1.2),
+      cuts: run(["forest", "towers", "garden", "cliffs"], 0, 1.2),
       overlay: (f, area) => {
         f.fx({ exposure: 0.6 }, area);
         const [, , w, h] = area;
@@ -65,13 +61,13 @@ export const parts: Record<string, Definition> = {
     {
       length: 7.4,
       cuts: [
-        take("walk", 0, { push: 0 }),
-        take("walk", 2.8, { at: 0.8, push: 0 }),
-        take("walk", 3.6, { at: 1.6, push: 0, hold: true }),
+        take("train", 0, { push: 0 }),
+        take("train", 2.8, { at: 0.8, push: 0 }),
+        take("train", 3.6, { at: 1.6, push: 0, hold: true }),
         ...[1.4, 1.25, 1.1, 0.95, 0.8].map((at, i) =>
-          take("walk", 4.7 + i * 0.12, { at, push: 0, hold: true }),
+          take("train", 4.7 + i * 0.12, { at, push: 0, hold: true }),
         ),
-        take("walk", 5.3, { at: 0.8, push: 0 }),
+        take("train", 5.3, { at: 0.8, push: 0 }),
       ],
       sounds: [voice(2.9, 7.2)],
       notes: [
@@ -86,10 +82,10 @@ export const parts: Record<string, Definition> = {
     "Quatre plans apparaissent ensemble en grille, puis chacun revient seul en plein écran.",
     {
       length: 5.6,
-      cuts: [{ start: 0 }, ...run(["bridge", "rope", "dunes", "city"], 1.6, 1)],
+      cuts: [{ start: 0 }, ...run(["river", "sunset", "dunes", "towers"], 1.6, 1)],
       overlay: (f, [, , w, h], cut) => {
         if (cut > 0) return;
-        (["bridge", "rope", "dunes", "city"] as const).forEach((shot, i) => {
+        (["river", "sunset", "dunes", "towers"] as const).forEach((shot, i) => {
           const area = [
             (i % 2) * (w / 2 + 2),
             (i > 1 ? 1 : 0) * (h / 2 + 2),
@@ -107,7 +103,7 @@ export const parts: Record<string, Definition> = {
     "Un seul calque posé au-dessus de la timeline modifie tous les plans d’un coup. Quand il s’active, chaque plan reçoit le même traitement.",
     {
       length: 5.4,
-      cuts: run(["bridge", "junkyard", "robot", "rope", "bridge", "junkyard"], 0, 0.9),
+      cuts: run(["river", "garden", "cliff", "sunset", "river", "garden"], 0, 0.9),
       overlay: (f, area) => {
         if (f.time >= 2.7)
           f.fx({ saturation: 0.45, contrast: 1.3, gain: [0.9, 1, 1.08], vignette: 0.6 }, area);
@@ -117,14 +113,14 @@ export const parts: Record<string, Definition> = {
     },
   ),
   "structure-details": edit(
-    "Quatre très gros plans se suivent, une demi-seconde chacun : la main, la lampe, la corde, le téléphone.",
+    "Quatre très gros plans se suivent, une demi-seconde chacun : l’eau, la cloche, le soleil, la fenêtre éclairée.",
     {
       length: 2.4,
       cuts: [
-        take("bridge", 0, { look: [0.39, 0.4], zoom: 4 }),
-        take("house", 0.6, { look: [0.27, 0.62], zoom: 4.4 }),
-        take("rope", 1.2, { look: [0.4, 0.4], zoom: 3.4 }),
-        take("junkyard", 1.8, { look: [0.42, 0.33], zoom: 4 }),
+        take("river", 0, { look: [0.35, 0.68], zoom: 2.8 }),
+        take("pagoda", 0.6, { look: [0.485, 0.62], zoom: 3.8 }),
+        take("sunset", 1.2, { look: [0.69, 0.33], zoom: 3 }),
+        take("garden", 1.8, { look: [0.82, 0.32], zoom: 3.4 }),
       ],
       sounds: [music(0, 2.4)],
       poster: 0.4,

@@ -43,7 +43,7 @@ export function recordPageView(input: PageViewInput): Effect.Effect<void, DbErro
        VALUES (?, ?, ?, ?, ?, ?, ?)`,
       [
         day,
-        input.path.slice(0, 120),
+        input.path.slice(0, 240),
         input.locale.slice(0, 8),
         input.referrerHost.slice(0, 80),
         input.deviceType,

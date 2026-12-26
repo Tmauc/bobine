@@ -27,7 +27,7 @@
     "test:integration": "vitest run tests/integration",
     "test:components": "vitest run tests/components",
     "test": "vitest run",
-    "test:e2e": "playwright test",
+    "test:e2e": "if [ -z \"$PLAYWRIGHT_BROWSERS_PATH\" ] && [ -d node_modules/.cache/pw ]; then export PLAYWRIGHT_BROWSERS_PATH=\"$PWD/node_modules/.cache/pw\"; fi; playwright test",
     "admin:hash": "node scripts/hash-admin-password.mjs",
     "og:generate": "node scripts/generate-og.mjs",
     "check:ci": "pnpm run test:content && pnpm run lint && pnpm run typecheck && pnpm run deadcode && pnpm run format:check && pnpm run test",

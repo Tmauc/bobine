@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, globSync, readFileSync } from "node:fs";
+import { existsSync, globSync, readFileSync, statSync } from "node:fs";
 import { parse } from "yaml";
 import { marked } from "marked";
 import { schemas } from "../src/lib/content/schemas.ts";
@@ -83,6 +83,19 @@ for (const group of ["glossary", "effects"]) {
   }
 }
 
+for (const [id, source] of indexes.sources) {
+  const url = new URL(source.url);
+  assert(id.startsWith(source.platform + "-"), "Source prefix mismatch: " + id);
+  if (source.platform === "youtube") assert.equal(source.url, "https://youtu.be/" + id.slice(8));
+  if (source.platform === "tiktok")
+    assert.equal(source.url, "https://www.tiktok.com/@" + source.author + "/video/" + id.slice(7));
+  assert(!url.username && !url.password, "Credentials in source URL: " + id);
+}
+for (const file of globSync(
+  "src/**/*.{avif,jpg,jpeg,png,gif,webp,mp4,webm,mov,m4a,opus,ogg,wav,mp3}",
+)) {
+  assert.fail("Unregistered media outside public/media: " + file);
+}
 const media = new Set();
 const ids = new Set();
 for (const credit of credits) {
@@ -103,6 +116,9 @@ for (const file of globSync(
 )) {
   if (file === "public/og/fr.png") continue;
   assert(media.has(file.slice(6)), "Missing credit: " + file);
+}
+for (const file of globSync("public/media/**/*")) {
+  if (statSync(file).isFile()) assert(media.has(file.slice(6)), "Missing credit: " + file);
 }
 for (const file of globSync("src/diagrams/*.svg")) {
   assert(!/<(?:script|foreignObject|image)\b|\bon\w+\s*=|\bhref\s*=/i.test(read(file)), file);

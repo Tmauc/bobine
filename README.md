@@ -32,7 +32,7 @@ Les textes de l’interface sont dans les dictionnaires i18n et les gabarits. L�
 - `pnpm run test:content` vérifie les schémas, URL, références, liens et crédits.
 - `pnpm run check:ci` ajoute ESLint, TypeScript, Knip, Prettier et Vitest.
 - `pnpm run build` pré-rend le site et lance `pnpm run test:dist`. Le contrôle vise la sortie effective de l’adaptateur Cloudflare, sous `.cloudflare/output/v1`, ou `dist` pour une sortie Astro classique.
-- `pnpm run test:e2e` lance Chromium et axe sur trois tailles d’écran. Le navigateur doit être disponible pour Playwright.
+- `pnpm run test:e2e` lance Chromium et axe sur trois tailles d’écran. Pour installer le navigateur dans le projet, lance `PLAYWRIGHT_BROWSERS_PATH="$PWD/node_modules/.cache/pw" pnpm exec playwright install chromium --only-shell`. Le script de test détecte ce cache local.
 - `pnpm run check:full` enchaîne les contrôles, la construction et les tests de bout en bout.
 
 Les nouvelles rubriques se déclarent dans `src/config/navigation.ts`. Le plan de site et les chemins admis par la mesure d’audience sont produits par `src/lib/content/paths.ts`.

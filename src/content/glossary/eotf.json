@@ -3,6 +3,7 @@
   "term": "EOTF",
   "termEn": "Electro-optical transfer function",
   "definition": "Fonction qui convertit le signal reçu par un écran en lumière émise. Elle fixe la luminosité affichée pour chaque valeur du signal. BT.1886 définit celle des écrans SDR de référence, PQ et HLG celles de la vidéo HDR.",
+  "example": "En passant de l'étalonnage SDR au HDR, l'EOTF change de BT.1886 à PQ, et la même valeur de signal ne donne plus la même lumière à l'écran.",
   "related": ["transfer-function", "bt-1886", "pq"],
   "sources": ["web-78a2324d36ef"]
 }

@@ -3,6 +3,7 @@
   "term": "Page Fairlight",
   "termEn": "Fairlight page",
   "definition": "Page de mixage audio de Resolve, avec console, pistes, effets, enregistrement de voix et mesure du niveau perçu. On y nettoie les voix, on équilibre musique et ambiance, et on prépare les stems avant l'export.",
+  "example": "Avant l'export, tu nettoies les voix et tu équilibres la musique et l'ambiance sur la console de la page Fairlight.",
   "related": ["track", "loudness", "stem"],
   "sources": ["web-0ba1074a19f2"]
 }

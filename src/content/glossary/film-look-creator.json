@@ -3,6 +3,7 @@
   "term": "Film Look Creator",
   "termEn": "Film Look Creator",
   "definition": "Effet de Resolve apparu en version 19 qui réunit dans un seul panneau les réglages d'un rendu argentique : contraste, saturation soustractive, virage partiel, halation, bloom et grain. Blackmagic le présente comme une fonction Studio. On part d'un préréglage que l'on dose plan par plan.",
+  "example": "Tu pars d'un préréglage argentique et tu baisses l'halation sur les plans où une lampe attire trop l'œil.",
   "related": ["halation", "film-grain", "davinci-resolve-studio"],
   "sources": ["web-645892c01dd6"]
 }

@@ -3,6 +3,7 @@
   "term": "Dé-esseur",
   "termEn": "De-esser",
   "definition": "Traitement qui réduit les sifflantes trop fortes d'une voix, les s et les ch. Il agit comme un compresseur limité aux fréquences aiguës concernées, souvent entre 5 et 8 kHz. Trop appuyé, il donne l'impression que la personne zézaie.",
+  "example": "Chaque s siffle dans le casque pendant ton commentaire: tu passes un dé-esseur, et si tu appuies trop la personne zézaie.",
   "related": ["eq", "audio-compression"],
   "sources": []
 }

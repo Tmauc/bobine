@@ -3,6 +3,7 @@
   "term": "Référencé affichage",
   "termEn": "Display-referred",
   "definition": "Se dit d'un signal dont les valeurs décrivent ce que doit afficher un écran, comme Rec.709 avec un gamma de 2,4. Un fichier prêt à diffuser est référencé affichage. Étalonner directement dans cet espace laisse peu de marge sur les hautes lumières.",
+  "example": "Tu étalonnes directement en Rec.709 et tu essaies de récupérer une fenêtre brûlée: il reste très peu de marge.",
   "related": ["scene-referred", "rec-709", "bt-1886"],
   "sources": []
 }

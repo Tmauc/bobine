@@ -3,6 +3,7 @@
   "term": "Gamut",
   "termEn": "Gamut",
   "definition": "Ensemble des couleurs qu'un capteur, un espace colorimétrique ou un écran peut représenter. On le dessine souvent comme un triangle sur un diagramme de chromaticité. Rec.709 a un gamut étroit, Rec.2020 et DaVinci Wide Gamut des gamuts bien plus larges.",
+  "example": "Un rouge très saturé tourné en gamut large doit être tassé pour tenir dans le gamut étroit de Rec.709.",
   "related": ["color-space", "rec-2020", "gamut-mapping"],
   "sources": []
 }

@@ -3,6 +3,7 @@
   "term": "Compression de gamut",
   "termEn": "Gamut mapping, gamut compression",
   "definition": "Opération qui ramène les couleurs très saturées d'un grand gamut à l'intérieur d'un gamut plus petit sans les écrêter. Sans elle, un néon ou un feu deviennent des aplats aux teintes faussées. Resolve la propose dans le CST, et ACES fournit sa propre compression de gamut de référence.",
+  "example": "Les néons de la rue virent à l'aplat sans détail à la conversion, jusqu'à ce que tu actives la compression de gamut dans le CST.",
   "related": ["tone-mapping", "gamut", "aces"],
   "sources": ["web-da86ac863ebd"]
 }

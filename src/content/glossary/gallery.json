@@ -3,6 +3,7 @@
   "term": "Galerie",
   "termEn": "Gallery",
   "definition": "Panneau de la page Color qui stocke les images fixes et les étalonnages enregistrés. On peut y importer des images de référence, comparer en volet et faire glisser un étalonnage sur un autre plan. Les PowerGrades y sont partagés entre projets.",
+  "example": "Tu enregistres l'étalonnage du plan de référence dans la galerie, puis tu le fais glisser sur les autres plans de la scène.",
   "related": ["still", "powergrade", "color-page"],
   "sources": []
 }

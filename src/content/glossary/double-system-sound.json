@@ -3,6 +3,7 @@
   "term": "Double système",
   "termEn": "Double-system sound",
   "definition": "Méthode de tournage où l'image et le son sont enregistrés sur deux appareils différents. On marque le début de la prise avec un clap, même avec les mains, puis on aligne les deux au montage. Resolve peut aussi synchroniser en comparant les formes d'onde audio.",
+  "example": "L'image vient de ton appareil photo et la voix d'un enregistreur dans la poche de ton invité, et un clap ouvre chaque prise pour les réunir.",
   "related": ["clap", "field-recorder", "audio-sync"],
   "sources": []
 }

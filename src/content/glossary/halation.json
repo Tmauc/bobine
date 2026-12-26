@@ -3,6 +3,7 @@
   "term": "Halation",
   "termEn": "Halation",
   "definition": "Halo rougeâtre ou orangé autour des sources de lumière et des contours très clairs, propre à la pellicule. La lumière traverse l'émulsion, se réfléchit sur le support et revient exposer la couche sensible au rouge. On l'imite en étalonnage pour un rendu argentique, avec parcimonie. Le Resolve FX Halation est réservé à Studio.",
+  "example": "Sur un lampadaire de nuit, un fin halo orangé déborde autour de la lumière comme sur de la pellicule, et tu le gardes discret.",
   "related": ["bloom", "film-grain", "look"],
   "sources": []
 }

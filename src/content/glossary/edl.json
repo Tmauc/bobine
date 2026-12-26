@@ -3,6 +3,7 @@
   "term": "EDL",
   "termEn": "Edit decision list",
   "definition": "Liste texte qui décrit un montage plan par plan : fichier source, timecodes d'entrée et de sortie, position dans la timeline. Ancien et simple, ce format ne transporte qu'une piste vidéo et peu d'effets. On l'utilise encore pour échanger une liste de plans à étalonner.",
+  "example": "L'étalonneur ne veut que la liste des plans: tu lui envoies une EDL avec les timecodes d'entrée et de sortie.",
   "related": ["aaf", "conform", "timecode"],
   "sources": []
 }

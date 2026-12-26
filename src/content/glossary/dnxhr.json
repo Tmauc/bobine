@@ -3,6 +3,7 @@
   "term": "DNxHR",
   "termEn": "Avid DNxHR",
   "definition": "Famille de codecs intermédiaires d'Avid, équivalent du ProRes, souvent utilisée sous Windows. Les variantes LB, SQ, HQ, HQX et 444 vont de la plus légère à la plus riche. Seules HQX et 444 dépassent le 8 bits.",
+  "example": "Ton collaborateur monte sous Avid et t'envoie ses plans en DNxHR HQX, ce qui te laisse de la marge pour étalonner.",
   "related": ["prores", "intermediate-codec"],
   "sources": []
 }

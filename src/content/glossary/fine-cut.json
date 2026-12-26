@@ -3,6 +3,7 @@
   "term": "Montage fin",
   "termEn": "Fine cut",
   "definition": "Version où chaque coupe est ajustée à l'image près : rythme, respirations, raccords et ordre des plans sont travaillés. Elle précède le montage verrouillé, après lequel on finalise le son et la couleur.",
+  "example": "Tu avances de quelques images la réaction de l'invité pour qu'elle tombe pile sur la fin de la phrase.",
   "related": ["rough-cut", "picture-lock", "trim-edit"],
   "sources": []
 }

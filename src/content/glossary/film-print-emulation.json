@@ -3,6 +3,7 @@
   "term": "Émulation de tirage",
   "termEn": "Film print emulation",
   "definition": "LUT ou effet qui imite le passage d'une image sur une pellicule de tirage, comme la Kodak 2383. Il donne la courbe de contraste et la palette caractéristiques de la projection argentique. Les LUT Film Looks fournies avec Resolve attendent une entrée en Rec.709 avec le gamma Cineon Film Log.",
+  "example": "Tu poses une LUT Kodak 2383 en fin de chaîne pour que l'image prenne la palette de la projection argentique.",
   "related": ["lut", "cineon-log", "look"],
   "sources": []
 }

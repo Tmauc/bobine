@@ -3,6 +3,7 @@
   "term": "Stabilisateur",
   "termEn": "Gimbal",
   "definition": "Support motorisé sur trois axes qui compense les secousses de la caméra ou du téléphone. Il permet de marcher en gardant une image fluide. Il ne remplace pas une démarche souple : pas glissés, genoux fléchis.",
+  "example": "Tu avances vers ton sujet avec ton téléphone sur un stabilisateur, et l'image glisse tant que tu plies les genoux.",
   "related": ["stabilization", "handheld", "tracking-shot"],
   "sources": []
 }

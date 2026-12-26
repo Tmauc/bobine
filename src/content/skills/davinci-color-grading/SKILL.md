@@ -21,7 +21,7 @@ Une image à corriger ou à styliser dans DaVinci Resolve. Pour un export qui ch
 Ordre à garder. Ne saute pas à un look ou à une LUT avant d'avoir fait les étapes 1 à 3.
 
 1. **Gestion des couleurs.** Choisis une seule méthode : RCM, CST en sandwich ou ACES. Jamais deux à la fois. Détail : [references/color-management.md](references/color-management.md).
-2. **Primaires, un nœud dédié.** Exposition, puis contraste, puis balance des blancs, puis saturation.
+2. **Primaires, un nœud dédié.** En série et avant la conversion de sortie : exposition, puis balance des blancs, puis contraste, puis saturation.
 3. **Raccord.** Étalonne d'abord un plan de référence, puis aligne les autres (Grab Still, Image Wipe ou Split Screen > Selected Clips). Plusieurs caméras : [references/matching.md](references/matching.md).
 4. **Peau**, puis corrections locales seulement si besoin.
 5. **Look**, après la correction.
@@ -52,4 +52,4 @@ Donne les étapes dans l'ordre, avec le menu exact, ce qu'on doit voir sur le sc
 
 Entrée : « Mes rushs Sony S-Log3 sont gris et plats, je suis sur la version gratuite, je livre sur YouTube. »
 
-Sortie : « 1. Project Settings > Color Management : Color science DaVinci YRGB, Timeline color space DaVinci WG/Intermediate, Output Rec.709 Gamma 2.4. 2. Nœud IN avec Color Space Transform : Sony S-Gamut3.Cine / S-Log3 vers DaVinci Wide Gamut / Intermediate, Tone Mapping None. 3. Dernier nœud OUT : retour vers Rec.709, Tone Mapping DaVinci. 4. Étalonne entre les deux : exposition avec HDR Global en surveillant la forme d'onde, puis Contrast avec Pivot 0.336, puis balance. Le gris disparaît avec la transformation, pas en poussant la saturation. »
+Sortie : « 1. Project Settings > Color Management : Color science DaVinci YRGB, Timeline color space DaVinci WG/Intermediate, Output Rec.709 Gamma 2.4. 2. Nœud IN avec Color Space Transform : Sony S-Gamut3.Cine / S-Log3 vers DaVinci Wide Gamut / Intermediate, Tone Mapping None. 3. Dernier nœud OUT : retour vers Rec.709, Tone Mapping DaVinci. 4. Étalonne entre les deux : exposition avec HDR Global en surveillant la forme d'onde, puis balance, puis Contrast avec Pivot 0.336. Le gris disparaît avec la transformation, pas en poussant la saturation. »

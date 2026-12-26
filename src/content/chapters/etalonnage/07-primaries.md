@@ -70,7 +70,7 @@ Les valeurs entre parenthèses viennent des plans de Chloé. Elles donnent un or
 ## Contrôle
 
 - [ ] Les conversions sont justes avant de toucher aux primaires : espaces d'entrée en RCM, nœuds `IN` et `OUT` en CST
-- [ ] L'exposition est réglée avant le contraste et la balance des blancs
+- [ ] L'exposition est réglée d'abord, puis la balance des blancs, puis le contraste
 - [ ] Les neutres (gris, blancs) s'alignent sur la forme d'onde RGB ou la parade, sauf intention artistique
 - [ ] Le `Pivot` est choisi pour mon espace de travail
 - [ ] La saturation respecte la peau sans effet « néon » ni aplats brûlés

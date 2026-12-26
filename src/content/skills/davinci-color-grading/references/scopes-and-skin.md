@@ -21,6 +21,7 @@ En SDR 10 bits l'échelle va de 0 à 1023. Un plan de nuit n'a pas à toucher le
 ## Primaires, repères de Chloé Tavel
 
 - En log, la roue Global des roues HDR ouvre l'image sans relever les noirs comme Offset.
+- Sur un nœud en Gamma > Linear, l'exposition se règle avec Gain, qui multiplie la lumière. Offset y décolle les noirs.
 - Pivot : 0.336 correspond au gris à 18 % en DaVinci Intermediate, au lieu du 0.435 affiché par défaut dans les roues Primaries. Choisis-le selon l'image.
 - Color Boost remonte d'abord les couleurs peu saturées.
 

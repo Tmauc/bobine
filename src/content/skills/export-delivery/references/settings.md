@@ -16,8 +16,8 @@ Vertical : 1080 x 1920, sans bandes noires ajoutées. Sous-titres : fichier .srt
 - Télévision et publicité TV : Rec.709, Gamma 2.4.
 - Web ou ordinateur : Gamma 2.2 est un choix courant, aucune norme lue ne l'impose. Suis la demande de ton client ou de la plateforme.
 - Web géré seul depuis un Mac : Rec.709 (Scene), auto-tag Rec.709-A décoché (option de correspondance QuickTime à partir de Resolve 20.2.2).
-- Salle : suivre le cahier des charges (DCP).
+- Salle : suivre le cahier des charges (DCP). On étalonne en P3, gamma 2,6, et le DCP code l'image en X'Y'Z' sur 12 bits. Annonce toujours l'espace du master livré.
 
 Data Levels sur Auto pour un export standard.
 
-Source : {{site}}/montage/finitions-export-et-erreurs.md, {{site}}/etalonnage/exporter-sans-mauvaise-surprise.md
+Source : {{site}}/montage/finitions-export-et-erreurs.md, {{site}}/etalonnage/exporter-sans-mauvaise-surprise.md, {{site}}/etalonnage/livrer-web-client-festival.md

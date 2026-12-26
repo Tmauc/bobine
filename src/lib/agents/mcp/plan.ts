@@ -56,7 +56,7 @@ function steps(input: Input<"plan_grade">): Step[] {
     [
       "Corriger chaque plan",
       "/etalonnage/la-correction-primaire",
-      "Exposition, contraste, balance, saturation.",
+      "Exposition, balance, contraste, saturation, avant la conversion de sortie.",
     ],
     [
       "Raccorder",

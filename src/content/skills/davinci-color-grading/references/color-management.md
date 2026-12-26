@@ -26,5 +26,7 @@ ACEScct et ACEScc sont identiques au-dessus de 0.0078125. ACEScct ajoute un pied
 
 - RCM actif plus CST d'entrée : double conversion.
 - Tone mapping à la fois dans le projet et sur un CST.
+- Contraste ou saturation réglés après `OUT` : l'image y est déjà réduite à l'écran, travaille avant.
+- LUT Film Looks : le CST juste avant sort en Output Color Space `Rec.709` et Output Gamma `Cineon Film Log`. Aucune conversion après la LUT.
 
 Source : {{site}}/etalonnage/gerer-les-couleurs.md

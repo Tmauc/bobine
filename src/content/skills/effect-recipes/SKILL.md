@@ -45,4 +45,4 @@ description: "Trouve et explique la recette d'un effet de montage ou de motion d
 
 Entrée : « Je veux que le titre passe derrière ma tête, en version gratuite. »
 
-Sortie : « La fiche Texte derrière le sujet (difficulté 3) marche en version gratuite : tu détoures à la main dans Fusion avec un nœud Polygon animé. Magic Mask, réservé à Studio, va seulement plus vite. La recette est reconstituée, je ne l'ai pas testée, et le détourage reste long si le contour est complexe. Page de la fiche : {{site}}/effets/texte-derriere-le-sujet.md »
+Sortie : « La fiche Texte derrière le sujet (difficulté 3) marche en version gratuite : tu détoures à la main dans Fusion avec un nœud Polygon, fermé avant d'être branché, puis animé. Magic Mask, réservé à Studio, va seulement plus vite. La recette est reconstituée, je ne l'ai pas testée, et le détourage reste long si le contour est complexe. Page de la fiche : {{site}}/effets/texte-derriere-le-sujet.md »

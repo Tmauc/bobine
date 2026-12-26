@@ -1,0 +1,10 @@
+{
+  "name": "Inkscape",
+  "url": "https://inkscape.org/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Dessin vectoriel pour tes bandeaux, flèches et pictogrammes.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://inkscape.org/about/license/"
+}

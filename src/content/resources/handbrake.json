@@ -1,0 +1,10 @@
+{
+  "name": "HandBrake",
+  "url": "https://handbrake.fr/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL-2.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Convertir un fichier qui pose problème, par exemple un rush de téléphone à cadence variable.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://github.com/HandBrake/HandBrake"
+}

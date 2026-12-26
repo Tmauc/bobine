@@ -1,0 +1,10 @@
+{
+  "name": "VLC",
+  "url": "https://www.videolan.org/vlc/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL-2.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Relire un export sur un autre lecteur que celui de ton système.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://www.videolan.org/legal.html"
+}

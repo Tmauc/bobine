@@ -1,0 +1,10 @@
+{
+  "name": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/",
+  "category": "Plans libres",
+  "pricing": "Gratuit",
+  "license": "Licence libre propre à chaque fichier : lis-la et recopie le crédit demandé.",
+  "summary": "Photos, sons et vidéos libres sur à peu près tous les sujets.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing"
+}

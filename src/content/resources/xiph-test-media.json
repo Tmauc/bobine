@@ -1,0 +1,10 @@
+{
+  "name": "Xiph.org Test Media",
+  "url": "https://media.xiph.org/",
+  "category": "Plans libres",
+  "pricing": "Gratuit",
+  "license": "Droits différents selon la séquence : vérifie avant de publier.",
+  "summary": "Séquences d'essai sans perte, pratiques pour comparer des codecs et des exports.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://media.xiph.org/"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "DaVinci Resolve",
+  "url": "https://www.blackmagicdesign.com/fr/products/davinciresolve",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Licence propriétaire Blackmagic Design. La version gratuite monte et finalise jusqu'en Ultra HD à 60 images par seconde.",
+  "summary": "Montage, étalonnage, effets et son dans un seul logiciel. C'est celui de tous nos guides.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://www.blackmagicdesign.com/fr/products/davinciresolve/studio"
+}

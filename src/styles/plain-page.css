@@ -62,3 +62,6 @@ main > .prose:not(.reading, .effect-body) > h2 {
 .source-groups h2 {
   margin: 1.6em 0 0.8em;
 }
+.source-groups .resource-list {
+  padding: 0;
+}

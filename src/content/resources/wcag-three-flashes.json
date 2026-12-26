@@ -1,0 +1,10 @@
+{
+  "name": "Règle des trois flashs (W3C)",
+  "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+  "category": "Apprendre",
+  "pricing": "Gratuit",
+  "license": "Document du W3C, en anglais.",
+  "summary": "Au-delà de trois flashs par seconde, un montage peut déclencher une crise. À lire avant un effet stroboscopique.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+}

@@ -2,26 +2,30 @@
 import { getCollection } from "astro:content";
 import PageBand from "../components/site/PageBand.astro";
 import Layout from "../layouts/Layout.astro";
+import { schemas } from "../lib/content/schemas";
 export const prerender = true;
-const resources = (await getCollection("resources")).map(({ data }) => data);
-const categories = Map.groupBy(resources, ({ category }) => category);
+const resources = (await getCollection("resources"))
+  .map(({ data }) => data)
+  .sort((a, b) => a.name.localeCompare(b.name, "fr"));
+const categories = schemas.resources.shape.category.options.map((name) => ({
+  name,
+  items: resources.filter(({ category }) => category === name),
+}));
 const description =
-  "Outils et médias pour tes montages, avec leur licence et la date de vérification.";
+  "Logiciels, sons, musiques, polices, LUT et plans pour tes montages, avec leur prix, leur licence et la date de vérification.";
+const date = (day: string) => new Date(day).toLocaleDateString("fr-FR", { dateStyle: "long" });
 ---
 
-<Layout title="Ressources" description={description}>
-  <PageBand title="Ressources" text={description} />
-  {resources.length === 0 && (
-    <article class="prose">
-      <p class="definition">
-        On vérifie encore les licences une par une. En attendant, la{" "}
-        <a href="/montage/boite-a-outils">boîte à outils du montage</a> liste l’essentiel.
-      </p>
-    </article>
-  )}
-  {Array.from(categories, ([category, items]) => (
+<Layout title="Ressources de montage : sons, LUT, polices, plans" description={description}>
+  <PageBand title="Ressources" text={description}>
+    <p>
+      Aucun lien n’est rémunéré et l’ordre est alphabétique. Les prix et les licences changent :
+      relis la page officielle avant de publier.
+    </p>
+  </PageBand>
+  {categories.map(({ name, items }) => (
     <section class="source-groups">
-      <h2>{category}</h2>
+      <h2>{name}</h2>
       <ul class="resource-list">
         {items.map((item) => (
           <li>
@@ -30,7 +34,10 @@ const description =
             </h3>
             <p>{item.summary}</p>
             <p>
-              {item.pricing}. <a href={item.checkUrl}>{item.license}</a>, vérifié le {item.checked}.
+              <b>{item.pricing}.</b> {item.license}
+            </p>
+            <p>
+              <a href={item.checkUrl}>Vérifié le {date(item.checked)}</a>
             </p>
           </li>
         ))}

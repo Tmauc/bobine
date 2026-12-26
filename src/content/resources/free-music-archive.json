@@ -1,0 +1,10 @@
+{
+  "name": "Free Music Archive",
+  "url": "https://freemusicarchive.org/",
+  "category": "Musiques",
+  "pricing": "Gratuit à l'écoute et au téléchargement selon le titre",
+  "license": "Licence choisie par chaque artiste. Les licences NC excluent l'usage commercial, les licences ND interdisent de modifier.",
+  "summary": "Musique d'artistes indépendants, à filtrer par licence.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://freemusicarchive.org/License_Guide"
+}

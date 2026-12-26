@@ -1,0 +1,10 @@
+{
+  "name": "AutoSubs",
+  "url": "https://github.com/tmoroney/auto-subs",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence MIT.",
+  "summary": "Génère des sous-titres sur ta machine et communique avec DaVinci Resolve.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://github.com/tmoroney/auto-subs"
+}

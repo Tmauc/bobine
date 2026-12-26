@@ -1,0 +1,10 @@
+{
+  "name": "Recommandation UIT-R BT.709",
+  "url": "https://www.itu.int/rec/R-REC-BT.709",
+  "category": "Apprendre",
+  "pricing": "Gratuit",
+  "license": "Norme de l'Union internationale des télécommunications, en consultation libre.",
+  "summary": "La norme de la couleur HD, pour vérifier ce qu'un réglage Rec.709 désigne.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://www.itu.int/rec/R-REC-BT.709"
+}

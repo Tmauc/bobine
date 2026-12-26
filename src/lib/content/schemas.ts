@@ -98,7 +98,17 @@ export const schemas = {
   resources: z.strictObject({
     name: text,
     url,
-    category: text,
+    // Listed in the order the page shows them.
+    category: z.enum([
+      "Logiciels",
+      "Bruitages",
+      "Musiques",
+      "Polices",
+      "LUT",
+      "Plans libres",
+      "Apprendre",
+      "Matériel de contrôle",
+    ]),
     pricing: text,
     license: text,
     summary: text,

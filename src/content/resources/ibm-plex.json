@@ -1,0 +1,10 @@
+{
+  "name": "IBM Plex",
+  "url": "https://github.com/IBM/plex",
+  "category": "Polices",
+  "pricing": "Gratuit",
+  "license": "SIL Open Font License 1.1.",
+  "summary": "Famille complète, avec chasse fixe pour afficher du code ou un timecode.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://github.com/IBM/plex"
+}

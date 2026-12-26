@@ -1,0 +1,10 @@
+{
+  "name": "Shotcut",
+  "url": "https://www.shotcut.org/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL-3.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Éditeur vidéo libre pour Windows, Mac et Linux, simple à prendre en main.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://github.com/mltframework/shotcut"
+}

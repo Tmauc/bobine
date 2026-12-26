@@ -1,0 +1,10 @@
+{
+  "name": "ArgyllCMS",
+  "url": "https://www.argyllcms.com/",
+  "category": "Matériel de contrôle",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence AGPL. Il demande une sonde.",
+  "summary": "Le moteur de calibrage en ligne de commande qu'utilise DisplayCAL.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://www.argyllcms.com/"
+}

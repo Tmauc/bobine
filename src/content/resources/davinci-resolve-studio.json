@@ -1,0 +1,10 @@
+{
+  "name": "DaVinci Resolve Studio",
+  "url": "https://www.blackmagicdesign.com/fr/products/davinciresolve/studio",
+  "category": "Logiciels",
+  "pricing": "255 € hors taxes et hors port (prix conseillé)",
+  "license": "Licence propriétaire payante Blackmagic Design.",
+  "summary": "La version payante, avec les outils d'intelligence artificielle et les formats au-delà des limites de la version gratuite.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://www.blackmagicdesign.com/fr/products/davinciresolve/panels"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Blender",
+  "url": "https://www.blender.org/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Création 3D et animation. Sert à fabriquer des éléments que tu intègres ensuite au montage.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://docs.blender.org/manual/en/latest/getting_started/about/license.html"
+}

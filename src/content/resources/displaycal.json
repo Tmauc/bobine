@@ -1,0 +1,10 @@
+{
+  "name": "DisplayCAL",
+  "url": "https://displaycal.net/",
+  "category": "Matériel de contrôle",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous GPL 3 ou ultérieure. Il demande une sonde.",
+  "summary": "Calibrer et vérifier un écran.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://displaycal.net/"
+}

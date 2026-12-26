@@ -1,0 +1,10 @@
+{
+  "name": "Bibliothèque audio de YouTube",
+  "url": "https://studio.youtube.com/",
+  "category": "Musiques",
+  "pricing": "Gratuit",
+  "license": "Deux sortes de titres : sans crédit, ou Creative Commons avec le nom de l'artiste à mettre en description. La page d'aide ne dit rien des usages hors de YouTube.",
+  "summary": "Musiques et effets sonores proposés dans YouTube Studio.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://support.google.com/youtube/answer/3376882?hl=fr"
+}

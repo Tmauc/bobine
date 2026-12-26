@@ -1,0 +1,10 @@
+{
+  "name": "OBS Studio",
+  "url": "https://obsproject.com/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL-2.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Enregistrer ton écran pour un tutoriel ou une démonstration.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://github.com/obsproject/obs-studio"
+}

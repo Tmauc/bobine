@@ -1,0 +1,10 @@
+{
+  "name": "Audacity",
+  "url": "https://www.audacityteam.org/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL-3.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Enregistrer et nettoyer un son hors de Resolve.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://raw.githubusercontent.com/audacity/audacity/master/LICENSE.txt"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Krita",
+  "url": "https://krita.org/en/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL-3.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Dessiner des annotations, des croquis ou des éléments à animer.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://github.com/KDE/krita"
+}

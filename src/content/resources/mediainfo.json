@@ -1,0 +1,10 @@
+{
+  "name": "MediaInfo",
+  "url": "https://mediaarea.net/en/MediaInfo",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Licence libre de type BSD.",
+  "summary": "Lire le codec, la cadence et la profondeur de bits d'un fichier avant de le monter.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://mediaarea.net/en/MediaInfo/License"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "FFmpeg",
+  "url": "https://www.ffmpeg.org/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous LGPL 2.1 ou ultérieure. Certaines parties optionnelles passent le tout sous GPL.",
+  "summary": "Convertir et inspecter des fichiers en ligne de commande.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://www.ffmpeg.org/legal.html"
+}

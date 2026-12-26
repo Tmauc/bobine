@@ -1,0 +1,10 @@
+{
+  "name": "Kdenlive",
+  "url": "https://kdenlive.org/en/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL-3.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Logiciel de montage libre pour Windows, Mac et Linux.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://github.com/KDE/kdenlive"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "GIMP",
+  "url": "https://www.gimp.org/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Retoucher une image et composer une miniature.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://www.gimp.org/about/"
+}

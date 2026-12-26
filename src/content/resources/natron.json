@@ -1,0 +1,10 @@
+{
+  "name": "Natron",
+  "url": "https://natrongithub.github.io/",
+  "category": "Logiciels",
+  "pricing": "Gratuit",
+  "license": "Logiciel libre sous licence GPL-2.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
+  "summary": "Compositing par nœuds : détourage, suivi et incrustation.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://github.com/NatronGitHub/Natron"
+}

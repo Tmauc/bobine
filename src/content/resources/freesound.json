@@ -1,0 +1,10 @@
+{
+  "name": "Freesound",
+  "url": "https://freesound.org/",
+  "category": "Bruitages",
+  "pricing": "Gratuit",
+  "license": "Chaque son a sa licence. CC0 : libre. CC BY : cite l'auteur. CC BY-NC : aucun usage qui rapporte de l'argent. Vérifie avant de télécharger.",
+  "summary": "Grande base de sons enregistrés par ses membres : ambiances, gestes, objets.",
+  "checked": "2026-12-26",
+  "checkUrl": "https://freesound.org/help/faq/"
+}

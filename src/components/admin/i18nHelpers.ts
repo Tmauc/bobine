@@ -15,8 +15,6 @@ export interface AdminI18nRow {
 const NAMESPACE_COLORS: Record<string, string> = {
   hero: "#ff6b35",
   features: "#00a95c",
-  legal: "#2e4fa8",
-  privacy: "#2e4fa8",
   meta: "#52524d",
   nav: "#52524d",
   footer: "#52524d",

@@ -1,0 +1,95 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SITE_CONFIG } from "../config/site";
+export const prerender = true;
+const { name, contactEmail } = SITE_CONFIG;
+---
+
+<Layout
+  title="Droits et retrait"
+  description="Comment nous citons, et comment demander une correction ou un retrait."
+>
+  <article class="prose">
+    <h1>Droits et retrait</h1>
+    <p>Dernière mise à jour : 26 décembre 2026</p>
+    <p class="lead">
+      {name} parle du travail d’autres personnes. Voici comment nous le faisons, et comment nous
+      écrire si quelque chose ne va pas :{" "}
+      <a href={"mailto:" + contactEmail}>{contactEmail}</a>.
+    </p>
+
+    <h2>Comment nous citons</h2>
+    <ul>
+      <li>Nous ne copions ni vidéo, ni capture, ni miniature, ni musique, ni transcription.</li>
+      <li>
+        Nous reformulons les techniques avec nos mots. Une idée est libre, la façon dont une personne
+        l’a exprimée ne l’est pas.
+      </li>
+      <li>
+        Une citation mot pour mot fait vingt mots au plus, entre guillemets, avec le nom de la
+        personne et un lien vers sa vidéo.
+      </li>
+      <li>Nous lions la publication d’origine, sur la chaîne de la personne.</li>
+      <li>Nous ne parlons pas de la santé, de la famille ou de l’argent des personnes citées.</li>
+      <li>Nous ne mettons ni photo, ni avatar, ni logo de chaîne.</li>
+      <li>Nous n’utilisons pas de formation payante, ni de copie de formation payante.</li>
+    </ul>
+
+    <h2>Tu es une personne citée</h2>
+    <p>Tu peux nous demander de :</p>
+    <ul>
+      <li>corriger une phrase qui te prête ce que tu n’as pas dit,</li>
+      <li>changer la façon dont ton nom ou ton activité est écrit,</li>
+      <li>retirer une citation ou toute mention de ton nom,</li>
+      <li>retirer le lien vers une vidéo.</li>
+    </ul>
+    <p>
+      Écris avec l’objet « Retrait » ou « Correction », la page concernée et ce que tu veux changer.
+      Tu n’as pas à justifier une demande de retrait de ton nom ou d’un lien.
+    </p>
+
+    <h2>Tu as un droit sur un contenu, ou tu en as repéré un qui est illicite</h2>
+    <p>Envoie-nous :</p>
+    <ol>
+      <li>ton nom et la façon de te joindre,</li>
+      <li>l’adresse précise de la page du site,</li>
+      <li>l’œuvre ou le droit concerné, avec un lien vers l’original,</li>
+      <li>ce qui pose problème, en une phrase,</li>
+      <li>si tu agis pour toi ou pour une autre personne.</li>
+    </ol>
+    <p>Si une demande est incomplète, nous te dirons ce qui manque.</p>
+
+    <h2>Ce qui se passe ensuite</h2>
+    <ul>
+      <li>Quand la demande paraît sérieuse, nous retirons le passage pendant l’examen.</li>
+      <li>Nous te disons ce que nous avons fait : retrait, correction, ou refus expliqué.</li>
+      <li>
+        Si la demande ne vient pas de la personne ou du titulaire concerné, nous pouvons demander une
+        preuve.
+      </li>
+      <li>Pour tes données personnelles, la loi nous donne un mois pour répondre.</li>
+    </ul>
+
+    <h2>Marques</h2>
+    <p>
+      {name} est indépendant de Blackmagic Design et n’utilise aucun logo. DaVinci Resolve est une
+      marque de Blackmagic Design. Si tu représentes une marque citée ici et que tu estimes qu’elle
+      est mal employée, écris-nous.
+    </p>
+
+    <h2>Fouille de textes et intelligence artificielle</h2>
+    <p>
+      Nous réservons nos droits sur le contenu de ce site pour la fouille de textes et de données
+      destinée à entraîner des modèles d’intelligence artificielle, au sens de l’article 4 de la
+      directive européenne 2019/790. Cette réserve est aussi écrite dans le fichier{" "}
+      <a href="/robots.txt">robots.txt</a>. Les moteurs de recherche et les assistants qui lisent une
+      page pour répondre à une question, avec un lien vers la source, sont les bienvenus.
+    </p>
+
+    <h2>Dernier recours</h2>
+    <p>
+      Nous préférons régler les choses par écrit et vite. Si nous ne trouvons pas d’accord, tu peux
+      saisir la justice française.
+    </p>
+  </article>
+</Layout>

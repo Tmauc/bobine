@@ -1,8 +1,109 @@
 ---
-import LegalPage from "../components/LegalPage.astro";
-import { loadPublicPageData } from "../lib/server/pageData";
+import Layout from "../layouts/Layout.astro";
+import { SITE_CONFIG } from "../config/site";
+import { getStaticMessages, t } from "../i18n/translator";
 export const prerender = true;
-const data = await loadPublicPageData("fr");
+const messages = getStaticMessages("fr");
+const { name, contactEmail } = SITE_CONFIG;
 ---
 
-<LegalPage data={data} kind="privacy" />
+<Layout
+  title={t(messages, "meta.privacyTitle", { siteName: name })}
+  description={t(messages, "meta.privacyDescription")}
+>
+  <article class="prose">
+    <h1>Confidentialité</h1>
+    <p>Dernière mise à jour : 26 décembre 2026</p>
+    <p class="lead">
+      {name} ne dépose aucun cookie chez ses visiteurs, n’affiche aucune publicité et ne charge aucun
+      service de suivi. Il compte les visites pour savoir quelles pages servent.
+    </p>
+
+    <h2>Qui est responsable</h2>
+    <p>
+      L’éditeur du site, présenté dans les <a href="/mentions-legales">mentions légales</a>. Pour
+      toute question : <a href={"mailto:" + contactEmail}>{contactEmail}</a>.
+    </p>
+
+    <h2>Ce que nous mesurons</h2>
+    <p>Quand tu ouvres une page, ton navigateur envoie à notre serveur :</p>
+    <ul>
+      <li>l’adresse de la page vue,</li>
+      <li>la langue du site,</li>
+      <li>l’adresse du site d’où tu viens, s’il y en a un, sans le chemin de la page,</li>
+      <li>le type d’appareil, déduit de la largeur de l’écran : mobile, tablette ou ordinateur.</li>
+    </ul>
+    <p>
+      Le serveur y ajoute un code calculé à partir de ton adresse IP et de ton navigateur avec une
+      clé secrète. Ce code change chaque jour et sert à compter les visiteurs d’une même journée. Il
+      ne permet pas de te suivre d’un jour à l’autre ni d’un site à l’autre. Nous n’enregistrons pas
+      ton adresse IP.
+    </p>
+    <p>
+      Cette trace détaillée est effacée au bout de 24 heures, par un nettoyage qui passe toutes les
+      heures. Il reste des totaux par jour (pages, provenances, types d’appareil, visiteurs), gardés
+      90 jours.
+    </p>
+    <p>
+      Pour bloquer les abus, un second code, calculé à partir de ton adresse IP seule, est aussi
+      gardé 24 heures.
+    </p>
+    <p>
+      Si ton navigateur envoie le signal « Global Privacy Control » ou « Ne pas me suivre » (DNT), la
+      page n’est pas comptée.
+    </p>
+    <p>
+      Base légale : notre intérêt légitime à savoir quelles pages sont utiles. Nous ne vendons ces
+      informations à personne et nous ne les croisons avec aucune autre donnée.
+    </p>
+
+    <h2>Ton réglage d’étalonnage</h2>
+    <p>
+      Quand tu modifies un réglage dans le Labo, ton réglage est enregistré dans ton navigateur
+      (stockage local). Il sert à l’appliquer aux images du site quand tu reviens. Rien n’est écrit
+      avant que tu touches un réglage, et il n’est jamais envoyé à notre serveur. Le bouton qui
+      revient au neutre remplace ton réglage par des valeurs neutres. Pour l’effacer complètement,
+      supprime les données du site dans les réglages de ton navigateur.
+    </p>
+
+    <h2>Les vidéos des autres</h2>
+    <p>
+      Les vidéos des créateurs cités restent sur YouTube et TikTok. Aucun lecteur ne se charge tout
+      seul. Si tu cliques sur « Ouvrir le lecteur », ton navigateur contacte YouTube (domaine
+      youtube-nocookie.com) ou TikTok. La plateforme reçoit alors ton adresse IP et des informations
+      sur ton navigateur, et peut enregistrer des données chez toi selon ses propres règles. Il en va
+      de même si tu suis un lien vers elle. Pour ne rien lui envoyer, ne clique pas.
+    </p>
+
+    <h2>Cookies</h2>
+    <p>
+      Aucun cookie pour les visiteurs. Seule la page d’administration, réservée à l’éditeur, en
+      utilise un pour la connexion.
+    </p>
+
+    <h2>Hébergement</h2>
+    <p>
+      Le site est servi par Cloudflare, une société américaine. Cloudflare voit ton adresse IP pour
+      répondre à ta demande et protéger le site, et peut la traiter hors de l’Union européenne. La
+      base qui contient les mesures d’audience est limitée à l’Union européenne.
+    </p>
+
+    <h2>Si tu nous écris</h2>
+    <p>Nous gardons ton message et ton adresse le temps de traiter ta demande et d’en garder la preuve.</p>
+
+    <h2>Les personnes citées</h2>
+    <p>
+      Nous citons des créateurs en lien avec leurs vidéos publiques : leur nom ou leur pseudonyme,
+      leur activité et ces liens. Pas leur vie privée. Pour corriger ou retirer une mention, lis la
+      page <a href="/droits">Droits et retrait</a>.
+    </p>
+
+    <h2>Tes droits</h2>
+    <p>
+      Tu peux demander à voir, corriger ou effacer les données qui te concernent, ou t’opposer à leur
+      traitement. Comme nous ne gardons aucun identifiant durable, nous ne pourrons souvent pas
+      retrouver tes visites. Nous te le dirons. Si notre réponse ne te convient pas, tu peux saisir
+      la CNIL (<a href="https://www.cnil.fr/">cnil.fr</a>).
+    </p>
+  </article>
+</Layout>

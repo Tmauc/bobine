@@ -1,8 +1,75 @@
 ---
-import LegalPage from "../components/LegalPage.astro";
-import { loadPublicPageData } from "../lib/server/pageData";
+import Layout from "../layouts/Layout.astro";
+import { SITE_CONFIG } from "../config/site";
+import { getStaticMessages, t } from "../i18n/translator";
 export const prerender = true;
-const data = await loadPublicPageData("fr");
+const messages = getStaticMessages("fr");
+const { name, authorName, contactEmail } = SITE_CONFIG;
 ---
 
-<LegalPage data={data} kind="legal" />
+<Layout
+  title={t(messages, "meta.legalTitle", { siteName: name })}
+  description={t(messages, "meta.legalDescription")}
+>
+  <article class="prose">
+    <h1>Mentions légales</h1>
+    <p>Dernière mise à jour : 26 décembre 2026</p>
+
+    <h2>Qui édite ce site</h2>
+    <p>
+      Ce site est édité à titre non professionnel par une personne physique, sous le nom de{" "}
+      {authorName}. Ses nom, prénom, domicile et numéro de téléphone ne sont pas affichés ici. Ils
+      ont été communiqués à l’hébergeur indiqué plus bas.
+    </p>
+    <p>
+      Contact : <a href={"mailto:" + contactEmail}>{contactEmail}</a>
+    </p>
+
+    <h2>Qui héberge ce site</h2>
+    <p>
+      Cloudflare, Inc.<br />
+      101 Townsend St, San Francisco, CA 94107, États-Unis<br />
+      Téléphone : +1 (650) 319-8930<br />
+      Site : <a href="https://www.cloudflare.com/">cloudflare.com</a>
+    </p>
+
+    <h2>Propriété intellectuelle</h2>
+    <p>
+      Les textes, schémas, démonstrations et outils de {name} sont créés pour ce site. Tous droits
+      réservés. Tu peux citer un court extrait avec un lien vers la page.
+    </p>
+    <p>
+      Les vidéos, captures, miniatures et musiques des créateurs cités ne sont pas hébergées ici. Les
+      images, vidéos, sons et polices qui ne sont pas de nous viennent de sources sous licence libre.
+      Ils sont listés avec leur auteur et leur licence sur la page <a href="/credits">Crédits</a>.
+    </p>
+
+    <h2>Marques et indépendance</h2>
+    <p>
+      {name} est un site indépendant. Il n’est ni édité, ni sponsorisé, ni approuvé par Blackmagic
+      Design. DaVinci Resolve est une marque de Blackmagic Design. Les autres noms cités
+      appartiennent à leurs propriétaires et servent à désigner les produits ou les œuvres dont nous
+      parlons.
+    </p>
+
+    <h2>Liens vers d’autres sites</h2>
+    <p>
+      Nous mettons des liens vers des vidéos et des pages que nous n’éditons pas. Nous ne contrôlons
+      pas leur contenu et nous ne garantissons pas qu’ils restent disponibles. Si un lien est mort ou
+      inapproprié, écris-nous.
+    </p>
+
+    <h2>Signaler un contenu, tes données</h2>
+    <p>
+      Pour une erreur, un retrait ou un droit à faire valoir, lis la page{" "}
+      <a href="/droits">Droits et retrait</a>. Pour tes données, lis la page{" "}
+      <a href="/confidentialite">Confidentialité</a>.
+    </p>
+
+    <h2>Droit applicable</h2>
+    <p>
+      Le droit français s’applique à ce site, sous réserve des règles de protection dont tu
+      bénéficies là où tu habites.
+    </p>
+  </article>
+</Layout>

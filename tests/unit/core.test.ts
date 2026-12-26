@@ -151,9 +151,7 @@ describe("i18n", () => {
   it("merges overrides, interpolates params, and hashes source strings deterministically", () => {
     const merged = mergeMessageOverrides("en", new Map([["hero.title", "Custom headline"]]));
     expect(t(merged, "hero.title")).toBe("Custom headline");
-    expect(t(merged, "legal.publisherBody", { authorName: "Alice", contactEmail: "a@b.com" })).toBe(
-      "Published by Alice. Contact: a@b.com.",
-    );
+    expect(t(merged, "meta.legalTitle", { siteName: "Acme" })).toContain("Acme");
     expect(hashSourceText("hello")).toBe(hashSourceText("hello"));
     expect(hashSourceText("hello")).not.toBe(hashSourceText("world"));
   });

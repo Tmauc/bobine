@@ -15,9 +15,9 @@ export interface SiteConfig {
 export const SITE_CONFIG: SiteConfig = {
   id: "raccord",
   name: "Raccord",
-  defaultSiteUrl: "https://raccord.example",
-  authorName: "Éditeur à renseigner",
-  contactEmail: "contact-a-renseigner@example.invalid",
+  defaultSiteUrl: "https://davinci.mauc.ai",
+  authorName: "Mauc",
+  contactEmail: "contact@mauc.ai",
   themeColor: "#1b1b1b",
   cookiePrefix: "raccord",
   hstsIncludeSubdomains: false,

@@ -1,8 +1,9 @@
 import { bindings, defineConfig } from "cf/config";
+import { SITE_CONFIG } from "./src/config/site.ts";
 import manifest from "./package.json" with { type: "json" };
 
-// Replace with the ID returned by `cf d1 create` for your database.
-const D1_DATABASE_ID = "00000000-0000-0000-0000-000000000000";
+// EU-jurisdiction production database.
+const D1_DATABASE_ID = "305f2b88-f3d5-4a6f-b463-ebef7231fa94";
 
 export default defineConfig(() => ({
   worker: {
@@ -10,6 +11,9 @@ export default defineConfig(() => ({
     name: manifest.name,
     compatibilityDate: "2025-09-01",
     compatibilityFlags: ["nodejs_compat"],
+    domains: [new URL(SITE_CONFIG.defaultSiteUrl).hostname],
+    workersDev: false,
+    previewUrls: false,
     observability: { enabled: true },
     env: {
       DB: bindings.d1({ name: manifest.name + "-db", id: D1_DATABASE_ID }),

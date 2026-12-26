@@ -110,4 +110,4 @@ En CST, clique sur le numéro du nœud `IN` pour le couper (**Cmd+D** sur Mac, *
 - [ ] En CST, `IN` et `OUT` sont rangés dans les groupes
 - [ ] J'ai contrôlé un plan de chaque caméra avec les scopes
 
-Pour faire correspondre ces trois caméras entre elles, vois [raccorder les plans](/etalonnage/raccorder-les-plans).
+Pour faire correspondre ces trois caméras entre elles, la suite est dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras).

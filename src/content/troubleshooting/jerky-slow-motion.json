@@ -1,0 +1,13 @@
+{
+  "slug": "ralenti-saccade",
+  "problem": "Mon ralenti saccade",
+  "group": "Montage",
+  "order": 24,
+  "words": "slow motion, ralentir, image par image, fluide",
+  "cause": "Le clip n’a pas assez d’images pour cette vitesse.",
+  "action": "Remonte la vitesse. Un clip à 50 images par seconde descend à 50 % dans une timeline à 25, pas plus bas.",
+  "check": "Le geste coule, sans images répétées.",
+  "next": "Tu as besoin d’être plus lent. Dans l’*Inspector*, règle *Retime Process* sur *Optical Flow* et surveille les mains.",
+  "chapter": "editing/34",
+  "pages": [948]
+}

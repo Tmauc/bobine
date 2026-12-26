@@ -1,0 +1,13 @@
+{
+  "slug": "nuit-pleine-de-grain",
+  "problem": "Mes plans de nuit grouillent de grain",
+  "group": "Image",
+  "order": 7,
+  "words": "bruit, vidéo sombre, trop sombre, pixels, ISO",
+  "cause": "Le plan était trop sombre et tu l’as éclairci : le bruit est monté avec.",
+  "action": "Baisse *Gamma* et *Lift* jusqu’à ce que le fond redevienne noir. Laisse la nuit être sombre.",
+  "check": "Le visage se lit encore et les ombres ne bougent plus.",
+  "next": "Il faut vraiment garder l’image claire. La réduction de bruit de la page Color demande Studio.",
+  "chapter": "editing/2",
+  "pages": []
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "fichiers-non-lus",
+  "problem": "Resolve ne lit pas mes fichiers",
+  "group": "Ouvrir et lire",
+  "order": 1,
+  "words": "import impossible, clip noir, son sans image, H.265, HEVC, iPhone, codec, vidéo pas reconnue",
+  "cause": "Le format du fichier n’est pas lu par ta version de Resolve sur ton système. C’est fréquent avec le H.265 des téléphones et le H.264 en 10 bits, surtout sous Windows et Linux.",
+  "action": "Convertis un seul fichier en ProRes ou en DNxHR avec un convertisseur, puis importe la copie.",
+  "check": "La copie montre l’image et fait entendre le son dans Resolve. Tu peux alors convertir les autres.",
+  "next": "Le fichier est abîmé. Essaie de le lire hors de Resolve, puis recopie-le depuis la carte ou le téléphone.",
+  "chapter": "editing/39",
+  "pages": [365]
+}

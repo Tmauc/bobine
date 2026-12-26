@@ -1,0 +1,13 @@
+{
+  "slug": "export-bloque",
+  "problem": "Mon export s’arrête avant la fin",
+  "group": "Export",
+  "order": 29,
+  "words": "render failed, erreur, échec, bloqué, rendu impossible",
+  "cause": "Un clip ou un effet pose problème à un endroit précis, ou le disque est plein.",
+  "action": "Libère de la place, puis relance. Si l’export s’arrête au même endroit, désactive l’effet du clip qui s’y trouve.",
+  "check": "Marque un point d’entrée et de sortie autour de ce passage et exporte-le seul.",
+  "next": "Le passage seul fonctionne. Exporte la vidéo en deux morceaux, puis assemble-les.",
+  "chapter": "editing/26",
+  "pages": [4177]
+}

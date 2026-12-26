@@ -1,0 +1,13 @@
+{
+  "slug": "export-gris",
+  "problem": "Mon export est gris",
+  "group": "Export",
+  "order": 27,
+  "words": "vidéo délavée après export, couleurs différentes, terne, Mac, QuickTime, YouTube",
+  "cause": "Sur Mac, QuickTime affiche souvent l’image plus claire que Resolve. Le fichier peut être bon.",
+  "action": "Avant de toucher à l’étalonnage, ouvre le fichier sur un téléphone et compare-le à Resolve.",
+  "check": "Il ressemble à ce que tu voyais : seul le lecteur du Mac se trompe.",
+  "next": "Il est gris partout. Un plan Log n’a pas été converti, ou les étiquettes de couleur sont fausses. Suis les réglages du chapitre.",
+  "chapter": "grading/17",
+  "pages": [110, 4202]
+}

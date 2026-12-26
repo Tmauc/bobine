@@ -1,0 +1,61 @@
+/* Problems by name: a list of plain questions, each opening on one cause and one move. */
+.trouble {
+  display: grid;
+  gap: var(--sp-8);
+  padding-block: var(--sp-7) var(--sp-9);
+}
+.trouble section {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(0, 3fr);
+  gap: var(--sp-4) var(--sp-6);
+}
+.trouble details {
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: calc(var(--header) + var(--sp-4));
+}
+.trouble summary {
+  padding-block: var(--sp-4);
+  cursor: pointer;
+}
+.trouble summary h3 {
+  display: inline;
+  font-stretch: 85%;
+}
+.trouble summary:hover h3,
+.trouble [open] h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+.trouble dl {
+  display: grid;
+  gap: var(--sp-4);
+  padding-bottom: var(--sp-6);
+}
+.trouble dl > div {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 60ch);
+  gap: var(--sp-1) var(--sp-5);
+}
+.trouble dt {
+  color: var(--muted);
+}
+.trouble-action dd {
+  font-weight: 600;
+}
+.trouble dd a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.trouble small {
+  display: block;
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+@media (max-width: 60rem) {
+  .trouble section,
+  .trouble dl > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

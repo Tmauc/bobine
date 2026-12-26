@@ -46,6 +46,24 @@ export const schemas = {
     related,
   }),
   workshops: workshopSchema,
+  /** One problem, as the reader would say it. Menu names are written *like this*. */
+  troubleshooting: z.strictObject({
+    slug,
+    problem: text,
+    group: z.enum(["Ouvrir et lire", "Image", "Couleur", "Son", "Montage", "Export"]),
+    order: z.int().positive(),
+    /** Other ways to say it, for the search only. */
+    words: text,
+    cause: text,
+    action: text,
+    check: text,
+    /** Second most likely cause, with its own move. */
+    next: text,
+    /** "guide/order" of the chapter that explains it in full. */
+    chapter: z.string().regex(/^(editing|grading)\/\d+$/),
+    /** Pages of the Resolve 21 reference manual. */
+    pages: z.array(z.int().positive()),
+  }),
   glossary: z.strictObject({
     slug,
     term: text,

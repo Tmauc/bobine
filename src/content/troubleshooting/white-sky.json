@@ -1,0 +1,13 @@
+{
+  "slug": "ciel-tout-blanc",
+  "problem": "Mon ciel est tout blanc",
+  "group": "Image",
+  "order": 8,
+  "words": "ciel brûlé, surexposé, trop clair, hautes lumières",
+  "cause": "Le ciel était trop lumineux pour la caméra, et le détail n’a pas été enregistré.",
+  "action": "Page Color, baisse *Gain* et regarde si des nuages reviennent.",
+  "check": "Sur la forme d’onde, le haut n’est plus une ligne plate.",
+  "next": "Rien ne revient : le détail n’existe pas. Resserre le cadre ou choisis un autre plan, et expose pour le ciel la prochaine fois.",
+  "chapter": "editing/2",
+  "pages": []
+}

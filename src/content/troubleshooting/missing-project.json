@@ -1,0 +1,13 @@
+{
+  "slug": "projet-disparu",
+  "problem": "Mon projet a disparu",
+  "group": "Ouvrir et lire",
+  "order": 4,
+  "words": "projet perdu, récupérer mon montage, sauvegarde, restaurer",
+  "cause": "Resolve range les projets dans des bibliothèques, et tu en regardes peut-être une autre.",
+  "action": "Dans le *Project Manager*, affiche la barre des *Project Libraries* et ouvre chaque bibliothèque de la liste.",
+  "check": "Ton projet apparaît, et son montage s’ouvre.",
+  "next": "Le projet est là mais abîmé, ou trop ancien. Fais un clic droit dessus, puis *Project Backups* pour ouvrir une version passée, si cette sauvegarde était cochée.",
+  "chapter": "editing/37",
+  "pages": [82, 90]
+}

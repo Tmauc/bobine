@@ -1,0 +1,13 @@
+{
+  "slug": "media-offline",
+  "problem": "Mes clips sont rouges : « Media Offline »",
+  "group": "Ouvrir et lire",
+  "order": 3,
+  "words": "média hors ligne, écran rouge, fichier introuvable, clip manquant, lien perdu",
+  "cause": "Tu as déplacé ou renommé les fichiers, ou le disque n’est plus branché. Resolve garde seulement le chemin vers tes rushs.",
+  "action": "Rebranche le disque. Si rien ne change, sélectionne les clips dans le Media Pool, fais un clic droit, *Relink Selected Clips*, puis montre le dossier.",
+  "check": "L’image revient dans la timeline, au même endroit et avec les mêmes coupes.",
+  "next": "Un seul clip reste rouge : son nom a changé. Redonne au fichier son nom d’origine, puis recommence.",
+  "chapter": "editing/37",
+  "pages": [416]
+}

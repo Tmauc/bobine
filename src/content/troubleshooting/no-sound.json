@@ -1,0 +1,13 @@
+{
+  "slug": "aucun-son",
+  "problem": "Je n’ai aucun son dans Resolve",
+  "group": "Son",
+  "order": 20,
+  "words": "muet, pas de son, volume, casque, haut-parleurs",
+  "cause": "Le son du lecteur ou de la piste est coupé.",
+  "action": "Clique sur le haut-parleur près des commandes de lecture, puis vérifie que le bouton *M* de la piste est éteint.",
+  "check": "Pendant la lecture, les indicateurs de niveau bougent et tu entends le clip.",
+  "next": "Les indicateurs bougent sans rien faire entendre. Choisis ta sortie dans *Preferences > System > Video and Audio I/O*, puis redémarre.",
+  "chapter": "editing/24",
+  "pages": [22, 104]
+}

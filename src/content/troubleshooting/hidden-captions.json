@@ -1,0 +1,13 @@
+{
+  "slug": "sous-titres-caches",
+  "problem": "Mes sous-titres sont cachés sur TikTok ou YouTube",
+  "group": "Montage",
+  "order": 26,
+  "words": "texte coupé, zone sûre, légende, Reels, Shorts",
+  "cause": "Les boutons et la légende de l’application couvrent le bas de l’écran.",
+  "action": "En 1080 × 1920, remonte le texte à plus de 672 pixels du bas, et garde 300 pixels libres à droite.",
+  "check": "Regarde la vidéo dans l’application, en brouillon ou en privé.",
+  "next": "Le texte est à la bonne place et reste illisible. Coupe-le en deux lignes courtes.",
+  "chapter": "editing/31",
+  "pages": []
+}

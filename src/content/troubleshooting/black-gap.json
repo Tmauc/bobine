@@ -1,0 +1,13 @@
+{
+  "slug": "trou-noir",
+  "problem": "Il y a un noir entre deux plans",
+  "group": "Montage",
+  "order": 23,
+  "words": "trou dans la timeline, écran noir, image noire, flash noir",
+  "cause": "Il reste un espace vide entre deux clips, parfois d’une seule image.",
+  "action": "Page Edit, ouvre *Edit > Delete Gaps*. Verrouille d’abord les pistes où tu veux garder des trous, comme celle des titres.",
+  "check": "Relis la coupe image par image avec les flèches : aucune image noire.",
+  "next": "Le noir est dans le clip. Raccourcis son début ou sa fin de quelques images.",
+  "chapter": "editing/22",
+  "pages": [935, 1056]
+}

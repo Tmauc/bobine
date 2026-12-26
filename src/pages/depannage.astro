@@ -1,0 +1,80 @@
+---
+import PageBand from "../components/site/PageBand.astro";
+import Layout from "../layouts/Layout.astro";
+import { listProblems } from "../lib/content/troubleshooting";
+import "../styles/troubleshooting.css";
+export const prerender = true;
+const groups = Map.groupBy(await listProblems(), ({ group }) => group);
+---
+
+<Layout
+  title="Dépannage DaVinci Resolve : 30 problèmes, un geste chacun"
+  description="Visages orange, export gris, voix couverte, timeline qui saccade : la cause la plus probable, un geste, et comment vérifier."
+>
+  <PageBand title="Dépannage" size="h1">
+    <p>
+      Choisis ce qui t’arrive. Tu as la cause la plus probable, un seul geste, et de quoi vérifier.
+      Si ce n’est pas ça, la cause suivante est juste dessous.
+    </p>
+    <p>
+      Ces gestes viennent du manuel et des chapitres. Ils n’ont pas tous été essayés dans Resolve.
+    </p>
+  </PageBand>
+  <div class="trouble pad">
+    {Array.from(groups, ([group, problems]) => (
+      <section aria-label={group}>
+        <h2>{group}</h2>
+        <div>
+          {problems.map(({ slug, problem, cause, action, check, next, chapter, pages }) => (
+            <details>
+              <summary>
+                <h3>{problem}</h3>
+              </summary>
+              <dl id={slug}>
+                <div>
+                  <dt>Cause la plus probable</dt>
+                  <dd set:html={cause} />
+                </div>
+                <div class="trouble-action">
+                  <dt>Le geste</dt>
+                  <dd set:html={action} />
+                </div>
+                <div>
+                  <dt>Pour vérifier</dt>
+                  <dd set:html={check} />
+                </div>
+                <div>
+                  <dt>Sinon</dt>
+                  <dd set:html={next} />
+                </div>
+                <div>
+                  <dt>Pour comprendre</dt>
+                  <dd>
+                    <a href={chapter.href}>{chapter.title}</a>
+                    {pages.length > 0 && (
+                      <small>
+                        Manuel Resolve 21, p. {pages.join(", ").replace(/, (\d+)$/, " et $1")}
+                      </small>
+                    )}
+                  </dd>
+                </div>
+              </dl>
+            </details>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Layout>
+<script>
+  /* A link to one problem opens it, even where the browser does not do it alone. */
+  const open = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    const fold = target?.closest("details");
+    if (!fold) return;
+    fold.open = true;
+    fold.scrollIntoView();
+  };
+  addEventListener("hashchange", open);
+  open();
+</script>

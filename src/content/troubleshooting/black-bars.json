@@ -1,0 +1,13 @@
+{
+  "slug": "bandes-noires",
+  "problem": "J’ai des bandes noires autour de l’image",
+  "group": "Image",
+  "order": 10,
+  "words": "vertical, format, 9:16, 16:9, image trop petite, recadrer",
+  "cause": "Ton clip et ta timeline n’ont pas la même forme.",
+  "action": "Dans *Project Settings > Image Scaling*, règle *Mismatched resolution files* sur *Scale full frame with crop*.",
+  "check": "L’image touche les quatre bords.",
+  "next": "Le sujet est coupé. Sélectionne le clip et déplace-le avec *Position*, dans l’*Inspector*.",
+  "chapter": "editing/31",
+  "pages": [152]
+}

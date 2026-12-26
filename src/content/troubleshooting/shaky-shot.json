@@ -1,0 +1,13 @@
+{
+  "slug": "image-qui-tremble",
+  "problem": "Mon image tremble",
+  "group": "Image",
+  "order": 9,
+  "words": "stabiliser, secousses, caméra à la main, vidéo qui bouge",
+  "cause": "La caméra a bougé pendant la prise.",
+  "action": "Page Edit, sélectionne le clip, ouvre *Stabilization* dans l’*Inspector* et clique sur *Stabilize*.",
+  "check": "L’horizon ne saute plus, et le décor ne se tord pas sur les bords.",
+  "next": "Le décor ondule comme de l’eau : passe du mode *Perspective* à *Similarity*, puis à *Translation*, et relance.",
+  "chapter": "editing/35",
+  "pages": [1247]
+}

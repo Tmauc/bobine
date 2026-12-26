@@ -1,0 +1,13 @@
+{
+  "slug": "plans-qui-changent-de-couleur",
+  "problem": "Deux plans du même endroit n’ont pas la même couleur",
+  "group": "Couleur",
+  "order": 15,
+  "words": "raccord couleur, plans différents, deux caméras, couleurs qui sautent",
+  "cause": "La caméra était en réglage automatique et a changé d’avis entre les deux plans.",
+  "action": "Garde le plus réussi comme référence. Affiche les deux avec *Split Screen*, puis règle sur l’autre la lumière d’abord, *Temp* ensuite.",
+  "check": "Relis la coupe trois fois sans les scopes : tu ne la remarques plus.",
+  "next": "Les plans viennent de deux appareils. Convertis chacun avec son propre profil avant de raccorder.",
+  "chapter": "grading/8",
+  "pages": [3118]
+}

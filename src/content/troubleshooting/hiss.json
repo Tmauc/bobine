@@ -1,0 +1,13 @@
+{
+  "slug": "souffle-derriere-la-voix",
+  "problem": "J’entends un souffle derrière ma voix",
+  "group": "Son",
+  "order": 17,
+  "words": "bruit de fond, ventilateur, grésille, bzz, enlever le bruit",
+  "cause": "Le micro était loin ou réglé trop fort, et il a enregistré la pièce.",
+  "action": "Page Fairlight, ajoute *Noise Reduction* sur la piste de la voix et choisis le préréglage *De-Hiss*.",
+  "check": "Coche *Listen to Noise Only* : tu entends du souffle, et aucun mot.",
+  "next": "C’est un bourdonnement grave et fixe. Essaie *De-Hummer*, sur 50 Hz.",
+  "chapter": "editing/24",
+  "pages": [4014, 4102, 4122]
+}

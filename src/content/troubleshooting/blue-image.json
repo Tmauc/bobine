@@ -1,0 +1,13 @@
+{
+  "slug": "image-trop-bleue",
+  "problem": "Toute mon image est bleue, ou jaune",
+  "group": "Couleur",
+  "order": 14,
+  "words": "balance des blancs, trop froid, trop chaud, température, dominante",
+  "cause": "La caméra a réglé sa balance des blancs pour une autre lumière.",
+  "action": "Page Color, tourne *Temp* vers la droite si l’image est bleue, vers la gauche si elle est jaune. Vise un objet que tu sais blanc.",
+  "check": "Un mur ou un tee-shirt blanc n’a plus de couleur.",
+  "next": "Une moitié est bleue, l’autre jaune : deux lumières se mélangent. Corrige une zone avec une [fenêtre](/etalonnage/les-corrections-locales).",
+  "chapter": "grading/7",
+  "pages": [3181]
+}

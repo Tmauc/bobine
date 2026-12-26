@@ -1,0 +1,13 @@
+{
+  "slug": "video-qui-ennuie",
+  "problem": "Ma vidéo est molle, on décroche",
+  "group": "Montage",
+  "order": 25,
+  "words": "ennuyeux, trop long, rythme, durée des plans, lent",
+  "cause": "Le vrai début arrive trop tard, ou un plan continue après avoir tout dit.",
+  "action": "Fais une copie de la timeline et enlève les dix premières secondes. Si l’histoire se comprend encore, garde cette version.",
+  "check": "Montre-la à quelqu’un et note le moment où cette personne regarde ailleurs.",
+  "next": "Le début est bon et le milieu traîne. Enlève un plan dans chaque scène, puis relis.",
+  "chapter": "editing/9",
+  "pages": []
+}

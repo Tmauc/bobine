@@ -1,0 +1,13 @@
+{
+  "slug": "menu-introuvable",
+  "problem": "Je ne trouve pas le menu du tutoriel",
+  "group": "Ouvrir et lire",
+  "order": 6,
+  "words": "langue, anglais, français, bouton absent, interface différente",
+  "cause": "Tu n’es pas sur la bonne page de Resolve, ou ton interface est dans une autre langue.",
+  "action": "Choisis l’anglais dans *DaVinci Resolve > Preferences > User > UI Settings > Language*, redémarre, puis clique sur la page citée, tout en bas.",
+  "check": "Les noms de menus correspondent à ceux du tutoriel.",
+  "next": "La fonction est réservée à Studio, ou arrivée dans une version plus récente. Cherche-la dans [Gratuit ou Studio](/gratuit-ou-studio).",
+  "chapter": "editing/21",
+  "pages": [20, 113]
+}

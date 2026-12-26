@@ -1,0 +1,13 @@
+{
+  "slug": "video-floue-sur-youtube",
+  "problem": "Ma vidéo est floue sur YouTube",
+  "group": "Export",
+  "order": 28,
+  "words": "export flou, qualité, pixels, débit, 1080p, compression",
+  "cause": "YouTube affiche d’abord une version légère, le temps de préparer les autres.",
+  "action": "Attends la fin du traitement, puis choisis la qualité la plus haute dans le lecteur.",
+  "check": "Le petit texte de ta vidéo redevient net.",
+  "next": "Elle est floue dans ton fichier aussi. Exporte à la résolution de la timeline, avec au moins 8 Mb/s en 1080p.",
+  "chapter": "editing/17",
+  "pages": [4200]
+}

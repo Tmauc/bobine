@@ -1,0 +1,13 @@
+{
+  "slug": "image-trop-dure",
+  "problem": "Mon image est dure et les noirs sont bouchés",
+  "group": "Couleur",
+  "order": 12,
+  "words": "trop contrasté, noirs écrasés, couleurs criardes, brûlé",
+  "cause": "L’image est convertie deux fois, par exemple par le projet en RCM et par une LUT de caméra.",
+  "action": "Coupe la LUT ou le nœud de conversion avec Cmd + D (Ctrl + D sous Windows).",
+  "check": "Le détail revient dans les cheveux et les vêtements sombres.",
+  "next": "Une image normale a été déclarée en Log. Remets son *Input Color Space* sur Rec.709.",
+  "chapter": "grading/21",
+  "pages": [236, 3454]
+}

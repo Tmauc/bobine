@@ -18,6 +18,7 @@ for (const route of [
   "/recherche?q=fondu",
   "/effets/coupe-en-j",
   "/gratuit-ou-studio",
+  "/depannage",
   "/parcours/premier-vlog",
 ]) {
   test(`${route} has 0 WCAG 2.2 AA violations and no horizontal overflow`, async ({ page }) => {

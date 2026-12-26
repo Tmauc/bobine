@@ -1,0 +1,13 @@
+{
+  "slug": "voix-couverte",
+  "problem": "Ma voix est couverte par la musique",
+  "group": "Son",
+  "order": 16,
+  "words": "musique trop forte, on n’entend pas, volume, mixage",
+  "cause": "La musique est trop forte sous la parole.",
+  "action": "Baisse le volume de la piste de musique, pas celui de la voix, jusqu’à comprendre chaque mot à faible volume.",
+  "check": "Écoute sur un téléphone, posé sur la table. Tu comprends tout sans tendre l’oreille.",
+  "next": "La musique est basse et gêne encore. Creuse ses médiums à l’égaliseur, là où se trouve la voix.",
+  "chapter": "editing/11",
+  "pages": []
+}

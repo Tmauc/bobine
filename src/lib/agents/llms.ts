@@ -25,6 +25,9 @@ export function llmsIndex() {
     section("Étalonner une image", [
       `- ${link("Guide étalonnage", "/etalonnage")}: voir, mesurer, corriger, créer un look`,
     ]),
+    section("Réparer un problème", [
+      `- ${link("Dépannage", "/depannage")}: 30 symptômes, une cause et un geste chacun`,
+    ]),
     section("Pratiquer", [
       `- ${link("Ateliers", "/ateliers")}: projets avec fichiers libres, étapes et critères`,
     ]),

@@ -28,6 +28,7 @@ export function indexDocs(library: Library, entries: Doc[]): Doc[] {
   const sections = [
     link("Guide montage", "/montage"),
     link("Guide étalonnage", "/etalonnage"),
+    link("Dépannage", "/depannage"),
     link("Ateliers", "/ateliers"),
     link("Effets", "/effets"),
     link("Glossaire", "/glossaire"),

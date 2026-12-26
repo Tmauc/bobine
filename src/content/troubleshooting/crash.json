@@ -1,0 +1,13 @@
+{
+  "slug": "resolve-se-ferme",
+  "problem": "Resolve se ferme tout seul",
+  "group": "Ouvrir et lire",
+  "order": 5,
+  "words": "plante, crash, bug, ne s’ouvre pas, écran figé",
+  "cause": "Souvent, le pilote de la carte graphique est trop ancien ou la mémoire est pleine.",
+  "action": "Mets à jour le système et le pilote graphique, redémarre, puis ouvre Resolve avant tout autre logiciel.",
+  "check": "Crée un projet vide et lis un clip court pendant une minute.",
+  "next": "Un seul projet plante : un clip ou un effet est en cause. Dans une copie du projet, retire la moitié des clips, puis l’autre, jusqu’à trouver lequel.",
+  "chapter": "editing/39",
+  "pages": []
+}

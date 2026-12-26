@@ -1,0 +1,13 @@
+{
+  "slug": "timeline-saccade",
+  "problem": "Ma timeline saccade",
+  "group": "Ouvrir et lire",
+  "order": 2,
+  "words": "lecture saccadée, ça rame, lag, lent, images perdues, freeze",
+  "cause": "Ton ordinateur n’arrive pas à lire les fichiers ou à calculer les effets assez vite. Ton montage n’est pas abîmé.",
+  "action": "Ouvre *Playback > Timeline Proxy Resolution* et choisis *Half Resolution*.",
+  "check": "Relis le même passage : le voyant au-dessus de l’écran passe au vert.",
+  "next": "Ce sont les fichiers eux-mêmes qui sont lourds. Dans le Media Pool, fais un clic droit sur les clips, puis *Generate Proxy Media*.",
+  "chapter": "editing/26",
+  "pages": [199, 201, 214]
+}

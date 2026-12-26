@@ -12,6 +12,7 @@ const indexes = {};
 const sources = new Map();
 const chapters = [];
 const orders = new Set();
+const anchors = new Set();
 const read = (file) => readFileSync(file, "utf8");
 function insert(set, value) {
   assert(!set.has(value), "Duplicate: " + value);
@@ -38,7 +39,7 @@ for (const [name, schema] of Object.entries(schemas)) {
       trackRank(data);
       chapters.push({ file, body: match[2] });
     }
-    if (data.slug) {
+    if (data.slug && name !== "troubleshooting") {
       const section = article
         ? chapterSection(data.guide)
         : {
@@ -75,6 +76,18 @@ for (const { file, body } of chapters) {
     else if (!token.href.startsWith("#")) lookup(token.href);
   });
 }
+const keys = new Set([...indexes.chapters.values()].map((item) => item.guide + "/" + item.order));
+const problemOrders = new Set();
+for (const [id, item] of indexes.troubleshooting) {
+  insert(anchors, item.slug);
+  insert(problemOrders, item.order);
+  assert(keys.has(item.chapter), "Unknown chapter: " + id);
+  for (const [, href] of JSON.stringify(item).matchAll(/\]\(([^)]+)\)/g))
+    assert(routes.has(href), "Unknown link: " + id + " " + href);
+}
+for (const { file, body } of chapters)
+  for (const [, slug] of body.matchAll(/\]\(\/depannage#([^)]+)\)/g))
+    assert(anchors.has(slug), "Unknown problem: " + file + " " + slug);
 for (const group of ["glossary", "effects"]) {
   const entries = indexes[group];
   for (const item of entries.values()) {

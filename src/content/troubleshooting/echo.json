@@ -1,0 +1,13 @@
+{
+  "slug": "voix-qui-resonne",
+  "problem": "Ma voix résonne",
+  "group": "Son",
+  "order": 18,
+  "words": "écho, réverbération, pièce vide, salle de bain, son creux",
+  "cause": "La pièce renvoie ta voix vers le micro : murs nus, carrelage, grande salle.",
+  "action": "Enregistre de nouveau la phrase, le micro tout près de la bouche, au milieu de vêtements ou sous une couette.",
+  "check": "Tape dans tes mains au même endroit : tu n’entends aucune queue après le clap.",
+  "next": "Tu ne peux pas refaire la prise. Baisse la phrase la plus abîmée, pose une ambiance dessous et ajoute un sous-titre.",
+  "chapter": "editing/5",
+  "pages": []
+}

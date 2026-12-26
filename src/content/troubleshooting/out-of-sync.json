@@ -1,0 +1,13 @@
+{
+  "slug": "son-decale",
+  "problem": "Le son est décalé de l’image",
+  "group": "Son",
+  "order": 21,
+  "words": "désynchronisé, lèvres, retard, synchro",
+  "cause": "Tu as déplacé l’image sans le son, ou l’inverse.",
+  "action": "Annule jusqu’au moment où les lèvres étaient justes. Active *Linked Selection* sur la page Edit, puis refais ton geste.",
+  "check": "Regarde un « p » ou un « b » : les lèvres se ferment sur le son.",
+  "next": "Le décalage grandit au fil du clip. Le téléphone a filmé avec une cadence variable : convertis le fichier en cadence fixe, puis réimporte-le.",
+  "chapter": "editing/22",
+  "pages": [936, 937]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "visages-orange",
+  "problem": "Mes visages sont orange",
+  "group": "Couleur",
+  "order": 13,
+  "words": "peau orange, teint, bronzage, trop saturé, visage rouge",
+  "cause": "La teinte est souvent bonne : c’est la saturation qui déborde.",
+  "action": "Dans *ColorSlice*, baisse *Sat.* de la tranche *Skin*, par petites touches.",
+  "check": "Sur le vecteurscope, le nuage de la joue reste sur la ligne de peau et se rapproche du centre.",
+  "next": "Les murs sont orange aussi : c’est la balance des blancs. Baisse *Temp* sur toute l’image.",
+  "chapter": "grading/9",
+  "pages": [3157]
+}

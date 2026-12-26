@@ -140,6 +140,26 @@ Une fonction de Resolve par fichier. availability vaut studio, free ou unknown. 
 }
 ```
 
+## troubleshooting/orange-faces.json
+
+Un problème de la page /depannage, dit comme le dirait le lecteur. slug est l’ancre dans la page. order est unique. words sert à la recherche seulement. Écris les noms de menus _entre astérisques_. chapter vaut "editing/ordre" ou "grading/ordre", pages liste les pages du manuel.
+
+```json
+{
+  "slug": "visages-orange",
+  "problem": "Mes visages sont orange",
+  "group": "Couleur",
+  "order": 11,
+  "words": "peau orange, teint",
+  "cause": "La saturation déborde.",
+  "action": "Dans *ColorSlice*, baisse *Sat.* de la tranche *Skin*.",
+  "check": "Le nuage se rapproche du centre.",
+  "next": "Les murs sont orange aussi : baisse *Temp*.",
+  "chapter": "grading/9",
+  "pages": [3157]
+}
+```
+
 ## src/data/asset-credits.json
 
 Une entrée couvre toutes les variantes du même média. Utilise des chemins publics depuis la racine du site.

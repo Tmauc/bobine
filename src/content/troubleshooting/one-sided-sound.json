@@ -1,0 +1,13 @@
+{
+  "slug": "son-d-un-seul-cote",
+  "problem": "Je n’entends le son que dans une oreille",
+  "group": "Son",
+  "order": 19,
+  "words": "mono, stéréo, gauche, droite, micro-cravate, un seul écouteur",
+  "cause": "Le micro a enregistré sur un seul des deux canaux.",
+  "action": "Avant de poser le clip, fais un clic droit dessus dans le Media Pool, *Clip Attributes*, onglet *Audio*, et passe le format en *Mono* sur le canal qui contient la voix.",
+  "check": "Pose le clip de nouveau : la voix arrive au centre.",
+  "next": "Tous les clips font pareil. Essaie un autre casque, puis vérifie la balance de ton système.",
+  "chapter": "editing/24",
+  "pages": [466, 1125]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "images-grises",
+  "problem": "Mes images sont grises et plates dès l’import",
+  "group": "Couleur",
+  "order": 11,
+  "words": "vidéo grise, délavée, terne, sans contraste, Log, S-Log, D-Log, V-Log",
+  "cause": "Tu as filmé en Log, un profil gris qui attend une conversion. L’image n’est pas ratée.",
+  "action": "En RCM, fais un clic droit sur le clip dans le Media Pool, *Input Color Space*, puis choisis le profil de ta caméra. En CST, ajoute la conversion sur le premier nœud.",
+  "check": "Les noirs redescendent et les couleurs reviennent d’un coup, avant toute correction.",
+  "next": "Ton téléphone a filmé en HDR. Choisis alors une entrée HDR, comme dans [filmer au téléphone](/etalonnage/filmer-et-etalonner-au-telephone).",
+  "chapter": "grading/21",
+  "pages": [236]
+}

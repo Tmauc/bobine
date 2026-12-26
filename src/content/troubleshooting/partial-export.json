@@ -1,0 +1,13 @@
+{
+  "slug": "export-incomplet",
+  "problem": "Mon export ne contient qu’un morceau",
+  "group": "Export",
+  "order": 30,
+  "words": "vidéo coupée, trop courte, manque la fin, in out",
+  "cause": "Un point d’entrée et un point de sortie sont restés sur la timeline, et Resolve n’exporte que ce passage.",
+  "action": "Clique dans la timeline et fais Option + X (Alt + X sous Windows) pour les effacer, puis exporte de nouveau.",
+  "check": "La durée du fichier est celle de la timeline.",
+  "next": "Le fichier est trop long et finit par du noir. Un clip oublié traîne à la fin de la timeline : supprime-le.",
+  "chapter": "editing/17",
+  "pages": [904, 4177]
+}

@@ -8,6 +8,7 @@ export const sections = {
   agents: "Agents",
 };
 export const references = {
+  depannage: "Dépannage",
   "gratuit-ou-studio": "Gratuit ou Studio",
   glossaire: "Glossaire",
   ateliers: "Ateliers",

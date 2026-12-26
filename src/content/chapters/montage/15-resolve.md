@@ -1,6 +1,6 @@
 ---
 title: "Recettes DaVinci Resolve"
-description: "Blackmagic affiche actuellement la version 21.  Les recettes issues des vidéos ont été montrées sur des versions 18.6 et 19, et je n'ai pas pu les essayer : un nom de menu peut…"
+description: "Les pages de Resolve, ce qui est gratuit ou réservé à Studio, les raccourcis de départ et des gestes courants."
 slug: "recettes-davinci-resolve"
 guide: "editing"
 track: "Façonner"

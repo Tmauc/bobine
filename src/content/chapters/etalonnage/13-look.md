@@ -38,8 +38,11 @@ Une **LUT** est un tableau qui remplace des couleurs par d'autres. Chloé dit en
 
 Deux voies gratuites :
 
-- **Les LUT *Film Looks* de Resolve** : `LUTs > Film Looks` contient six LUT `Rec709` (`Kodak 2383` et `Fujifilm 3513DI`, déclinées en `D55`, `D60`, `D65` : `D55` plus chaud, `D65` plus froid). [Chloé 5:30](https://youtu.be/NBIe2u5bczc?t=330) Elles attendent un signal **`Cineon Film Log`** en entrée, donc un projet en CST. **En RCM**, commence plutôt par les réglages de ce chapitre sans LUT film. En CST : règle donc l'`Output Gamma` du `CST` précédent sur `Cineon Film Log`, jamais sur `Gamma 2.4`. [Chloé 4:59](https://youtu.be/NBIe2u5bczc?t=299) Selon Chloé, ces émulations de tirage (*Film Print Emulation*) font déjà « 70 % du travail ». [Chloé 13:28](https://youtu.be/NBIe2u5bczc?t=808)
-- **ARRI Look Library** : sur le site d'ARRI, télécharge les **LUT 3D `.cube` *log-to-log*** (ignore les fichiers `ALF2`/`ALF4`, illisibles dans Resolve). [Chloé 2:21](https://youtu.be/aGkHzXs1RSk?t=141) Place le dossier via `Project Settings > Color Management > Open LUT Folder`, puis clic droit > `Refresh` dans la palette `LUTs`. [Chloé 3:36](https://youtu.be/aGkHzXs1RSk?t=216) Encapsule la LUT entre deux `CST` (`caméra → ARRI LogC3`, puis `ARRI LogC3 → DWG/DI`, ou `LogC4` selon le pack). [Chloé 5:04](https://youtu.be/aGkHzXs1RSk?t=304) [Chloé 6:01](https://youtu.be/aGkHzXs1RSk?t=361)
+- **Les LUT *Film Looks* de Resolve** : `LUTs > Film Looks` contient six LUT `Rec709` (`Kodak 2383` et `Fujifilm 3513DI`, déclinées en `D55`, `D60`, `D65` : `D55` plus chaud, `D65` plus froid). [Chloé 5:30](https://youtu.be/NBIe2u5bczc?t=330) Elles attendent un signal **`Cineon Film Log`** en entrée, donc un projet en CST. **En RCM**, commence plutôt par les réglages de ce chapitre sans LUT film. En CST, règle **deux** menus sur le `CST` placé juste avant la LUT : `Output Color Space` sur **`Rec.709`** [Chloé 3:20](https://youtu.be/NBIe2u5bczc?t=200) et `Output Gamma` sur **`Cineon Film Log`**, jamais sur `Gamma 2.4` [Chloé 4:59](https://youtu.be/NBIe2u5bczc?t=299). Si la sortie reste en *DaVinci Wide Gamut*, les couleurs sont fausses. La LUT sort en Rec.709 : aucune conversion après elle. Selon Chloé, ces émulations de tirage (*Film Print Emulation*) font déjà « 70 % du travail ». [Chloé 13:28](https://youtu.be/NBIe2u5bczc?t=808)
+- **ARRI Look Library** : sur le site d'ARRI, télécharge les **LUT 3D `.cube` *log-to-log*** (ignore les fichiers `ALF2`/`ALF4`, illisibles dans Resolve). [Chloé 2:21](https://youtu.be/aGkHzXs1RSk?t=141) Place le dossier via `Project Settings > Color Management > Open LUT Folder`, puis clic droit > `Refresh` dans la palette `LUTs`. [Chloé 3:36](https://youtu.be/aGkHzXs1RSk?t=216) Encapsule la LUT entre deux `CST`. Leur réglage dépend de sa place :
+  - **Après ta correction**, l'ordre de ce chapitre : ton image est déjà en DWG/DI. Premier `CST` `DWG/DI → ARRI Wide Gamut 3 / LogC3`, la LUT, puis `ARRI Wide Gamut 3 / LogC3 → DWG/DI`.
+  - **Juste après la caméra**, comme Chloé dans sa démonstration : `caméra → ARRI Wide Gamut 3 / LogC3` remplace alors ton nœud `IN`, puis la LUT, puis le retour vers DWG/DI, et tu étalonnes ensuite. [Chloé 5:04](https://youtu.be/aGkHzXs1RSk?t=304) [Chloé 6:01](https://youtu.be/aGkHzXs1RSk?t=361)
+  - Pour un pack en `LogC4`, prends `ARRI Wide Gamut 4 / LogC4`. Ne convertis jamais deux fois depuis la caméra.
 
 ## Film Look Creator et dosage
 
@@ -55,7 +58,7 @@ Pour doser n'importe quel look sans casser le gamma :
 
 - [ ] J'ai importé une référence et comparé son niveau d'exposition au `Waveform`
 - [ ] J'ai choisi une harmonie (monochromatique, analogue ou complémentaire) cohérente avec le plan
-- [ ] Ma LUT créative reçoit exactement l'espace d'entrée qu'elle attend (`DWG`, `ARRI LogC` ou `Cineon Film Log`)
+- [ ] Ma LUT créative reçoit exactement l'espace d'entrée qu'elle attend (`DWG`, `ARRI LogC`, ou `Rec.709` avec `Cineon Film Log`)
 - [ ] Mon `Split Tone` respecte le gris moyen et ne salit ni les noirs ni les blancs
 - [ ] J'ai dosé l'intensité du look via `Key Output > Gain` sur une LUT non convertissante
 - [ ] J'ai vérifié le rendu peau et transitions après `ColorSlice` ou `Overlay`

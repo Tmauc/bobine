@@ -63,7 +63,7 @@ Deux festivals, deux règles opposées sur les sous-titres. Lis celle de l'anné
 - **Studio** : format **DCP** sur la page Deliver, sans chiffrement. Le bouton *Edit* à côté du nom compose un nom aux normes. [Manuel Resolve 21, p. 4221 et 4222](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Version gratuite** : l'export DCP intégré n'y est pas. Le manuel signale une version d'essai d'*easyDCP*, avec des limites. Sinon, envoie un master à un laboratoire. [Manuel Resolve 21, p. 4229](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Un DCP cinéma ne part pas d'une image web : la couleur passe en P3. Quand c'est possible, Chloé préfère contrôler une sortie P3 en salle. [Chloé 64:43](https://youtu.be/qBv4stfM8gU?t=3883) Fais tester ton DCP dans une salle avant l'échéance.
+Un DCP ne part pas d'une image web. On étalonne d'abord pour la salle, en **P3** avec un gamma de 2,6. Dans le fichier final, l'image est ensuite codée en **X'Y'Z'**, sur 12 bits, pas en P3. [SMPTE ST 428-1](https://pub.smpte.org/doc/st428-1/20190212-pub/st428-1-2019.pdf) [Manuel Resolve 21, p. 254](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Demande au laboratoire, ou vérifie dans ton outil, quel espace il attend en entrée : une double conversion ruine les couleurs. Quand c'est possible, Chloé préfère contrôler une sortie P3 en salle. [Chloé 64:43](https://youtu.be/qBv4stfM8gU?t=3883) Fais tester ton DCP dans une salle avant l'échéance.
 
 ## Le son
 
@@ -91,7 +91,7 @@ Pour notre court : une copie YouTube, un master et une copie légère pour la co
 | Son jugé trop fort ou trop faible | Niveau réglé à l'oreille | Mesure le film entier |
 | Sous-titres en double | Incrustés et fichier joint | Choisis selon la destination |
 | Image saccadée | Cadence changée à l'export | Garde celle de la timeline |
-| Couleurs ternes en salle | Master web envoyé au DCP | Sors une version pour le cinéma |
+| Couleurs fausses en salle | Master web, ou mauvais espace d'entrée à l'encodage | Sors une version P3 pour le cinéma et annonce son espace |
 
 ## Contrôle
 

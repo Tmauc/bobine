@@ -19,10 +19,12 @@ Objectif : transformer un plan de jour en nuit bleutée, morose et texturée. Ch
 **Recette** :
 1. Pose en `Group Pre-Clip` le `CST` d'entrée, et en `Group Post-Clip` le `CST` de sortie, comme dans [RCM ou CST](/etalonnage/rcm-ou-cst).
 2. Crée en début d'arbre un nœud `ROLL OFF` (`HDR` > `Light Exp` légèrement négatif, ex. `-0.28`).
-3. Ouvre un `Parallel Mixer` :
-   - Branche haute : `BALANCE` (`HDR Global Exp`, ex. `-1.13`), puis `NUIT` passé en `Gamma > Linear` (`Light` tiré vers le cyan-bleu + baisse de `Global Exp`, ex. `-0.27`). Pour Chloé, le linéaire reproduit le poids réel de la lumière, et le curseur `Global` y agit comme du « linéaire sous stéroïde ». [Chloé 4:26](https://youtu.be/oF9vfGS9uMY?t=266) [Chloé 5:48](https://youtu.be/oF9vfGS9uMY?t=348)
-   - Branche basse : `BLANCS` (`Power Window` sur les blancs trop vifs, `HDR Highlight Exp` négatif).
-4. En série après le mixer, ajoute `B&W` (`RGB Mixer` > `Monochrome` coché, opacité `Key Output` autour de `0.474`) pour creuser le contraste façon bichromie froide. [Chloé 6:32](https://youtu.be/oF9vfGS9uMY?t=392) [Chloé 7:06](https://youtu.be/oF9vfGS9uMY?t=426)
+3. Ajoute trois nœuds en série :
+   - `BLANCS` : une `Power Window` sur les blancs trop vifs, avec `HDR Highlight Exp` négatif.
+   - `BALANCE` (`HDR Global Exp`, ex. `-1.13`).
+   - `NUIT`, passé en `Gamma > Linear` (`Light` tiré vers le cyan-bleu + baisse de `Global Exp`, ex. `-0.27`). Pour Chloé, le linéaire reproduit le poids réel de la lumière, et le curseur `Global` y agit comme du « linéaire sous stéroïde ». [Chloé 4:26](https://youtu.be/oF9vfGS9uMY?t=266) [Chloé 5:48](https://youtu.be/oF9vfGS9uMY?t=348)
+   - Chloé range ces réglages dans un `Parallel Mixer` [Chloé 4:04](https://youtu.be/oF9vfGS9uMY?t=244). En série, tu vois plus facilement ce que fait chacun.
+4. Ajoute ensuite `B&W` (`RGB Mixer` > `Monochrome` coché, opacité `Key Output` autour de `0.474`) pour creuser le contraste façon bichromie froide. [Chloé 6:32](https://youtu.be/oF9vfGS9uMY?t=392) [Chloé 7:06](https://youtu.be/oF9vfGS9uMY?t=426)
 5. Ajoute `BLEU` (`RGB Mixer` non monochrome) pour doser la teinte froide et corriger si besoin l'excès de cyan en remontant légèrement la chaîne rouge. [Chloé 11:28](https://youtu.be/oF9vfGS9uMY?t=688)
 6. Termine avec un `Film Look Creator` (réservé à Studio, [Manuel Resolve 21, p. 3630](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)) en mode `Clean Slate` (`Bleach Bypass` modéré + `Grain`). [Chloé 8:29](https://youtu.be/oF9vfGS9uMY?t=509)
 
@@ -41,9 +43,9 @@ Un film d'horreur n'est pas forcément sombre et vert. Chloé distingue deux app
 
 **Recette, sans plugin payant** :
 1. `Group Pre-Clip` : `CST` caméra → DWG/DI, `Group Post-Clip` : `CST` vers `Rec.709` (`Gamma 2.2` si destination web). [Chloé 6:47](https://youtu.be/qj9dA6-gP6k?t=407)
-2. Branche parallèle haute : `LUM` (`HDR Light Exp` négatif), `BALANCE` (`HDR Global Exp`), `COMPEN` en `Gamma > Linear` (`Primaries Gain` légèrement refroidi).
-3. Branche parallèle basse : `SPLIT` (courbe `R` abaissée dans les ombres pour injecter du cyan), `PEAU` (`Color Warper`), `DENSITY` (`ColorSlice` > `Yellow Den` poussé pour assombrir les feuillages).
-4. Après le mixer : `VIGN` (`Power Window` circulaire sur le sujet) + `Outside Node` qui assombrit le décor sans toucher au personnage.
+2. En série : `LUM` (`HDR Light Exp` négatif), `BALANCE` (`HDR Global Exp`), `COMPEN` en `Gamma > Linear` (`Primaries Gain` légèrement refroidi).
+3. Toujours en série, sur l'image déjà équilibrée : `SPLIT` (courbe `R` abaissée dans les ombres pour injecter du cyan), `PEAU` (`Color Warper`), `DENSITY` (`ColorSlice` > `Yellow Den` poussé pour assombrir les feuillages). Chloé monte ces nœuds en parallèle des précédents [Chloé 8:44](https://youtu.be/qj9dA6-gP6k?t=524), ce qui demande de surveiller le mélange des deux branches.
+4. Ensuite : `VIGN` (`Power Window` circulaire sur le sujet) + `Outside Node` qui assombrit le décor sans toucher au personnage.
 5. **Variante *elevated horror*** : retire les LUT très contrastées, relève `HDR Dark Exp` (ex. `0.18`) avec une pointe de cyan, désactive halation/bloom et ajoute un grain fin.
 
 ## 3. Harry Potter HBO : diagnostiquer une image « fade »

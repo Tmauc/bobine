@@ -47,7 +47,7 @@ Sur un même plan équilibré, compare trois méthodes sur des nœuds distincts 
 - **Réussite** : les couleurs gagnent en profondeur sans bruit sur les joues.
 
 ### 8. Look pellicule gratuit
-Entre `IN` et `OUT`, garde ton étalonnage. Passe le `Output Gamma` du CST `OUT` sur **`Cineon Film Log`** et place derrière la LUT gratuite `Rec709 Kodak 2383 D65` [Chloé 10:38](https://youtu.be/NBIe2u5bczc?t=638) [Chloé 11:11](https://youtu.be/NBIe2u5bczc?t=671) ou essaie `Rec709 Fujifilm 3513DI D65`, avec la même entrée `Cineon Film Log`. [Chloé 4:33](https://youtu.be/NBIe2u5bczc?t=273) [Chloé 6:03](https://youtu.be/NBIe2u5bczc?t=363) En variante, encapsule une LUT gratuite **ARRI LogC3 (log-to-log)** entre deux CST et dose-la via `Key Output > Gain`. [Chloé 5:04](https://youtu.be/aGkHzXs1RSk?t=304) [Chloé 8:01](https://youtu.be/aGkHzXs1RSk?t=481)
+Entre `IN` et `OUT`, garde ton étalonnage. Sur le CST `OUT`, garde `Output Color Space` sur **`Rec.709`** et passe `Output Gamma` sur **`Cineon Film Log`**. Place derrière la LUT gratuite `Rec709 Kodak 2383 D65` [Chloé 10:38](https://youtu.be/NBIe2u5bczc?t=638) [Chloé 11:11](https://youtu.be/NBIe2u5bczc?t=671) ou essaie `Rec709 Fujifilm 3513DI D65`, avec la même entrée. [Chloé 4:33](https://youtu.be/NBIe2u5bczc?t=273) [Chloé 6:03](https://youtu.be/NBIe2u5bczc?t=363) En variante, encapsule une LUT gratuite **ARRI LogC3 (log-to-log)** entre deux CST et dose-la via `Key Output > Gain`. [Chloé 5:04](https://youtu.be/aGkHzXs1RSk?t=304) [Chloé 8:01](https://youtu.be/aGkHzXs1RSk?t=481)
 - **Réussite** : noirs lisibles, pas d'écrêtage dû à une mauvaise courbe d'entrée.
 
 ### 9. Harmonie et séparation sujet/fond

@@ -2,7 +2,7 @@
   "slug": "saturation",
   "term": "Saturation",
   "termEn": "Saturation",
-  "definition": "Intensité des couleurs, du gris pur aux teintes les plus vives. Sur un écran, monter la saturation rend aussi les couleurs plus lumineuses, ce qui peut aplatir l'image. Une peau sursaturée qui tire vers l'orange compte parmi les défauts de débutant les plus fréquents.",
+  "definition": "Intensité des couleurs, du gris pur aux teintes les plus vives. Sur un écran, les couleurs très saturées paraissent aussi plus lumineuses, ce qui peut aplatir l'image. Une peau sursaturée qui tire vers l'orange compte parmi les défauts de débutant les plus fréquents.",
   "example": "Un pull rouge reste rouge sans virer au fluo, et la peau ne tire pas vers l'orange.",
   "related": ["subtractive-saturation", "vectorscope", "skin-tone"],
   "sources": []

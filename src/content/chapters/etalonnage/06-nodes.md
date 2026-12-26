@@ -23,7 +23,7 @@ L'ordre des nœuds change aussi le résultat en cascade. Si tu refroidis forteme
 | Type | Fonction | Raccourci (Mac / Win) |
 |---|---|---|
 | **Série** (*serial*) | Enchaîne les effets l'un après l'autre | `Option + S` / `Alt + S` (après), `Maj + S` (avant) [Chloé 3:18](https://youtu.be/_NHOm_4Zgtc?t=198) |
-| **Parallèle** (*parallel mixer*) | Envoie la même image à plusieurs branches et les moyenne sans priorité [Chloé 8:33](https://youtu.be/G581AnXvIYY?t=513) | `Option + P` / `Alt + P` [Chloé 3:35](https://youtu.be/_NHOm_4Zgtc?t=215) |
+| **Parallèle** (*parallel mixer*) | Envoie la même image à plusieurs branches et mélange leurs résultats à parts égales, sans priorité [Chloé 8:33](https://youtu.be/G581AnXvIYY?t=513) | `Option + P` / `Alt + P` [Chloé 3:35](https://youtu.be/_NHOm_4Zgtc?t=215) |
 | **Calque** (*layer mixer*) | Empile avec priorité au nœud du **bas** [Chloé 14:01](https://youtu.be/G581AnXvIYY?t=841) et donne accès aux modes de fusion | `Option + L` / `Alt + L` [Chloé 4:16](https://youtu.be/_NHOm_4Zgtc?t=256) |
 | **Extérieur** (*outside*) | Inverse automatiquement le masque du nœud précédent [Chloé 21:15](https://youtu.be/G581AnXvIYY?t=1275) | `Option + O` / `Alt + O` [Chloé 4:52](https://youtu.be/_NHOm_4Zgtc?t=292) |
 | **Partagé** (*shared*) | Relie un même réglage à plusieurs plans | Clic droit > *Save as Shared Node* [Manuel Resolve 21, p. 3436](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
@@ -51,14 +51,23 @@ Resolve applique quatre arbres, dans cet ordre [Manuel Resolve 21, p. 3441](http
 
 ![L’arbre type de Chloé, simplifié](diagram:chloe-node-tree)
 
+## Pour débuter : tout en série
+
+Mets tes nœuds les uns après les autres. Chacun reçoit l'image déjà corrigée par le précédent, et une erreur se retrouve en coupant les nœuds un par un.
+
+`IN` → `EXPOSITION` → `WB` (balance des blancs) → `CONTRASTE` → `SATURATION` → `LOCAL` (peau, ciel, fenêtres) → `LOOK` → `EFFETS` → `OUT`
+
+**En RCM**, enlève `IN` et `OUT`. Garde le nœud parallèle pour plus tard : le manuel le présente pour un groupe de corrections secondaires, qui partent ainsi de la même image sans se gêner [Manuel Resolve 21, p. 3474 à 3476](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Ses branches n'ont pas de priorité et ne voient pas le travail des autres.
+
 ## L'arbre type de Chloé, nœud par nœud
 
-Voici l'arbre que Chloé montre dans un live, entre deux CST [Chloé 49:56](https://youtu.be/oANK-EZ4FaM?t=2996) [Chloé 51:25](https://youtu.be/oANK-EZ4FaM?t=3085). C'est un bon modèle de départ, pas une obligation. **En RCM**, le choix conseillé pour débuter, garde les étapes 2 à 5 et saute `IN` et `OUT` : le projet convertit déjà.
+Voici l'arbre que Chloé montre dans un live, entre deux CST [Chloé 49:56](https://youtu.be/oANK-EZ4FaM?t=2996) [Chloé 51:25](https://youtu.be/oANK-EZ4FaM?t=3085). Il demande plus d'habitude que l'arbre en série : la branche basse part de l'image de départ, pas encore équilibrée. **En RCM**, garde les étapes 2 à 5 et saute `IN` et `OUT` : le projet convertit déjà.
 
 1. **`IN` (CST d'entrée)** : convertit la caméra vers *DaVinci Wide Gamut / Intermediate* [Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf). Si tu débruites, fais-le juste après ce nœud [Chloé 58:50](https://youtu.be/K96rqXEQfjs?t=3530).
 2. **Bloc parallèle 1** (même source pour deux branches) [Chloé 26:56](https://youtu.be/oANK-EZ4FaM?t=1616) :
    - Branche haute : **`BALANCE`** (exposition/contraste) → **`WB`** (balance des blancs).
    - Branche basse : **`DEN/SUB`** (densité et saturation soustractive, précédée au besoin d'un nœud de correction de lumière et d'un nœud de peau) [Chloé 28:27](https://youtu.be/oANK-EZ4FaM?t=1707).
+   - Son intérêt : les réglages de couleur partent de la source, sans intermédiaire [Chloé 27:00](https://youtu.be/oANK-EZ4FaM?t=1620). Son prix : si le plan est sombre ou teinté, ils travaillent sur ce défaut. Dans ce cas, reviens à la série.
 3. **Bloc parallèle 2 (`RELIGHT`)** : deux ou trois *Power Windows* pour assombrir les bords et diriger le regard vers le sujet [Chloé 29:57](https://youtu.be/oANK-EZ4FaM?t=1797).
 4. **`LOOK`** : ambiance créative ou LUT conçue pour *DaVinci Wide Gamut* [Chloé 30:48](https://youtu.be/oANK-EZ4FaM?t=1848) [Chloé 53:31](https://youtu.be/oANK-EZ4FaM?t=3211).
 5. **`EFFETS`** : texture et grain, toujours placés en fin de chaîne créative [Chloé 55:07](https://youtu.be/oANK-EZ4FaM?t=3307).

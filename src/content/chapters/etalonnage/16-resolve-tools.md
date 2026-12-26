@@ -20,7 +20,7 @@ La version gratuite a tout ce qu'il faut pour étalonner :
 - `ColorSlice`, comme le confirme Chloé [Chloé](https://youtu.be/Me3PD5wElAs), et le `Color Warper` avec `Chroma Warp`
 - le `Qualifier` et les `Power Windows`
 - `ColorTone Diffuser` [Manuel Resolve 21, p. 3625](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-- les LUT *Film Looks*, qui attendent un signal `Cineon Film Log` [Chloé 4:33](https://youtu.be/NBIe2u5bczc?t=273)
+- les LUT *Film Looks*, qui attendent un signal `Rec.709 / Cineon Film Log` [Chloé 4:33](https://youtu.be/NBIe2u5bczc?t=273)
 
 Il faut **Studio** pour `Magic Mask` [Manuel Resolve 21, p. 3339](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf), `Film Look Creator` [Manuel Resolve 21, p. 3630](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) et la réduction de bruit [Blackmagic, fonctions Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf).
 

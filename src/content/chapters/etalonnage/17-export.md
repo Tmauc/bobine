@@ -42,7 +42,7 @@ Le bon réglage dépend de qui reçoit le fichier :
 - **Télévision ou publicité TV** : `Rec.709` / `Gamma 2.4`. Chloé ignore alors le décalage qu'elle voit dans QuickTime, et livre un fichier conforme. [Chloé 6:12](https://youtu.be/LnICPQ9vZII?t=372)
 - **Quelqu'un travaille encore l'image après toi** : `Gamma 2.4` (TV) ou `Gamma 2.2` (web). [Chloé 7:26](https://youtu.be/LnICPQ9vZII?t=446)
 - **Livraison finale web gérée seul sur Mac** : `Rec.709 (Scene)`. [Chloé 7:49](https://youtu.be/LnICPQ9vZII?t=469)
-- **Salle de cinéma (DCP)** : Chloé a utilisé les deux approches, mais préfère sortir directement en **P3** si elle le contrôle en salle. [Chloé 64:28](https://youtu.be/qBv4stfM8gU?t=3868) [Chloé 65:11](https://youtu.be/qBv4stfM8gU?t=3911)
+- **Salle de cinéma (DCP)** : Chloé a utilisé les deux approches, mais préfère sortir directement en **P3** si elle le contrôle en salle. Le DCP lui-même code ensuite l'image en X'Y'Z', comme l'explique [livrer](/etalonnage/livrer-web-client-festival). [Chloé 64:28](https://youtu.be/qBv4stfM8gU?t=3868) [Chloé 65:11](https://youtu.be/qBv4stfM8gU?t=3911)
 
 ## Exporter pour le web, pas à pas, sur Mac
 

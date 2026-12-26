@@ -97,7 +97,7 @@ test.describe(`${SITE_CONFIG.name} E2E, i18n, security & WCAG 2.2 AA`, () => {
     await page.goto("/effets");
     const rows = page.locator("#effects li:visible");
     const count = await rows.count();
-    await page.locator('select[name="studio"]').selectOption("true");
+    await page.locator('select[name="difficulty"]').selectOption("3");
     expect(await rows.count()).toBeGreaterThan(0);
     expect(await rows.count()).toBeLessThan(count);
     await page.getByRole("button", { name: "Réinitialiser" }).click();

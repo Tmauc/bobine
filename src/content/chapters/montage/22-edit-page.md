@@ -14,7 +14,7 @@ Avant chaque clic, tu sauras dire ce qui va bouger dans ta timeline et ce qui re
 
 ## Avant de toucher
 
-1. Ouvre la page **Edit** (Maj + 4).
+1. Ouvre la page **Edit** dans la barre du bas.
 2. Clic droit sur ta timeline dans le Media Pool, *Duplicate Timeline*. [Manuel Resolve 21, p. 864](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Une copie apparaît : garde l'original intact.
 3. Vérifie que tu vois deux viewers : la **source** à gauche (le rush), la **timeline** à droite (le montage). Avec un seul viewer, les sept poses marchent quand même, mais tu te perdras plus vite.
 

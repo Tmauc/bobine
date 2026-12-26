@@ -64,7 +64,7 @@
     {
       "title": "Aligner les niveaux",
       "actions": [
-        "Ouvre la page *Fairlight* (Maj + 7).",
+        "Ouvre la page *Fairlight* dans la barre du bas.",
         "Sélectionne les clips de voix, clic droit, *Normalize Audio Levels*, mode *True Peak*, référence −6 dBFS."
       ],
       "see": "Les sommets des formes d’onde sont à la même hauteur.",

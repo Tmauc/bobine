@@ -42,7 +42,7 @@
       "title": "Poser les trois plans",
       "actions": [
         "Importe les clips, crée une timeline, pose-les à la suite.",
-        "Ouvre la page *Color* (Maj + 6) et les scopes (*Workspace > Video Scopes > On*).",
+        "Ouvre la page *Color* dans la barre du bas, puis les scopes (*Workspace > Video Scopes > On*).",
         "Lis la scène : note ce qui saute à chaque coupe."
       ],
       "see": "Trois images nettement différentes, surtout à la lecture.",

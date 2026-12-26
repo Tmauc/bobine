@@ -57,7 +57,7 @@
       "title": "Importer et mesurer",
       "actions": [
         "Depuis le lien, ouvre le dossier AMIRA, puis les clips 24p. Si le partage ne répond pas, ARRI propose aussi un serveur FTP, décrit dans le document technique de sa page.",
-        "Importe les deux plans, crée une timeline avec le plan log, puis ouvre la page *Color* (Maj + 6).",
+        "Importe les deux plans, crée une timeline avec le plan log, puis ouvre la page *Color* dans la barre du bas.",
         "*Workspace > Video Scopes > On* pour afficher les scopes."
       ],
       "see": "L’image est grise et la forme d’onde reste tassée au milieu, loin du noir et du blanc.",

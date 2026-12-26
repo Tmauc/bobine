@@ -24,7 +24,7 @@ Tu n'as pas à choisir pour de bon. Les deux pages ouvrent la même timeline, av
 
 ## 1. Importer
 
-1. Clique sur la page **Cut** dans la barre du bas, ou fais Maj + 3. [Manuel Resolve 21, p. 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Tu vois le Media Pool à gauche, un seul viewer (l'écran de visionnage) et la timeline en bas.
+1. Clique sur la page **Cut** dans la barre du bas. Tu vois le Media Pool à gauche, un seul viewer (l'écran de visionnage) et la timeline en bas.
 2. En haut du Media Pool, clique sur *Import Media Folder* et choisis ton dossier de rushs. Le dossier devient un chutier (bin), un classeur de clips.
 3. Si Resolve propose de changer la cadence d'images du projet, clique sur *Change*, à condition que tes rushs soient bien à la cadence voulue. [Manuel Resolve 21, p. 673](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -91,7 +91,7 @@ Pour repérer les plans qui traînent, ouvre les options de la timeline et activ
 
 ## 5. Passer à la page Edit
 
-1. Clique sur **Edit** dans la barre du bas, ou Maj + 4.
+1. Clique sur **Edit** dans la barre du bas.
 2. Vérifie que la même timeline est ouverte : mêmes plans, même ordre.
 3. Si tu ne la vois pas, double-clique sur elle dans le Media Pool.
 

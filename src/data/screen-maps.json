@@ -4,7 +4,6 @@
     "section": "montage",
     "name": "Media",
     "title": "Page Media",
-    "keys": "Maj + 2",
     "page": 353,
     "summary": "Tu trouves tes fichiers sur le disque et tu les fais entrer dans le projet.",
     "zones": [
@@ -76,7 +75,6 @@
     "section": "montage",
     "name": "Cut",
     "title": "Page Cut",
-    "keys": "Maj + 3",
     "page": 655,
     "summary": "Tu assembles vite, avec un seul écran et deux timelines : tout le film en haut, le détail en bas.",
     "zones": [
@@ -189,7 +187,6 @@
     "section": "montage",
     "name": "Edit",
     "title": "Page Edit",
-    "keys": "Maj + 4",
     "page": 816,
     "summary": "Tu montes avec précision : le rush à gauche, le film à droite, les pistes en dessous.",
     "zones": [
@@ -302,7 +299,6 @@
     "section": "effets",
     "name": "Fusion",
     "title": "Page Fusion",
-    "keys": "Maj + 5",
     "page": 1326,
     "summary": "Tu fabriques un trucage ou un titre en reliant des boîtes. Rien ne se passe sur des pistes ici.",
     "zones": [
@@ -391,7 +387,6 @@
     "section": "etalonnage",
     "name": "Color",
     "title": "Page Color",
-    "keys": "Maj + 6",
     "page": 3098,
     "summary": "Tu choisis un plan au milieu, tu règles en bas, tu ranges tes réglages dans les nœuds en haut à droite.",
     "zones": [
@@ -496,7 +491,6 @@
     "section": "labo",
     "name": "Fairlight",
     "title": "Page Fairlight",
-    "keys": "Maj + 7",
     "page": 3817,
     "summary": "Tu mixes le son : les pistes au centre, les volumes à droite, les mesures en haut.",
     "zones": [
@@ -594,7 +588,6 @@
     "section": "montage",
     "name": "Deliver",
     "title": "Page Deliver",
-    "keys": "Maj + 8",
     "page": 4179,
     "summary": "Tu règles à gauche, tu envoies dans la file à droite, puis tu lances.",
     "zones": [

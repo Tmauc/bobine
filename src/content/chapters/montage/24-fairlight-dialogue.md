@@ -23,7 +23,7 @@ Toute la chaîne ci-dessous se fait en version gratuite, *Dialogue Leveler* comp
 1. Écoute la voix au casque, en entier, et note ce qui gêne : souffle, ronflement, sifflement, volume inégal, écho.
 2. L'écho d'une pièce ne se retire pas proprement avec ces outils. S'il est fort, réenregistre : Maxime recommande de se mettre sous une couette. [Pile et Face 2:46](https://youtu.be/X7E95hAIJ3M?t=166)
 3. Monte d'abord : retire les silences, les hésitations et les bruits de bouche sur la page Edit.
-4. Ouvre la page **Fairlight** (Maj + 7). [Manuel Resolve 21, p. 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les pistes sont en haut, le mixeur à droite : une tranche par piste.
+4. Clique sur la page **Fairlight** dans la barre du bas. Les pistes sont en haut, le mixeur à droite : une tranche par piste.
 
 **Le mixeur n'apparaît pas ?** Affiche-le par le bouton *Mixer* de la barre du haut. [Manuel Resolve 21, p. 3818](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

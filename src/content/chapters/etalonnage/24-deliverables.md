@@ -1,0 +1,110 @@
+---
+title: "Livrer : web, client, festival"
+description: "Prépare le bon fichier pour YouTube, un client, la télévision ou un festival : image, son, sous-titres et contrôle avant l'envoi, avec les exigences publiées."
+slug: "livrer-web-client-festival"
+guide: "grading"
+track: "Gérer la couleur jusqu'au bout"
+order: 24
+level: 2
+updated: "2026-12-26"
+---
+
+À la fin, tu auras un fichier par destination, avec la bonne image, le bon niveau sonore et les bons sous-titres.
+
+Une règle passe avant toutes les autres : **si le destinataire a une fiche technique, elle gagne.** Demande-la avant de commencer, pas la veille.
+
+L'exemple est inventé : un court métrage de six minutes. Il part sur YouTube, chez la personne qui l'a commandé, et dans un festival.
+
+![Un master, un export par destination](diagram:delivery-map)
+
+## Le tableau par destination
+
+Relevé le 26 décembre 2026.
+
+| Destination | Image | Son |
+|---|---|---|
+| YouTube | MP4, H.264, Rec.709, cadence du tournage | AAC, 48 kHz |
+| Client | Master peu compressé et copie légère | Selon sa fiche |
+| Télévision en Europe | Rec.709, gamma 2,4 | -23 LUFS, crête à -1 dBTP au plus |
+| Netflix, commande | Selon le cahier des charges | Dialogues à -27 LKFS, crête vers -2 dBTP |
+| Festival de Clermont-Ferrand | DCP non chiffré | Toutes les salles n'ont pas le 5.1 |
+| Berlinale | DCP ou ProRes | Selon sa page technique |
+
+**LUFS** et **LKFS** désignent la même mesure du niveau perçu sur la durée. **dBTP** mesure la crête réelle.
+
+Sources : [YouTube](https://support.google.com/youtube/answer/1722171?hl=fr), [EBU R 128](https://tech.ebu.ch/docs/r/r128.pdf), [Netflix, mixage](https://partnerhelp.netflixstudios.com/hc/en-us/articles/360001794307-Netflix-Sound-Mix-Specifications-Best-Practices-v1-6), [Clermont-Ferrand 2027](https://www.lecourt-clermont.org/wp-content/uploads/2026/06/FR-Reglement-international-2027.pdf), [Berlinale](https://www.berlinale.de/en/film-entry/technical-specifications/festival-media.html).
+
+## YouTube
+
+Sur la page Deliver, le préréglage **YouTube** produit un MP4 en H.264, profil High, avec un son AAC, à la cadence de la timeline. La case *Normalize Audio* ajuste le niveau. [Manuel Resolve 21, p. 4187](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+Débits vidéo que [YouTube recommande](https://support.google.com/youtube/answer/1722171?hl=fr) en SDR :
+
+| Définition | 24 à 30 images | 48 à 60 images |
+|---|---|---|
+| 1080p | 8 Mbit/s | 12 Mbit/s |
+| 2160p | 35 à 45 Mbit/s | 53 à 68 Mbit/s |
+
+La page de YouTube ne donne pas de niveau sonore. Le manuel de Resolve indique une cible de -14 LUFS pour YouTube. [Manuel Resolve 21, p. 4140](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+Vertical : vois [monter pour l'écran vertical](/montage/monter-pour-l-ecran-vertical). HDR : vois [HDR](/etalonnage/hdr-comprendre-avant-de-livrer).
+
+## Un client
+
+Envoie deux fichiers, c'est notre conseil :
+
+- un **master** en ProRes 422 HQ ou DNxHR, qu'on pourra recompresser plus tard
+- une **copie de visionnage** en H.264, qui s'ouvre partout
+
+Demande où l'image sera vue. Pour la télévision, Chloé sort en gamma 2,4 [Chloé 68:00](https://youtu.be/qBv4stfM8gU?t=4080), pour les réseaux sociaux en gamma 2,2. [Chloé 68:20](https://youtu.be/qBv4stfM8gU?t=4100) Les étiquettes de couleur et le décalage sur Mac sont traités dans [exporter sans mauvaise surprise](/etalonnage/exporter-sans-mauvaise-surprise).
+
+## Un festival
+
+À Clermont-Ferrand, un film sélectionné se livre en **DCP**, le paquet de fichiers des salles de cinéma, **non chiffré**. Les sous-titres anglais sont obligatoires, **non incrustés**, au format XML ou MXF dans le DCP, avec le fichier SRT en plus. [Règlement 2027](https://www.lecourt-clermont.org/wp-content/uploads/2026/06/FR-Reglement-international-2027.pdf)
+
+La Berlinale accepte aussi le ProRes 422, 422 HQ ou 4444, en 1920 × 1080 ou 2K, progressif, à 23,98, 24, 25 ou 29,97 images par seconde. En ProRes, les sous-titres doivent être incrustés. [Berlinale](https://www.berlinale.de/en/film-entry/technical-specifications/festival-media.html)
+
+Deux festivals, deux règles opposées sur les sous-titres. Lis celle de l'année.
+
+### Fabriquer un DCP
+
+- **Studio** : format **DCP** sur la page Deliver, sans chiffrement. Le bouton *Edit* à côté du nom compose un nom aux normes. [Manuel Resolve 21, p. 4221 et 4222](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+- **Version gratuite** : l'export DCP intégré n'y est pas. Le manuel signale une version d'essai d'*easyDCP*, avec des limites. Sinon, envoie un master à un laboratoire. [Manuel Resolve 21, p. 4229](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+Un DCP cinéma ne part pas d'une image web : la couleur passe en P3. Quand c'est possible, Chloé préfère contrôler une sortie P3 en salle. [Chloé 64:40](https://youtu.be/qBv4stfM8gU?t=3880) Fais tester ton DCP dans une salle avant l'échéance.
+
+## Le son
+
+1. Page Fairlight, réglages du projet : choisis la cible de l'indicateur de **loudness**.
+2. Remets la mesure à zéro, lis le film **en entier**, note la valeur *Integrated* et la crête.
+3. Corrige dans le mixage.
+
+L'indicateur propose des normes toutes prêtes, dont *EBU R128*, *Netflix* et *YouTube*. [Manuel Resolve 21, p. 4135 à 4137](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La page Deliver sait aussi normaliser à l'export, sortie par sortie. [Manuel Resolve 21, p. 4206](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Un réglage global ne répare pas une voix noyée sous la musique : voir [musique et sound design](/montage/musique-et-sound-design).
+
+## Les sous-titres
+
+Dans les réglages de rendu, coche **Export Subtitle**, puis choisis : fichier séparé (SRT, WebVTT, IMSC1 ou DFXP), ou **Burn into video** pour les incruster. [Manuel Resolve 21, p. 4205](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+## Contrôler avant d'envoyer
+
+Regarde **le fichier rendu**, pas la timeline, du début à la fin, avec un autre lecteur. Cherche une image noire, un titre coupé, un sous-titre en retard, un son qui sature. Vérifie le nom, la durée et la taille.
+
+Pour notre court : une copie YouTube, un master et une copie légère pour la commande, un DCP avec SRT pour le festival. Quatre lignes dans la file de rendu, quatre contrôles.
+
+## Erreurs fréquentes
+
+| Ce que tu vois | Cause | Remède |
+|---|---|---|
+| Fichier refusé | Fiche technique non lue | Repars de la fiche |
+| Son jugé trop fort ou trop faible | Niveau réglé à l'oreille | Mesure le film entier |
+| Sous-titres en double | Incrustés et fichier joint | Choisis selon la destination |
+| Image saccadée | Cadence changée à l'export | Garde celle de la timeline |
+| Couleurs ternes en salle | Master web envoyé au DCP | Sors une version pour le cinéma |
+
+## Avant d'envoyer
+
+- [ ] La fiche du destinataire est lue et suivie
+- [ ] Un rendu et un nom clair par destination
+- [ ] Niveau mesuré sur le film entier
+- [ ] Sous-titres au bon format
+- [ ] Fichier rendu regardé en entier

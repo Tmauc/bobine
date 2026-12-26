@@ -28,7 +28,9 @@ export function mountFeatureTable(): void {
   const query = form.querySelector<HTMLInputElement>('input[name="q"]');
   if (query) query.value = new URLSearchParams(location.search).get("q") ?? "";
   form.addEventListener("input", update);
-  form.addEventListener("submit", (event) => event.preventDefault());
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+  });
   form.addEventListener("reset", () => {
     setTimeout(update);
   });

@@ -19,7 +19,7 @@ Les noms de menus sont ceux du manuel, en anglais. Pour les retrouver à l'ident
 
 ## Cut ou Edit ?
 
-La page *Cut* sert à assembler vite : un sujet court, une vidéo web, un premier ours (la première version complète, encore brute). Le manuel la recommande aussi pour débuter. [Manuel Resolve 21, p. 654](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La page *Edit* donne plus de contrôle : pistes son et image séparées, raccord précis, plusieurs façons de poser un plan.
+La page *Cut* sert à assembler vite : un sujet court, une vidéo web, un premier ours (la première version complète, encore brute). Le manuel la recommande aussi pour débuter. [Manuel Resolve 21, p. 654](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La page *Edit* donne plus de contrôle : pistes son et image séparées, raccord précis, plusieurs façons de poser un plan. Voir [la page Edit](/montage/la-page-edit-en-profondeur).
 
 Tu n'as pas à choisir pour de bon. Les deux pages ouvrent la même timeline, avec le même contenu. [Manuel Resolve 21, p. 662](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

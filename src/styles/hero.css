@@ -1,11 +1,36 @@
+/* The first screen names the software, then lets the cut roll. */
+.opening {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: calc(100svh - var(--header));
+  min-height: 38rem;
+}
+.opening-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-1) var(--sp-5);
+  padding: var(--sp-2) var(--gut) var(--sp-4);
+}
+.opening-line h1 {
+  font-size: var(--fs-h3);
+  font-weight: 750;
+  font-stretch: 90%;
+  line-height: 1.1;
+}
+.opening-line a {
+  text-decoration: underline;
+  text-decoration-color: var(--editing);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
 .hero {
   --cut: 46%;
   --wave: clamp(3.5rem, 13svh, 9rem);
   position: relative;
   display: grid;
   grid-template-rows: 1fr auto;
-  height: calc(100svh - var(--header));
-  min-height: 34rem;
   overflow: hidden;
   user-select: none;
 }

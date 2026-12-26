@@ -54,6 +54,13 @@
   color: var(--on-flat);
 }
 
+.effect-note {
+  padding: var(--sp-3) var(--gut) var(--sp-3) var(--sp-4);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
 .effect-body {
   display: grid;
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);

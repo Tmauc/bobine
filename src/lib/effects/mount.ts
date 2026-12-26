@@ -16,14 +16,20 @@ function nearScreen(nodes: Iterable<HTMLElement>, start: (node: HTMLElement) => 
   for (const node of nodes) observer.observe(node);
 }
 
+/** The still or the name underneath takes over. */
+function drop(canvas: HTMLCanvasElement, error: unknown): void {
+  console.error(`Demo ${canvas.dataset.demo ?? ""} failed`, error);
+  canvas.remove();
+}
+
 function preview(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
   mount(canvas, id, {
     target: canvas.closest("a") ?? canvas,
     onReady() {
       canvas.dataset.ready = "";
     },
-    onError() {
-      canvas.remove();
+    onError: (error) => {
+      drop(canvas, error);
     },
   });
 }
@@ -42,8 +48,8 @@ function player(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
       if (range) range.value = String(position);
       if (button) button.textContent = playing ? "Pause" : "Lire";
     },
-    onError() {
-      canvas.remove();
+    onError: (error) => {
+      drop(canvas, error);
     },
   });
   range?.addEventListener("input", () => {

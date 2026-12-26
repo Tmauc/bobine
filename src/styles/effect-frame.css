@@ -10,6 +10,7 @@
   min-width: 0;
 }
 .effect-frame canvas[data-demo] {
+  object-fit: cover;
   position: absolute;
   inset: 0;
   width: 100%;

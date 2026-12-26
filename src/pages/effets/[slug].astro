@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from "astro:content";
 import EffectFrame from "../../components/effects/EffectFrame.astro";
 import EffectTile from "../../components/effects/EffectTile.astro";
 import CitedClips from "../../components/effects/CitedClips.astro";
+import demoNotes from "../../data/demo-notes.json" with { type: "json" };
 import { hasPicture } from "../../data/effect-stills";
 import Layout from "../../layouts/Layout.astro";
 import { typeset } from "../../lib/content/typeset";
@@ -24,6 +25,8 @@ export async function getStaticPaths() {
 }
 const { effect, related } = Astro.props;
 const longest = Math.max(...effect.name.split(/[\s-]/).map((word) => word.length));
+const notes: Partial<Record<string, string>> = demoNotes;
+const note = effect.demo && notes[effect.slug];
 const pictured = hasPicture(effect);
 const difficulty = ["Facile", "Difficulté moyenne", "Difficile"][effect.difficulty - 1];
 const status = {
@@ -58,6 +61,7 @@ const status = {
             <input type="range" min="0" max="1" step="0.001" value="0" aria-label="Position" />
           </div>
         )}
+        {note && <p class="effect-note">{typeset(note)}</p>}
       </div>
     )}
   </header>

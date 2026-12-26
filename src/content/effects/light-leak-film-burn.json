@@ -84,5 +84,6 @@
       "confident": true
     }
   ],
+  "demo": "transition-leak",
   "related": []
 }

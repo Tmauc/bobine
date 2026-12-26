@@ -49,11 +49,14 @@ Convertis et équilibre chaque plan sans aucun style, avec [la correction primai
 
 ## 3. Une ambiance par section
 
-Le plus simple à retoucher : des **Adjustment clips**. Sur la page Edit, prends *Adjustment Clip* dans la bibliothèque d'effets et pose-en un au-dessus de chaque couplet et de chaque refrain. Sur la page Color, étalonne-le comme un plan : son réglage s'applique à tout ce qui est dessous. [Manuel Resolve 21, p. 3437 et 3438](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Fais **un groupe par section** : les plans des couplets dans l'un, ceux des refrains dans l'autre, avec *Add Into New Group*. [Manuel Resolve 21, p. 3439](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-- Une retouche du refrain change d'un coup tous les plans qu'il couvre.
-- Cale le début et la fin du clip d'effet sur les coupes, jamais au milieu d'un plan, sauf effet voulu sur un temps fort.
-- La conversion de sortie doit passer **après** lui : place-la au niveau *Timeline*. [Manuel Resolve 21, p. 3441](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+- La conversion d'entrée va en *Group Pre-Clip*, la même dans chaque groupe.
+- La base reste au niveau *Clip*.
+- Le style va en *Group Post-Clip* : une retouche change toute la section.
+- La conversion de sortie va au niveau *Timeline*, qui passe en dernier. [Manuel Resolve 21, p. 3441](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+Tes groupes servent déjà à séparer deux caméras ? Pose alors un **Adjustment clip** au-dessus de chaque section et étalonne-le comme un plan : son réglage s'applique à tout ce qui est dessous. Cale ses bords sur les coupes. [Manuel Resolve 21, p. 3437 et 3438](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Le manuel ne précise pas son ordre face au niveau *Timeline* : juge toujours sur l'image finale.
 
 Pour séparer ombres et lumières, les trois méthodes du *split tone* sont dans [construire un look](/etalonnage/construire-un-look). Essaie d'abord les extrêmes sur une image, pour savoir jusqu'où tu veux aller :
 
@@ -84,7 +87,7 @@ Exporte selon la destination avec [livrer](/etalonnage/livrer-web-client-festiva
 | Ce que tu vois | Cause | Remède |
 |---|---|---|
 | Visage en aplat rouge ou bleu | Canal écrêté par la LED et le look | Calme cette teinte avant le look |
-| Saut de couleur en plein refrain | Adjustment clip mal calé | Aligne ses bords sur les coupes |
+| Saut de couleur en plein refrain | Plan rangé dans le mauvais groupe | Change-le de groupe |
 | Ambiance qui disparaît à l'export | Variante non sélectionnée | Vérifie la version active de chaque plan |
 | Plaques sur la peau | *Qualifier* serré sur du 8 bits | Passe au *Color Warper* |
 | Chaque plan a son look | Style posé plan par plan | Un réglage par section |

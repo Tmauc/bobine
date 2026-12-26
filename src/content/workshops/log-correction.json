@@ -70,7 +70,8 @@
         "Ajoute un nœud série : Option + S (Alt + S). Nomme-le *CST*.",
         "Dépose dessus l’effet *Color Space Transform* (*Resolve FX Color*).",
         "En entrée, choisis les entrées ARRI et Log C3. En sortie, *Rec.709* et *Gamma 2.4*. *Tone Mapping* sur *DaVinci*.",
-        "Vérifie que la gestion de couleur du projet n’est pas déjà activée."
+        "Vérifie que la gestion de couleur du projet n’est pas déjà activée.",
+        "Garde *CST* en dernier : toutes tes corrections se font avant lui, sur l’image log."
       ],
       "see": "Les noirs descendent, les blancs montent, les couleurs de l’aile reviennent.",
       "pages": [3457, 3613, 3614],
@@ -80,7 +81,7 @@
       "title": "Régler l’exposition avant la conversion",
       "actions": [
         "Sélectionne le premier nœud, avant *CST*.",
-        "Avec la roue principale de *Gain* ou *Offset*, place les zones claires sous le haut de la forme d’onde."
+        "Avec la roue principale d’*Offset*, place les zones claires sous le haut de la forme d’onde. En log, décaler tout le signal revient presque à ouvrir ou fermer le diaphragme. *Gain* changerait aussi le contraste."
       ],
       "see": "Les fenêtres sont très claires mais gardent du détail, et le sol n’est pas laiteux.",
       "pages": [],
@@ -91,7 +92,7 @@
       "actions": [
         "Affiche la parade RVB.",
         "Regarde le mur blanc entre les fenêtres : les trois couleurs doivent arriver à la même hauteur.",
-        "Corrige avec *Temp* et *Tint*."
+        "Toujours sur le premier nœud, corrige avec *Temp* et *Tint*. Tu regardes le résultat après *CST*, tu règles avant."
       ],
       "see": "Le mur est blanc, sans voile bleu, vert ni orangé.",
       "pages": [],
@@ -100,12 +101,13 @@
     {
       "title": "Poser contraste et saturation",
       "actions": [
-        "Ajoute un nœud après *CST*.",
-        "Règle *Contrast* et *Pivot* par petites touches, puis la saturation.",
+        "Sélectionne *CST* et fais Maj + S : un nœud s’ajoute juste **avant** lui. Nomme-le *CONTRASTE*.",
+        "Mets *Pivot* vers 0,391, le gris moyen du Log C3, puis monte *Contrast* par petites touches. Règle la saturation ensuite.",
+        "Ne travaille pas après *CST* : l’image y est déjà réduite à ce que montre l’écran, et les blancs que la conversion a tassés ne reviennent plus.",
         "Active et désactive le nœud avec Cmd + D (Ctrl + D) pour juger."
       ],
       "see": "L’avion se détache du fond et la pancarte « Rumpler » reste lisible.",
-      "pages": [3454],
+      "pages": [3200, 3454, 3457],
       "chapter": "grading/7"
     },
     {
@@ -113,7 +115,8 @@
       "actions": [
         "Place le plan de référence dans la timeline, clic droit sur le viewer, *Grab Still*.",
         "Reviens au plan log, double-clique l’image dans la *Gallery* : un volet les sépare.",
-        "Pour la LUT : *Project Settings*, *Color Management*, *Open LUT Folder*, copie le fichier, puis *Update Lists*."
+        "Pour la LUT : *Project Settings*, *Color Management*, *Open LUT Folder*, copie le fichier, puis *Update Lists*.",
+        "La LUT fait déjà toute la conversion. Coupe *CST* et *CONTRASTE*, puis applique-la sur un nouveau nœud à la fin. Jamais *CST* et la LUT ensemble."
       ],
       "see": "Les deux côtés du volet sont proches en exposition et en couleur. Des écarts restent normaux : la caméra a son propre rendu.",
       "pages": [157, 3393, 3396],
@@ -123,7 +126,7 @@
   "troubleshooting": [
     {
       "problem": "L’image est brûlée ou très saturée après le CST",
-      "fix": "Le plan est converti deux fois : coupe la gestion de couleur du projet, ou retire l’effet."
+      "fix": "Le plan est converti deux fois : coupe la gestion de couleur du projet, ou garde soit *CST*, soit la LUT."
     },
     {
       "problem": "L’image reste délavée",
@@ -139,6 +142,7 @@
     }
   ],
   "criteria": [
+    "*CST* est le dernier nœud actif : exposition, balance et contraste sont avant lui.",
     "Le mur blanc donne trois traces au même niveau dans la parade.",
     "Sur la forme d’onde, seule la verrière touche le haut.",
     "Autour du moteur, tu distingues encore des pièces dans les ombres.",

@@ -1,7 +1,7 @@
 ---
 title: "Nettoyer une voix dans Fairlight"
 seoTitle: "Nettoyer une voix dans Fairlight, version gratuite"
-description: "Une chaîne pas à pas, dans l'ordre où le son la traverse, avec des repères à l'oreille et aux mesures, en version gratuite."
+description: "Une chaîne pas à pas, le bruit d'abord, avec des repères à l'oreille et aux mesures, en version gratuite."
 slug: "nettoyer-une-voix-dans-fairlight"
 guide: "editing"
 track: "Resolve pas à pas"
@@ -33,21 +33,16 @@ Toute la chaîne ci-dessous se fait en version gratuite, *Dialogue Leveler* comp
 
 1. Sélectionne tous les clips de la piste voix.
 2. Clic droit, *Normalize Audio Levels*.
-3. Choisis le mode *True Peak* et un niveau de référence de **−6 dBFS**, un bon point de départ.
-4. Valide. Les formes d'onde ont des sommets de même hauteur.
+3. Choisis un mode de **sonie** (*loudness*), comme *BS.1770-4*, et une référence de **−18 LUFS**, un point de départ pour le web.
+4. Mets *Set Level* sur *Independent*, pour que chaque clip soit réglé à part. Valide.
 
-C'est un réglage de volume, sans aucune dynamique : les passages les plus forts de chaque clip arrivent au même niveau. [Manuel Resolve 21, p. 3997](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) **Une phrase reste faible ?** Elle est faible au milieu d'un clip fort : coupe-la et normalise-la à part.
+La sonie mesure le volume **perçu**. Les clips s'accordent donc à l'oreille, même si leurs pics diffèrent. C'est un réglage de volume, sans aucune dynamique. **Un clip touche le haut du mètre ?** Baisse la référence.
 
-## 2. Lisser avec Dialogue Leveler
+**Et le mode *True Peak* ?** Il aligne le pic le plus haut de chaque clip. Un « p » qui claque suffit alors à laisser toute la phrase trop basse. Garde-le pour empêcher un clip de saturer, pas pour accorder des phrases. [Manuel Resolve 21, p. 3997 et 3998](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) **Une phrase reste faible ?** Elle est faible au milieu d'un clip fort : coupe-la et normalise-la à part.
 
-1. Clique sur l'en-tête de la piste voix, puis ouvre l'*Inspector*, onglet *Audio*.
-2. Active *Dialogue Leveler* (un réglage de piste, les *Track FX*). [Manuel Resolve 21, p. 3985](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-3. Garde le préréglage *Allow wider dynamics*, celui par défaut.
-4. Coche *Lift Soft Dialogue*, que le manuel juge souvent le plus utile : il remonte les phrases basses. [Manuel Resolve 21, p. 4092](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+## 2. Retirer le bruit
 
-À l'oreille : les mots de fin de phrase sont enfin audibles. **Le souffle monte entre les phrases ?** Essaie *Background Reduction*, ou décoche *Lift Soft Dialogue*. [Manuel Resolve 21, p. 4093](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-
-## 3. Retirer le bruit
+Le bruit d'abord : tout ce qui remonte ensuite les passages faibles le remonterait aussi. Le manuel conseille le même ordre. [Manuel Resolve 21, p. 4015](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 1. Dans la tranche de la piste, sous *Effects*, clique sur **+**.
 2. Choisis *Fairlight FX > Noise Reduction*. [Manuel Resolve 21, p. 4014](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
@@ -60,6 +55,15 @@ C'est un réglage de volume, sans aucune dynamique : les passages les plus forts
 
 **Un bourdonnement fixe ?** Ajoute *De-Hummer*, sur 50 Hz, la fréquence du réseau électrique en France. *Listen to Hum only* permet de vérifier. [Manuel Resolve 21, p. 4102](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
+## 3. Lisser avec Dialogue Leveler
+
+1. Clique sur l'en-tête de la piste voix, puis ouvre l'*Inspector*, onglet *Audio*.
+2. Active *Dialogue Leveler* (un réglage de piste, les *Track FX*). [Manuel Resolve 21, p. 3985](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+3. Garde le préréglage *Allow wider dynamics*, celui par défaut.
+4. Coche *Lift Soft Dialogue*, que le manuel juge souvent le plus utile : il remonte les phrases basses. [Manuel Resolve 21, p. 4092](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+À l'oreille : les mots de fin de phrase sont enfin audibles. Dans la tranche, *Dialogue Leveler* passe toujours avant les effets ajoutés avec **+**. [Manuel Resolve 21, p. 4011](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Réécoute donc ta réduction de bruit une fois qu'il est actif. **Le souffle monte entre les phrases ?** Essaie *Background Reduction*, ou décoche *Lift Soft Dialogue*. [Manuel Resolve 21, p. 4093](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
 ## 4. Calmer les « s »
 
 1. Ajoute *De-Esser* par **+**, après la réduction de bruit.
@@ -69,7 +73,19 @@ C'est un réglage de volume, sans aucune dynamique : les passages les plus forts
 
 **Ça zozote ?** Trop de *Amount*.
 
-## 5. Compresser
+## 5. Couper les graves, puis égaliser
+
+1. Avec le bouton *Effects Order* de la tranche, place *EQ* avant *Dynamics*. [Manuel Resolve 21, p. 4015](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+2. Double-clique sur le petit graphe *EQ* de la tranche. [Manuel Resolve 21, p. 4022](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+3. Active la bande 1, coupée par défaut, et choisis *High Pass* (coupe-bas) vers 80 Hz. [Manuel Resolve 21, p. 4024](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+4. Voix sourde : baisse un peu vers 200 à 400 Hz.
+5. Manque de clarté : monte un peu vers 3 à 5 kHz.
+
+Ces fréquences sont des points de départ, à régler à l'oreille.
+
+**Pourquoi changer l'ordre ?** Par défaut, une tranche traite les effets, puis *Dynamics*, puis *EQ*. Les graves inutiles, un pas ou un camion, feraient alors réagir le compresseur. Les deux ordres existent : garde celui d'usine si tu égalises beaucoup, car l'égaliseur change aussi la réaction du compresseur.
+
+## 6. Compresser
 
 Un compresseur réduit l'écart entre les sons forts et faibles. Il ne règle pas les aigus.
 
@@ -81,17 +97,6 @@ Un compresseur réduit l'écart entre les sons forts et faibles. Il ne règle pa
 6. Active *Limiter* pour bloquer les pics restants. [Manuel Resolve 21, p. 4022](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Tu préfères partir d'un réglage tout fait ? Le menu des préréglages de la fenêtre en propose. [Manuel Resolve 21, p. 4018](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime les essaie un par un et compare. [Pile et Face 10:41](https://youtu.be/X7E95hAIJ3M?t=641) **La voix est plate et fatigante ?** Trop de compression : remonte *Threshold*.
-
-## 6. Égaliser
-
-1. Double-clique sur le petit graphe *EQ* de la tranche. [Manuel Resolve 21, p. 4022](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-2. Active la bande 1, coupée par défaut, et choisis *High Pass* (coupe-bas) vers 80 Hz. [Manuel Resolve 21, p. 4024](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-3. Voix sourde : baisse un peu vers 200 à 400 Hz.
-4. Manque de clarté : monte un peu vers 3 à 5 kHz.
-
-Ces fréquences sont des points de départ, à régler à l'oreille.
-
-L'ordre par défaut d'une tranche est effets, *Dynamics*, puis *EQ*. [Manuel Resolve 21, p. 4015](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Si les graves font réagir le compresseur, change-le avec le bouton *Effects Order*.
 
 ## 7. Comparer, puis mesurer
 
@@ -117,7 +122,8 @@ Le manuel donne −14 LUFS pour YouTube. [Manuel Resolve 21, p. 4044](https://do
 
 ## Contrôle
 
-- [ ] La voix est montée, puis normalisée
+- [ ] La voix est montée, puis normalisée en sonie
+- [ ] Le bruit et les graves inutiles partent avant la compression
 - [ ] Aucune syllabe mangée par la réduction de bruit
 - [ ] Les « s » ne piquent pas au casque
 - [ ] La sonie est mesurée sur la vidéo entière

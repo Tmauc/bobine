@@ -65,21 +65,21 @@
       "title": "Aligner les niveaux",
       "actions": [
         "Ouvre la page *Fairlight* dans la barre du bas.",
-        "Sélectionne les clips de voix, clic droit, *Normalize Audio Levels*, mode *True Peak*, référence −6 dBFS."
+        "Sélectionne les clips de voix, clic droit, *Normalize Audio Levels*, un mode de sonie comme *BS.1770-4*, référence −18 LUFS, *Set Level* sur *Independent*."
       ],
-      "see": "Les sommets des formes d’onde sont à la même hauteur.",
-      "pages": [1141, 3997],
+      "see": "Rien de spectaculaire à l’image, mais à l’oreille chaque phrase arrive au même volume.",
+      "pages": [1141, 3997, 3998],
       "chapter": "editing/24"
     },
     {
-      "title": "Lisser puis débruiter",
+      "title": "Débruiter puis lisser",
       "actions": [
-        "Clique sur l’en-tête de la piste voix, ouvre l’*Inspector*, onglet *Audio*, et active *Dialogue Leveler*.",
         "Dans la tranche du mixeur, sous *Effects*, ajoute *Fairlight FX > Noise Reduction*, préréglage *De-Hiss*.",
-        "Coche *Listen to Noise Only* : tu ne dois reconnaître aucune syllabe. Décoche ensuite."
+        "Coche *Listen to Noise Only* : tu ne dois reconnaître aucune syllabe. Décoche ensuite.",
+        "Clique sur l’en-tête de la piste voix, ouvre l’*Inspector*, onglet *Audio*, et active *Dialogue Leveler*. Réécoute : si le souffle remonte, décoche *Lift Soft Dialogue*."
       ],
       "see": "Le souffle recule entre les phrases sans que la voix change de couleur.",
-      "pages": [3985, 4014, 4121, 4122],
+      "pages": [3985, 4014, 4015, 4092, 4121, 4122],
       "chapter": "editing/24"
     },
     {
@@ -94,14 +94,15 @@
       "chapter": "editing/24"
     },
     {
-      "title": "Compresser et égaliser",
+      "title": "Couper les graves puis compresser",
       "actions": [
-        "Double-clique sur le graphe *Dynamics*, active *Compressor*, ratio entre 2,5:1 et 3:1, puis baisse *Threshold* jusqu’à réduire les seuls pics.",
+        "Avec le bouton *Effects Order* de la tranche, place *EQ* avant *Dynamics* : les graves inutiles ne déclencheront pas le compresseur.",
         "Double-clique sur le graphe *EQ*, active la bande 1 en *High Pass* vers 80 Hz.",
+        "Double-clique sur le graphe *Dynamics*, active *Compressor*, ratio entre 2,5:1 et 3:1, puis baisse *Threshold* jusqu’à réduire les seuls pics.",
         "Ces valeurs sont des points de départ : juge à l’oreille."
       ],
       "see": "La voix reste au même niveau et le grondement grave a disparu.",
-      "pages": [4020, 4024],
+      "pages": [4015, 4020, 4024],
       "chapter": "editing/24"
     },
     {

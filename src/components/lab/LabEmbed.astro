@@ -1,0 +1,30 @@
+---
+import { labPath, labTools, type LabToolId } from "../../config/navigation";
+import LabModule from "./LabModule.astro";
+interface Props {
+  id: LabToolId;
+}
+const { id } = Astro.props;
+const { title, text } = labTools[id];
+---
+
+<section class="lab-embed" aria-label={"Labo, " + title}>
+  <p>{text}</p>
+  <LabModule id={id} />
+  <p class="lab-embed-link">
+    <a href={labPath(id)}>Ouvrir « {title} » dans le labo</a>
+  </p>
+</section>
+<style>
+  .lab-embed {
+    margin-block: 2.5em;
+  }
+  .lab-embed > p:first-child {
+    margin-bottom: 1em;
+    font-weight: 600;
+  }
+  .lab-embed-link {
+    margin-top: 0.8em;
+    font-size: var(--fs-small);
+  }
+</style>

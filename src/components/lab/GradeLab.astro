@@ -22,7 +22,7 @@ const sliders = [
 const presets = { neutral: "Neutre", warm: "Chaud", cool: "Froid", monochrome: "Noir et blanc" };
 ---
 
-<div class="lab" data-section="labo">
+<div class="lab" data-section="labo" data-tool="grade">
   <div class="lab-screen">
     <div class="lab-frame">
       <Still id={first} described class="lab-poster" />
@@ -83,6 +83,6 @@ const presets = { neutral: "Neutre", warm: "Chaud", cool: "Froid", monochrome: "
   )}
 </div>
 <script>
-  import { mountLabs } from "../../lib/lab/mount";
-  mountLabs();
+  import { startTools } from "../../lib/lab/start";
+  startTools();
 </script>

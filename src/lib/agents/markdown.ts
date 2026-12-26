@@ -1,3 +1,4 @@
+import { isLabTool, labPath } from "../../config/navigation";
 import { absolute, markdownPath, markdownTwin } from "./urls";
 
 export interface Doc {
@@ -44,8 +45,10 @@ export function plainMarkdown(body: string) {
   return body
     .replace(/!\[([^\]]*)\]\(diagram:[\w-]+\)/g, "> Schéma, visible sur la page web : $1")
     .replace(
-      /^::lab\{id="[a-z0-9-]+"\}$/gm,
-      "Module interactif, à ouvrir dans un navigateur : " + absolute("/labo"),
+      /^::lab\{id="([a-z0-9-]+)"\}$/gm,
+      (_, id: string) =>
+        "Module interactif, à ouvrir dans un navigateur : " +
+        absolute(isLabTool(id) ? labPath(id) : "/labo"),
     )
     .replace(/\]\((\/[^)#\s]*)(#[^)\s]*)?\)/g, (_, path: string, hash = "") => {
       return `](${absolute(markdownTwin(path) ?? path)}${String(hash)})`;

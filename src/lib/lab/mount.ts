@@ -22,7 +22,7 @@ function download(look: Look): void {
   URL.revokeObjectURL(link.href);
 }
 
-function start(root: HTMLElement): void {
+export function mount(root: HTMLElement): void {
   const canvas = root.querySelector<HTMLCanvasElement>(".lab-view");
   const parade = root.querySelector<HTMLCanvasElement>("[data-scope=parade]");
   const vectorscope = root.querySelector<HTMLCanvasElement>("[data-scope=vectorscope]");
@@ -58,26 +58,5 @@ function start(root: HTMLElement): void {
   });
   root.addEventListener("change", ({ target }) => {
     if (target instanceof HTMLInputElement && target.name === "plate") plate.src = target.value;
-  });
-}
-
-/** Start each grading desk the first time it comes close to the screen. */
-export function mountLabs(): void {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const { target, isIntersecting } of entries) {
-        if (!isIntersecting || !(target instanceof HTMLElement)) continue;
-        observer.unobserve(target);
-        try {
-          start(target);
-        } catch {
-          target.dataset.unavailable = "";
-        }
-      }
-    },
-    { rootMargin: "50%" },
-  );
-  document.querySelectorAll<HTMLElement>(".lab").forEach((lab) => {
-    observer.observe(lab);
   });
 }

@@ -1,5 +1,6 @@
 import { Marked, type Token } from "marked";
-import { createChapterParser } from "./markdown";
+import type { LabToolId } from "../../config/navigation";
+import { createChapterParser, labMarker } from "./markdown";
 import { getSources, type Reference } from "./sources";
 import { typeset } from "./typeset";
 
@@ -30,6 +31,29 @@ function split(tokens: Token[]): Part[] {
   return parts.filter(({ tokens: content }) => content.some(({ type }) => type !== "space"));
 }
 
+type Block = { html: string } | { lab: LabToolId };
+
+/** Text runs and lab modules in reading order: modules are components, not HTML strings. */
+function toBlocks(tokens: Token[], parse: (tokens: Token[]) => string): Block[] {
+  const blocks: Block[] = [];
+  let run: Token[] = [];
+  const flush = () => {
+    if (run.some(({ type }) => type !== "space")) blocks.push({ html: parse(run) });
+    run = [];
+  };
+  for (const token of tokens) {
+    const lab = labMarker(token);
+    if (!lab) {
+      run.push(token);
+      continue;
+    }
+    flush();
+    blocks.push({ lab });
+  }
+  flush();
+  return blocks;
+}
+
 export async function renderChapter(body: string) {
   const lookup = await getSources();
   const references = new Map<string, Reference>();
@@ -42,12 +66,12 @@ export async function renderChapter(body: string) {
   });
   const parts = split(new Marked().lexer(typeset(body))).map(({ id, title, tokens }) => {
     cited = [];
-    const html = parse(tokens);
+    const blocks = toBlocks(tokens, parse);
     const length = tokens.reduce((sum, { raw }) => sum + raw.length, 0);
     return {
       id,
       title,
-      html,
+      blocks,
       length,
       notes: Array.from(Map.groupBy(cited, (item) => item.source)),
     };

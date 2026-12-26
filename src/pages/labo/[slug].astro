@@ -1,0 +1,49 @@
+---
+import LabModule from "../../components/lab/LabModule.astro";
+import PageBand from "../../components/site/PageBand.astro";
+import { isLabTool, labTools } from "../../config/navigation";
+import { labNotes } from "../../data/lab-notes";
+import Layout from "../../layouts/Layout.astro";
+import "../../styles/lab-tool.css";
+export const prerender = true;
+export function getStaticPaths() {
+  return Object.keys(labTools)
+    .filter(isLabTool)
+    .map((id) => ({ params: { slug: labTools[id].slug }, props: { id } }));
+}
+const { id } = Astro.props;
+const { title, seoTitle, text } = labTools[id];
+const { tries, limits, chapters } = labNotes[id];
+---
+
+<Layout title={seoTitle} description={text} subject={{ heading: title }}>
+  <PageBand title={title} text={text} size="h1" />
+  <LabModule id={id} page />
+  <div class="pad lab-more">
+    <section>
+      <h2>À essayer</h2>
+      <ol>
+        {tries.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ol>
+    </section>
+    <section>
+      <h2>À savoir</h2>
+      <p>{limits}</p>
+    </section>
+    <section>
+      <h2>Pour comprendre</h2>
+      <ul>
+        {chapters.map(([href, label]) => (
+          <li>
+            <a href={href}>{label}</a>
+          </li>
+        ))}
+        <li>
+          <a href="/labo">Tous les outils du labo</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</Layout>

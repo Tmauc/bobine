@@ -1,4 +1,6 @@
+/* The desk adapts to its own width: full page, home or chapter column. */
 .lab {
+  container-type: inline-size;
   background: var(--well);
 }
 .lab-screen {
@@ -143,7 +145,7 @@
   outline-offset: -3px;
 }
 
-@media (max-width: 75rem) {
+@container (max-width: 75rem) {
   .lab-desk {
     grid-template-columns: minmax(0, 1fr);
     justify-items: start;
@@ -152,7 +154,7 @@
     width: 100%;
   }
 }
-@media (max-width: 45rem) {
+@container (max-width: 45rem) {
   .lab-screen {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto 8rem;

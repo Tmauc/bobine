@@ -4,6 +4,7 @@ import ChapterBand from "../../components/chapter/ChapterBand.astro";
 import MarginNotes from "../../components/chapter/MarginNotes.astro";
 import NextChapter from "../../components/chapter/NextChapter.astro";
 import Timeline from "../../components/chapter/Timeline.astro";
+import LabEmbed from "../../components/lab/LabEmbed.astro";
 import LinkGroups from "../../components/site/LinkGroups.astro";
 import SourceList from "../../components/SourceList.astro";
 import { guides } from "../../config/navigation";
@@ -11,8 +12,8 @@ import Layout from "../../layouts/Layout.astro";
 import { renderChapter } from "../../lib/content/chapter";
 import { listChapters, type Chapter } from "../../lib/content/guides";
 import { siteLinks } from "../../lib/content/siteLinks";
-import "../../styles/reading.css";
 import { mentionsStudio } from "../../lib/studio/areas";
+import "../../styles/reading.css";
 export const prerender = true;
 interface Props {
   chapter: Chapter;
@@ -39,10 +40,10 @@ export async function getStaticPaths() {
 const { chapter, body, next } = Astro.props;
 const { parts, references } = await renderChapter(body);
 const links = (await siteLinks()).chapter.get(chapter.href);
----
 const studio = mentionsStudio(body)
   ? [{ href: "/gratuit-ou-studio", label: "Ce qui est gratuit, ce qui demande Studio" }]
   : [];
+---
 
 <Layout
   title={chapter.seoTitle ?? `${chapter.title}, ${guides[chapter.section]}`}
@@ -51,11 +52,13 @@ const studio = mentionsStudio(body)
 >
   <ChapterBand chapter={chapter} />
   <article class="reading prose">
-    {parts.map(({ id, title, html, notes }, index) => (
+    {parts.map(({ id, title, blocks, notes }, index) => (
       <section id={id} class:list={["part", index === 0 && "part-intro"]}>
         <div class="part-text">
           {index > 0 && <h2>{title}</h2>}
-          <Fragment set:html={html} />
+          {blocks.map((block) =>
+            "lab" in block ? <LabEmbed id={block.lab} /> : <Fragment set:html={block.html} />,
+          )}
         </div>
         <MarginNotes notes={notes} />
       </section>
@@ -65,10 +68,10 @@ const studio = mentionsStudio(body)
     groups={[
       { title: "Effets liés à ce chapitre", links: links?.effects ?? [] },
       { title: "Les mots du chapitre", links: links?.terms ?? [] },
+      { title: "Gratuit ou Studio", links: studio },
     ]}
   />
   {next && <NextChapter chapter={next} />}
-      { title: "Gratuit ou Studio", links: studio },
   {references.length > 0 && (
     <section class="chapter-sources pad">
       <h2>Sources du chapitre</h2>

@@ -1,0 +1,280 @@
+.trim [data-shot="0"] {
+  --shot: var(--editing);
+}
+.trim [data-shot="1"] {
+  --shot: var(--effects);
+}
+.trim [data-shot="2"] {
+  --shot: var(--grading);
+}
+
+/* Four pictures, two cuts: a white playhead stands on each cut. */
+.trim-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr var(--playhead) 1fr var(--sp-5) 1fr var(--playhead) 1fr;
+}
+.trim-picture {
+  position: relative;
+  grid-column: 1;
+  aspect-ratio: 1.35;
+  overflow: hidden;
+}
+.trim-picture:nth-child(2) {
+  grid-column: 3;
+}
+.trim-picture:nth-child(3) {
+  grid-column: 5;
+}
+.trim-picture:nth-child(4) {
+  grid-column: 7;
+}
+.trim-stage::before,
+.trim-stage::after {
+  content: "";
+  grid-row: 1;
+  grid-column: 2;
+  background: var(--ink);
+}
+.trim-stage::after {
+  grid-column: 6;
+}
+.trim-picture video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 50%;
+}
+.trim-picture:nth-child(4) video {
+  object-position: 45% 50%;
+}
+.trim-picture figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: var(--sp-1) var(--sp-3);
+  background: var(--well);
+  color: var(--ink);
+  font-size: var(--fs-small);
+}
+.trim-picture[data-changed] figcaption {
+  background: var(--shot);
+  color: var(--on-flat);
+}
+.trim[data-playing] .trim-picture {
+  visibility: hidden;
+}
+.trim[data-playing] .trim-picture[data-on-air] {
+  visibility: visible;
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  background: var(--well);
+}
+.trim[data-playing] .trim-stage::before,
+.trim[data-playing] .trim-stage::after {
+  visibility: hidden;
+}
+.trim[data-playing] [data-on-air] video {
+  object-fit: contain;
+  object-position: center;
+}
+.trim[data-playing] [data-on-air] figcaption {
+  display: none;
+}
+
+/* The track: positions are fractions of the three rushes laid end to end. */
+.trim-time {
+  padding: var(--sp-5) var(--gut) var(--sp-4);
+}
+.trim-track,
+.trim-before {
+  position: relative;
+  height: 4.5rem;
+  background: var(--surface);
+}
+.trim-before {
+  height: 0.5rem;
+  margin-bottom: var(--gap);
+  background: none;
+}
+.trim-clip,
+.trim-handle,
+.trim-before i {
+  position: absolute;
+  inset-block: 0;
+  left: calc(var(--from, 0) * 100%);
+  width: calc(var(--size, 0) * 100%);
+}
+.trim-before i {
+  background: var(--shot);
+  opacity: 0;
+  border-right: var(--gap) solid var(--well);
+}
+.trim[data-changed] .trim-before i {
+  opacity: 0.55;
+}
+.trim-clip {
+  overflow: hidden;
+  padding: var(--sp-2) var(--sp-5);
+  border-right: var(--gap) solid var(--well);
+  background: var(--shot);
+  color: var(--on-flat);
+  font-size: var(--fs-small);
+  white-space: nowrap;
+  text-align: center;
+}
+.trim-clip b {
+  display: block;
+  font-family: var(--display);
+  font-size: var(--fs-h3);
+  line-height: 1;
+}
+.trim-handle {
+  z-index: 1;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.trim-handle:is([data-handle^="ripple"], [data-handle^="roll"]) {
+  width: 1.5rem;
+  background: var(--ink);
+  outline-offset: 2px;
+}
+.trim-handle::after {
+  content: "";
+  position: absolute;
+  inset: 30% 50%;
+  width: var(--gap);
+  margin-left: -1px;
+  background: var(--on-flat);
+}
+.trim-handle:is([data-handle^="slip"], [data-handle^="slide"])::after {
+  inset: auto 0 0;
+  width: auto;
+  height: 0.6rem;
+  margin: 0;
+  background: var(--ink);
+}
+.trim-handle[data-handle^="slide"]::after {
+  inset: 0;
+  height: auto;
+  border: var(--playhead) solid var(--ink);
+  background: none;
+}
+.trim-handle[data-handle$="-out"] {
+  translate: calc(-100% - var(--gap));
+}
+.trim-handle[data-handle^="roll"] {
+  translate: calc(-50% - 1px);
+}
+.trim-handle:focus-visible {
+  outline: 3px solid var(--lab);
+}
+.trim-head {
+  position: absolute;
+  z-index: 2;
+  inset-block: -0.75rem;
+  left: calc(var(--at, 0) * 100%);
+  width: var(--playhead);
+  background: var(--ink);
+  visibility: hidden;
+}
+.trim[data-playing] .trim-head {
+  visibility: visible;
+}
+.trim[data-playing] .trim-handle {
+  opacity: 0;
+}
+.trim-rushes {
+  display: flex;
+  margin-top: var(--sp-3);
+}
+.trim-rush {
+  position: relative;
+  width: calc(var(--length, 0.33) * 100%);
+  height: 1rem;
+  border-right: var(--gap) solid var(--well);
+  background: var(--raised);
+}
+.trim-rush::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  left: calc(var(--from, 0) / var(--length, 1) * 100%);
+  width: calc(var(--size, 0) / var(--length, 1) * 100%);
+  background: var(--shot);
+}
+.trim-legend {
+  padding-top: var(--sp-2);
+  color: var(--muted);
+  font-size: var(--fs-micro);
+}
+.tool .trim-notes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-3) var(--sp-5);
+  padding: 0 var(--gut) var(--sp-5);
+  list-style: none;
+}
+.trim-notes li {
+  display: grid;
+  align-content: start;
+  padding-left: var(--sp-3);
+  border-left: var(--playhead) solid var(--shot);
+}
+.trim-notes i {
+  font-style: normal;
+}
+.trim-notes small {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.trim-total {
+  font-weight: 600;
+}
+
+@container (max-width: 64rem) {
+  .trim-stage {
+    grid-template-columns: 1fr var(--playhead) 1fr;
+    gap: var(--sp-2) 0;
+  }
+  .trim-picture {
+    aspect-ratio: 2.1;
+  }
+  .trim-picture:nth-child(3) {
+    grid-column: 1;
+  }
+  .trim-picture:nth-child(4) {
+    grid-column: 3;
+  }
+  .trim-stage::after {
+    grid-area: 2 / 2;
+  }
+}
+@container (max-width: 40rem) {
+  .trim-picture {
+    aspect-ratio: 1.35;
+  }
+  .trim-clip {
+    padding-inline: var(--sp-1);
+  }
+  .trim-clip span {
+    display: none;
+  }
+  .trim-track {
+    height: 6rem;
+  }
+  .trim-handle:is([data-handle^="ripple"], [data-handle^="roll"]) {
+    top: 2.25rem;
+  }
+  .tool .trim-notes {
+    grid-template-columns: 1fr;
+  }
+  .trim-notes li {
+    grid-template-columns: 1fr auto;
+  }
+  .trim-notes li span {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+}

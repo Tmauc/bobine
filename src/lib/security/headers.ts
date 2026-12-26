@@ -9,6 +9,8 @@ const PUBLIC_CSP = [
   "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
+  // Lab clips are fetched whole, then read from memory: the static host has no byte ranges.
+  "media-src 'self' blob:",
   "frame-src https://www.youtube-nocookie.com https://www.tiktok.com",
   "font-src 'self'",
   "connect-src 'self'",

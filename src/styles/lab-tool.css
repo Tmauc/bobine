@@ -1,0 +1,90 @@
+/* Shared shell of the lab modules. Each one adapts to its own width, page or chapter column. */
+.tool {
+  container-type: inline-size;
+  background: var(--well);
+  font-size: var(--fs-body);
+  line-height: 1.4;
+}
+.tool [hidden] {
+  display: none;
+}
+.site .tool :is(p, ul, ol, li, figure, figcaption) {
+  max-width: none;
+  margin: 0;
+}
+.tool-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3) var(--sp-5);
+  padding: var(--sp-4) var(--gut);
+  background: var(--surface);
+}
+.tool-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.tool-help {
+  flex: 1 1 20rem;
+}
+.tool-hint,
+.tool-credit {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.tool-credit {
+  padding: var(--sp-2) var(--gut);
+  font-size: var(--fs-micro);
+}
+.tool label {
+  font-weight: 600;
+}
+.tool-status {
+  font-size: var(--fs-lead);
+  line-height: 1.3;
+}
+.tool-off {
+  display: none;
+  padding: var(--sp-5) var(--gut);
+}
+.tool[data-unavailable] .tool-off {
+  display: block;
+}
+.part-text .tool {
+  margin-block: 2em;
+}
+.tool-open {
+  margin-top: var(--sp-3);
+}
+.lab-more {
+  display: grid;
+  gap: var(--sp-7) var(--gut);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+}
+.lab-more h2 {
+  font-size: var(--fs-h3);
+}
+.lab-more ol {
+  padding-left: 1.3em;
+  list-style: decimal;
+}
+.lab-more a {
+  text-decoration: underline;
+  text-decoration-color: var(--section);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+.lab-more :is(p, li) {
+  max-width: var(--measure);
+}
+.lab-more :is(p, li) + :is(p, li),
+.lab-more h2 + * {
+  margin-top: var(--sp-3);
+}
+
+@media (max-width: 45rem) {
+  .part-text .tool {
+    margin-inline: calc(-1 * var(--gut));
+  }
+}

@@ -1,0 +1,16 @@
+---
+import type { LabToolId } from "../../config/navigation";
+import GradeLab from "./GradeLab.astro";
+import TrimLab from "./TrimLab.astro";
+interface Props {
+  id: LabToolId;
+  /** On its own page the module keeps its settings in the address. */
+  page?: boolean;
+}
+const { id, page = false } = Astro.props;
+---
+
+{id === "trim" && <TrimLab share={page} />}
+{id === "grade" && (
+  <GradeLab plates={page ? ["trio", "house", "city", "thom", "cliffs"] : ["trio"]} />
+)}

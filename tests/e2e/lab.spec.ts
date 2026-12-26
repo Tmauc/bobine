@@ -1,0 +1,67 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Page } from "@playwright/test";
+import { labTools } from "../../src/config/navigation";
+
+const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
+
+async function open(page: Page, path: string) {
+  await page.goto(path, { waitUntil: "load" });
+  await expect(page.locator("[data-tool]").first()).toHaveAttribute("data-ready", "");
+}
+
+for (const { slug } of Object.values(labTools)) {
+  test(`/labo/${slug} starts, fits the screen and has 0 WCAG 2.2 AA violations`, async ({
+    page,
+  }) => {
+    const errors: string[] = [];
+    page.on("pageerror", ({ message }) => errors.push(message));
+    await open(page, "/labo/" + slug);
+    await expect(page.locator("main h1")).toHaveCount(1);
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > window.innerWidth + 1,
+    );
+    expect(overflow).toBe(false);
+    const { violations } = await new AxeBuilder({ page }).withTags(TAGS).analyze();
+    expect(violations).toEqual([]);
+    expect(errors).toEqual([]);
+  });
+}
+
+test("trims from the keyboard, shows the new frames and shares the result", async ({ page }) => {
+  await open(page, "/labo/trim");
+  await page.getByRole("button", { name: "Roll" }).click();
+  const cut = page.getByRole("slider", { name: "Roll, coupe entre A et B" });
+  await cut.press("ArrowRight");
+  await cut.press("Shift+ArrowRight");
+  await expect(cut).toHaveAttribute("aria-valuenow", "6");
+  await expect(page.locator(".trim-total")).toHaveText(/inchangée/);
+  await expect(page.locator(".trim-notes li").nth(0)).toContainText("s’allonge de 6 images");
+  await expect(page.locator(".trim-notes li").nth(2)).toContainText("ne bouge pas");
+  const time = () =>
+    page
+      .locator("video")
+      .nth(1)
+      .evaluate((v: HTMLVideoElement) => v.currentTime);
+  await expect.poll(time).toBeCloseTo(26.5 / 24, 2);
+  await expect(page).toHaveURL(/plans=24-78_26-74_14-62&geste=roll/);
+  await page.reload();
+  await expect(page.locator(".trim-notes li small").first()).toHaveText("2,25 s");
+});
+
+test("ripples with the pointer and plays the sequence", async ({ page }) => {
+  await open(page, "/labo/trim");
+  const edge = page.getByRole("slider", { name: "Ripple, fin de B" });
+  await edge.scrollIntoViewIfNeeded();
+  const box = await edge.boundingBox();
+  if (!box) throw new Error("No handle");
+  const [x, y] = [box.x + box.width / 2, box.y + box.height / 2];
+  await page.mouse.move(x, y);
+  await page.mouse.down();
+  await page.mouse.move(x - 30, y, { steps: 5 });
+  await page.mouse.up();
+  await expect(page.locator(".trim-notes li").nth(1)).toContainText("raccourcit");
+  await expect(page.locator(".trim-notes li").nth(2)).toContainText("avance");
+  await page.getByRole("button", { name: "Lire la séquence" }).click();
+  await expect(page.locator(".trim-picture").nth(3)).toHaveAttribute("data-on-air", "");
+  await expect(page.getByRole("button", { name: "Lire la séquence" })).toBeVisible();
+});

@@ -72,6 +72,8 @@ Un raccord (trim) change la coupe après coup. Deux outils : la flèche de séle
 
 [Manuel Resolve 21, p. 1089 à 1092](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les images affichées montrent ce qui sort et ce qui entre à chaque coupe : regarde-les, pas la timeline.
 
+::lab{id="trim"}
+
 ### Exemple : resserrer le bol
 
 Trois plans se suivent : les mains (A), le bol qui monte (B), le visage (C).

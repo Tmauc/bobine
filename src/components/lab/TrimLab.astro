@@ -1,0 +1,154 @@
+---
+import "../../styles/lab-tool.css";
+import "../../styles/lab-trim.css";
+interface Props {
+  share?: boolean;
+}
+const { share = false } = Astro.props;
+const shots = [
+  { name: "La descente", file: "match-cut-rope-descent" },
+  { name: "Le sol", file: "match-cut-rope-landing" },
+  { name: "La rue", file: "match-cut-house-reverse" },
+];
+const pictures = [
+  { shot: 0, label: "dernière image" },
+  { shot: 1, label: "première image" },
+  { shot: 1, label: "dernière image" },
+  { shot: 2, label: "première image" },
+];
+const letter = (shot: number) => "ABC".charAt(shot);
+const gestures = {
+  ripple: "Tu tires un seul bord. Tout ce qui suit se décale et la durée totale change.",
+  roll: "Tu déplaces la coupe. Un plan gagne ce que l’autre perd, la durée totale reste.",
+  slip: "Tu fais glisser le rush dans son clip. Sa place et sa durée restent, le passage montré change.",
+  slide: "Tu déplaces B entre ses voisins. Son contenu reste, A et C s’adaptent.",
+};
+const handles = {
+  "ripple-0-out": "Ripple, fin de A",
+  "ripple-1-in": "Ripple, début de B",
+  "ripple-1-out": "Ripple, fin de B",
+  "ripple-2-in": "Ripple, début de C",
+  "roll-0": "Roll, coupe entre A et B",
+  "roll-1": "Roll, coupe entre B et C",
+  "slip-0": "Slip, contenu de A",
+  "slip-1": "Slip, contenu de B",
+  "slip-2": "Slip, contenu de C",
+  "slide-1": "Slide, position de B",
+};
+---
+
+<div
+  class="tool trim"
+  data-section="labo"
+  data-tool="trim"
+  data-share={share ? "" : undefined}
+  data-gesture="ripple"
+>
+  <div class="tool-bar">
+    <div class="tool-group" role="group" aria-label="Geste">
+      {Object.keys(gestures).map((name, index) => (
+        <button
+          type="button"
+          class="btn"
+          data-gesture={name}
+          aria-pressed={index === 0 ? "true" : "false"}
+        >
+          <span lang="en">{name.charAt(0).toUpperCase() + name.slice(1)}</span>
+        </button>
+      ))}
+    </div>
+    <div class="tool-help">
+      {Object.entries(gestures).map(([name, text], index) => (
+        <p data-help={name} hidden={index > 0}>
+          {text}
+        </p>
+      ))}
+    </div>
+  </div>
+  <div class="trim-stage">
+    {pictures.map(({ shot, label }) => (
+      <figure class="trim-picture" data-shot={shot}>
+        <video
+          data-file={`/media/clips/${shots[shot]?.file}`}
+          poster={`/media/images/clip-${shots[shot]?.file}-1280.jpg`}
+          muted
+          playsinline
+          preload="none"
+          tabindex="-1"
+          aria-hidden="true"
+        />
+        <figcaption>
+          <b>{letter(shot)}</b> {label}
+        </figcaption>
+      </figure>
+    ))}
+  </div>
+  <div class="trim-time">
+    <div class="trim-before" aria-hidden="true">
+      {shots.map((_, shot) => (
+        <i data-shot={shot} />
+      ))}
+    </div>
+    <div class="trim-track">
+      {shots.map(({ name }, shot) => (
+        <div class="trim-clip" data-shot={shot}>
+          <b>{letter(shot)}</b> <span>{name}</span>
+        </div>
+      ))}
+      {Object.entries(handles).map(([id, label]) => (
+        <div
+          class="trim-handle"
+          role="slider"
+          tabindex="0"
+          data-handle={id}
+          aria-label={label}
+          aria-orientation="horizontal"
+          aria-valuemin="-100"
+          aria-valuemax="100"
+          aria-valuenow="0"
+          hidden={!id.startsWith("ripple")}
+        />
+      ))}
+      <i class="trim-head" aria-hidden="true"></i>
+    </div>
+    <div class="trim-rushes" aria-hidden="true">
+      {shots.map((_, shot) => (
+        <div class="trim-rush" data-shot={shot} />
+      ))}
+    </div>
+    <p class="trim-legend">
+      En haut, ta timeline. En dessous, les trois rushes entiers : la partie pleine est celle que tu
+      utilises.
+    </p>
+  </div>
+  <ul class="trim-notes">
+    {shots.map(({ name }, shot) => (
+      <li data-shot={shot}>
+        <b>
+          {letter(shot)} <i>{name}</i>
+        </b>
+        <span>ne bouge pas</span>
+        <small />
+      </li>
+    ))}
+  </ul>
+  <div class="tool-bar tool-foot">
+    <div class="tool-group">
+      <button type="button" class="btn btn-main" data-play>
+        Lire la séquence
+      </button>
+      <button type="button" class="btn" data-action="reset">
+        Remettre au départ
+      </button>
+    </div>
+    <p class="trim-total"></p>
+    <p class="tool-hint">
+      Tire une poignée, ou sélectionne-la et utilise les flèches. Maj avance de cinq images.
+    </p>
+  </div>
+  <p class="tool-credit">Images : (CC) Blender Foundation | mango.blender.org</p>
+</div>
+<script>
+  import { startTools } from "../../lib/lab/start";
+  startTools();
+</script>

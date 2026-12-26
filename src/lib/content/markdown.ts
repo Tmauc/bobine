@@ -1,4 +1,5 @@
 import { Parser, Renderer, type Token, type Tokens } from "marked";
+import { isLabTool, type LabToolId } from "../../config/navigation";
 import type { Reference } from "./sources";
 
 const diagrams = import.meta.glob<string>("../../diagrams/*.svg", {
@@ -40,6 +41,15 @@ function drawTable(renderer: Renderer, { header, rows }: Tokens.Table) {
   );
 }
 
+/** Id of the lab module when the block is a `::lab{id="..."}` marker alone on its line. */
+export function labMarker(token: Token): LabToolId | undefined {
+  if (token.type !== "paragraph") return undefined;
+  const id = /^::lab\{id="([a-z0-9-]+)"\}$/.exec(token.raw.trim())?.[1];
+  if (id === undefined) return undefined;
+  if (!isLabTool(id)) throw Error("Unknown lab module: " + id);
+  return id;
+}
+
 /** Chapter Markdown to HTML. `cite` resolves each outside link and records it. */
 export function createChapterParser(cite: (href: string) => Reference) {
   const renderer = new Renderer();
@@ -55,8 +65,6 @@ export function createChapterParser(cite: (href: string) => Reference) {
     return `<a class="citation" href="${escapeHtml(href)}">${label}</a>`;
   };
   renderer.paragraph = (token) => {
-    const lab = /^::lab\{id="([a-z0-9-]+)"\}$/.exec(token.text)?.[1];
-    if (lab) return '<p><a class="btn btn-main" href="/labo">Ouvrir le module interactif</a></p>';
     const [only] = token.tokens;
     if (token.tokens.length === 1 && only?.type === "image")
       return drawDiagram(only as Tokens.Image);

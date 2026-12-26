@@ -9,16 +9,20 @@ interface Props {
   player?: boolean;
 }
 const { effect, sizes, player = false } = Astro.props;
-const shots = effect.demo ? [] : (effectStills[effect.slug] ?? []);
+// Stays under the demo: seen while it loads, without scripts, or if it fails.
+const shots = effectStills[effect.slug] ?? [];
 const longest = Math.max(...effect.name.split(/[\s-]/).map((word) => word.length));
 ---
 
-<span class:list={["effect-frame", shots.length > 1 && "effect-cut"]} style={`--chars:${longest}`}>
+<span
+  class:list={["effect-frame", shots.length > 1 && "effect-cut"]}
+  style={`--chars:${longest};--letters:${effect.name.length}`}
+>
   {shots.map((id) => (
     <Still id={id} sizes={sizes} />
   ))}
   {effect.demo && <canvas data-demo={effect.demo} data-player={player ? "" : undefined} />}
-  {!effect.demo && shots.length === 0 && (
+  {shots.length === 0 && (
     <span class="effect-word" aria-hidden="true">
       {effect.name}
     </span>

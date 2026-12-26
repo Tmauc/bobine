@@ -19,3 +19,7 @@ export const effectStills: Partial<Record<string, readonly StillId[]>> = {
   "rendu-mat-a-noirs-releves": ["factory"],
   "progression-d-echelle-de-plan": ["bridge", "thomClose"],
 };
+
+export function hasPicture({ slug, demo }: { slug: string; demo?: string }): boolean {
+  return Boolean(demo ?? effectStills[slug]);
+}

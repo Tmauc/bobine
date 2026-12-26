@@ -17,6 +17,23 @@
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
   {
+    "id": "tos-04-2b-ivy-house-graded",
+    "files": [
+      "/media/images/tos-04-2b-ivy-house-graded-1920.avif",
+      "/media/images/tos-04-2b-ivy-house-graded-1920.jpg",
+      "/media/images/tos-04-2b-ivy-house-graded-1280.avif",
+      "/media/images/tos-04-2b-ivy-house-graded-1280.jpg"
+    ],
+    "title": "Tears of Steel, shot 04_2b (frame 000430, graded from the LogC3 plate)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://media.xiph.org/tearsofsteel/tearsofsteel-frames-exr/04_2b/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Graded with the Raccord engine from the LogC3 plate (exposure, contrast, balance, highlight shoulder), encoded to AVIF and JPEG at 1920px and 1280px",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
     "id": "tos-04-2b-ivy-house",
     "files": [
       "/media/images/tos-04-2b-ivy-house-1920.avif",
@@ -236,14 +253,16 @@
     "id": "match-cut-house-reverse",
     "files": [
       "/media/clips/match-cut-house-reverse.mp4",
-      "/media/clips/match-cut-house-reverse.webm"
+      "/media/clips/match-cut-house-reverse.webm",
+      "/media/images/clip-match-cut-house-reverse-1280.avif",
+      "/media/images/clip-match-cut-house-reverse-1280.jpg"
     ],
     "title": "Tears of Steel, match-on-action pair 1B (over-the-shoulder continuation)",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 03:09.60 to 03:12.95 (3.35s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Excerpt 03:09.60 to 03:12.95 (3.35s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -251,14 +270,16 @@
     "id": "match-cut-rope-descent",
     "files": [
       "/media/clips/match-cut-rope-descent.mp4",
-      "/media/clips/match-cut-rope-descent.webm"
+      "/media/clips/match-cut-rope-descent.webm",
+      "/media/images/clip-match-cut-rope-descent-1280.avif",
+      "/media/images/clip-match-cut-rope-descent-1280.jpg"
     ],
     "title": "Tears of Steel, match-on-action pair 2A (wide rope descent in church)",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 02:34.80 to 02:38.45 (3.65s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Excerpt 02:34.80 to 02:38.45 (3.65s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -266,38 +287,50 @@
     "id": "match-cut-rope-landing",
     "files": [
       "/media/clips/match-cut-rope-landing.mp4",
-      "/media/clips/match-cut-rope-landing.webm"
+      "/media/clips/match-cut-rope-landing.webm",
+      "/media/images/clip-match-cut-rope-landing-1280.avif",
+      "/media/images/clip-match-cut-rope-landing-1280.jpg"
     ],
     "title": "Tears of Steel, match-on-action pair 2B (close rope landing and tilt-up)",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 02:38.60 to 02:43.00 (4.4s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Excerpt 02:38.60 to 02:43.00 (4.4s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
   {
     "id": "shot-reverse-thom",
-    "files": ["/media/clips/shot-reverse-thom.mp4", "/media/clips/shot-reverse-thom.webm"],
+    "files": [
+      "/media/clips/shot-reverse-thom.mp4",
+      "/media/clips/shot-reverse-thom.webm",
+      "/media/images/clip-shot-reverse-thom-1280.avif",
+      "/media/images/clip-shot-reverse-thom-1280.jpg"
+    ],
     "title": "Tears of Steel, shot-reverse-shot A (Thom over Celia shoulder)",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 05:56.50 to 06:01.30 (4.8s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Excerpt 05:56.50 to 06:01.30 (4.8s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
   {
     "id": "shot-reverse-celia",
-    "files": ["/media/clips/shot-reverse-celia.mp4", "/media/clips/shot-reverse-celia.webm"],
+    "files": [
+      "/media/clips/shot-reverse-celia.mp4",
+      "/media/clips/shot-reverse-celia.webm",
+      "/media/images/clip-shot-reverse-celia-1280.avif",
+      "/media/images/clip-shot-reverse-celia-1280.jpg"
+    ],
     "title": "Tears of Steel, shot-reverse-shot B (Celia over Thom shoulder)",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 06:02.20 to 06:04.40 (2.2s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Excerpt 06:02.20 to 06:04.40 (2.2s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -315,25 +348,35 @@
   },
   {
     "id": "scene-closeup-bridge",
-    "files": ["/media/clips/scene-closeup-bridge.mp4", "/media/clips/scene-closeup-bridge.webm"],
+    "files": [
+      "/media/clips/scene-closeup-bridge.mp4",
+      "/media/clips/scene-closeup-bridge.webm",
+      "/media/images/clip-scene-closeup-bridge-1280.avif",
+      "/media/images/clip-scene-closeup-bridge-1280.jpg"
+    ],
     "title": "Tears of Steel, same-scene close-up (Thom on Amsterdam bridge)",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 05:15.60 to 05:19.80 (4.2s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Excerpt 05:15.60 to 05:19.80 (4.2s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
   {
     "id": "tracking-bridge-walk",
-    "files": ["/media/clips/tracking-bridge-walk.mp4", "/media/clips/tracking-bridge-walk.webm"],
+    "files": [
+      "/media/clips/tracking-bridge-walk.mp4",
+      "/media/clips/tracking-bridge-walk.webm",
+      "/media/images/clip-tracking-bridge-walk-1280.avif",
+      "/media/images/clip-tracking-bridge-walk-1280.jpg"
+    ],
     "title": "Tears of Steel, lateral tracking shot on Amsterdam bridge",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 04:30.00 to 04:35.00 (5.0s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Excerpt 04:30.00 to 04:35.00 (5.0s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },

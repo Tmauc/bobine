@@ -6,6 +6,10 @@ let queue: Promise<unknown> = Promise.resolve();
 
 function once(video: HTMLVideoElement, name: "loadeddata" | "seeked") {
   return new Promise<void>((resolve, reject) => {
+    // A phone may never load a video, in low power mode for example: the next clips wait behind.
+    setTimeout(() => {
+      reject(new Error(`No ${name} from the clip`));
+    }, 8000);
     video.addEventListener(
       name,
       () => {
@@ -16,7 +20,7 @@ function once(video: HTMLVideoElement, name: "loadeddata" | "seeked") {
     video.addEventListener(
       "error",
       () => {
-        reject(new Error(`Cannot decode ${video.src}`));
+        reject(new Error("Cannot decode the clip"));
       },
       { once: true },
     );
@@ -55,27 +59,46 @@ function sweep(video: HTMLVideoElement, clip: Clip, frames: (HTMLCanvasElement |
   });
 }
 
+function seek(video: HTMLVideoElement, time: number) {
+  const seeked = once(video, "seeked");
+  video.currentTime = time;
+  return seeked;
+}
+
+/** The whole file: the host answers no byte range, without which Safari neither plays nor seeks. */
+async function fetchClip(video: HTMLVideoElement, clip: Clip) {
+  const mp4 = video.canPlayType('video/mp4; codecs="avc1.64001f"') !== "";
+  const file = clip.file + (mp4 ? ".mp4" : ".webm");
+  const response = await fetch(file);
+  if (!response.ok) throw new Error(`Cannot load ${file}`);
+  return URL.createObjectURL(await response.blob());
+}
+
 async function decode(clip: Clip): Promise<Film> {
   const video = document.createElement("video");
   video.muted = true;
   video.playsInline = true;
   video.preload = "auto";
-  const webm = video.canPlayType('video/webm; codecs="vp9"') !== "";
-  video.src = clip.file + (webm ? ".webm" : ".mp4");
+  const url = await fetchClip(video, clip);
   const frames = new Array<HTMLCanvasElement | undefined>(Math.round(clip.length * clip.fps));
   try {
-    await once(video, "loadeddata");
+    const loaded = once(video, "loadeddata");
+    video.src = url;
+    // Safari on phones only loads the pictures of a video that plays.
+    video.play().catch(() => undefined);
+    await loaded;
+    video.pause();
+    await seek(video, clip.from);
     if (typeof video.requestVideoFrameCallback === "function") await sweep(video, clip, frames);
     for (let index = 0; index < frames.length; index++) {
       if (frames[index]) continue;
-      const seeked = once(video, "seeked");
-      video.currentTime = clip.from + (index + 0.5) / clip.fps;
-      await seeked;
+      await seek(video, clip.from + (index + 0.5) / clip.fps);
       frames[index] = capture(video);
     }
   } finally {
     video.removeAttribute("src");
     video.load();
+    URL.revokeObjectURL(url);
   }
   return { frames: frames.filter((frame) => frame !== undefined), width, height, fps: clip.fps };
 }

@@ -14,7 +14,15 @@ test("no demo flashes more than three times per second", async ({ playwright, ba
     Array.from({ length: tabs }, () => playwright.chromium.launch()),
   );
   const pages = await Promise.all(browsers.map((browser) => browser.newPage({ baseURL })));
-  await Promise.all(pages.map((page) => page.goto("/credits")));
+  await Promise.all(
+    pages.map(async (page) => {
+      // Without it clips decode picture by picture: slower, but the same pictures every time.
+      await page.addInitScript(() => {
+        Reflect.deleteProperty(HTMLVideoElement.prototype, "requestVideoFrameCallback");
+      });
+      await page.goto("/credits");
+    }),
+  );
   const run = pages.map((page, tab) =>
     page.evaluate(
       async ([tab, tabs]) => {

@@ -174,7 +174,7 @@ test("matches the second shot and reads the gap live", async ({ page }) => {
   await page.getByRole("slider", { name: "Température" }).press("ArrowRight");
   await expect(skin).not.toHaveText(before ?? "");
   await page.getByRole("button", { name: "Montrer un réglage" }).click();
-  await expect(skin).toContainText(/^[23],\d points trop clair, .* vers le cyan/);
+  await expect(skin).toHaveText("Écart d’origine retrouvé");
 });
 
 test("calculates from the keyboard and shares the numbers", async ({ page }) => {

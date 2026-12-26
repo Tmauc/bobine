@@ -81,7 +81,7 @@ Après le rendu, importe le fichier dans le Media Pool, clic droit, **Generate H
 
 ## La version SDR
 
-YouTube convertit lui-même le HDR en SDR pour les écrans qui en ont besoin. Regarde le résultat : mets la vidéo en non répertorié et ouvre-la sur un appareil sans HDR avant de publier. Chloé attribue l'aspect grisâtre d'un extrait promotionnel à une conversion automatique mal maîtrisée. C'est son hypothèse. [Chloé 8:20](https://youtu.be/gEBD2tv5JbE?t=500)
+YouTube convertit lui-même le HDR en SDR pour les écrans qui en ont besoin. Regarde le résultat : mets la vidéo en non répertorié et ouvre-la sur un appareil sans HDR avant de publier. Chloé attribue l'aspect grisâtre d'un extrait promotionnel à une conversion automatique mal maîtrisée. C'est son hypothèse. [Chloé 8:40](https://youtu.be/gEBD2tv5JbE?t=520)
 
 Si le client attend un fichier SDR, refais une passe SDR sur une copie de la timeline et contrôle-la sur un écran SDR.
 

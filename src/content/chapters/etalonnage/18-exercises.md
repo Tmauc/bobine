@@ -17,45 +17,45 @@ Travaille sur de bons fichiers : RAW, Log 10 bits ou sortie directe de ta camér
 ## Dix exercices progressifs
 
 ### 1. Les nœuds au clavier
-Page **Color**, crée trois nœuds série (`Option + S` (`Alt + S`)), un nœud avant (`Maj + S`), un parallèle (`Option + P` (`Alt + P`)), un calque (`Option + L` (`Alt + L`)) et un nœud inversé (`Option + O` (`Alt + O`)). [Chloé 3:20](https://youtu.be/_NHOm_4Zgtc?t=200) [Chloé 4:20](https://youtu.be/_NHOm_4Zgtc?t=260) Insère toujours un nœud correcteur après `IN` avant de brancher un parallèle. [Chloé 4:00](https://youtu.be/_NHOm_4Zgtc?t=240) Teste `Cmd + D` (`Ctrl + D`), `Maj + D` et le glisser avec `Cmd` (`Ctrl`) pour échanger deux nœuds. [Chloé 5:40](https://youtu.be/_NHOm_4Zgtc?t=340) [Chloé 7:50](https://youtu.be/_NHOm_4Zgtc?t=470)
+Page **Color**, crée trois nœuds série (`Option + S` (`Alt + S`)), un nœud avant (`Maj + S`), un parallèle (`Option + P` (`Alt + P`)), un calque (`Option + L` (`Alt + L`)) et un nœud inversé (`Option + O` (`Alt + O`)). [Chloé 3:18](https://youtu.be/_NHOm_4Zgtc?t=198) [Chloé 4:16](https://youtu.be/_NHOm_4Zgtc?t=256) Insère toujours un nœud correcteur après `IN` avant de brancher un parallèle. [Chloé 3:59](https://youtu.be/_NHOm_4Zgtc?t=239) Teste `Cmd + D` (`Ctrl + D`), `Maj + D` et le glisser avec `Cmd` (`Ctrl`) pour échanger deux nœuds. [Chloé 5:13](https://youtu.be/_NHOm_4Zgtc?t=313) [Chloé 7:47](https://youtu.be/_NHOm_4Zgtc?t=467)
 - **Réussite** : tu construis un arbre de 6 nœuds sans clic droit.
 
 **En RCM ?** Il n'y a pas de nœuds `IN` et `OUT` : saute-les dans les exercices 1 et 5. Les exercices 2 et 8 demandent un projet en CST.
 
 ### 2. Deux conversions, `IN` et `OUT`
-Configure `Project Settings > Color Management` sur `DaVinci YRGB` et `Timeline color space: DaVinci WG/Intermediate` ([Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf)). Pose un CST `IN` (caméra vers DWG/DI) et un CST `OUT` (DWG/DI vers Rec.709). [Chloé 11:40](https://youtu.be/MiMwtmvNKOc?t=700) [Chloé 14:20](https://youtu.be/MiMwtmvNKOc?t=860) Refais l'exercice en mode `DaVinci YRGB Color Managed` et vérifie les plans H.264 à la main. [Chloé 4:20](https://youtu.be/fmkjoH-M64A?t=260) [Chloé 4:40](https://youtu.be/fmkjoH-M64A?t=280)
+Configure `Project Settings > Color Management` sur `DaVinci YRGB` et `Timeline color space: DaVinci WG/Intermediate` ([Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf)). Pose un CST `IN` (caméra vers DWG/DI) et un CST `OUT` (DWG/DI vers Rec.709). [Chloé 11:30](https://youtu.be/MiMwtmvNKOc?t=690) [Chloé 14:14](https://youtu.be/MiMwtmvNKOc?t=854) Refais l'exercice en mode `DaVinci YRGB Color Managed` et vérifie les plans H.264 à la main. [Chloé 4:14](https://youtu.be/fmkjoH-M64A?t=254) [Chloé 4:47](https://youtu.be/fmkjoH-M64A?t=287)
 - **Réussite** : aucun plan converti deux fois, aucun plan resté gris. La méthode est dans [RCM ou CST](/etalonnage/rcm-ou-cst).
 
 ### 3. Lire la forme d'onde (waveform) sans écrêter
-Sur trois plans (intérieur sombre, portrait, extérieur lumineux), règle uniquement `HDR Global` ou `Lift/Gamma/Gain`. Garde les noirs juste au-dessus de **0** et les blancs sous **1023** pour préserver le détail. [Chloé 11:20](https://youtu.be/K96rqXEQfjs?t=680) [Chloé 6:48](https://youtu.be/YyjhW5eXYa8?t=408)
+Sur trois plans (intérieur sombre, portrait, extérieur lumineux), règle uniquement `HDR Global` ou `Lift/Gamma/Gain`. Garde les noirs juste au-dessus de **0** et les blancs sous **1023** pour préserver le détail. [Chloé 11:31](https://youtu.be/K96rqXEQfjs?t=691) [Chloé 6:48](https://youtu.be/YyjhW5eXYa8?t=408)
 - **Réussite** : zéro barre plate collée à `0` ou `1023`.
 
 ### 4. Trois balances des blancs
-Choisis un plan avec une dominante nette. Compare : pipette automatique (à observer puis annuler), `Temp/Tint` dans `Primaries`, puis **`RGB Mixer`** (`Preserve Luminance` coché) en alignant R, V et B sur le `Waveform`. [Chloé 2:20](https://youtu.be/1fTauVWpZQw?t=140) [Chloé 4:00](https://youtu.be/1fTauVWpZQw?t=240) [Chloé 6:00](https://youtu.be/1fTauVWpZQw?t=360) Essaie enfin un nœud en `Gamma > Linear` avec la roue `Gain`. [Chloé 6:40](https://youtu.be/1fTauVWpZQw?t=400)
+Choisis un plan avec une dominante nette. Compare : pipette automatique (à observer puis annuler), `Temp/Tint` dans `Primaries`, puis **`RGB Mixer`** (`Preserve Luminance` coché) en alignant R, V et B sur le `Waveform`. [Chloé 2:08](https://youtu.be/1fTauVWpZQw?t=128) [Chloé 3:50](https://youtu.be/1fTauVWpZQw?t=230) [Chloé 6:03](https://youtu.be/1fTauVWpZQw?t=363) Essaie enfin un nœud en `Gamma > Linear` avec la roue `Gain`. [Chloé 6:31](https://youtu.be/1fTauVWpZQw?t=391)
 - **Réussite** : les neutres (mur gris, chemise blanche) s'alignent sur le graphe et à l'œil.
 
 ### 5. Raccorder deux caméras par groupes
-Monte une timeline avec 6 plans issus de deux caméras différentes. Regroupe chaque caméra (`Add Into New Group`), place le CST `IN` en `Group Pre-Clip`, équilibre chaque plan en `Clip` et pose le CST `OUT` en `Group Post-Clip`. [Chloé 5:20](https://youtu.be/WNyK-KSjyDQ?t=320) [Chloé 7:30](https://youtu.be/WNyK-KSjyDQ?t=450) [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100) [Chloé 3:20](https://youtu.be/sgxZY7C7Q6o?t=200) Compare deux plans avec `Split Screen > Selected Clips`. [Chloé 47:06](https://youtu.be/oANK-EZ4FaM?t=2826)
+Monte une timeline avec 6 plans issus de deux caméras différentes. Regroupe chaque caméra (`Add Into New Group`), place le CST `IN` en `Group Pre-Clip`, équilibre chaque plan en `Clip` et pose le CST `OUT` en `Group Post-Clip`. [Chloé 5:07](https://youtu.be/WNyK-KSjyDQ?t=307) [Chloé 7:45](https://youtu.be/WNyK-KSjyDQ?t=465) [Chloé 1:29](https://youtu.be/sgxZY7C7Q6o?t=89) [Chloé 3:15](https://youtu.be/sgxZY7C7Q6o?t=195) Compare deux plans avec `Split Screen > Selected Clips`. [Chloé 47:03](https://youtu.be/oANK-EZ4FaM?t=2823)
 - **Réussite** : les raccords entre caméras ne sautent pas à la lecture.
 
 ### 6. Sauver un rush 8 bits Rec.709
-Importe un plan compressé 8 bits. Passe `Timeline color space` en `DaVinci WG/Intermediate`, évite le **Qualifier**, puis corrige la peau au **Color Warper** (grille `16×16` en exemple) et éclaire le visage en `HDR` avec `Gamma > Linear`. [Chloé 2:38](https://youtu.be/NCubXqEd-pY?t=158) [Chloé 4:20](https://youtu.be/NCubXqEd-pY?t=260) [Chloé 11:00](https://youtu.be/NCubXqEd-pY?t=660) [Chloé 15:00](https://youtu.be/NCubXqEd-pY?t=900) *(Deband est réservé à Studio.)*
+Importe un plan compressé 8 bits. Passe `Timeline color space` en `DaVinci WG/Intermediate`, évite le **Qualifier**, puis corrige la peau au **Color Warper** (grille `16×16` en exemple) et éclaire le visage en `HDR` avec `Gamma > Linear`. [Chloé 2:46](https://youtu.be/NCubXqEd-pY?t=166) [Chloé 4:51](https://youtu.be/NCubXqEd-pY?t=291) [Chloé 10:50](https://youtu.be/NCubXqEd-pY?t=650) [Chloé 15:36](https://youtu.be/NCubXqEd-pY?t=936) *(Deband est réservé à Studio.)*
 - **Réussite** : aucun dégradé cassé ni plaque colorée sur la peau.
 
 ### 7. Saturation soustractive et densité
-Sur un même plan équilibré, compare trois méthodes sur des nœuds distincts : saturation primaire classique, nœud **`HSV`** (canal 2 seul) avec `Gain`, et **`ColorSlice`** (`Sat.Balance: -1.00`, `Den` modéré). [Chloé 5:00](https://youtu.be/IwDWgUJqHCU?t=300) [Chloé 6:40](https://youtu.be/IwDWgUJqHCU?t=400) Active `Highlight` pour surveiller les débordements autour de `Skin` et `Red`. [Chloé 2:00](https://youtu.be/Me3PD5wElAs?t=120)
+Sur un même plan équilibré, compare trois méthodes sur des nœuds distincts : saturation primaire classique, nœud **`HSV`** (canal 2 seul) avec `Gain`, et **`ColorSlice`** (`Sat.Balance: -1.00`, `Den` modéré). [Chloé 4:47](https://youtu.be/IwDWgUJqHCU?t=287) [Chloé 6:35](https://youtu.be/IwDWgUJqHCU?t=395) Active `Highlight` pour surveiller les débordements autour de `Skin` et `Red`. [Chloé 2:07](https://youtu.be/Me3PD5wElAs?t=127)
 - **Réussite** : les couleurs gagnent en profondeur sans bruit sur les joues.
 
 ### 8. Look pellicule gratuit
-Entre `IN` et `OUT`, garde ton étalonnage. Passe le `Output Gamma` du CST `OUT` sur **`Cineon Film Log`** et place derrière la LUT gratuite `Rec709 Kodak 2383 D65` [Chloé 10:40](https://youtu.be/NBIe2u5bczc?t=640) [Chloé 11:20](https://youtu.be/NBIe2u5bczc?t=680) ou essaie `Rec709 Fujifilm 3513DI D65`, avec la même entrée `Cineon Film Log`. [Chloé 4:36](https://youtu.be/NBIe2u5bczc?t=276) [Chloé 6:00](https://youtu.be/NBIe2u5bczc?t=360) En variante, encapsule une LUT gratuite **ARRI LogC3 (log-to-log)** entre deux CST et dose-la via `Key Output > Gain`. [Chloé 4:20](https://youtu.be/aGkHzXs1RSk?t=260) [Chloé 8:00](https://youtu.be/aGkHzXs1RSk?t=480)
+Entre `IN` et `OUT`, garde ton étalonnage. Passe le `Output Gamma` du CST `OUT` sur **`Cineon Film Log`** et place derrière la LUT gratuite `Rec709 Kodak 2383 D65` [Chloé 10:38](https://youtu.be/NBIe2u5bczc?t=638) [Chloé 11:11](https://youtu.be/NBIe2u5bczc?t=671) ou essaie `Rec709 Fujifilm 3513DI D65`, avec la même entrée `Cineon Film Log`. [Chloé 4:33](https://youtu.be/NBIe2u5bczc?t=273) [Chloé 6:03](https://youtu.be/NBIe2u5bczc?t=363) En variante, encapsule une LUT gratuite **ARRI LogC3 (log-to-log)** entre deux CST et dose-la via `Key Output > Gain`. [Chloé 5:04](https://youtu.be/aGkHzXs1RSk?t=304) [Chloé 8:01](https://youtu.be/aGkHzXs1RSk?t=481)
 - **Réussite** : noirs lisibles, pas d'écrêtage dû à une mauvaise courbe d'entrée.
 
 ### 9. Harmonie et séparation sujet/fond
-Prends un plan terne et choisis un schéma : monochromatique (contraste + vignettes), analogue (densité + *relight*) ou complémentaire (chaud/froid sur le `Vectorscope`). [Chloé 1:00](https://youtu.be/vvzI6IIMD0g?t=60) [Chloé 2:00](https://youtu.be/vvzI6IIMD0g?t=120) Ajoute un `Overlay` discret (**15 % à 20 %** en exemple sur ses plans) via `Key Output > Gain`. [Chloé 1:20](https://youtu.be/_bCYuwk5gfM?t=80)
-- **Réussite** : le regard va immédiatement vers le sujet, sans peau orange. [Chloé 62:00](https://youtu.be/ITwIkrQQC7c?t=3720)
+Prends un plan terne et choisis un schéma : monochromatique (contraste + vignettes), analogue (densité + *relight*) ou complémentaire (chaud/froid sur le `Vectorscope`). [Chloé 1:04](https://youtu.be/vvzI6IIMD0g?t=64) [Chloé 2:04](https://youtu.be/vvzI6IIMD0g?t=124) Ajoute un `Overlay` discret (**15 % à 20 %** en exemple sur ses plans) via `Key Output > Gain`. [Chloé 1:20](https://youtu.be/_bCYuwk5gfM?t=80)
+- **Réussite** : le regard va immédiatement vers le sujet, sans peau orange. [Chloé 61:58](https://youtu.be/ITwIkrQQC7c?t=3718)
 
 ### 10. Export et contrôle multi-écrans
-Exporte le montage court de l'exercice 5 en `Rec.709 (Scene)` puis en `Gamma 2.4`. Vérifie les deux fichiers dans QuickTime et sur un téléphone ou iPad. [Chloé 5:20](https://youtu.be/LnICPQ9vZII?t=320) [Chloé 45:40](https://youtu.be/ITwIkrQQC7c?t=2740)
+Exporte le montage court de l'exercice 5 en `Rec.709 (Scene)` puis en `Gamma 2.4`. Vérifie les deux fichiers dans QuickTime et sur un téléphone ou iPad. [Chloé 4:51](https://youtu.be/LnICPQ9vZII?t=291) [Chloé 45:30](https://youtu.be/ITwIkrQQC7c?t=2730)
 - **Réussite** : tu sais expliquer et prévenir l'écart visuel entre les deux fichiers.
 
 ## Programme de six semaines
@@ -69,7 +69,7 @@ Exporte le montage court de l'exercice 5 en `Rec.709 (Scene)` puis en `Gamma 2.4
 | **S5** | Look créatif et séparation | 8 et 9 | 3 séances de 60 min |
 | **S6** | Projet complet et livraison | 5 à 10 enchaînés | 1 mini-film de 60 s |
 
-Fais une pause de **5 à 10 minutes toutes les 2 heures** pour reposer ta vue et réinitialiser ta perception des dominantes. [Chloé 63:40](https://youtu.be/ITwIkrQQC7c?t=3820)
+Fais une pause de **5 à 10 minutes toutes les 2 heures** pour reposer ta vue et réinitialiser ta perception des dominantes. [Chloé 63:34](https://youtu.be/ITwIkrQQC7c?t=3814)
 
 ## Critères de réussite globaux
 

@@ -33,7 +33,7 @@ Un **nœud** (node) est une étape de traitement. Un nœud, une fonction : tu po
 On retrouve souvent la même logique : conversion, LUT film, corrections, texture, masque. [TikTok @amryraw](https://www.tiktok.com/@amryraw/video/7445318108472036630) Un arbre de nœuds plus complet : [TikTok @shotbykrish](https://www.tiktok.com/@shotbykrish/video/7433499539010587937) Pour construire le tien, lis [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
 
 ### Convertir le Log
-Une image grise livrée telle quelle est une erreur que Jack relève dans une émission : il faut un « délog », par exemple la LUT du constructeur. [Jack 0:20](https://youtu.be/ScbxXTqafLU?t=20) [Jack 1:20](https://youtu.be/ScbxXTqafLU?t=80)
+Une image grise livrée telle quelle est une erreur que Jack relève dans une émission : il faut un « délog », par exemple la LUT du constructeur. [Jack 0:26](https://youtu.be/ScbxXTqafLU?t=26) [Jack 1:14](https://youtu.be/ScbxXTqafLU?t=74)
 - **Resolve** : sur le nœud d'entrée, choisis l'espace et le gamma exacts de ta caméra. Le nœud de sortie finit en Rec.709. **En RCM**, saute les lignes 1 et 9 du tableau. Les réglages sont dans [RCM ou CST](/etalonnage/rcm-ou-cst). Exemple Sony : [TikTok @2sunburn](https://www.tiktok.com/@2sunburn/video/7438573276714028320)
 - **Une seule conversion** : une LUT de conversion **ou** un CST, jamais les deux.
 - **Erreur fréquente** : choisir S-Log2 pour du S-Log3. Le contraste devient impossible à régler.
@@ -77,7 +77,7 @@ Pour comparer deux plans et copier un seul nœud, va voir [raccorder les plans](
 - **Power Window** : un masque de forme, avec bord doux et suivi. Assombrir les bords, éclaircir un visage. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7435961976095788320)
 - **Qualifier** : sélectionne une couleur. Peau, sable, vêtement trop vif. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7437802788257565984)
 - **Teinte contre teinte** (Hue vs Hue) : décale une seule teinte, par exemple un ciel. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7455317641788427525)
-- **Un raccord à cacher** : Jack désature des chaussettes rouges pour que le cycliste filmé ressemble à celui vu plus tôt dans la vidéo. [Jack 31:00](https://youtu.be/94zpDVGey-c?t=1860)
+- **Un raccord à cacher** : Jack désature des chaussettes rouges pour que le cycliste filmé ressemble à celui vu plus tôt dans la vidéo. [Jack 31:05](https://youtu.be/94zpDVGey-c?t=1865)
 - **Saturation douce** par un nœud en HSV, canal 2 seul. [TikTok @_mightymad](https://www.tiktok.com/@_mightymad/video/7448413375924604206)
 
 ## Un style qui revient souvent

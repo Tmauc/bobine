@@ -49,7 +49,7 @@ Dans chaque scène, choisis un plan moyen où l'on voit un visage et, si possibl
 
 **La robe.** Surveille le haut de la forme d'onde. Le tissu doit garder des écarts : un trait plat collé au sommet veut dire que la dentelle a disparu. Si le fichier a encore le détail, baisse les hautes lumières avec la zone *Highlight* des roues HDR plutôt que toute l'image. S'il est écrêté au tournage, rien ne le rendra.
 
-**La balance.** Une église mêle souvent deux couleurs de lumière, et un seul réglage ne les neutralise pas toutes les deux. Choisis celle qui éclaire les visages. Corrige franchement un intérieur qui jaunit, mais ne refroidis pas un coucher de soleil : sur une intention de lumière, Chloé se retient de corriger. [Chloé 23:40](https://youtu.be/oANK-EZ4FaM?t=1420)
+**La balance.** Une église mêle souvent deux couleurs de lumière, et un seul réglage ne les neutralise pas toutes les deux. Choisis celle qui éclaire les visages. Corrige franchement un intérieur qui jaunit, mais ne refroidis pas un coucher de soleil : sur une intention de lumière, Chloé se retient de corriger. [Chloé 23:36](https://youtu.be/oANK-EZ4FaM?t=1416)
 
 Pour voir l'effet de la température et de la teinte sur des gris et une peau, essaie ces deux curseurs dans le labo :
 
@@ -77,7 +77,7 @@ Pour les discours, découpés dans une longue prise, les **versions distantes** 
 
 **Le look trop marqué.** Ce film sera regardé dans vingt ans. Pose un look discret en *Group Post-Clip* ou sur la timeline, et compare avec et sans avec **Maj + D**. [Manuel Resolve 21, p. 621](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-**La mise à jour en cours de route.** Un retour des mariés peut arriver des semaines plus tard. Chloé déconseille de changer de version de Resolve avant la validation finale. [Chloé 4:02](https://youtu.be/PZG0hWRdso8?t=242)
+**La mise à jour en cours de route.** Un retour des mariés peut arriver des semaines plus tard. Chloé déconseille de changer de version de Resolve avant la validation finale. [Chloé 3:35](https://youtu.be/PZG0hWRdso8?t=215)
 
 ## 5. Relire et livrer
 

@@ -17,12 +17,12 @@ La vidéo est montée. Il reste à la regarder avec des yeux neufs, à chasser l
 1. **Laisse reposer** une nuit si possible.
 2. Regarde **sans t'arrêter**, en notant seulement les timecodes.
 3. Regarde **sans le son**, puis écoute **sans l'image**.
-4. Regarde l'**export**, pas la timeline, en plein écran. [Jack 0:40](https://youtu.be/S9OYXrZ69rU?t=40)
+4. Regarde l'**export**, pas la timeline, en plein écran. [Jack 0:39](https://youtu.be/S9OYXrZ69rU?t=39)
 5. Regarde sur un téléphone.
-6. Fais tes propres retours avant de demander ceux des autres. [Jack 9:20](https://youtu.be/2hgc2-rulco?t=560)
+6. Fais tes propres retours avant de demander ceux des autres. [Jack 9:19](https://youtu.be/2hgc2-rulco?t=559)
 
 ### Demander un avis utile
-Pose des questions précises et accepte les remarques sans te défendre. [Jack 38:40](https://youtu.be/5-OV-f82AQ0?t=2320) La méthode, du choix de la personne aux questions, est dans [montrer son montage](/montage/montrer-son-montage-et-ecouter).
+Pose des questions précises et accepte les remarques sans te défendre. [Jack 38:42](https://youtu.be/5-OV-f82AQ0?t=2322) La méthode, du choix de la personne aux questions, est dans [montrer son montage](/montage/montrer-son-montage-et-ecouter).
 
 ## Export pour YouTube
 
@@ -36,7 +36,7 @@ Pose des questions précises et accepte les remarques sans te défendre. [Jack 3
 | Son | AAC-LC, 48 kHz, stéréo 384 kb/s | Identique |
 | Couleur | Rec.709 (BT.709) en SDR | Identique |
 
-Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?hl=fr) et [Jack 0:00](https://youtu.be/QRsqXZd2h-0?t=0). Jack ajoute : même résolution que la séquence, débit variable en deux passes.
+Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?hl=fr) et [Jack](https://youtu.be/QRsqXZd2h-0). Jack ajoute : même résolution que la séquence, débit variable en deux passes.
 
 - **Archive** : garde aussi un fichier de haute qualité, ProRes 422 HQ ou DNxHR HQX.
 - **Vertical** : 1080 × 1920. YouTube conseille de ne pas ajouter de bandes noires soi-même. [YouTube, formats](https://support.google.com/youtube/answer/6375112?hl=fr)
@@ -48,8 +48,8 @@ Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?
 
 | Erreur | Comment la trouver |
 |---|---|
-| Image noire entre deux clips | Parcourir la timeline zoomée [Jack 0:00](https://youtu.be/EqiKLoDGASA?t=0) |
-| Image parasite d'un autre plan | Lecture image par image autour des coupes [Jack 2:00](https://youtu.be/ScbxXTqafLU?t=120) |
+| Image noire entre deux clips | Parcourir la timeline zoomée [Jack](https://youtu.be/EqiKLoDGASA) |
+| Image parasite d'un autre plan | Lecture image par image autour des coupes [Jack 2:04](https://youtu.be/ScbxXTqafLU?t=124) |
 | Mot coupé | Écoute au casque |
 | Clic sonore | Fondus courts sur chaque coupe audio |
 | Musique qui s'arrête net sans raison | Écoute des fins de séquence |
@@ -73,4 +73,4 @@ Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?
 - [ ] Miniature et titre cohérents avec le début
 
 ## Savoir s'arrêter
-Plus tu avances, moins chaque heure améliore la vidéo. Jack parle d'un compromis entre finition et temps. [Jack 1:00](https://youtu.be/h903p09X8yc?t=60) Si trois relectures ne révèlent que des détails invisibles pour quelqu'un d'autre, publie.
+Plus tu avances, moins chaque heure améliore la vidéo. Jack parle d'un compromis entre finition et temps. [Jack 1:01](https://youtu.be/h903p09X8yc?t=61) Si trois relectures ne révèlent que des détails invisibles pour quelqu'un d'autre, publie.

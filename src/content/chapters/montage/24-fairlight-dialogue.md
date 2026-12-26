@@ -21,7 +21,7 @@ Toute la chaîne ci-dessous se fait en version gratuite, *Dialogue Leveler* comp
 ## Avant de traiter
 
 1. Écoute la voix au casque, en entier, et note ce qui gêne : souffle, ronflement, sifflement, volume inégal, écho.
-2. L'écho d'une pièce ne se retire pas proprement avec ces outils. S'il est fort, réenregistre : Maxime recommande de se mettre sous une couette. [Pile et Face 2:40](https://youtu.be/X7E95hAIJ3M?t=160)
+2. L'écho d'une pièce ne se retire pas proprement avec ces outils. S'il est fort, réenregistre : Maxime recommande de se mettre sous une couette. [Pile et Face 2:46](https://youtu.be/X7E95hAIJ3M?t=166)
 3. Monte d'abord : retire les silences, les hésitations et les bruits de bouche sur la page Edit.
 4. Ouvre la page **Fairlight** (Maj + 7). [Manuel Resolve 21, p. 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les pistes sont en haut, le mixeur à droite : une tranche par piste.
 
@@ -78,7 +78,7 @@ Un compresseur réduit l'écart entre les sons forts et faibles. Il ne règle pa
 5. Rattrape le volume perdu avec *Make Up Gain*.
 6. Active *Limiter* pour bloquer les pics restants.
 
-Tu préfères partir d'un réglage tout fait ? Le menu des préréglages de la fenêtre en propose. [Manuel Resolve 21, p. 4018](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime les essaie un par un et compare. [Pile et Face 10:40](https://youtu.be/X7E95hAIJ3M?t=640) **La voix est plate et fatigante ?** Trop de compression : remonte *Threshold*.
+Tu préfères partir d'un réglage tout fait ? Le menu des préréglages de la fenêtre en propose. [Manuel Resolve 21, p. 4018](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime les essaie un par un et compare. [Pile et Face 10:41](https://youtu.be/X7E95hAIJ3M?t=641) **La voix est plate et fatigante ?** Trop de compression : remonte *Threshold*.
 
 ## 6. Égaliser
 

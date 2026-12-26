@@ -26,7 +26,7 @@ Une transition doit dire quelque chose : le temps passe, l'idée continue, l'én
 ## Les transitions qui viennent du tournage
 
 ### Raccord de forme (match cut)
-Un mouvement, une forme ou un symbole se prolonge d'un plan à l'autre. [Jack 3:20](https://youtu.be/YDOmFWMfZ4E?t=200)
+Un mouvement, une forme ou un symbole se prolonge d'un plan à l'autre. [Jack 3:24](https://youtu.be/YDOmFWMfZ4E?t=204)
 
 ![Raccord de forme : même forme, même taille, même place dans le cadre](diagram:match-cut)
 
@@ -47,7 +47,7 @@ La main ferme un plan et en ouvre un autre. Simple, à garder pour un moment imp
 - **Fondu enchaîné** (cross dissolve) : temps qui passe, douceur. Pas entre deux morceaux d'un même face caméra, où l'on voit la coupe à travers. [Jack 4:40](https://youtu.be/kdEo0YxzmD8?t=280)
 - **Fondu au noir** (fade to black) : fin de chapitre.
 - **Fuite de lumière** (light leak), **brûlure de pellicule** (film burn) : souvenir. Vite répétitif si le même flash revient à chaque changement de lieu.
-- **Glitch** : numérique, futuriste. **Super 8** : archives, nostalgie. [Jack 0:40](https://youtu.be/S9OYXrZ69rU?t=40)
+- **Glitch** : numérique, futuriste. **Super 8** : archives, nostalgie. [Jack 0:52](https://youtu.be/S9OYXrZ69rU?t=52)
 - **Clignotement** (flicker) : des fragments du plan B sur le plan A, calés sur un son. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7442666794013216055)
 
 ### Effets à la mode, à doser
@@ -56,13 +56,13 @@ Lancer d'objet, coup de pied, datamoshing : spectaculaires une fois, lassants tr
 ## Recadrer dans l'image
 
 ### Zoom progressif (push in)
-Vers l'avant pour introduire ou intensifier, vers l'arrière pour conclure. [Jack 0:20](https://youtu.be/S9OYXrZ69rU?t=20)
+Vers l'avant pour introduire ou intensifier, vers l'arrière pour conclure. [Jack 0:26](https://youtu.be/S9OYXrZ69rU?t=26)
 - Vise les **yeux**, pas la bouche. [Jack 4:00](https://youtu.be/kdEo0YxzmD8?t=240)
 - Réserve-le aux mots importants. [Jack 5:00](https://youtu.be/kdEo0YxzmD8?t=300)
 - **Limite** : au-delà de la taille réelle des pixels, l'image devient molle. En 4K dans une timeline HD, tu as jusqu'à 200 %.
 
 ### Images clés et accélération (keyframes, easing)
-Une image clé fixe une valeur à un instant. L'**accélération douce** (ease in, ease out) évite les départs mécaniques. [Jack 0:20](https://youtu.be/S9OYXrZ69rU?t=20)
+Une image clé fixe une valeur à un instant. L'**accélération douce** (ease in, ease out) évite les départs mécaniques. [Jack 0:31](https://youtu.be/S9OYXrZ69rU?t=31)
 - **Resolve** : clic droit sur l'image clé dans l'Inspecteur, puis Ease In ou Ease Out. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7419015912507968774)
 
 ### Deux cadres avec une seule caméra

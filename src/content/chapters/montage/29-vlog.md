@@ -18,7 +18,7 @@ Imaginons un week-end de bivouac. Tu voulais dormir sous les étoiles, il a plu 
 
 ## Une tâche par séance
 
-Jack conseille de monter par passes séparées : les rushs, puis la musique, puis les bruitages, l'habillage, la couleur et enfin la finition. [Jack 0:00](https://youtu.be/S9OYXrZ69rU?t=0) Trois séances suffisent comme repère. Fixe la date de publication avant la première.
+Jack conseille de monter par passes séparées : les rushs, puis la musique, puis les bruitages, l'habillage, la couleur et enfin la finition. [Jack 0:14](https://youtu.be/S9OYXrZ69rU?t=14) Trois séances suffisent comme repère. Fixe la date de publication avant la première.
 
 ## Avant d'importer : trois phrases
 

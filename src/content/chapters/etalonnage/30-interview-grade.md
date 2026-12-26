@@ -51,8 +51,8 @@ Ajoute **un groupe par caméra** pour les conversions, comme dans [raccorder plu
 Prends un morceau où la personne regarde droit, bouche fermée de préférence.
 
 1. **Exposition** à la forme d'onde, en lisant le visage et pas la fenêtre. Les repères par carnation sont dans [la peau](/etalonnage/la-peau) : ce sont des points de départ, pas des cibles.
-2. **Balance des blancs** sur un blanc ou un gris du décor. En documentaire et en entreprise, on corrige. En publicité à gros budget, Chloé respecte l'intention du chef opérateur. [Chloé 23:40](https://youtu.be/oANK-EZ4FaM?t=1420)
-3. **Peau** au vecteurscope, avec la ligne de peau. Si elle dérive, déplace sa teinte au *Color Warper* plutôt que de la découper au *Qualifier*. [Chloé 1:00](https://youtu.be/VCj_XEcEQWQ?t=60)
+2. **Balance des blancs** sur un blanc ou un gris du décor. En documentaire et en entreprise, on corrige. En publicité à gros budget, Chloé respecte l'intention du chef opérateur. [Chloé 23:17](https://youtu.be/oANK-EZ4FaM?t=1397)
+3. **Peau** au vecteurscope, avec la ligne de peau. Si elle dérive, déplace sa teinte au *Color Warper* plutôt que de la découper au *Qualifier*. [Chloé 0:59](https://youtu.be/VCj_XEcEQWQ?t=59)
 
 Dans le labo, monte la température puis la teinte et observe le nuage du vecteurscope tourner :
 

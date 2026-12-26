@@ -48,7 +48,7 @@ Envoie deux fichiers :
 - un **master** en ProRes 422 HQ ou DNxHR, qu'on pourra recompresser plus tard
 - une **copie de visionnage** en H.264, qui s'ouvre partout
 
-Demande où l'image sera vue. Pour la télévision, Chloé sort en gamma 2,4 [Chloé 68:00](https://youtu.be/qBv4stfM8gU?t=4080), pour les réseaux sociaux en gamma 2,2. [Chloé 68:20](https://youtu.be/qBv4stfM8gU?t=4100) Les étiquettes de couleur et le décalage sur Mac sont traités dans [exporter sans mauvaise surprise](/etalonnage/exporter-sans-mauvaise-surprise).
+Demande où l'image sera vue. Pour la télévision, Chloé sort en gamma 2,4 [Chloé 68:02](https://youtu.be/qBv4stfM8gU?t=4082), pour les réseaux sociaux en gamma 2,2. [Chloé 68:22](https://youtu.be/qBv4stfM8gU?t=4102) Les étiquettes de couleur et le décalage sur Mac sont traités dans [exporter sans mauvaise surprise](/etalonnage/exporter-sans-mauvaise-surprise).
 
 ## Un festival
 
@@ -63,7 +63,7 @@ Deux festivals, deux règles opposées sur les sous-titres. Lis celle de l'anné
 - **Studio** : format **DCP** sur la page Deliver, sans chiffrement. Le bouton *Edit* à côté du nom compose un nom aux normes. [Manuel Resolve 21, p. 4221 et 4222](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Version gratuite** : l'export DCP intégré n'y est pas. Le manuel signale une version d'essai d'*easyDCP*, avec des limites. Sinon, envoie un master à un laboratoire. [Manuel Resolve 21, p. 4229](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Un DCP cinéma ne part pas d'une image web : la couleur passe en P3. Quand c'est possible, Chloé préfère contrôler une sortie P3 en salle. [Chloé 64:40](https://youtu.be/qBv4stfM8gU?t=3880) Fais tester ton DCP dans une salle avant l'échéance.
+Un DCP cinéma ne part pas d'une image web : la couleur passe en P3. Quand c'est possible, Chloé préfère contrôler une sortie P3 en salle. [Chloé 64:43](https://youtu.be/qBv4stfM8gU?t=3883) Fais tester ton DCP dans une salle avant l'échéance.
 
 ## Le son
 

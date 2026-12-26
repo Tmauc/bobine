@@ -27,9 +27,9 @@ La charte ne sert que si elle est bien filmée : éclairée uniformément, aucun
 
 ## 1. Un espace commun
 
-Convertis d'abord, raccorde ensuite. Chloé amène toutes les caméras dans DaVinci Wide Gamut, ou bien dans le Log de la caméra principale. [Chloé 55:20](https://youtu.be/1M2uPbBnBoE?t=3320)
+Convertis d'abord, raccorde ensuite. Chloé amène toutes les caméras dans DaVinci Wide Gamut, ou bien dans le Log de la caméra principale. [Chloé 55:23](https://youtu.be/1M2uPbBnBoE?t=3323)
 
-Fais **un groupe par caméra**, avec sa conversion en *Group Pre-Clip* : deux caméras n'ont ni la même courbe ni le même gamut. [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100) La mise en place est dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds), les conversions dans [RCM ou CST](/etalonnage/rcm-ou-cst). **En RCM**, pas de conversion dans le groupe : vérifie seulement l'*Input Color Space* de chaque caméra.
+Fais **un groupe par caméra**, avec sa conversion en *Group Pre-Clip* : deux caméras n'ont ni la même courbe ni le même gamut. [Chloé 1:26](https://youtu.be/sgxZY7C7Q6o?t=86) La mise en place est dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds), les conversions dans [RCM ou CST](/etalonnage/rcm-ou-cst). **En RCM**, pas de conversion dans le groupe : vérifie seulement l'*Input Color Space* de chaque caméra.
 
 ## 2. Avec une charte : Color Match
 
@@ -68,7 +68,7 @@ Il ne marche bien qu'à ces conditions [Manuel Resolve 21, p. 3184 et 3185](http
 - plans à corriger encore vierges de tout nœud réglé
 - jamais entre deux Log différents non convertis
 
-Sa correction ne se voit dans aucune roue, ce qui complique les retouches. Chloé l'a abandonné, jugeant que raccorder à l'œil demandait moins de travail derrière. [Chloé 62:00](https://youtu.be/qBv4stfM8gU?t=3720) Essaie-le sur un plan avant de l'appliquer à tous.
+Sa correction ne se voit dans aucune roue, ce qui complique les retouches. Chloé l'a abandonné, jugeant que raccorder à l'œil demandait moins de travail derrière. [Chloé 62:24](https://youtu.be/qBv4stfM8gU?t=3744) Essaie-le sur un plan avant de l'appliquer à tous.
 
 ## Ce que la couleur ne corrige pas
 
@@ -79,7 +79,7 @@ Sa correction ne se voit dans aucune roue, ce qui complique les retouches. Chlo�
 | Bruit dans les ombres | Réduction de bruit, **Studio** |
 | Flou d'arrière-plan différent | Se règle au tournage |
 
-Chloé conseille un peu de flou de mouvement sur un plan de GoPro qui n'est pas pris au drone. [Chloé 16:40](https://youtu.be/WmR_cruttHU?t=1000) [Chloé 20:40](https://youtu.be/WmR_cruttHU?t=1240)
+Chloé conseille un peu de flou de mouvement sur un plan de GoPro qui n'est pas pris au drone. [Chloé 16:43](https://youtu.be/WmR_cruttHU?t=1003) [Chloé 20:44](https://youtu.be/WmR_cruttHU?t=1244)
 
 ## Le look, en dernier
 

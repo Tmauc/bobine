@@ -42,9 +42,9 @@ Demande deux ou trois images de référence et mets des mots dessus : couleur de
 
 Convertis et équilibre chaque plan sans aucun style, avec [la correction primaire](/etalonnage/la-correction-primaire). Un look posé sur des plans inégaux les rend encore plus inégaux.
 
-**Sur un fichier 8 bits**, la marge est faible. Sur un plan de clip nocturne, Chloé évite le *Qualifier*, dont le masque se morcelle, et déplace la peau avec le *Color Warper* sans rien découper. [Chloé 2:40](https://youtu.be/NCubXqEd-pY?t=160) [Chloé 12:40](https://youtu.be/NCubXqEd-pY?t=760) Travailler en DaVinci Wide Gamut lui donne aussi moins de plaques qu'en Rec.709. [Chloé 4:00](https://youtu.be/NCubXqEd-pY?t=240) Cela ne recrée aucune information absente du fichier.
+**Sur un fichier 8 bits**, la marge est faible. Sur un plan de clip nocturne, Chloé évite le *Qualifier*, dont le masque se morcelle, et déplace la peau avec le *Color Warper* sans rien découper. [Chloé 2:46](https://youtu.be/NCubXqEd-pY?t=166) [Chloé 12:40](https://youtu.be/NCubXqEd-pY?t=760) Travailler en DaVinci Wide Gamut lui donne aussi moins de plaques qu'en Rec.709. [Chloé 4:12](https://youtu.be/NCubXqEd-pY?t=252) Cela ne recrée aucune information absente du fichier.
 
-**Pour faire sortir la chanteuse**, pose une fenêtre très adoucie, ajoute un nœud *Outside* (**Option + O** / **Alt + O**) et assombris le décor. [Chloé 15:40](https://youtu.be/NCubXqEd-pY?t=940) Suis le mouvement avec le tracker : voir [suivre, isoler, incruster](/etalonnage/suivre-isoler-incruster).
+**Pour faire sortir la chanteuse**, pose une fenêtre très adoucie, ajoute un nœud *Outside* (**Option + O** / **Alt + O**) et assombris le décor. [Chloé 15:25](https://youtu.be/NCubXqEd-pY?t=925) Suis le mouvement avec le tracker : voir [suivre, isoler, incruster](/etalonnage/suivre-isoler-incruster).
 
 ## 3. Une ambiance par section
 
@@ -71,9 +71,9 @@ Une **version** garde un second étalonnage du même plan : *Color > Grade Versi
 
 **Les LED saturées.** Une lumière très colorée écrête un canal avant les autres : le visage devient un aplat. Regarde la parade et le vecteurscope, puis réduis la saturation de cette teinte seule avec les courbes ou le *Color Warper*. Ce qui est écrêté au tournage ne revient pas.
 
-**Les aplats en escalier.** Un ciel ou un mur dégradé poussé fort fait des bandes. L'effet *Deband* les atténue, sur un nœud à part, avec une fenêtre pour épargner le sujet. Il est réservé à **Studio**. [Manuel Resolve 21, p. 3710](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 17:20](https://youtu.be/NCubXqEd-pY?t=1040) En version gratuite, pousse moins.
+**Les aplats en escalier.** Un ciel ou un mur dégradé poussé fort fait des bandes. L'effet *Deband* les atténue, sur un nœud à part, avec une fenêtre pour épargner le sujet. Il est réservé à **Studio**. [Manuel Resolve 21, p. 3710](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 17:17](https://youtu.be/NCubXqEd-pY?t=1037) En version gratuite, pousse moins.
 
-**La surenchère de texture.** Halation, gros grain, bloom : Chloé voit en publicité des clients les demander puis reculer en séance. [Chloé 28:20](https://youtu.be/qBv4stfM8gU?t=1700) Fais une version dosée avant la version sale. Les deux chemins, avec et sans Studio, sont dans [halation et grain](/etalonnage/halation-et-grain).
+**La surenchère de texture.** Halation, gros grain, bloom : Chloé voit en publicité des clients les demander puis reculer en séance. [Chloé 28:14](https://youtu.be/qBv4stfM8gU?t=1694) Fais une version dosée avant la version sale. Les deux chemins, avec et sans Studio, sont dans [halation et grain](/etalonnage/halation-et-grain).
 
 **Le jugement en pause.** Un clip va vite. Un plan très stylisé qui dure peu peut passer en lecture et choquer à l'arrêt, ou l'inverse. Juge avec le son.
 

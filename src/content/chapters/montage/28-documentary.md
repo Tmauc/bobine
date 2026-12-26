@@ -20,7 +20,7 @@ On suivra une boulangerie de village qui cherche quelqu'un pour la reprendre. Tu
 
 Une phrase : « Jean veut transmettre son four avant l'été. » Elle contient une personne, un désir et une échéance. Tout bloc qui ne la touche pas devra se défendre.
 
-Avant de monter, Maxime, de Pile et Face, regarde d'autres documentaires en les analysant : rythme, façon de raconter, plans filmés ou non. [Pile et Face 15:00](https://youtu.be/nBbnRv9wECI?t=900) Choisis un film proche du tien et note la durée de ses dix premiers passages.
+Avant de monter, Maxime, de Pile et Face, regarde d'autres documentaires en les analysant : rythme, façon de raconter, plans filmés ou non. [Pile et Face 14:47](https://youtu.be/nBbnRv9wECI?t=887) Choisis un film proche du tien et note la durée de ses dix premiers passages.
 
 ## 2. Ranger pour retrouver
 
@@ -30,7 +30,7 @@ Ensuite, ajoute des mots-clés aux plans (four, pain, famille, vitrine) dans les
 
 ## 3. Dérusher la parole, puis les images
 
-Commence par les entretiens : ils donnent le squelette. Ensuite seulement, cherche les plans qui l'habillent. C'est l'ordre de Maxime. [Pile et Face 31:00](https://youtu.be/nBbnRv9wECI?t=1860) Les gestes sont détaillés dans [monter une interview](/montage/monter-une-interview).
+Commence par les entretiens : ils donnent le squelette. Ensuite seulement, cherche les plans qui l'habillent. C'est l'ordre de Maxime. [Pile et Face 31:02](https://youtu.be/nBbnRv9wECI?t=1862) Les gestes sont détaillés dans [monter une interview](/montage/monter-une-interview).
 
 Tiens un journal, une ligne par moment utile.
 
@@ -42,7 +42,7 @@ Tiens un journal, une ligne par moment utile.
 
 ## 4. Accepter de changer de sujet
 
-Ta phrase de départ est une hypothèse. Maxime partait sur la qualification d'un athlète. Au dérushage, l'accident et la reconstruction pesaient plus lourd, et il a changé de film. [Pile et Face 32:00](https://youtu.be/nBbnRv9wECI?t=1920) Il assume ensuite le prix : presque aucune image de ce passé. [Pile et Face 33:20](https://youtu.be/nBbnRv9wECI?t=2000)
+Ta phrase de départ est une hypothèse. Maxime partait sur la qualification d'un athlète. Au dérushage, l'accident et la reconstruction pesaient plus lourd, et il a changé de film. [Pile et Face 31:46](https://youtu.be/nBbnRv9wECI?t=1906) Il assume ensuite le prix : presque aucune image de ce passé. [Pile et Face 33:20](https://youtu.be/nBbnRv9wECI?t=2000)
 
 Si tu pivotes, réécris la phrase et refais le tri. Ne garde pas l'ancien fil « pour rentabiliser ».
 
@@ -73,9 +73,9 @@ Pour voir le plan sans la timeline, pose un marqueur nommé au début de chaque 
 
 Trois ressources, de la plus sûre à la plus délicate.
 
-1. **Archives** : photos et vidéos prêtées par la famille. Maxime les a demandées en nombre, et préfère une image faible mais juste à un visage qui dure. [Pile et Face 34:20](https://youtu.be/nBbnRv9wECI?t=2060) Pour animer une photo, active *Dynamic Zoom* dans l'Inspecteur, et utilise *Swap* pour inverser le sens du mouvement. [Manuel Resolve 21, p. 944](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-2. **Inserts** : un détail ou une ambiance qui situe et laisse respirer. [Pile et Face 30:20](https://youtu.be/nBbnRv9wECI?t=1820)
-3. **Reconstitution** : une scène rejouée. Maxime en tourne une, volontairement stylisée plutôt que réaliste. [Pile et Face 33:40](https://youtu.be/nBbnRv9wECI?t=2020)
+1. **Archives** : photos et vidéos prêtées par la famille. Maxime les a demandées en nombre, et préfère une image faible mais juste à un visage qui dure. [Pile et Face 34:24](https://youtu.be/nBbnRv9wECI?t=2064) Pour animer une photo, active *Dynamic Zoom* dans l'Inspecteur, et utilise *Swap* pour inverser le sens du mouvement. [Manuel Resolve 21, p. 944](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+2. **Inserts** : un détail ou une ambiance qui situe et laisse respirer. [Pile et Face 30:22](https://youtu.be/nBbnRv9wECI?t=1822)
+3. **Reconstitution** : une scène rejouée. Maxime en tourne une, volontairement stylisée plutôt que réaliste. [Pile et Face 33:38](https://youtu.be/nBbnRv9wECI?t=2018)
 
 Règle : le public doit comprendre ce qui est rejoué. Change nettement de style ou écris-le à l'image. Vérifie aussi que tu as le droit d'utiliser chaque archive et l'accord des personnes reconnaissables.
 

@@ -90,7 +90,7 @@ Regarde la timeline après chaque touche. Si rien n'a changé, clique dedans pou
 
 ## Aller plus loin
 
-Maxime, de Pile et Face, a reprogrammé ses touches pour dérusher à deux mains, AZER à gauche et IOP à droite. [Pile et Face 19:40](https://youtu.be/4EkjNoUMG6k?t=1180) C'est son réglage, pas celui d'usine. Tu peux créer le tien : dans *Keyboard Customization*, menu des options, *Save As New Preset*, puis change une commande à la fois. [Manuel Resolve 21, p. 128](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Change peu : un ordinateur prêté n'aura pas tes touches.
+Maxime, de Pile et Face, a reprogrammé ses touches pour dérusher à deux mains, AZER à gauche et IOP à droite. [Pile et Face 19:36](https://youtu.be/4EkjNoUMG6k?t=1176) C'est son réglage, pas celui d'usine. Tu peux créer le tien : dans *Keyboard Customization*, menu des options, *Save As New Preset*, puis change une commande à la fois. [Manuel Resolve 21, p. 128](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Change peu : un ordinateur prêté n'aura pas tes touches.
 
 ## Erreurs fréquentes
 

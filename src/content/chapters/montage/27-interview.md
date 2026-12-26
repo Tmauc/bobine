@@ -18,7 +18,7 @@ Nora fabrique des guitares. Tu as 40 minutes d'entretien avec elle, deux caméra
 
 ## Si tu tournes encore
 
-Trois choix faciliteront tout le montage. Maxime, de Pile et Face, commence par dix à quinze minutes de souvenirs heureux, qu'il sait ne pas utiliser. [Pile et Face 18:40](https://youtu.be/nBbnRv9wECI?t=1120) La personne le regarde lui, pas l'objectif. [Pile et Face 19:00](https://youtu.be/nBbnRv9wECI?t=1140) Et il pose une seconde caméra plus serrée, qui servira à cacher les coupes. [Pile et Face 10:00](https://youtu.be/a1wrk4YsmTU?t=600)
+Trois choix faciliteront tout le montage. Maxime, de Pile et Face, commence par dix à quinze minutes de souvenirs heureux, qu'il sait ne pas utiliser. [Pile et Face 18:37](https://youtu.be/nBbnRv9wECI?t=1117) La personne le regarde lui, pas l'objectif. [Pile et Face 19:03](https://youtu.be/nBbnRv9wECI?t=1143) Et il pose une seconde caméra plus serrée, qui servira à cacher les coupes. [Pile et Face 9:58](https://youtu.be/a1wrk4YsmTU?t=598)
 
 Pour le reste, vois la [couverture d'un entretien](/montage/couverture-d-une-scene) et la [prise de son](/montage/lumiere-et-prise-de-son).
 
@@ -32,7 +32,7 @@ Avec une seule caméra et un son séparé, une [synchronisation](/montage/organi
 
 Écoute tout, une fois, sans rien supprimer. Appuie sur **M** pour poser un marqueur à chaque phrase forte, puis note en trois mots ce qu'elle raconte.
 
-Maxime dérushe l'interview avant de regarder les autres plans : c'est là qu'il trouve le squelette du film. [Pile et Face 31:00](https://youtu.be/nBbnRv9wECI?t=1860)
+Maxime dérushe l'interview avant de regarder les autres plans : c'est là qu'il trouve le squelette du film. [Pile et Face 31:02](https://youtu.be/nBbnRv9wECI?t=1862)
 
 **Avec Studio**, Resolve peut transcrire. Clic droit sur le clip dans le Media Pool, puis *AI Tools > Audio Transcription > Transcribe*. Dans la fenêtre de transcription, sélectionne une phrase : ses points d'entrée et de sortie se posent seuls, et tu peux l'envoyer dans la timeline. [Manuel Resolve 21, p. 1018 et 1028](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -50,7 +50,7 @@ Recopie les phrases retenues, une par ligne. Puis déplace les lignes, pas les c
 | Bascule | « J'ai failli arrêter. » | Son visage, rien d'autre |
 | Fin | « Quand elle sonne, je me tais. » | Elle joue |
 
-L'ordre de l'entretien n'est pas celui du film. Maxime déplace des passages de la fin vers le début. [Pile et Face 31:20](https://youtu.be/nBbnRv9wECI?t=1880) Sur son documentaire, il a même changé de sujet en dérushant : la matière la plus forte n'était pas celle prévue. [Pile et Face 32:00](https://youtu.be/nBbnRv9wECI?t=1920)
+L'ordre de l'entretien n'est pas celui du film. Maxime déplace des passages de la fin vers le début. [Pile et Face 31:23](https://youtu.be/nBbnRv9wECI?t=1883) Sur son documentaire, il a même changé de sujet en dérushant : la matière la plus forte n'était pas celle prévue. [Pile et Face 31:46](https://youtu.be/nBbnRv9wECI?t=1906)
 
 Une limite : ne colle jamais deux bouts de phrases pour faire dire une chose qui n'a pas été dite. Relis ta version en te demandant si Nora la signerait.
 
@@ -87,8 +87,8 @@ Quand la voix tient seule, pose le B-roll sur V2. Sur la page Cut, l'icône *Vid
 
 - **Montre ce qui est dit** : « le bois bouge » appelle les planches, pas un sourire.
 - **Reviens au visage** pour les phrases qui coûtent.
-- **Ajoute des plans de respiration** : un détail, une ambiance, entre deux parties. [Pile et Face 30:20](https://youtu.be/nBbnRv9wECI?t=1820)
-- **Demande des archives** quand le passé n'a pas d'image. Maxime préfère une photo imparfaite mais parlante à un long plan face caméra. [Pile et Face 34:20](https://youtu.be/nBbnRv9wECI?t=2060)
+- **Ajoute des plans de respiration** : un détail, une ambiance, entre deux parties. [Pile et Face 30:22](https://youtu.be/nBbnRv9wECI?t=1822)
+- **Demande des archives** quand le passé n'a pas d'image. Maxime préfère une photo imparfaite mais parlante à un long plan face caméra. [Pile et Face 34:44](https://youtu.be/nBbnRv9wECI?t=2084)
 
 Une scène rejouée après coup doit se voir comme telle, par son style ou par un carton.
 

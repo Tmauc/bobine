@@ -51,7 +51,7 @@ Un **proxy** (proxy media) est une copie légère d'un rush, utilisée pour mont
 
 1. Ouvre *Project Settings* (la roue en bas à droite), *Master Settings*, section *Optimized Media and Render Cache*.
 2. *Proxy media resolution* : *Half* ou *Quarter*, ou le choix automatique.
-3. *Proxy media format* : **ProRes LT** sur Mac, **DNxHR LB** sous Windows. Le manuel les propose comme codecs légers et faciles à monter. [Manuel Resolve 21, p. 147](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Manuel Resolve 21, p. 221](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime fait le même choix. [Pile et Face 9:20](https://youtu.be/4EkjNoUMG6k?t=560)
+3. *Proxy media format* : **ProRes LT** sur Mac, **DNxHR LB** sous Windows. Le manuel les propose comme codecs légers et faciles à monter. [Manuel Resolve 21, p. 147](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Manuel Resolve 21, p. 221](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime fait le même choix. [Pile et Face 9:15](https://youtu.be/4EkjNoUMG6k?t=555)
 
 ### Générer
 

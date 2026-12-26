@@ -77,7 +77,7 @@ L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.
 Le nombre d'images par seconde. Choisis la cadence du **projet** en premier, elle est difficile à changer ensuite. Dans Resolve, la cadence du projet ne se change plus dès qu'un fichier est dans le Media Pool. [Manuel Resolve 21, p. 144](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **24 ou 25** : récit, voyage, documentaire.
 - **50, 60 et plus** : seulement pour les plans que tu comptes ralentir.
-- **VFR** (cadence variable) : fréquente avec les téléphones, elle peut décaler le son ou faire saccader la lecture. Crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste). [Jack 4:00](https://youtu.be/S9OYXrZ69rU?t=240)
+- **VFR** (cadence variable) : fréquente avec les téléphones, elle peut décaler le son ou faire saccader la lecture. Crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste). [Jack 3:56](https://youtu.be/S9OYXrZ69rU?t=236)
 
 ## Couleur à la prise de vue
 

@@ -77,7 +77,7 @@ Si l'œil regarde à droite à la fin d'un plan, l'information du plan suivant s
 
 - **Compression** : l'arrière-plan paraît plus gros quand tu recules et zoomes. C'est la distance qui change la perspective, pas l'objectif lui-même.
 - **Facteur de recadrage** (crop factor) : sur un capteur APS-C, un 35 mm cadre à peu près comme un 50 mm.
-- Jack recommande un 50 mm f/1.8, environ 150 € selon lui, pour un face caméra à fond flou. [Jack 3:00](https://youtu.be/wfuzaWH3D8Q?t=180)
+- Jack recommande un 50 mm f/1.8, environ 150 € selon lui, pour un face caméra à fond flou. [Jack 3:13](https://youtu.be/wfuzaWH3D8Q?t=193)
 
 ### Profondeur de champ (depth of field)
 La zone nette. Elle diminue si tu ouvres, si tu t'approches ou si la focale est longue. Le **bokeh** est l'aspect du flou.
@@ -98,7 +98,7 @@ La zone nette. Elle diminue si tu ouvres, si tu t'approches ou si la focale est 
 
 - **Règle** : commence et finis chaque mouvement par deux secondes fixes. Tu auras trois plans possibles au montage.
 - Préfère plusieurs plans courts et stables à un grand balayage brusque. [TikTok @dika.arta](https://www.tiktok.com/@dika.arta/video/7446349895323290885)
-- L'effet vertigo doit avoir un sens, pas seulement épater. [Jack 0:00](https://youtu.be/GsuYpTnqul0?t=0)
+- L'effet vertigo doit avoir un sens, pas seulement épater. [Jack 0:16](https://youtu.be/GsuYpTnqul0?t=16)
 - **Tenue** : coudes au corps, genoux souples, pas glissés.
 
 ### Hyperlapse

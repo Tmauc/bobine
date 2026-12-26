@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-Le rythme n'est pas la vitesse. C'est l'alternance entre tension et repos. Jack conseille d'**écouter** la timeline sans la regarder : on entend tout de suite où elle s'essouffle. [Jack 7:00](https://youtu.be/YDOmFWMfZ4E?t=420) Tu vas choisir la durée de tes plans, placer tes coupes et soigner les passages où l'on décroche.
+Le rythme n'est pas la vitesse. C'est l'alternance entre tension et repos. Jack conseille d'**écouter** la timeline sans la regarder : on entend tout de suite où elle s'essouffle. [Jack 7:15](https://youtu.be/YDOmFWMfZ4E?t=435) Tu vas choisir la durée de tes plans, placer tes coupes et soigner les passages où l'on décroche.
 
 ## Combien de temps garder un plan ?
 
@@ -50,7 +50,7 @@ Plans de 0,2 à 1 seconde calés sur la musique, mouvement continu, contrastes d
 La coupe par défaut. Si tu hésites sur une transition, prends celle-ci.
 
 ### Jump cut
-Coupe dans une même prise, qui fait sauter le sujet. Pour un face caméra, Jack laisse une à cinq images de marge. [Jack 14:00](https://youtu.be/qiBQVITBY-c?t=840)
+Coupe dans une même prise, qui fait sauter le sujet. Pour un face caméra, Jack laisse une à cinq images de marge. [Jack 14:09](https://youtu.be/qiBQVITBY-c?t=849)
 - **Adoucir** : B-roll par-dessus, ou changement de cadre d'environ 10 à 20 %.
 
 ### Coupes en J et en L
@@ -59,21 +59,21 @@ Coupe dans une même prise, qui fait sauter le sujet. Pour un face caméra, Jack
 
 - **Coupe en J** (J-cut) : on entend la suite avant de la voir.
 - **Coupe en L** (L-cut) : on continue d'entendre la scène précédente sur la nouvelle image.
-- **Technique de Jack** : fais démarrer la phrase suivante sur la dernière syllabe de la précédente et décale la coupe visuelle. [Jack 0:00](https://youtu.be/5hmVNKWRHEs?t=0)
+- **Technique de Jack** : fais démarrer la phrase suivante sur la dernière syllabe de la précédente et décale la coupe visuelle. [Jack 0:06](https://youtu.be/5hmVNKWRHEs?t=6)
 - **Resolve** : page Edit, délie image et son, puis tire un seul des deux bords. Sur la page Cut ou en mode Trim, l'outil adapte les clips voisins.
 - **Erreur fréquente** : tout couper image et son au même instant, ce qui donne une suite de blocs.
 
 ::lab{id="sound-cut"}
 
 ### Raccorder sur une respiration
-Un rire ou une respiration en fin de phrase laisse un trou. Garde ce son, baisse-le de quelques décibels et fais commencer la phrase suivante par-dessus, avec ou sans son image. Répété, ce geste rend la parole continue. [Jack 8:20](https://youtu.be/K6sjbTjd83I?t=500)
+Un rire ou une respiration en fin de phrase laisse un trou. Garde ce son, baisse-le de quelques décibels et fais commencer la phrase suivante par-dessus, avec ou sans son image. Répété, ce geste rend la parole continue. [Jack 9:20](https://youtu.be/K6sjbTjd83I?t=560)
 - **À éviter** quand le silence porte l'émotion.
 
 ### Montage parallèle (cross-cutting)
 Alterner deux actions simultanées pour faire monter la tension.
 
 ### Images orphelines
-Un bout de plan de quelques images entre deux B-rolls fait saccader. Jack cite un reste de 8 images et prolonge le B-roll jusqu'à la coupe suivante. [Jack 17:40](https://youtu.be/wfuzaWH3D8Q?t=1060)
+Un bout de plan de quelques images entre deux B-rolls fait saccader. Jack cite un reste de 8 images et prolonge le B-roll jusqu'à la coupe suivante. [Jack 17:54](https://youtu.be/wfuzaWH3D8Q?t=1074)
 
 ## Trois gestes à maîtriser
 
@@ -88,10 +88,10 @@ Tu peux les essayer et les apprendre dans [la page Edit](/montage/la-page-edit-e
 - Alterne parole, action, silence et musique.
 - Change la **valeur** de plan avant de changer la vitesse.
 - Ralentis avant un moment important.
-- Pour adapter une image à une phrase, une variation légère passe inaperçue : Jack accélère un segment à 118 % puis ralentit le suivant à 91 % pour caler chaque pompe sur l'autre. [Jack 23:40](https://youtu.be/5-OV-f82AQ0?t=1420)
-- Sur un face caméra, il ajoute un élément visuel environ toutes les 7 secondes. [Jack 4:00](https://youtu.be/2hgc2-rulco?t=240) C'est utile en tutoriel, trop agité pour un récit calme.
+- Pour adapter une image à une phrase, une variation légère passe inaperçue : Jack accélère un segment à 118 % puis ralentit le suivant à 91 % pour caler chaque pompe sur l'autre. [Jack 23:43](https://youtu.be/5-OV-f82AQ0?t=1423)
+- Sur un face caméra, il ajoute un élément visuel environ toutes les 7 secondes. [Jack 4:19](https://youtu.be/2hgc2-rulco?t=259) C'est utile en tutoriel, trop agité pour un récit calme.
 
-Thomas Flight appelle *blender cutting* le réflexe inverse : empiler les angles sans jamais laisser vivre un plan [Thomas Flight 1:57](https://youtu.be/kQBWPGYGJkk?t=117).
+Thomas Flight appelle *blender cutting* le réflexe inverse : empiler les angles sans jamais laisser vivre un plan [Thomas Flight 1:55](https://youtu.be/kQBWPGYGJkk?t=115).
 
 ## Diagnostiquer un ventre mou
 

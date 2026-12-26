@@ -10,7 +10,7 @@ level: 1
 updated: "2026-12-26"
 ---
 
-Étalonner sur un écran mal réglé revient à mixer un morceau avec un casque défectueux : tes corrections compensent ton écran au lieu de corriger l'image. Tu vas régler ton écran et ta pièce avec ce que tu as, puis savoir quoi acheter en premier. Avant d'acheter des panneaux de contrôle ou un Stream Deck, investis dans l'écran. [Chloé 48:40](https://youtu.be/ITwIkrQQC7c?t=2920) Un moniteur calibré reste indispensable quelle que soit la qualité de ta perception visuelle. [Chloé 33:20](https://youtu.be/1M2uPbBnBoE?t=2000)
+Étalonner sur un écran mal réglé revient à mixer un morceau avec un casque défectueux : tes corrections compensent ton écran au lieu de corriger l'image. Tu vas régler ton écran et ta pièce avec ce que tu as, puis savoir quoi acheter en premier. Avant d'acheter des panneaux de contrôle ou un Stream Deck, investis dans l'écran. [Chloé 48:49](https://youtu.be/ITwIkrQQC7c?t=2929) Un moniteur calibré reste indispensable quelle que soit la qualité de ta perception visuelle. [Chloé 33:20](https://youtu.be/1M2uPbBnBoE?t=2000)
 
 ## Les repères de référence en SDR
 
@@ -25,9 +25,9 @@ En vidéo standard (*Standard Dynamic Range*, SDR), la norme [ITU](https://www.i
 | Éclairage de la pièce | **10 lux** | Une pièce faiblement éclairée, pas noire |
 | Lumière directe sur la dalle | **Aucune** | Empêcher les reflets et le délavage du contraste |
 
-Un **nit** mesure la luminosité d'un écran (1 nit = 1 candela par mètre carré, cd/m²). **D65** désigne un blanc standard proche de la lumière du jour moyenne. Chloé règle bien son écran sur **100 nits**, le standard SDR Rec.709. [Chloé 76:20](https://youtu.be/qBv4stfM8gU?t=4580)
+Un **nit** mesure la luminosité d'un écran (1 nit = 1 candela par mètre carré, cd/m²). **D65** désigne un blanc standard proche de la lumière du jour moyenne. Chloé règle bien son écran sur **100 nits**, le standard SDR Rec.709. [Chloé 76:31](https://youtu.be/qBv4stfM8gU?t=4591)
 
-Chloé, elle, étalonne dans le noir complet. [Chloé 7:20](https://youtu.be/oANK-EZ4FaM?t=440) La norme prévoit une pièce faiblement éclairée et un fond neutre derrière l'écran : si tu débutes, suis la norme.
+Chloé, elle, étalonne dans le noir complet. [Chloé 7:23](https://youtu.be/oANK-EZ4FaM?t=443) La norme prévoit une pièce faiblement éclairée et un fond neutre derrière l'écran : si tu débutes, suis la norme.
 
 ## Aménager une pièce simple
 
@@ -42,7 +42,7 @@ Un mur coloré renvoie sa couleur dans ton champ de vision, et ton œil s'y adap
 
 ## Calibration : pourquoi une sonde est obligatoire
 
-Un écran sorti d'usine dérive toujours légèrement, et vieillit au fil des mois. La calibration consiste à mesurer ce que la dalle affiche réellement, puis à corriger l'écart. Chloé conseille d'acheter une sonde de calibration (*colorimeter*) pour ramener les couleurs de l'écran vers une cible précise adaptée à l'étalonnage. [Chloé 69:40](https://youtu.be/ITwIkrQQC7c?t=4180)
+Un écran sorti d'usine dérive toujours légèrement, et vieillit au fil des mois. La calibration consiste à mesurer ce que la dalle affiche réellement, puis à corriger l'écart. Chloé conseille d'acheter une sonde de calibration (*colorimeter*) pour ramener les couleurs de l'écran vers une cible précise adaptée à l'étalonnage. [Chloé 69:31](https://youtu.be/ITwIkrQQC7c?t=4171)
 
 1. Laisse l'écran chauffer avant la mesure.
 2. Coupe toute lumière parasite dans la pièce.
@@ -66,14 +66,14 @@ Tu n'as pas besoin d'un moniteur à 10 000 € pour apprendre. Voici des ordres 
 
 | Budget indicatif | Exemples cités | Usage |
 |---|---|---|
-| ~0 € (départ) | Écran existant + contrôle sur iPad | Apprendre, vérifier (*QC*) les dérives flagrantes [Chloé 45:20](https://youtu.be/ITwIkrQQC7c?t=2720) |
-| ~500 € | **Asus ProArt PA279CV** ou gammes **BenQ SW / PD** | Montage et étalonnage débutant, une fois calibré [Chloé 79:40](https://youtu.be/qBv4stfM8gU?t=4780) [Chloé 80:20](https://youtu.be/qBv4stfM8gU?t=4820) |
-| ~2 000 € | **Asus ProArt PA32UCDM** (QD-OLED, sonde externe) | Étalonnage sérieux [Chloé 53:20](https://youtu.be/qBv4stfM8gU?t=3200). Chloé a aussi fait une démo pour Asus [Chloé 1:20](https://youtu.be/vmERtb73ECI?t=80) |
-| ~10 000 € et + | **Flanders Scientific** (**Eizo** également cité sans prix [Chloé 14:20](https://youtu.be/qBv4stfM8gU?t=860)) | Étalonnage de référence [Chloé 15:20](https://youtu.be/qBv4stfM8gU?t=920) |
+| ~0 € (départ) | Écran existant + contrôle sur iPad | Apprendre, vérifier (*QC*) les dérives flagrantes [Chloé 45:30](https://youtu.be/ITwIkrQQC7c?t=2730) |
+| ~500 € | **Asus ProArt PA279CV** ou gammes **BenQ SW / PD** | Montage et étalonnage débutant, une fois calibré [Chloé 79:45](https://youtu.be/qBv4stfM8gU?t=4785) [Chloé 80:13](https://youtu.be/qBv4stfM8gU?t=4813) |
+| ~2 000 € | **Asus ProArt PA32UCDM** (QD-OLED, sonde externe) | Étalonnage sérieux [Chloé 53:35](https://youtu.be/qBv4stfM8gU?t=3215). Chloé a aussi fait une démo pour Asus [Chloé 1:17](https://youtu.be/vmERtb73ECI?t=77) |
+| ~10 000 € et + | **Flanders Scientific** (**Eizo** également cité sans prix [Chloé 14:26](https://youtu.be/qBv4stfM8gU?t=866)) | Étalonnage de référence [Chloé 15:34](https://youtu.be/qBv4stfM8gU?t=934) |
 
-Un écran à 500 € calibré pour ton montage et tes premiers étalonnages fait déjà un bon travail. Chloé utilise elle-même un PA279CV pour son écran d'interface à côté de son moniteur principal. [Chloé 14:20](https://youtu.be/oANK-EZ4FaM?t=860)
+Un écran à 500 € calibré pour ton montage et tes premiers étalonnages fait déjà un bon travail. Chloé utilise elle-même un PA279CV pour son écran d'interface à côté de son moniteur principal. [Chloé 14:14](https://youtu.be/oANK-EZ4FaM?t=854)
 
-Pour livrer sur le web en **gamma 2.2** sans recalibrer ton moniteur principal en permanence, Chloé garde son écran calibré en **Rec.709 gamma 2.4** et vérifie son export sur un téléphone ou un iPad. [Chloé 72:40](https://youtu.be/qBv4stfM8gU?t=4360) [Chloé 73:00](https://youtu.be/qBv4stfM8gU?t=4380) Ce contrôle reste indicatif : il dépend de la luminosité et de l'appareil.
+Pour livrer sur le web en **gamma 2.2** sans recalibrer ton moniteur principal en permanence, Chloé garde son écran calibré en **Rec.709 gamma 2.4** et vérifie son export sur un téléphone ou un iPad. [Chloé 72:38](https://youtu.be/qBv4stfM8gU?t=4358) [Chloé 72:56](https://youtu.be/qBv4stfM8gU?t=4376) Ce contrôle reste indicatif : il dépend de la luminosité et de l'appareil.
 
 ## Contrôle
 

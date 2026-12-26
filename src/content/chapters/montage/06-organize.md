@@ -26,8 +26,8 @@ nom-du-projet/
 ```
 
 - Ne renomme et ne déplace plus les fichiers après l'import : le logiciel perdrait le lien (**média hors ligne**).
-- Importe les dossiers déjà nommés pour obtenir directement les mêmes chutiers (**bins**). [Jack 25:40](https://youtu.be/kdEo0YxzmD8?t=1540)
-- Garde un **modèle de projet** avec pistes nommées, titres, bruitages favoris et réglages. [Jack 4:40](https://youtu.be/S9OYXrZ69rU?t=280)
+- Importe les dossiers déjà nommés pour obtenir directement les mêmes chutiers (**bins**). [Jack 26:00](https://youtu.be/kdEo0YxzmD8?t=1560)
+- Garde un **modèle de projet** avec pistes nommées, titres, bruitages favoris et réglages. [Jack 4:38](https://youtu.be/S9OYXrZ69rU?t=278)
 
 ### Proxys (proxy media)
 Des copies légères des rushs, pour monter sans saccades. L'export repart des originaux. Utiles avec du H.265, de la 4K, des fichiers de téléphone ou un ordinateur qui peine. Dans le Media Pool, un clic droit sur les clips lance leur génération, et le format se choisit dans les réglages du projet. [Manuel Resolve 21, p. 213](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les réglages pas à pas sont dans [un montage fluide](/montage/un-montage-fluide-sur-une-machine-modeste).
@@ -35,13 +35,13 @@ Des copies légères des rushs, pour monter sans saccades. L'export repart des o
 ## Méthode de dérushage
 
 1. **Tout regarder une fois**, en vitesse accélérée si besoin, sans monter.
-2. **Couper le superflu**. Jack dit enlever 90 % du superflu dès ce premier passage. [Jack 3:20](https://youtu.be/S9OYXrZ69rU?t=200)
+2. **Couper le superflu**. Jack dit enlever 90 % du superflu dès ce premier passage. [Jack 3:24](https://youtu.be/S9OYXrZ69rU?t=204)
 3. **Colorer** ce qui reste selon sa fonction.
-4. **Mettre de côté les phrases fortes**, cinq à dix, pour écrire l'ouverture. [Jack 20:20](https://youtu.be/kdEo0YxzmD8?t=1220)
+4. **Mettre de côté les phrases fortes**, cinq à dix, pour écrire l'ouverture. [Jack 21:40](https://youtu.be/kdEo0YxzmD8?t=1300)
 5. **Noter les manques** : quelle image, quelle phrase faudra-t-il trouver ?
 
 ### Code couleur
-Celui de Jack, à adapter [Jack 3:20](https://youtu.be/S9OYXrZ69rU?t=200) :
+Celui de Jack, à adapter [Jack 3:30](https://youtu.be/S9OYXrZ69rU?t=210) :
 
 | Couleur | Contenu |
 |---|---|
@@ -61,13 +61,13 @@ Choisis les couleurs que tu veux, mais garde **toujours le même code** d'un pro
 
 Avec beaucoup de rushs, monte d'abord uniquement les 3.
 
-**D'un projet à l'autre** : Loris garde ses éléments récurrents dans le dossier **Master** des **Power Bins**, partagé entre les projets [Loris 2:05](https://youtu.be/CdvfWQWmd_4?t=125), enregistre ses réglages de projet en préréglages [Loris 4:11](https://youtu.be/CdvfWQWmd_4?t=251) et duplique une timeline modèle [Loris 6:12](https://youtu.be/CdvfWQWmd_4?t=372).
+**D'un projet à l'autre** : Loris garde ses éléments récurrents dans le dossier **Master** des **Power Bins**, partagé entre les projets [Loris 4:10](https://youtu.be/CdvfWQWmd_4?t=250), enregistre ses réglages de projet en préréglages [Loris 2:01](https://youtu.be/CdvfWQWmd_4?t=121) et duplique une timeline modèle [Loris 6:07](https://youtu.be/CdvfWQWmd_4?t=367).
 
 ## Monter en pancake
 
 ![Montage en pancake : la réserve au-dessus, le montage en dessous](diagram:pancake)
 
-Deux timelines l'une au-dessus de l'autre : en haut la réserve triée, en bas le montage. Tu fais descendre les meilleurs morceaux. Jack s'en sert pour sortir de l'ordre chronologique. [Jack 2:20](https://youtu.be/YDOmFWMfZ4E?t=140)
+Deux timelines l'une au-dessus de l'autre : en haut la réserve triée, en bas le montage. Tu fais descendre les meilleurs morceaux. Jack s'en sert pour sortir de l'ordre chronologique. [Jack 2:24](https://youtu.be/YDOmFWMfZ4E?t=144)
 - **Resolve** : dans les options d'affichage de la timeline, active *Stacked Timelines*, puis le bouton *Add Timeline* à droite des onglets pour placer la réserve au-dessus du montage. [Manuel Resolve 21, p. 878](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Quand** : beaucoup de matière, récit à construire au montage.
 - **Erreur fréquente** : une réserve non triée. Le pancake déplace alors le désordre.
@@ -76,12 +76,12 @@ Deux timelines l'une au-dessus de l'autre : en haut la réserve triée, en bas l
 
 ![Organisation des pistes : une piste, une fonction](diagram:tracks)
 
-Une piste, une fonction. Jack réserve A1 à A4 aux voix, A5 à A8 aux bruitages, A9 et A10 à la musique. [Jack 1:20](https://youtu.be/S9OYXrZ69rU?t=80)
+Une piste, une fonction. Jack réserve A1 à A4 aux voix, A5 à A8 aux bruitages, A9 et A10 à la musique. [Jack 1:36](https://youtu.be/S9OYXrZ69rU?t=96)
 - **Avantage** : tu règles toute une famille de sons d'un seul geste.
 - **Vidéo** : V1 récit principal, V2 B-roll, V3 incrustations, V4 titres.
 
 ## Synchroniser le son
-Sélectionne la vidéo et l'enregistrement externe dans le Media Pool, puis lance la synchronisation automatique par forme d'onde. Pour deux micros légèrement décalés, affine en unités audio plutôt qu'en images. [Jack 0:00](https://youtu.be/S9OYXrZ69rU?t=0) Avec plusieurs caméras, fabrique plutôt un [clip multicaméra](/montage/monter-a-plusieurs-cameras).
+Sélectionne la vidéo et l'enregistrement externe dans le Media Pool, puis lance la synchronisation automatique par forme d'onde. Pour deux micros légèrement décalés, affine en unités audio plutôt qu'en images. [Jack 0:06](https://youtu.be/S9OYXrZ69rU?t=6) Avec plusieurs caméras, fabrique plutôt un [clip multicaméra](/montage/monter-a-plusieurs-cameras).
 
 ## Prêt à monter
 

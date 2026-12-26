@@ -32,7 +32,7 @@ Un **nœud** (node) est une boîte qui fait une seule chose : lire une image, é
 2. Clique sur la page **Fusion**. [Manuel Resolve 21, p. 1320](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Tu vois *MediaIn1* relié à *MediaOut1*, les viewers en haut, l'Inspecteur à droite.
 3. Clique sur *MediaOut1*, puis appuie sur **2** : il s'affiche dans le viewer de droite. [Manuel Resolve 21, p. 1500](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-**L'image paraît plate et grise ?** Ton plan est en log. Fusion passe avant l'étalonnage, c'est normal. [Manuel Resolve 21, p. 1373](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime applique une LUT dans le viewer pour s'y repérer, sans toucher au rendu. [Pile et Face 55:40](https://youtu.be/4EkjNoUMG6k?t=3340)
+**L'image paraît plate et grise ?** Ton plan est en log. Fusion passe avant l'étalonnage, c'est normal. [Manuel Resolve 21, p. 1373](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime applique une LUT dans le viewer pour s'y repérer, sans toucher au rendu. [Pile et Face 55:46](https://youtu.be/4EkjNoUMG6k?t=3346)
 
 ## 2. Poser un titre
 
@@ -57,7 +57,7 @@ Une **image clé** (keyframe) fixe la valeur d'un réglage à un instant. Resolv
 
 **Rien ne bouge ?** Le losange n'était pas orange avant le changement : recommence à la première image.
 
-Pour adoucir le départ et l'arrivée, ouvre l'éditeur de courbes par le bouton *Spline*, coche le paramètre, sélectionne tous les points et fais **Maj + S** (*Smooth*). [Manuel Resolve 21, p. 1599](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime montre ce lissage sur un bandeau de nom. [Pile et Face 61:20](https://youtu.be/4EkjNoUMG6k?t=3680)
+Pour adoucir le départ et l'arrivée, ouvre l'éditeur de courbes par le bouton *Spline*, coche le paramètre, sélectionne tous les points et fais **Maj + S** (*Smooth*). [Manuel Resolve 21, p. 1599](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime montre ce lissage sur un bandeau de nom. [Pile et Face 61:10](https://youtu.be/4EkjNoUMG6k?t=3670)
 
 ## 4. Cacher le texte derrière le pot
 

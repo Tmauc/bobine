@@ -73,7 +73,7 @@ Une coupe sur chaque temps devient vite prévisible. Place les moments important
 - Coupe pendant un geste : le coup de baguette, le tour de tête.
 - Laisse un plan traverser toute une phrase chantée quand le visage suffit.
 
-Si le morceau doit être raccourci, fais-le avant de monter l'image, en retirant des mesures entières. [Jack 1:20](https://youtu.be/YDOmFWMfZ4E?t=80)
+Si le morceau doit être raccourci, fais-le avant de monter l'image, en retirant des mesures entières. [Jack 1:23](https://youtu.be/YDOmFWMfZ4E?t=83)
 
 ## 6. La vitesse
 

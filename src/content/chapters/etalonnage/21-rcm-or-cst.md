@@ -31,7 +31,7 @@ La qualité est la même : les deux font les mêmes calculs, et gardent les vale
 | Une LUT film qui attend du Cineon, ou des allers-retours entre espaces | **CST** | Chaque nœud choisit sa sortie |
 | Tu veux voir la conversion, la copier, l'expliquer à un collègue | **CST** | Elle est dans l'arbre de nœuds |
 
-Chloé résume pareil : la méthode projet fait gagner beaucoup de temps [Chloé 6:20](https://youtu.be/fmkjoH-M64A?t=380), les nœuds donnent plus de liberté, par exemple pour passer en Cineon avant une LUT film. [Chloé 10:00](https://youtu.be/fmkjoH-M64A?t=600)
+Chloé résume pareil : la méthode projet fait gagner beaucoup de temps [Chloé 6:25](https://youtu.be/fmkjoH-M64A?t=385), les nœuds donnent plus de liberté, par exemple pour passer en Cineon avant une LUT film. [Chloé 9:57](https://youtu.be/fmkjoH-M64A?t=597)
 
 Décide **avant le premier réglage**. Le manuel prévient : changer l'espace de travail (*Timeline color space*) après coup modifie tous les étalonnages construits dessus. Changer l'espace de sortie, lui, reste possible. [Manuel Resolve 21, p. 242](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -44,7 +44,7 @@ Pour la poterie : une destination, aucune LUT film, trois sources à reconnaîtr
 1. Ouvre les réglages du projet (engrenage en bas à droite), onglet **Color Management**.
 2. *Color science* : **DaVinci YRGB Color Managed**.
 3. Au plus simple, garde **Automatic color management**, choisis *Color processing mode* **SDR** et une sortie dans *Output color space*.
-4. Pour choisir toi-même, décoche la case et prends le préréglage **DaVinci Wide Gamut**, ou **Custom** si tu veux tous les réglages. Dans ce cas, Chloé met *Timeline working luminance* sur **HDR 1000**, suffisant tant que tu n'exportes pas en HDR. [Chloé 6:40](https://youtu.be/MiMwtmvNKOc?t=400)
+4. Pour choisir toi-même, décoche la case et prends le préréglage **DaVinci Wide Gamut**, ou **Custom** si tu veux tous les réglages. Dans ce cas, Chloé met *Timeline working luminance* sur **HDR 1000**, suffisant tant que tu n'exportes pas en HDR. [Chloé 6:38](https://youtu.be/MiMwtmvNKOc?t=398)
 5. Enregistre.
 
 [Manuel Resolve 21, p. 237 et 238](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
@@ -58,7 +58,7 @@ C'est l'étape qu'on saute. Pour chaque fichier, Resolve cherche l'espace d'entr
 3. sinon, une valeur par défaut du projet, *Rec.709 Gamma 2.4* avec les préréglages
 4. et ton choix manuel, qui passe devant les points 2 et 3
 
-Le piège est au point 3. Un plan Log sans étiquette est traité comme une image normale : il reste gris et plat. Chloé le montre avec une Sony FX3, que Resolve avait classée dans l'espace par défaut du projet. [Chloé 9:00](https://youtu.be/MiMwtmvNKOc?t=540)
+Le piège est au point 3. Un plan Log sans étiquette est traité comme une image normale : il reste gris et plat. Chloé le montre avec une Sony FX3, que Resolve avait classée dans l'espace par défaut du projet. [Chloé 9:19](https://youtu.be/MiMwtmvNKOc?t=559)
 
 Le remède : dans le Media Pool, sélectionne les plans de la même caméra, clic droit, **Input Color Space**, puis le bon couple. Sur la page Color, le même menu est au clic droit sur la vignette. [Manuel Resolve 21, p. 236](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -72,7 +72,7 @@ Sur la page Color, clic droit sur sa vignette puis **Bypass Color Management**. 
 
 1. Dans **Color Management**, *Color science* : **DaVinci YRGB**. Espace de travail : **DaVinci WG / Intermediate**. Sortie : celle de ta destination.
 2. Page Color, dépose **Color Space Transform** (effets *Resolve FX Color*) sur un premier nœud, que tu nommes `IN`.
-3. Règle les quatre menus : *Input Color Space* et *Input Gamma* de la caméra, *Output Color Space* et *Output Gamma* en DaVinci Wide Gamut et Intermediate. *Tone Mapping* sur **None**, comme Chloé dans sa démonstration. [Chloé 9:40](https://youtu.be/NBIe2u5bczc?t=580)
+3. Règle les quatre menus : *Input Color Space* et *Input Gamma* de la caméra, *Output Color Space* et *Output Gamma* en DaVinci Wide Gamut et Intermediate. *Tone Mapping* sur **None**, comme Chloé dans sa démonstration. [Chloé 9:44](https://youtu.be/NBIe2u5bczc?t=584)
 4. Termine par un nœud `OUT`, de DaVinci vers ta sortie, avec *Tone Mapping* sur **DaVinci**. Des couleurs de néon se bouchent ? Passe *Gamut Mapping* sur **Saturation Mapping**. [Manuel Resolve 21, p. 3614](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 5. Travaille toujours entre les deux.
 
@@ -80,7 +80,7 @@ Sur la page Color, clic droit sur sa vignette puis **Bypass Color Management**. 
 
 ### Ne pas répéter `IN` sur cent plans
 
-Fais un groupe par caméra, avec `IN` en **Group Pre-Clip** et `OUT` en **Group Post-Clip**. [Chloé 5:40](https://youtu.be/WNyK-KSjyDQ?t=340) [Chloé 7:20](https://youtu.be/WNyK-KSjyDQ?t=440) Le réglage plan par plan reste en **Clip**, entre les deux. La création d'un groupe est décrite dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
+Fais un groupe par caméra, avec `IN` en **Group Pre-Clip** et `OUT` en **Group Post-Clip**. [Chloé 5:37](https://youtu.be/WNyK-KSjyDQ?t=337) [Chloé 6:54](https://youtu.be/WNyK-KSjyDQ?t=414) Le réglage plan par plan reste en **Clip**, entre les deux. La création d'un groupe est décrite dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
 
 ## Le contrôle qui évite le désastre
 

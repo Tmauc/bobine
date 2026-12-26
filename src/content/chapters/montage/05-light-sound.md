@@ -28,7 +28,7 @@ Quatre questions avant d'allumer quoi que ce soit : d'où vient-elle, est-elle d
 
 - **Principale** (key light) : à environ 45° sur le côté et un peu au-dessus. Elle modèle le visage.
 - **Débouchage** (fill light) : de l'autre côté, plus faible. Un mur blanc ou un carton suffit.
-- **Contre** (back / rim light) : derrière, il détache la personne du fond. Jack le garde à faible intensité. [Jack 8:00](https://youtu.be/qiBQVITBY-c?t=480) Démonstration avec un tube LED puis le soleil : [TikTok @justdodani](https://www.tiktok.com/@justdodani/video/7449076526307364118)
+- **Contre** (back / rim light) : derrière, il détache la personne du fond. Jack le garde à faible intensité. [Jack 8:14](https://youtu.be/qiBQVITBY-c?t=494) Démonstration avec un tube LED puis le soleil : [TikTok @justdodani](https://www.tiktok.com/@justdodani/video/7449076526307364118)
 
 **Avec une seule source** : place la personne à 45° d'une fenêtre, éteins le plafonnier, pose un carton blanc du côté sombre.
 
@@ -43,7 +43,7 @@ Mets le soleil dans le dos ou sur le côté, expose pour le visage si le ciel n'
 Rapproche-toi des vitrines et des enseignes. Mieux vaut un visage éclairé par une vitrine dans un cadre sombre qu'une image entière éclaircie et bruitée.
 
 ### Faire du soleil un jour gris
-Creavision assombrit la lumière ambiante avec un filtre ND, place dehors un projecteur de 500 W à lentille Fresnel qui traverse les rideaux, et garde une lumière dure du côté de la fenêtre [Creavision 1:35](https://youtu.be/m8_me9QZo7Y?t=95). Une petite lampe en plus pose le reflet dans l'œil [Creavision 4:03](https://youtu.be/m8_me9QZo7Y?t=243).
+Creavision assombrit la lumière ambiante avec un filtre ND, place dehors un projecteur de 500 W à lentille Fresnel qui traverse les rideaux, et garde une lumière dure du côté de la fenêtre [Creavision 1:33](https://youtu.be/m8_me9QZo7Y?t=93). Une petite lampe en plus pose le reflet dans l'œil [Creavision 4:02](https://youtu.be/m8_me9QZo7Y?t=242).
 
 ## Prise de son
 
@@ -73,9 +73,9 @@ Son enregistré à part. Fais un **clap**, même avec les mains, pour synchronis
 
 ## Parler à la caméra
 
-- Prépare des **points**, pas un texte à réciter. [Jack 11:20](https://youtu.be/qiBQVITBY-c?t=680)
-- Si tu bafouilles, laisse tourner et reprends la phrase avec **le même ton et la même posture** : la coupe passera. [Jack 12:00](https://youtu.be/qiBQVITBY-c?t=720)
-- Tenir un objet dans l'accroche retient mieux l'attention, environ 25 % de plus d'après Jack. C'est son observation, pas une étude. [Jack 14:00](https://youtu.be/wfuzaWH3D8Q?t=840)
+- Prépare des **points**, pas un texte à réciter. [Jack 11:28](https://youtu.be/qiBQVITBY-c?t=688)
+- Si tu bafouilles, laisse tourner et reprends la phrase avec **le même ton et la même posture** : la coupe passera. [Jack 12:19](https://youtu.be/qiBQVITBY-c?t=739)
+- Tenir un objet dans l'accroche retient mieux l'attention, environ 25 % de plus d'après Jack. C'est son observation, pas une étude. [Jack 14:08](https://youtu.be/wfuzaWH3D8Q?t=848)
 - Regarde l'objectif, pas l'écran.
 
 ## Sauvegarde le soir même

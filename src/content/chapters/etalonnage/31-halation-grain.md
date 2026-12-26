@@ -34,9 +34,9 @@ Les effets *Halation*, *Film Grain* et *Film Look Creator* sont réservés à St
 
 Dans la page Color, glisse l'effet **Halation** sur un nœud.
 
-1. Coche **View Isolated Regions** : tu vois les zones qui vont rayonner. Monte **Threshold** jusqu'à ne garder que l'ampoule et le bord de la fenêtre. Maxime, de Pile et Face, part autour de 0,2. [Pile et Face 8:40](https://youtu.be/e1zZT1IX1EA?t=520)
+1. Coche **View Isolated Regions** : tu vois les zones qui vont rayonner. Monte **Threshold** jusqu'à ne garder que l'ampoule et le bord de la fenêtre. Maxime, de Pile et Face, part autour de 0,2. [Pile et Face 8:52](https://youtu.be/e1zZT1IX1EA?t=532)
 2. Décoche, puis coche **View Glow Alone** pour voir le halo seul.
-3. Règle **Spread** (l'étendue) et **Strength** (la force). Baisse **Saturation** : Maxime la trouve trop colorée par défaut. [Pile et Face 9:00](https://youtu.be/e1zZT1IX1EA?t=540)
+3. Règle **Spread** (l'étendue) et **Strength** (la force). Baisse **Saturation** : Maxime la trouve trop colorée par défaut. [Pile et Face 8:55](https://youtu.be/e1zZT1IX1EA?t=535)
 4. Si le centre de l'ampoule s'emballe, monte **Reduce Highlights** : l'effet reste sur les bords.
 
 [Manuel Resolve 21, p. 3636 et 3637](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
@@ -45,7 +45,7 @@ Dans la page Color, glisse l'effet **Halation** sur un nœud.
 
 Sur le nœud suivant, ajoute **Film Grain** et choisis un préréglage de format. **Grain Only** montre la couche seule, **Opacity** la dose. Dans les réglages avancés, trois gains séparés dosent le grain des ombres, des tons moyens et des hautes lumières. [Manuel Resolve 21, p. 3629](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Sur son plan, Maxime part du préréglage 16 mm 250D, met le grain des basses lumières à 0,250 au lieu de 0,500 pour qu'il ne passe pas pour du bruit numérique, et dose l'ensemble à 0,7. [Pile et Face 12:20](https://youtu.be/e1zZT1IX1EA?t=740) [Pile et Face 12:40](https://youtu.be/e1zZT1IX1EA?t=760) Ce sont des valeurs de départ pour son image.
+Sur son plan, Maxime part du préréglage 16 mm 250D, met le grain des basses lumières à 0,250 au lieu de 0,500 pour qu'il ne passe pas pour du bruit numérique, et dose l'ensemble à 0,7. [Pile et Face 12:28](https://youtu.be/e1zZT1IX1EA?t=748) [Pile et Face 12:32](https://youtu.be/e1zZT1IX1EA?t=752) Ce sont des valeurs de départ pour son image.
 
 *Film Look Creator* réunit halation, bloom et grain en version simplifiée. Pour un réglage fin, le manuel renvoie aux effets séparés. [Manuel Resolve 21, p. 3633](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -53,13 +53,13 @@ Sur son plan, Maxime part du préréglage 16 mm 250D, met le grain des basses lu
 
 ### La halation, recette à la main
 
-Maxime la montre pour qui n'a pas Studio, en prévenant que le rendu est moins précis. [Pile et Face 9:42](https://youtu.be/e1zZT1IX1EA?t=582)
+Maxime la montre pour qui n'a pas Studio, en prévenant que le rendu est moins précis. [Pile et Face 9:31](https://youtu.be/e1zZT1IX1EA?t=571)
 
 1. Ajoute un nœud série.
 2. Clic droit sur ce nœud, *Composite Mode > Overlay*.
 3. Dans la palette **Blur**, monte *Radius* au maximum.
 4. Pousse le **Gain** vers l'orangé rouge.
-5. Dans les courbes personnalisées, courbes liées, casse la ligne à partir des tons moyens pour que seules les zones claires ressortent. Sa courbe se voit à l'écran. [Pile et Face 10:00](https://youtu.be/e1zZT1IX1EA?t=600)
+5. Dans les courbes personnalisées, courbes liées, casse la ligne à partir des tons moyens pour que seules les zones claires ressortent. Sa courbe se voit à l'écran. [Pile et Face 9:58](https://youtu.be/e1zZT1IX1EA?t=598)
 6. Dose avec **Key Output > Gain** dans la palette *Key*.
 
 [Manuel Resolve 21, p. 3517 et 3479](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
@@ -82,9 +82,9 @@ Pour l'exemple, la fenêtre et l'ampoule reçoivent le halo, le mur reste net, e
 
 ## Contrôler
 
-Juge à 100 %, en lecture, puis active et désactive le nœud avec **Cmd + D** / **Ctrl + D**. [Manuel Resolve 21, p. 3454](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Fais un export d'essai : la compression des plateformes efface une partie du grain ou le transforme en bouillie. Maxime le signale pour sa propre vidéo. [Pile et Face 13:00](https://youtu.be/e1zZT1IX1EA?t=780)
+Juge à 100 %, en lecture, puis active et désactive le nœud avec **Cmd + D** / **Ctrl + D**. [Manuel Resolve 21, p. 3454](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Fais un export d'essai : la compression des plateformes efface une partie du grain ou le transforme en bouillie. Maxime le signale pour sa propre vidéo. [Pile et Face 12:57](https://youtu.be/e1zZT1IX1EA?t=777)
 
-Pour un film d'entreprise, Maxime n'ajoute pas tous ces effets. [Pile et Face 14:40](https://youtu.be/e1zZT1IX1EA?t=880) La bonne dose dépend du projet.
+Pour un film d'entreprise, Maxime n'ajoute pas tous ces effets. [Pile et Face 14:47](https://youtu.be/e1zZT1IX1EA?t=887) La bonne dose dépend du projet.
 
 ## Erreurs fréquentes
 

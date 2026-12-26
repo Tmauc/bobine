@@ -71,8 +71,8 @@ Dans un fil, personne n'a choisi ta miniature. La première image doit déjà do
 - Commence **dans** l'action : la pâte touche la poêle, pas « bonjour ».
 - Fais démarrer le son avec l'image.
 - Écris la promesse en quelques mots, dans la zone commune.
-- Choisis en premier le point le plus fort de ton histoire. Jack y pense dès l'écriture de ses vidéos verticales. [Jack 7:20](https://youtu.be/wfuzaWH3D8Q?t=440)
-- Cherche le contraste plutôt que le cri : faire ce que les autres ne font pas dans ton domaine surprend davantage. [Jack 1:00](https://youtu.be/3OtxvvGx2oY?t=60)
+- Choisis en premier le point le plus fort de ton histoire. Jack y pense dès l'écriture de ses vidéos verticales. [Jack 7:17](https://youtu.be/wfuzaWH3D8Q?t=437)
+- Cherche le contraste plutôt que le cri : faire ce que les autres ne font pas dans ton domaine surprend davantage. [Jack 1:13](https://youtu.be/3OtxvvGx2oY?t=73)
 
 Les modèles d'accroche sont dans [l'ouverture](/montage/l-ouverture).
 

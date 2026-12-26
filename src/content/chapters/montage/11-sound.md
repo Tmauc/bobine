@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-Pour Jack, la musique est « la moitié du job ». [Jack 1:00](https://youtu.be/YDOmFWMfZ4E?t=60) Tu vas construire les couches du son une par une, monter ta musique, puis régler les niveaux pour que la voix passe toujours devant.
+Pour Jack, la musique est « la moitié du job ». [Jack 1:12](https://youtu.be/YDOmFWMfZ4E?t=72) Tu vas construire les couches du son une par une, monter ta musique, puis régler les niveaux pour que la voix passe toujours devant.
 
 ## Les couches du son
 
@@ -33,9 +33,9 @@ Méthode en trois couches ambiance, foley, artificiel : [TikTok @ckstudiio](http
 
 ### Monter sur la musique
 - Couper **sur** chaque temps devient vite mécanique. Place les moments importants sur les temps forts et laisse les autres vivre.
-- Remonte le morceau **sur les mesures** pour l'adapter à ta durée. [Jack 1:20](https://youtu.be/YDOmFWMfZ4E?t=80)
+- Remonte le morceau **sur les mesures** pour l'adapter à ta durée. [Jack 1:23](https://youtu.be/YDOmFWMfZ4E?t=83)
 - Fais coïncider le drop avec l'**émotion**, qui n'est pas toujours l'événement attendu. [Jack 38:20](https://youtu.be/94zpDVGey-c?t=2300)
-- Évite une musique épique sur toute une longue séquence : garde-la pour les dernières secondes les plus intenses, comme Jack le fait sur les dernières répétitions. [Jack 15:00](https://youtu.be/5-OV-f82AQ0?t=900)
+- Évite une musique épique sur toute une longue séquence : garde-la pour les dernières secondes les plus intenses, comme Jack le fait sur les dernières répétitions. [Jack 15:05](https://youtu.be/5-OV-f82AQ0?t=905)
 
 ::lab{id="rhythm"}
 
@@ -43,7 +43,7 @@ Méthode en trois couches ambiance, foley, artificiel : [TikTok @ckstudiio](http
 Le geste le plus fort est parfois le silence : couper net la musique quand on revient au terrain. Le même geste prépare une scène tendue. [Jack 5:00](https://youtu.be/tdAOxvETnbg?t=300)
 
 ### Finir un morceau
-- **Réverbération** : la dernière note résonne, plus élégante qu'un fondu. [Jack 1:20](https://youtu.be/YDOmFWMfZ4E?t=80) [TikTok @multiply.sound](https://www.tiktok.com/@multiply.sound/video/7437918341232102686)
+- **Réverbération** : la dernière note résonne, plus élégante qu'un fondu. [Jack 1:29](https://youtu.be/YDOmFWMfZ4E?t=89) [TikTok @multiply.sound](https://www.tiktok.com/@multiply.sound/video/7437918341232102686)
 - **Vraie fin** : colle la fin du morceau à l'endroit voulu.
 - **Coupe nette** : sur une action ou une blague.
 - **Filtre passe-bas** : la musique semble passer derrière une porte. [TikTok @adamwienckowski_](https://www.tiktok.com/@adamwienckowski_/video/7420909820779171102)
@@ -60,14 +60,14 @@ Le geste le plus fort est parfois le silence : couper net la musique quand on re
 | Stinger | Accent bref | Ponctuation |
 | Drone | Nappe tenue | Inquiétude, attente |
 
-- **Un effet guide l'émotion** : riser, impact et ambiance orientent l'attente. [Jack 7:20](https://youtu.be/YDOmFWMfZ4E?t=440)
-- **Superpose du grave à l'aigu** pour donner du corps à un mouvement. [Jack 1:00](https://youtu.be/S9OYXrZ69rU?t=60)
-- **Varie** la vitesse ou la hauteur de deux effets identiques. [Jack 1:40](https://youtu.be/S9OYXrZ69rU?t=100)
-- **Direction** : pour Jack, un mouvement de gauche à droite évoque le futur, l'inverse le passé. [Jack 7:40](https://youtu.be/YDOmFWMfZ4E?t=460)
+- **Un effet guide l'émotion** : riser, impact et ambiance orientent l'attente. [Jack 7:23](https://youtu.be/YDOmFWMfZ4E?t=443)
+- **Superpose du grave à l'aigu** pour donner du corps à un mouvement. [Jack 0:57](https://youtu.be/S9OYXrZ69rU?t=57)
+- **Varie** la vitesse ou la hauteur de deux effets identiques. [Jack 1:47](https://youtu.be/S9OYXrZ69rU?t=107)
+- **Direction** : pour Jack, un mouvement de gauche à droite évoque le futur, l'inverse le passé. [Jack 7:42](https://youtu.be/YDOmFWMfZ4E?t=462)
 - **Erreur fréquente** : un whoosh sur chaque coupe. S'il est prévisible, enlève-le.
 
 ### Une blague moyenne
-Coupe la musique et zoome légèrement : le vide fait rire. [Jack 1:00](https://youtu.be/S9OYXrZ69rU?t=60)
+Coupe la musique et zoome légèrement : le vide fait rire. [Jack 1:14](https://youtu.be/S9OYXrZ69rU?t=74)
 
 ## Mixer
 

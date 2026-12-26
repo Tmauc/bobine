@@ -20,7 +20,7 @@ Jack l'Éditeur donne des conseils de montage et publie ses propres vlogs. Compa
 
 | Ce qu'il enseigne | Ce qu'on voit dans ses vlogs |
 |---|---|
-| Ne pas monter chronologiquement | Le teaser est non chronologique, puis plusieurs vlogs de voyage suivent l'ordre des faits [Jack 0:00](https://youtu.be/tdAOxvETnbg?t=0) |
+| Ne pas monter chronologiquement | Le teaser est non chronologique, puis plusieurs vlogs de voyage suivent l'ordre des faits [Jack](https://youtu.be/tdAOxvETnbg) |
 | Fermer toutes les boucles | Des fils sont parfois renvoyés à une autre capsule |
 | Tout doit servir l'histoire | Des face caméra longs, peu illustrés [Jack 3:40](https://youtu.be/fiRqxrIKtw0?t=220) |
 | Travailler finement la musique | Une vraie signature : clips musicaux, coupures nettes, retour au son brut [Jack 5:00](https://youtu.be/tdAOxvETnbg?t=300) |
@@ -37,7 +37,7 @@ Les coupes ont été détectées automatiquement sur 47 vidéos longues. Dans 45
 
 ## Ses gestes récurrents
 
-1. **Teaser de répliques**, puis générique de trois à quatre secondes. [Jack 0:20](https://youtu.be/bI1NNrg6YRI?t=20)
+1. **Teaser de répliques**, puis générique de trois à quatre secondes. [Jack](https://youtu.be/bI1NNrg6YRI)
 2. **Musique coupée net** pour revenir au réel.
 3. **Incrustation verticale bordée de rose** comme preuve. [Jack 2:40](https://youtu.be/n1SGGcNGxnA?t=160)
 4. **Cartouche en forme de cassette** avec le titre du morceau. [Jack 2:00](https://youtu.be/fiRqxrIKtw0?t=120)
@@ -54,15 +54,15 @@ Les coupes ont été détectées automatiquement sur 47 vidéos longues. Dans 45
 
 ## Trois vidéos à voir en premier
 
-1. **Storytelling en 9 minutes** : le condensé de sa méthode. [Jack 0:00](https://youtu.be/YDOmFWMfZ4E?t=0)
-2. **Trente astuces de montage** : la pratique. [Jack 0:00](https://youtu.be/S9OYXrZ69rU?t=0)
-3. **Coulisses d'un projet** : une timeline commentée de bout en bout. [Jack 1:00](https://youtu.be/5-OV-f82AQ0?t=60)
+1. **Storytelling en 9 minutes** : le condensé de sa méthode. [Jack](https://youtu.be/YDOmFWMfZ4E)
+2. **Trente astuces de montage** : la pratique. [Jack](https://youtu.be/S9OYXrZ69rU)
+3. **Coulisses d'un projet** : une timeline commentée de bout en bout. [Jack](https://youtu.be/5-OV-f82AQ0)
 
 ## Annexe : monter pour des clients
 
-- Demande l'intention, la plateforme, le titre et la miniature avant de monter. [Jack 0:20](https://youtu.be/dEyWIy1KBDE?t=20)
-- Parle du prix **avant** de commencer. [Jack 1:00](https://youtu.be/dEyWIy1KBDE?t=60)
-- Présente la V1 en vidéo commentée, avec tes propres pistes d'amélioration. [Jack 8:20](https://youtu.be/2hgc2-rulco?t=500)
-- Garde une note par client : couleurs, musiques, goûts, interdits. [Jack 10:40](https://youtu.be/mbuSlRFZ_nc?t=640)
-- Annonce l'avancement avant qu'on te le demande. [Jack 6:20](https://youtu.be/mbuSlRFZ_nc?t=380)
-- Traite les retours comme une information, pas comme un jugement. [Jack 38:40](https://youtu.be/5-OV-f82AQ0?t=2320)
+- Demande l'intention, la plateforme, le titre et la miniature avant de monter. [Jack 0:35](https://youtu.be/dEyWIy1KBDE?t=35)
+- Parle du prix **avant** de commencer. [Jack 1:05](https://youtu.be/dEyWIy1KBDE?t=65)
+- Présente la V1 en vidéo commentée, avec tes propres pistes d'amélioration. [Jack 8:36](https://youtu.be/2hgc2-rulco?t=516)
+- Garde une note par client : couleurs, musiques, goûts, interdits. [Jack 10:44](https://youtu.be/mbuSlRFZ_nc?t=644)
+- Annonce l'avancement avant qu'on te le demande. [Jack 6:31](https://youtu.be/mbuSlRFZ_nc?t=391)
+- Traite les retours comme une information, pas comme un jugement. [Jack 38:42](https://youtu.be/5-OV-f82AQ0?t=2322)

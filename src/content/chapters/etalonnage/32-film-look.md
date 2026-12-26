@@ -16,27 +16,27 @@ Prenons une scène de deux minutes : une personne qui attend un appel dans sa cu
 
 ## La part que Resolve ne fera pas
 
-Un visage éclairé de face sur le plateau reste plat ensuite. Maxime, de Pile et Face, sépare nettement les deux métiers : la lumière se fait au tournage. [Pile et Face 15:28](https://youtu.be/xOAUB4YlgPQ?t=928)
+Un visage éclairé de face sur le plateau reste plat ensuite. Maxime, de Pile et Face, sépare nettement les deux métiers : la lumière se fait au tournage. [Pile et Face 15:22](https://youtu.be/xOAUB4YlgPQ?t=922)
 
 ![Du plateau à la timeline : ce qui construit le look, dans l'ordre](diagram:film-look-chain)
 
 ### La lumière
 
-L'œil va d'abord vers la zone la plus claire. [Pile et Face 2:47](https://youtu.be/xOAUB4YlgPQ?t=167) Décide donc ce qui doit l'être, et laisse le reste tomber.
+L'œil va d'abord vers la zone la plus claire. [Pile et Face 2:42](https://youtu.be/xOAUB4YlgPQ?t=162) Décide donc ce qui doit l'être, et laisse le reste tomber.
 
-- **De face**, tout se voit et le volume disparaît. [Pile et Face 5:25](https://youtu.be/xOAUB4YlgPQ?t=325)
-- **De côté**, le visage prend du relief. [Pile et Face 5:58](https://youtu.be/xOAUB4YlgPQ?t=358)
-- **De derrière**, un contour se détache du fond. [Pile et Face 6:51](https://youtu.be/xOAUB4YlgPQ?t=411)
-- **Dure ou douce**, c'est un choix de récit, pas de qualité. [Pile et Face 8:53](https://youtu.be/xOAUB4YlgPQ?t=533)
-- **Retirer** compte autant qu'ajouter : un tissu noir près du visage, côté ombre, creuse le modelé. [Pile et Face 5:18](https://youtu.be/a1wrk4YsmTU?t=318)
+- **De face**, tout se voit et le volume disparaît. [Pile et Face 5:23](https://youtu.be/xOAUB4YlgPQ?t=323)
+- **De côté**, le visage prend du relief. [Pile et Face 5:56](https://youtu.be/xOAUB4YlgPQ?t=356)
+- **De derrière**, un contour se détache du fond. [Pile et Face 6:46](https://youtu.be/xOAUB4YlgPQ?t=406)
+- **Dure ou douce**, c'est un choix de récit, pas de qualité. [Pile et Face 8:50](https://youtu.be/xOAUB4YlgPQ?t=530)
+- **Retirer** compte autant qu'ajouter : un tissu noir près du visage, côté ombre, creuse le modelé. [Pile et Face 5:15](https://youtu.be/a1wrk4YsmTU?t=315)
 
 Dans la cuisine : une seule lampe, basse, sur le côté, et un tissu noir de l'autre.
 
 ### Le décor, les costumes, les accessoires
 
-La couleur se choisit avant l'étalonnage : sur les murs, les vêtements, les objets et la lumière. [Pile et Face 17:41](https://youtu.be/JA1Jm4Mi_J4?t=1061) Limite-toi à deux ou trois teintes : une dominante, une seconde, un accent rare. [Pile et Face 16:33](https://youtu.be/JA1Jm4Mi_J4?t=993)
+La couleur se choisit avant l'étalonnage : sur les murs, les vêtements, les objets et la lumière. [Pile et Face 17:40](https://youtu.be/JA1Jm4Mi_J4?t=1060) Limite-toi à deux ou trois teintes : une dominante, une seconde, un accent rare. [Pile et Face 16:32](https://youtu.be/JA1Jm4Mi_J4?t=992)
 
-Une couleur n'a pas de sens fixe. Elle en prend avec les autres, la lumière et l'histoire. [Pile et Face 15:42](https://youtu.be/JA1Jm4Mi_J4?t=942)
+Une couleur n'a pas de sens fixe. Elle en prend avec les autres, la lumière et l'histoire. [Pile et Face 15:33](https://youtu.be/JA1Jm4Mi_J4?t=933)
 
 Dans la cuisine : des murs verdâtres passés, un pull brun, un seul objet rouge, le téléphone. Enlève la boîte jaune posée sur l'étagère : elle coûte deux secondes au tournage et une fenêtre suivie en postproduction.
 
@@ -62,13 +62,13 @@ Convertis, expose, équilibre et raccorde : [correction primaire](/etalonnage/la
 
 ### 2. Resserrer la palette
 
-Regarde le vecteurscope. Une teinte isolée qui n'a pas de rôle se calme avec les courbes, le *Color Warper* ou *ColorSlice*. La bonne question de Maxime : quelle couleur retirer. [Pile et Face 20:20](https://youtu.be/JA1Jm4Mi_J4?t=1220) Voir [harmonies](/etalonnage/harmonies-de-couleurs).
+Regarde le vecteurscope. Une teinte isolée qui n'a pas de rôle se calme avec les courbes, le *Color Warper* ou *ColorSlice*. La bonne question de Maxime : quelle couleur retirer. [Pile et Face 20:22](https://youtu.be/JA1Jm4Mi_J4?t=1222) Voir [harmonies](/etalonnage/harmonies-de-couleurs).
 
 ### 3. Le tirage
 
-Resolve fournit des LUT *Film Looks*, qui imitent un tirage sur pellicule. Elles attendent un signal **Cineon Film Log** : fais la conversion juste avant, dans un projet en CST. **En RCM**, le projet convertirait une seconde fois après la LUT : saute ce tirage et garde ta palette. [Chloé 5:00](https://youtu.be/NBIe2u5bczc?t=300)
+Resolve fournit des LUT *Film Looks*, qui imitent un tirage sur pellicule. Elles attendent un signal **Cineon Film Log** : fais la conversion juste avant, dans un projet en CST. **En RCM**, le projet convertirait une seconde fois après la LUT : saute ce tirage et garde ta palette. [Chloé 4:51](https://youtu.be/NBIe2u5bczc?t=291)
 
-Pour doser, réunis la conversion et la LUT dans un **nœud composé** (*Create Compound Node*), puis baisse son **Key Output > Gain**. Si tu baisses la LUT seule, l'image tend vers le Cineon, gris et plat. [Manuel Resolve 21, p. 3465](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Pile et Face 17:20](https://youtu.be/e1zZT1IX1EA?t=1040) Maxime descend autour de 50 % sur son plan. [Pile et Face 18:00](https://youtu.be/e1zZT1IX1EA?t=1080) La LUT sort déjà en Rec.709 : aucune autre conversion après elle.
+Pour doser, réunis la conversion et la LUT dans un **nœud composé** (*Create Compound Node*), puis baisse son **Key Output > Gain**. Si tu baisses la LUT seule, l'image tend vers le Cineon, gris et plat. [Manuel Resolve 21, p. 3465](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Pile et Face 17:31](https://youtu.be/e1zZT1IX1EA?t=1051) Maxime descend autour de 50 % sur son plan. [Pile et Face 17:56](https://youtu.be/e1zZT1IX1EA?t=1076) La LUT sort déjà en Rec.709 : aucune autre conversion après elle.
 
 *Film Look Creator* fait un travail voisin avec ses propres réglages. Il est réservé à **Studio**. [Manuel Resolve 21, p. 3630](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Le reste de cette page tient dans la version gratuite.
 
@@ -84,7 +84,7 @@ Un grain léger, parfois un halo : les deux chemins sont dans [halation et grain
 
 **Le filtre avant le fond.** Grain, bandes noires et teinte orangée ne rachètent pas un mur blanc éclairé au plafonnier.
 
-**Trop sombre.** L'image sera vue sur un téléphone, parfois en plein jour. Garde le visage lisible. Maxime compte les petits écrans lumineux parmi les causes d'images fades. [Pile et Face 17:40](https://youtu.be/xOAUB4YlgPQ?t=1060)
+**Trop sombre.** L'image sera vue sur un téléphone, parfois en plein jour. Garde le visage lisible. Maxime compte les petits écrans lumineux parmi les causes d'images fades. [Pile et Face 17:25](https://youtu.be/xOAUB4YlgPQ?t=1045)
 
 **La référence recopiée.** Une référence sert à nommer une intention : direction de la lumière, profondeur des noirs, nombre de couleurs. Ton décor n'est pas le sien.
 

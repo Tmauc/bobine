@@ -62,7 +62,7 @@ Le look, la douceur et la sortie vont au niveau **Timeline** : ils touchent tous
 
 Fabrique-le une fois, tranquillement, hors des vingt minutes : voir [construire un look](/etalonnage/construire-un-look). Puis sauvegarde-le dans un album **PowerGrade** de la Gallery : contrairement aux images fixes ordinaires, il reste disponible dans les autres projets de la même bibliothèque. [Manuel Resolve 21, p. 3402](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La version gratuite suffit pour les roues, les courbes et les LUT.
 
-Maxime, de Pile et Face, distribue le sien sur ce principe : une conversion d'entrée, un nœud de correction, ses effets, la sortie et le look. Sur une autre caméra, seule la conversion d'entrée change. [Pile et Face 3:40](https://youtu.be/LYoiSfDycUA?t=220) [Pile et Face 4:00](https://youtu.be/LYoiSfDycUA?t=240) Sur un plan de téléphone déjà en Rec.709, Maxime supprime les deux conversions. [Pile et Face 4:40](https://youtu.be/LYoiSfDycUA?t=280)
+Maxime, de Pile et Face, distribue le sien sur ce principe : une conversion d'entrée, un nœud de correction, ses effets, la sortie et le look. Sur une autre caméra, seule la conversion d'entrée change. [Pile et Face 4:06](https://youtu.be/LYoiSfDycUA?t=246) [Pile et Face 4:48](https://youtu.be/LYoiSfDycUA?t=288) Sur un plan de téléphone déjà en Rec.709, Maxime supprime les deux conversions. [Pile et Face 4:48](https://youtu.be/LYoiSfDycUA?t=288)
 
 Pour adoucir une image trop nette, un **Midtone Detail** négatif suffit souvent : voir [calmer la netteté](/etalonnage/filmer-et-etalonner-au-telephone).
 
@@ -93,7 +93,7 @@ Puis parcours la bande de vignettes et arrête-toi **seulement** sur ce qui saut
 
 **La scène que tu aimes trop.** Un coucher de soleil mérite un réglage, pas une demi-heure.
 
-**Le perfectionnisme de nœuds.** En tutoriel, un nœud par fonction se lit mieux. Sur un vlog, Maxime assume de regrouper parfois plusieurs réglages dans le même. [Pile et Face 5:40](https://youtu.be/LYoiSfDycUA?t=340)
+**Le perfectionnisme de nœuds.** En tutoriel, un nœud par fonction se lit mieux. Sur un vlog, Maxime assume de regrouper parfois plusieurs réglages dans le même. [Pile et Face 5:44](https://youtu.be/LYoiSfDycUA?t=344)
 
 ## Livraison
 

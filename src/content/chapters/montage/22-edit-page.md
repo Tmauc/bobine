@@ -30,7 +30,7 @@ Le montage à trois points (three-point editing) consiste à donner trois repèr
 
 Pour repartir de zéro, **Option + X** (Alt + X) efface entrée et sortie. [Manuel Resolve 21, p. 992](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-À gauche des pistes, les commandes bleues représentent le rush, les rouges la piste d'arrivée. Clique sur une commande bleue pour ne poser que l'image ou que le son. [Manuel Resolve 21, p. 991 et 992](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Depuis la version 20.1, Maxime montre aussi un sélecteur sous le viewer source : vidéo, audio ou les deux. [Pile et Face 1:00](https://youtu.be/MAAcDi5zOlw?t=60) C'est ce qui évite d'écraser ta musique.
+À gauche des pistes, les commandes bleues représentent le rush, les rouges la piste d'arrivée. Clique sur une commande bleue pour ne poser que l'image ou que le son. [Manuel Resolve 21, p. 991 et 992](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Depuis la version 20.1, Maxime montre aussi un sélecteur sous le viewer source : vidéo, audio ou les deux. [Pile et Face 1:08](https://youtu.be/MAAcDi5zOlw?t=68) C'est ce qui évite d'écraser ta musique.
 
 ## 2. Les sept poses
 

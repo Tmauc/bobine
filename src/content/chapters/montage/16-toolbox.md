@@ -28,11 +28,11 @@ Des outils en ligne pour ce que Resolve ne fait pas : une carte animée, un brui
 
 | Besoin | Outil | Source |
 |---|---|---|
-| Retrouver une réplique de film | PlayPhrase.me, Yarn | [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7420791217031597317) [Jack 2:00](https://youtu.be/S9OYXrZ69rU?t=120) |
-| Enlever la voix d'une musique | VocalRemover.org | [Jack 2:00](https://youtu.be/S9OYXrZ69rU?t=120) |
-| Carte d'une vidéo YouTube en image | ytbcard | [Jack 2:20](https://youtu.be/S9OYXrZ69rU?t=140) |
-| Commenter une V1 en vidéo | Loom | [Jack 8:20](https://youtu.be/2hgc2-rulco?t=500) |
-| Suivre son temps | Toggl Track | [Jack 2:20](https://youtu.be/S9OYXrZ69rU?t=140) |
+| Retrouver une réplique de film | PlayPhrase.me, Yarn | [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7420791217031597317) [Jack 2:13](https://youtu.be/S9OYXrZ69rU?t=133) |
+| Enlever la voix d'une musique | VocalRemover.org | [Jack 2:03](https://youtu.be/S9OYXrZ69rU?t=123) |
+| Carte d'une vidéo YouTube en image | ytbcard | [Jack 2:23](https://youtu.be/S9OYXrZ69rU?t=143) |
+| Commenter une V1 en vidéo | Loom | [Jack 9:15](https://youtu.be/2hgc2-rulco?t=555) |
+| Suivre son temps | Toggl Track | [Jack 2:32](https://youtu.be/S9OYXrZ69rU?t=152) |
 | Transitions et textures gratuites | PremiumBeat, IneedFX, StoryLoop | [TikTok @benkaluza](https://www.tiktok.com/@benkaluza/video/7427187679386684704) |
 | Idées d'effets classées | Vidclue | [TikTok @florentinangoston](https://www.tiktok.com/@florentinangoston/video/7438294886652169505) |
 | Idées de formats verticaux | STEEP | [TikTok @benkaluza](https://www.tiktok.com/@benkaluza/video/7453546742361935137) |
@@ -53,6 +53,6 @@ Des outils en ligne pour ce que Resolve ne fait pas : une carte animée, un brui
 
 ## L'IA dans le montage
 
-Jack résume : automatiser environ 80 % et garder 20 % de goût. [Jack 0:20](https://youtu.be/M3oH5gITmsI?t=20) Il l'emploie pour créer des éléments visuels uniques [Jack 1:00](https://youtu.be/S9OYXrZ69rU?t=60), mais il déconseille de s'en servir pour écrire à ta place quand tu écris déjà bien : les tournures sonnent « IA ». [Jack 29:00](https://youtu.be/kdEo0YxzmD8?t=1740)
+Jack résume : automatiser environ 80 % et garder 20 % de goût. [Jack 0:21](https://youtu.be/M3oH5gITmsI?t=21) Il l'emploie pour créer des éléments visuels uniques [Jack 1:18](https://youtu.be/S9OYXrZ69rU?t=78), mais il déconseille de s'en servir pour écrire à ta place quand tu écris déjà bien : les tournures sonnent « IA ». [Jack 29:00](https://youtu.be/kdEo0YxzmD8?t=1740)
 
 Ce que tu peux lui confier et ce qu'il faut relire est dans [monter avec un assistant IA](/montage/monter-avec-un-assistant-ia).

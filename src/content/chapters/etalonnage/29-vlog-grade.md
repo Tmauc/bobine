@@ -12,9 +12,25 @@ updated: "2026-12-26"
 
 Des couleurs propres et régulières, sans y passer la soirée : tu vas régler un plan par scène, reporter, puis corriger seulement ce qui se voit.
 
-Prenons huit minutes à Lisbonne, une centaine de plans, un hybride en Log, quelques plans au téléphone. Vingt minutes est un objectif pour ce volume, une fois l'arbre prêt. La première fois, compte plutôt une heure.
+## Tout est filmé au téléphone ? Trois gestes suffisent
 
-## Ce que tu reçois
+Une vidéo de téléphone ordinaire est déjà convertie : pas de Log, pas de nœud `IN` ou `OUT`, pas de LUT. Laisse les réglages de couleur du projet tels quels, ouvre la page **Color** et choisis le plan où ton visage est le plus visible dans chaque lieu.
+
+1. **La lumière.** Dans *Primaries - Color Wheels*, tourne la molette sous la roue **Gamma**. À droite, l'image s'éclaire, à gauche elle s'assombrit. Tu dois voir ton visage sans plisser les yeux, et encore des nuages dans le ciel.
+2. **La chaleur.** Règle `Temp` : vers la droite si l'image est bleue, vers la gauche si elle est orange. Un mur ou un tee-shirt blanc doit redevenir blanc.
+3. **La couleur.** Si l'image est terne, monte un peu `Color Boost`, qui touche d'abord les couleurs faibles. Si les visages passent à l'orange, reviens en arrière.
+
+Sélectionne ensuite les autres plans du même lieu et clique avec la molette sur le plan réglé : il leur donne ses réglages. [Manuel Resolve 21, p. 3424](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Compare avec **Maj + D**, puis exporte.
+
+**L'image reste grise et voilée ?** Ton téléphone a filmé en HDR ou en Log : lis [filmer au téléphone](/etalonnage/filmer-et-etalonner-au-telephone). **Le ciel est tout blanc ?** Il a brûlé au tournage, aucun réglage ne le ramène.
+
+Tu peux t'arrêter là pour ta première vidéo. La suite sert quand tu mélanges un appareil en Log et un téléphone.
+
+## La méthode complète, avec un appareil en Log
+
+L'exemple de ce chapitre : huit minutes à Lisbonne, une centaine de plans, un hybride en Log, quelques plans au téléphone. Vingt minutes est un objectif pour ce volume, une fois l'arbre prêt. La première fois, compte plutôt une heure.
+
+### Ce que tu reçois
 
 Des plans courts, dehors, dedans, en marchant, souvent mal exposés d'un demi-cran. Le spectateur regarde ton visage et ton histoire. Il remarque un plan bleu entre deux plans chauds, pas la finesse d'un dégradé.
 
@@ -37,6 +53,8 @@ La relecture en entier déborde si le montage est long.
 ## 1. Préparer une fois
 
 Règle la [gestion des couleurs](/etalonnage/rcm-ou-cst), puis range les plans de chaque appareil dans un groupe avec sa conversion, comme dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras). Les plans du téléphone ne reçoivent pas la même que l'hybride : voir [filmer au téléphone](/etalonnage/filmer-et-etalonner-au-telephone).
+
+**En RCM**, il n'y a ni conversion dans les groupes ni nœud de sortie : vérifie l'*Input Color Space* de chaque appareil et passe au look.
 
 Le look, la douceur et la sortie vont au niveau **Timeline** : ils touchent tous les plans d'un coup. [Manuel Resolve 21, p. 3441](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

@@ -1,5 +1,5 @@
 import { z } from "astro/zod";
-import records from "./asset-credits.json";
+import records from "./asset-credits.json" with { type: "json" };
 
 const text = z.string().trim().min(1);
 const credit = z.strictObject({

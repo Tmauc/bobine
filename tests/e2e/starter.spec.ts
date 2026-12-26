@@ -13,6 +13,7 @@ const PUBLIC_ROUTES = [
   "/effets",
   effect,
   "/glossaire",
+  "/glossaire/a-roll",
   "/createurs",
   "/createurs/chloe-tavel",
   "/ressources",

@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
-import { chapterSection, guides } from "../../lib/content/paths";
+import { chapterSection, guides } from "../../config/navigation";
 export const prerender = true;
 export function getStaticPaths() {
   return Object.entries(guides).map(([guide, title]) => ({ params: { guide }, props: { title } }));

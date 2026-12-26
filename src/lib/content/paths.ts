@@ -1,23 +1,5 @@
 import { getCollection } from "astro:content";
-export const guides = { montage: "Montage", etalonnage: "Étalonnage" };
-export const sections = {
-  ...guides,
-  effets: "Effets",
-  glossaire: "Glossaire",
-  createurs: "Créateurs",
-  ressources: "Ressources",
-};
-export const information = {
-  sources: "Sources",
-  credits: "Crédits",
-  "mentions-legales": "Mentions légales",
-  confidentialite: "Confidentialité",
-};
-
-export function chapterSection(guide: "editing" | "grading") {
-  return guide === "editing" ? "montage" : "etalonnage";
-}
-
+import { sections, information, chapterSection } from "../../config/navigation";
 async function collectPaths() {
   const pages = ["/", ...Object.keys({ ...sections, ...information }).map((key) => "/" + key)];
   for (const entry of await getCollection("chapters")) {

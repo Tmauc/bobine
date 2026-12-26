@@ -16,7 +16,7 @@
   },
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build && pnpm run test:dist",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
     "typecheck": "ASTRO_TELEMETRY_DISABLED=1 astro check && tsc --noEmit",
     "lint": "ASTRO_TELEMETRY_DISABLED=1 astro sync && eslint .",
@@ -30,8 +30,10 @@
     "test:e2e": "playwright test",
     "admin:hash": "node scripts/hash-admin-password.mjs",
     "og:generate": "node scripts/generate-og.mjs",
-    "check:ci": "pnpm run lint && pnpm run typecheck && pnpm run deadcode && pnpm run format:check && pnpm run test",
-    "check:full": "pnpm run check:ci && pnpm run build && pnpm run test:e2e"
+    "check:ci": "pnpm run test:content && pnpm run lint && pnpm run typecheck && pnpm run deadcode && pnpm run format:check && pnpm run test",
+    "check:full": "pnpm run check:ci && pnpm run build && pnpm run test:e2e",
+    "test:content": "node scripts/check-content.mjs",
+    "test:dist": "node scripts/check-dist.mjs"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^15.0.0",
@@ -71,6 +73,7 @@
     "sharp": "^0.35.6",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "yaml": "2.9.1"
   }
 }

@@ -1,0 +1,116 @@
+import assert from "node:assert/strict";
+import { existsSync, globSync, readFileSync } from "node:fs";
+import { parse } from "yaml";
+import { marked } from "marked";
+import { schemas } from "../src/lib/content/schemas.ts";
+import { credits } from "../src/data/credits.ts";
+import { sections, information, chapterSection } from "../src/config/navigation.ts";
+
+const routes = new Set([
+  "/",
+  ...Object.keys({ ...sections, ...information }).map((key) => "/" + key),
+]);
+const indexes = {};
+const sources = new Map();
+const chapters = [];
+const orders = new Set();
+const read = (file) => readFileSync(file, "utf8");
+function insert(set, value) {
+  assert(!set.has(value), "Duplicate: " + value);
+  set.add(value);
+}
+for (const [name, schema] of Object.entries(schemas)) {
+  const base = "src/content/" + name + "/";
+  const index = (indexes[name] = new Map());
+  for (const file of globSync(base + "**/*.{json,md}")) {
+    const id = file.slice(base.length).replace(/\.(json|md)$/, "");
+    assert(!index.has(id), "Duplicate id: " + file);
+    const raw = read(file);
+    const article = name === "chapters";
+    const match = article && /^---\r?\n([\s\S]+?)\r?\n---\r?\n([\s\S]*)$/.exec(raw);
+    assert(!article || match, "Invalid frontmatter: " + file);
+    const result = schema.safeParse(article ? parse(match[1]) : JSON.parse(raw));
+    assert(result.success, file + " " + result.error?.message);
+    const data = result.data;
+    index.set(id, data);
+    if (article) {
+      const section = chapterSection(data.guide);
+      assert(id.startsWith(section + "/"), "Wrong guide: " + file);
+      insert(orders, section + "/" + data.order);
+      chapters.push({ file, body: match[2] });
+    }
+    if (data.slug) {
+      const section = article
+        ? chapterSection(data.guide)
+        : { effects: "effets", creators: "createurs", glossary: "glossaire" }[name];
+      insert(routes, "/" + section + "/" + data.slug);
+    }
+    if (name === "sources") {
+      assert(!sources.has(data.url), "Duplicate source: " + file);
+      sources.set(data.url, data);
+    }
+  }
+}
+
+function lookup(url) {
+  const key = url.replace(/^(https:\/\/youtu\.be\/[\w-]{11})\?t=\d+$/, "$1");
+  const source = sources.get(key);
+  assert(source, "Unknown citation: " + url);
+  return source;
+}
+for (const { file, body } of chapters) {
+  assert(!/<(?:iframe|video|audio|img|script|source|object|embed)\b/i.test(body), file);
+  marked.walkTokens(marked.lexer(body), (token) => {
+    if (token.type === "image") {
+      const name = /^diagram:([\w-]+)$/.exec(token.href)?.[1];
+      assert(name && existsSync("src/diagrams/" + name + ".svg"), "Invalid diagram: " + token.href);
+    }
+    if (token.type !== "link") return;
+    if (token.href.startsWith("/"))
+      assert(routes.has(token.href.split("#")[0]), "Unknown link: " + token.href);
+    else if (!token.href.startsWith("#")) lookup(token.href);
+  });
+}
+for (const group of ["glossary", "effects"]) {
+  const entries = indexes[group];
+  for (const item of entries.values()) {
+    for (const id of item.related) assert(entries.has(id), "Missing related entry: " + id);
+    for (const id of item.sources ?? []) assert(indexes.sources.has(id), "Missing source: " + id);
+    for (const clip of [...(item.examples ?? []), ...(item.tutorials ?? [])]) {
+      const source = lookup(clip.url);
+      assert.equal(clip.author, source.author, clip.url);
+    }
+  }
+}
+
+const media = new Set();
+const ids = new Set();
+for (const credit of credits) {
+  insert(ids, credit.id);
+  assert(!/\b(?:NC|ND)\b/i.test(credit.license), "Unsupported license: " + credit.id);
+  const host = new URL(credit.sourceUrl).hostname;
+  assert(!/(^|\.)(youtube\.com|youtu\.be|tiktok\.com|ytimg\.com|tiktokcdn\.com)$/.test(host), host);
+  for (const file of credit.files) {
+    insert(media, file);
+    assert(
+      /^\/media\/[\w./-]+$/.test(file) && !file.includes("..") && existsSync("public" + file),
+      "Missing media: " + file,
+    );
+  }
+}
+for (const file of globSync(
+  "public/**/*.{avif,jpg,jpeg,png,gif,webp,mp4,webm,mov,m4a,opus,ogg,wav,mp3}",
+)) {
+  if (file === "public/og/fr.png") continue;
+  assert(media.has(file.slice(6)), "Missing credit: " + file);
+}
+for (const file of globSync("src/diagrams/*.svg")) {
+  assert(!/<(?:script|foreignObject|image)\b|\bon\w+\s*=|\bhref\s*=/i.test(read(file)), file);
+}
+console.log({
+  routes: routes.size,
+  chapters: chapters.length,
+  effects: indexes.effects.size,
+  sources: sources.size,
+  media: media.size,
+});

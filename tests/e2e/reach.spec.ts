@@ -3,9 +3,8 @@ import { expect, test, type Page } from "@playwright/test";
 /** A laptop zoomed to 200 %. */
 const ZOOMED = { width: 720, height: 450 };
 
-test.beforeEach(({ page: _page }, info) => {
-  test.skip(info.project.name !== "desktop", "Sets its own window sizes");
-});
+// These tests set their own window sizes.
+test.skip(({ viewport }) => viewport?.width !== 1440, "Desktop project only");
 
 const pageWidth = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth);
 
@@ -29,7 +28,7 @@ test("never cuts a word on the guide pages", async ({ page }) => {
   for (const path of ["/montage", "/etalonnage"]) {
     await page.goto(path);
     await page.evaluate(() => document.fonts.ready);
-    for (const width of [390, 720, 961, 1100, 1280, 1440, 1920, 2560]) {
+    for (const width of [390, 720, 961, 1100, 1201, 1280, 1440, 1920, 2560]) {
       await page.setViewportSize({ width, height: 900 });
       const cut = await page.evaluate(() =>
         [...document.querySelectorAll<HTMLElement>(".guide-track h2, .guide-clip b")].flatMap(
@@ -43,7 +42,7 @@ test("never cuts a word on the guide pages", async ({ page }) => {
           },
         ),
       );
-      expect(cut, `${path} at ${String(width)}`).toEqual([]);
+      expect.soft(cut, `${path} at ${String(width)}`).toEqual([]);
     }
   }
 });
@@ -65,7 +64,11 @@ for (const size of [ZOOMED, { width: 1440, height: 900 }])
           const bar = document.querySelector("#timeline");
           if (!node || !bar || node === document.body || bar.contains(node)) return "";
           const box = node.getBoundingClientRect();
-          const covered = box.top >= bar.getBoundingClientRect().top || box.bottom <= 0;
+          const strip = bar.getBoundingClientRect();
+          const covered =
+            (box.top >= strip.top && box.bottom <= strip.bottom) ||
+            box.top >= innerHeight ||
+            box.bottom <= 0;
           return covered ? (node.textContent.trim() || node.tagName).slice(0, 40) : "";
         });
         if (name) hidden.push(`${key} ${String(step)} ${name}`);

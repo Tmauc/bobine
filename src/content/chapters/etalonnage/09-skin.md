@@ -13,13 +13,13 @@ L'œil humain pardonne un ciel un peu trop bleu ou un mur verdâtre. Il ne pardo
 
 ## Lire la ligne de peau (*skin tone indicator*)
 
-Dans DaVinci Resolve, ouvre la page **Color**, puis la palette **Scopes** et choisis **Vectorscope**. Clique sur l'icône d'engrenage (ou le menu d'options) et coche **Show Skin Tone Indicator**. Une diagonale apparaît vers 10 h, 11 h. Elle marque l'axe chromatique lié au sang qui circule sous la peau, indépendamment de la couleur de surface. Chloé utilise cet indicateur pour repérer si un visage tire vers le jaune ou vers le rouge [Chloé 11:00](https://youtu.be/YyjhW5eXYa8?t=660).
+Dans DaVinci Resolve, ouvre la page **Color**, puis la palette **Scopes** et choisis **Vectorscope**. Clique sur l'icône d'engrenage (ou le menu d'options) et coche **Show Skin Tone Indicator**. Une diagonale apparaît vers 10 h, 11 h [Manuel Resolve 21, p. 3157](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Elle marque l'axe chromatique lié au sang qui circule sous la peau, indépendamment de la couleur de surface. Chloé utilise cet indicateur pour repérer si un visage tire vers le jaune ou vers le rouge [Chloé 11:00](https://youtu.be/YyjhW5eXYa8?t=660).
 
 ![La ligne de peau sur le vecteurscope](diagram:skin-vectorscope)
 
 Pour lire le visage sans être pollué par le décor :
 1. Sur un nœud temporaire, trace une **Power Window** (fenêtre de masque) serrée sur une joue ou le front.
-2. Observe le nuage de points sur le **Vectorscope** en activant **Show 2x Zoom**.
+2. Observe le nuage de points sur le **Vectorscope** en activant **Show 2X Zoom**.
 3. Supprime ou désactive la fenêtre avant de continuer.
 
 ## Teinte et saturation : éviter le piège orange
@@ -33,7 +33,7 @@ Dans **ColorTone Diffuser** (**Tone Lights**), si tu réchauffes la teinte en ba
 
 La ligne de peau indique une **teinte**, pas une **luminosité**. Toutes les carnations humaines se regroupent autour du même axe sur le **Vectorscope**, qu'elles soient très claires, mates, brunes ou foncées. Ce qui change, c'est leur position en **luminance** (*luminance*) sur le **Waveform** (échelle **IRE**, unité de niveau vidéo en SDR) et leurs légers sous-tons naturels (rosés, dorés, olivâtres ou froids).
 
-Voici des repères empiriques courants en Rec.709 (ce ne sont pas des normes officielles ni des règles absolues) :
+Voici des fourchettes qui circulent en Rec.709. Ce ne sont pas des normes et nous ne les avons retrouvées dans aucune norme :
 
 | Carnation | Repère Waveform (SDR Rec.709) | Remarque |
 |---|---|---|
@@ -55,7 +55,7 @@ Méthode douce recommandée (page **Color**, nœud dédié après les primaires)
 
 Avec **ColorSlice** (gratuit et Studio depuis DaVinci Resolve 19), Chloé ajuste aussi le vecteur **Skin**, par exemple `Den.` `0.14` et `Sat.` `1.33` sur son plan de démonstration, ce sont des exemples et non des valeurs universelles [Chloé 3:20](https://youtu.be/VCj_XEcEQWQ?t=200) [Chloé 4:00](https://youtu.be/VCj_XEcEQWQ?t=240). Comme la peau comporte des sous-tons rouges ou jaunes, ajuste **Skin** en tandem avec **Red** (lèvres, oreilles) ou **Yellow** pour préserver l'homogénéité [Chloé 3:20](https://youtu.be/Me3PD5wElAs?t=200) [Chloé 5:40](https://youtu.be/Me3PD5wElAs?t=340).
 
-Pour la texture, si tu utilises **AI Face Refinement** (fonction **Studio** uniquement, [Blackmagic](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion)), un lissage excessif efface les pores et donne un aspect plastique [Chloé 9:20](https://youtu.be/qRpT-H46eYQ?t=560). Dans DaVinci Resolve 20.1, l'option **Add Grain To Skin Areas** permet de réinjecter un micro-grain discret pour recoller le visage au reste de l'image [Chloé 9:50](https://youtu.be/qRpT-H46eYQ?t=590).
+Pour la texture, si tu utilises **AI Face Refinement** (fonction **Studio** uniquement, [Manuel Resolve 21, p. 3686](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)), un lissage excessif efface les pores et donne un aspect plastique [Chloé 9:20](https://youtu.be/qRpT-H46eYQ?t=560). Dans DaVinci Resolve 20.1, l'option **Add Grain To Skin Areas** permet de réinjecter un micro-grain discret pour recoller le visage au reste de l'image [Chloé 9:50](https://youtu.be/qRpT-H46eYQ?t=590).
 
 ## Contrôle
 

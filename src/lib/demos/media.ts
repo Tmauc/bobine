@@ -36,6 +36,8 @@ export const shots = {
   robot: still("tos-05-6a-bridge-robot"),
   rope: still("tos-07-3f-golden-backlight"),
   junkyard: still("tos-09-1a-robot-junkyard"),
+  thomStill: still("clip-shot-reverse-thom"),
+  celiaStill: still("clip-shot-reverse-celia"),
   walk: clip("tracking-bridge-walk", 0, 3),
   wide: clip("scene-wide-bridge", 0, 4.9, 12),
   close: clip("scene-closeup-bridge", 0, 2.5),

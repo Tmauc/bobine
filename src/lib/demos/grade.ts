@@ -1,5 +1,7 @@
 import { compare } from "./compare";
 import type { Effect } from "./fx";
+import { contrasts } from "./grade-contrast";
+import { hues } from "./grade-hues";
 import { moments } from "./grade-moments";
 import type { Definition } from "./model";
 
@@ -54,4 +56,6 @@ export const demos: Record<string, Definition> = {
     { contrast: 1.8, exposure: 0.8, saturation: 0.95, gain: [1.06, 0.97, 0.88] },
   ),
   ...moments,
+  ...contrasts,
+  ...hues,
 };

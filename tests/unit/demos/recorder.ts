@@ -43,6 +43,14 @@ export function record(definition: Definition, t: number, strength = 1) {
         if (!Number.isFinite(value)) throw new Error(`Effect received ${JSON.stringify(effect)}`);
       log.push(`fx(${JSON.stringify([effect, area])})`);
     },
+    recolor(map, area) {
+      const samples = [0, 0.2, 0.5, 0.8, 1].flatMap((v) => [map([v, v, v]), map([v, 0.4, 0.3])]);
+      if (!samples.flat().every(Number.isFinite)) throw new Error("Cube received a broken color");
+      log.push(`recolor(${JSON.stringify([samples, area])})`);
+    },
+    scope({ kind, to, from, zoom }) {
+      log.push(`scope(${JSON.stringify([kind, to, from, zoom])})`);
+    },
     sheet(paint) {
       paint(frame());
       return {} as HTMLCanvasElement;

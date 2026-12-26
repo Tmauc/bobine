@@ -19,6 +19,9 @@ uniform float uZoom, uRadial, uAngle, uSpin, uSwirl, uSegments, uBulge, uWaveAmo
 uniform float uFringe, uTear, uSeed, uDefocus, uGlow, uThreshold, uRays, uVignette, uGrain;
 uniform float uSaturation, uContrast, uExposure, uKeep;
 uniform vec3 uGlowTint, uLift, uGamma, uGain, uShadows, uLights;
+uniform highp sampler3D uCube;
+uniform float uCubeSize, uHaze, uHazeTime, uHazeScale;
+uniform vec2 uHazeBand;
 const float ASPECT = 16.0 / 9.0;
 const vec3 LUMA = vec3(0.2126, 0.7152, 0.0722);
 
@@ -45,6 +48,19 @@ vec2 lens(vec2 p, float s) {
   float ring = (r - uWave.x) / uWave.y;
   p -= normalize(p + 1e-5) * uWaveAmount * ring * exp(-ring * ring * 2.0);
   return p / vec2(ASPECT, 1.0) + uCenter + uOffset + uMotion * s;
+}
+
+/** Smooth noise that rises, as Fast Noise does when it warps the picture. */
+float cloud(vec2 p) {
+  vec2 cell = floor(p), x = p - cell;
+  x = x * x * (3.0 - 2.0 * x);
+  return mix(mix(hash(cell), hash(cell + vec2(1, 0)), x.x),
+    mix(hash(cell + vec2(0, 1)), hash(cell + vec2(1, 1)), x.x), x.y) - 0.5;
+}
+vec2 shimmer(vec2 p) {
+  float reach = (p.y - uHazeBand.x) / uHazeBand.y;
+  vec2 q = p * vec2(ASPECT, 1.0) * uHazeScale + vec2(40.0, 40.0 - uHazeTime);
+  return vec2(cloud(q), cloud(q + 17.0)) * uHaze * exp(-reach * reach);
 }
 
 vec3 scene(vec2 p) {
@@ -103,6 +119,7 @@ void main() {
     float band = hash(vec2(floor(p.y * 23.0), uSeed));
     p.x += step(1.0 - uTear * 0.75, band) * (hash(vec2(band, uSeed)) - 0.5) * 0.32 * uTear;
   }
+  if (uHaze > 0.0) p += shimmer(p);
   vec3 c = uDefocus > 0.0 ? sqrt(disc(p, uDefocus, 1.0, -1.0)) : scene(p);
   if (uGlow > 0.0) {
     vec3 halo = disc(p, 0.05, 2.5, uThreshold) + disc(p, 0.17, 4.5, uThreshold);
@@ -110,6 +127,8 @@ void main() {
   }
   if (uRays > 0.0) c += beams(p) * uGlowTint * uRays;
   c = grade(c);
+  if (uCubeSize > 0.0)
+    c = texture(uCube, (clamp(c, 0.0, 1.0) * (uCubeSize - 1.0) + 0.5) / uCubeSize).rgb;
   vec2 corner = (uv - 0.5) * vec2(1.15, 1.0);
   c *= 1.0 - uVignette * smoothstep(0.22, 0.78, length(corner));
   float speck = hash(floor(gl_FragCoord.xy / 1.5) + uSeed * 61.0) - 0.5;

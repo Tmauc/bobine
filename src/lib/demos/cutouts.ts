@@ -41,5 +41,12 @@ export const cutouts = {
       "23 290L830 255L845 234L854 216L856 204L855 184L858 140L855 126L846 114L847 92L841 83" +
       "L813 62L801 44L799 27L790 14L792 0Z",
   },
+  celiaClose: {
+    shot: "celiaStill",
+    path:
+      "M625 0L616 40L610 88L604 148L614 175L612 205L624 258L634 272L645 338L655 388L675 438L" +
+      "690 462L640 480L600 493L560 533L1100 533L1090 478L1060 430L1030 392L995 368L992 318L" +
+      "1000 296L1016 258L1022 178L1020 108L1010 28L1000 0Z",
+  },
 } as const satisfies Record<string, { shot: ShotName; path: string }>;
 export type CutoutName = keyof typeof cutouts;

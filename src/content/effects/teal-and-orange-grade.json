@@ -7,18 +7,28 @@
   "when": "Séparer le sujet du décor et unifier une série de plans.",
   "shooting": "Privilégie l'heure dorée, l'heure bleue ou des lumières chaudes face à un ciel froid.",
   "steps": [
-    "Page Color : crée un premier nœud (Alt+S, Option sur Mac) et équilibre l'exposition et le contraste avec Primaries > Color Wheels. Contrast vers 1,1 est un point de départ.",
-    "Crée un second nœud et tire doucement Lift vers le bleu-cyan pour refroidir les ombres.",
-    "Dans le même nœud, pousse Gamma et Gain vers l'ambre ou l'orange chaud sans saturer excessivement.",
-    "Ouvre Curves > Hue vs Hue et décale les bleus du ciel vers le cyan si besoin.",
-    "Dans Curves > Hue vs Sat, baisse ou monte légèrement la saturation des oranges et des bleus pour équilibrer la peau."
+    "Page Color : équilibre d'abord le plan sur un premier nœud, exposition puis balance des blancs. En CST, reste entre les nœuds IN et OUT. En RCM, saute-les : la conversion est déjà faite dans le projet.",
+    "Ajoute un nœud série (Alt+S, Option+S sur Mac), ouvre la palette RGB Mixer et laisse Preserve Luminance coché.",
+    "Dans Blue Output, mets G à 1,00 et B à 0,00. Sur le Vectorscope, les couleurs se rangent sur une ligne, du rouge au cyan.",
+    "Ouvre Key > Node Key et baisse le Gain de Key Output pour doser (exemple sur son plan : 0,599).",
+    "Dans Primaries, tourne Hue jusqu'à ramener la peau vers sa ligne (exemple sur son plan : 48,60).",
+    "Sur un nœud suivant, règle la saturation, puis l'équilibre général avec la roue Global de la palette HDR."
   ],
-  "avoid": "Virer la peau à l'orange ou pousser le cyan dans les blancs.",
-  "difficulty": 1,
+  "avoid": "Pousser Lift vers le bleu et Gamma vers l'orange : les gris se teintent et la peau se détache mal du décor. Ne l'impose pas non plus à une scène déjà pensée en une seule couleur.",
+  "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,
-  "recipeStatus": "reconstructed",
-  "tutorials": [],
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "Chloé Tavel",
+      "url": "https://youtu.be/BPPIUPfeK6U",
+      "start": 520,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
   "examples": [
     {
       "author": "jaysonrobertson",

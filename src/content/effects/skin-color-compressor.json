@@ -7,7 +7,7 @@
   "when": "Un visage a des écarts de teinte entre les joues, le nez et le front, ou des éclairages mélangés.",
   "shooting": "",
   "steps": [
-    "Page Color : sur un premier nœud, isole la peau avec le Qualifier et vérifie avec Highlight.",
+    "Page Color : sur un premier nœud, isole la peau avec le Qualifier et vérifie avec Highlight. Sur un fichier 8 bits, préfère une Power Window douce : le Qualifier y forme des plaques.",
     "Ajoute un second nœud et pose-lui Resolve FX Color > Color Compressor (réservé à Studio).",
     "Dans Target Color, prélève à la pipette une zone de peau réussie. Le créateur saisit Hue 21°, Saturation 5 % et Brightness 100 % sur son plan.",
     "Relie la sortie alpha bleue du premier nœud à l'entrée bleue du second.",

@@ -7,13 +7,14 @@
   "when": "Donner rapidement une signature film cohérente à des plans variés.",
   "shooting": "Tourne en profil Log si ta caméra le permet et expose sans brûler le ciel.",
   "steps": [
-    "Page Color : sur le premier nœud, règle l'exposition et la balance des blancs avec Color Wheels.",
-    "Ajoute un second nœud avec Color Space Transform et sors en Gamma Cineon Film Log, que ton plan soit en Log ou en Rec.709.",
-    "Sur un dernier nœud, ouvre LUTs > Film Looks et applique par exemple Rec709 Kodak 2383 D65.",
-    "Dans Key > Key Output, baisse Gain vers 0.50 à 0.75 si le rendu est trop marqué.",
-    "Reviens ajuster le premier nœud avant la LUT pour affiner chaque plan."
+    "Règle d'abord la gestion des couleurs du projet sur DaVinci YRGB. En RCM, la LUT serait suivie d'une seconde conversion : cette recette se fait avec des nœuds CST.",
+    "Page Color : sur le premier nœud, règle l'exposition et la balance des blancs.",
+    "Ajoute un nœud Color Space Transform. Input Color Space et Input Gamma décrivent l'image qui arrive : ta caméra, DaVinci Wide Gamut et Intermediate si un nœud IN la convertit déjà, ou Rec.709 et Gamma 2.4 pour un plan fini.",
+    "Sur ce même nœud, mets Output Color Space sur Rec.709 et Output Gamma sur Cineon Film Log. C'est ce que la LUT attend.",
+    "Sur le nœud suivant, ouvre LUTs > Film Looks et applique par exemple Rec709 Kodak 2383 D65. Elle sort en Rec.709 : ne mets aucune conversion après elle.",
+    "Trop marqué ? Réunis la conversion et la LUT dans un nœud composé (Create Compound Node), puis baisse son Key Output Gain, vers 0,50 pour commencer."
   ],
-  "avoid": "Poser la LUT sans équilibrer l'exposition et la balance avant.",
+  "avoid": "Baisser la LUT seule : l'image tend vers le Cineon, gris et plat. Une LUT posée sans conversion avant elle bouche les noirs.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

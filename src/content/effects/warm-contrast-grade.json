@@ -9,11 +9,11 @@
   "steps": [
     "Page Color : crée un nœud et abaisse légèrement Lift pour densifier les noirs sans écraser les détails.",
     "Monte Contrast vers 1.10 à 1.20 et ajuste Pivot pour garder un bon équilibre.",
-    "Dans Primaries > Color Wheels, pousse Temp ou Gain vers l'ambre doré.",
-    "Dans Curves > Hue vs Sat, renforce légèrement les rouges, ocres ou jaunes.",
+    "Dans Primaries > Color Wheels, pousse Temp ou Gain vers l'ambre doré, en gardant un blanc du décor à l'œil.",
+    "Regarde la peau sur le Vectorscope. Si elle s'éloigne du centre, baisse les oranges dans Curves > Hue vs Sat avant de renforcer les ocres du décor.",
     "Ajoute si besoin une Power Window elliptique inversée et baisse son Gain pour un vignettage discret."
   ],
-  "avoid": "Brûler les hautes lumières ou jaunir les zones censées rester blanches.",
+  "avoid": "Ajouter de la saturation sur une image déjà chaude : la peau passe à l'orange avant le reste.",
   "difficulty": 1,
   "mustHave": 1,
   "studioOnly": false,

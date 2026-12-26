@@ -9,11 +9,11 @@
   "steps": [
     "Page Color : équilibre chaque plan sur un premier nœud avant de poser le rendu froid.",
     "Ajoute un nœud global (ou passe en mode Timeline Node) et baisse Temp vers le bleu.",
-    "Dans Primaries > Color Wheels, tire Lift et Gamma vers le bleu-vert ou l'ardoise.",
+    "Dans Primaries > Color Wheels, tire Gamma, puis à peine Lift, vers le bleu-vert ou l'ardoise. Garde les noirs les plus profonds presque neutres.",
     "Descends Saturation (essaie 35 à 45) et monte à peine Contrast (essaie 1,05 à 1,15).",
     "Dans Curves > Hue vs Sat, remonte un peu les tons chauds pour garder une peau naturelle."
   ],
-  "avoid": "Tout refroidir sans préserver un peu les tons chair.",
+  "avoid": "Refroidir la peau autant que le décor : les visages deviennent gris. Trop de cyan dans les noirs donne aussi un rendu de filtre.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

@@ -8,11 +8,11 @@
   "shooting": "Garde la balance des blancs manuelle d'une prise à l'autre quand c'est possible.",
   "steps": [
     "Page Color : choisis un plan de référence bien exposé et ouvre Workspace > Video Scopes > On (Parade et Waveform).",
-    "Sélectionne les autres plans, fais clic droit sur le plan de référence et clique Shot Match to This Clip.",
-    "Affine ensuite chaque plan avec Offset, Temp et Contrast en comparant les hauteurs dans Waveform et Parade.",
+    "Pour un premier essai, sélectionne les autres plans, fais un clic droit sur le plan de référence et choisis Shot Match to This Clip. L'outil ne connaît ni l'ombre ni le décor : traite son résultat comme un brouillon.",
+    "Affine ensuite chaque plan avec Offset, Temp et Contrast. Waveform et Parade montrent de quel côté corriger, puis tu juges à l'œil, en lecture, sur la coupe.",
     "Pour un look commun, place-le dans le graphe de nœuds Timeline ou dans le Post-Clip d'un groupe. Le clic molette copie tout l'étalonnage et écraserait tes corrections."
   ],
-  "avoid": "Se fier à l'œil seul sans vérifier les Scopes.",
+  "avoid": "Chercher des courbes identiques : deux cadres différents n'ont pas les mêmes graphes. Le même visage doit paraître éclairé pareil, c'est tout.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

@@ -8,12 +8,12 @@
   "shooting": "Filme en profil Log (F-Log, S-Log, D-Log) en notant exactement le profil utilisé.",
   "steps": [
     "Page Edit : coupe ton clip en deux avec Blade (B) au moment où tu veux révéler l'étalonnage.",
-    "Page Color : laisse la première partie brute, sans effet ni conversion.",
-    "Sur la seconde partie, ajoute un nœud et glisse Color Space Transform (Resolve FX Color) dessus.",
-    "Renseigne Input Color Space et Input Gamma selon ta caméra, puis Rec.709 et Gamma 2.4 en sortie.",
-    "Ajoute un nœud avant la CST pour régler exposition, balance des blancs et contraste."
+    "Page Color : laisse la première partie brute. En RCM, elle est déjà convertie : clic droit sur sa vignette, puis Bypass Color Management.",
+    "Sur la seconde partie, en CST, pose Color Space Transform sur un nœud IN : espace et gamma de ta caméra en entrée, DaVinci Wide Gamut et Intermediate en sortie. En RCM, saute cette étape et la dernière.",
+    "Sur un nœud suivant, règle exposition, balance des blancs et contraste.",
+    "Termine par un nœud OUT, de DaVinci Wide Gamut et Intermediate vers Rec.709 et Gamma 2.4."
   ],
-  "avoid": "Choisir le mauvais profil d'entrée dans Color Space Transform.",
+  "avoid": "Déclarer le mauvais profil d'entrée : l'après paraît brûlé ou verdâtre, et la comparaison ne prouve plus rien.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

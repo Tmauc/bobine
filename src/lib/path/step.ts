@@ -8,8 +8,9 @@ export function mountStep(): void {
   );
   if (!slug || !parts.length) return;
   for (const part of parts) part.hidden = false;
-  const own = document.querySelector<HTMLElement>("#guide-next");
-  if (own) own.hidden = true;
+  // The route replaces the chapter's own "what comes next", so that only one order is on screen.
+  for (const own of document.querySelectorAll<HTMLElement>("#guide-next, .chapter-suite"))
+    own.hidden = true;
 
   const key = parts.find(({ dataset }) => dataset.key)?.dataset.key;
   const box = parts

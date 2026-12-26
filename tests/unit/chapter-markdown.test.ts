@@ -22,6 +22,11 @@ describe("chapter Markdown", () => {
     );
   });
 
+  it("marks the pointer to the following chapters, which a route hides", async () => {
+    expect(await html("La suite : [la page Cut](/montage/x).")).toContain('class="chapter-suite"');
+    expect(await html("La page Cut.")).not.toContain("chapter-suite");
+  });
+
   it("keeps every backslash of every chapter", async () => {
     expect(files.length).toBeGreaterThan(60);
     for (const file of files) {

@@ -63,6 +63,9 @@ export function createChapterParser(cite: (href: string) => Reference) {
     const [only] = token.tokens;
     if (token.tokens.length === 1 && only?.type === "image")
       return drawDiagram(only as Tokens.Image);
+    // A route has its own next step, so this pointer to other chapters can be told apart.
+    if (/^La suite\s:/.test(token.text))
+      return paragraph(token).replace("<p>", '<p class="chapter-suite">');
     return paragraph(token);
   };
   renderer.listitem = (token) =>

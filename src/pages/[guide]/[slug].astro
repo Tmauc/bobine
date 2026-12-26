@@ -86,6 +86,9 @@ const workshops = (await listWorkshops())
       </section>
     ))}
   </article>
+  {steps.map((step) => (
+    <RouteEnd step={step} />
+  ))}
   <LinkGroups
     groups={[
       { title: "Les parcours qui passent ici", links: routes },
@@ -95,9 +98,6 @@ const workshops = (await listWorkshops())
       { title: "Gratuit ou Studio", links: studio },
     ]}
   />
-  {steps.map((step) => (
-    <RouteEnd step={step} />
-  ))}
   {next && (
     <div id="guide-next">
       <NextChapter chapter={next} />

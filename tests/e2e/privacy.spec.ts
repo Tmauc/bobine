@@ -5,7 +5,7 @@ async function visit(page: Page) {
   page.on("request", (request) => {
     if (new URL(request.url()).pathname === "/api/t") beacons.push(request.url());
   });
-  for (const path of ["/", "/labo", "/confidentialite"])
+  for (const path of ["/", "/labo", "/parcours/premier-vlog", "/confidentialite"])
     await page.goto(path, { waitUntil: "load" });
   return beacons;
 }

@@ -1,0 +1,325 @@
+[
+  {
+    "slug": "premier-vlog",
+    "title": "Mon premier vlog",
+    "text": "Filmer peu, garder le fort, tenir l’attention jusqu’au bout.",
+    "audience": "Tu as un téléphone ou un appareil, des rushs qui s’entassent et aucune vidéo finie. Tu pars de zéro dans Resolve.",
+    "outcomes": [
+      "Tourner juste ce qu’il faut pour pouvoir monter",
+      "Trier vite et raconter une histoire courte avec un début et une fin",
+      "Ouvrir sur un moment qui donne envie de rester",
+      "Finir : couleur simple, export pour YouTube, avis d’une personne"
+    ],
+    "steps": [
+      {
+        "chapter": "editing/4",
+        "role": "Les cinq plans à rapporter pour ne pas être coincé au montage."
+      },
+      {
+        "chapter": "editing/6",
+        "role": "Ranger et dérusher, pour ne monter que le bon."
+      },
+      {
+        "chapter": "editing/21",
+        "role": "La page Cut, pour poser tes premiers plans sans te perdre."
+      },
+      {
+        "chapter": "editing/7",
+        "role": "Donner une raison de regarder jusqu’à la fin."
+      },
+      {
+        "chapter": "editing/8",
+        "role": "Construire les premières secondes."
+      },
+      {
+        "chapter": "editing/9",
+        "role": "Régler la durée des plans et repérer les longueurs."
+      },
+      {
+        "chapter": "editing/10",
+        "role": "Écrire et enregistrer la voix qui relie tes images."
+      },
+      {
+        "chapter": "editing/29",
+        "role": "La méthode complète, en trois séances."
+      },
+      {
+        "chapter": "editing/14",
+        "role": "Des titres et des sous-titres lisibles."
+      },
+      {
+        "chapter": "grading/29",
+        "role": "Une couleur propre en vingt minutes."
+      },
+      {
+        "chapter": "editing/38",
+        "role": "Faire regarder la vidéo et corriger ce qui bloque."
+      },
+      {
+        "chapter": "editing/17",
+        "role": "Relire, exporter, et savoir s’arrêter."
+      }
+    ],
+    "exercise": {
+      "title": "Une matinée en deux minutes",
+      "brief": "Raconte une matinée où quelque chose change : une recette ratée, un trajet, un objet réparé.",
+      "steps": [
+        "Écris trois phrases avant de filmer : le point de départ, ce qui bloque, la fin.",
+        "Filme une vingtaine de plans d’une dizaine de secondes, dont les cinq plans de base.",
+        "Trie sur la page Cut et garde moins d’un tiers des rushs.",
+        "Monte deux minutes au plus, avec une voix off ou des paroles sur le vif.",
+        "Exporte et montre la vidéo à une personne sans rien lui expliquer."
+      ],
+      "success": [
+        "La personne raconte ton histoire en une phrase",
+        "La voix garde le même niveau du début à la fin",
+        "Aucun plan n’est là seulement parce qu’il est joli"
+      ]
+    }
+  },
+  {
+    "slug": "image-de-cinema",
+    "title": "Une image de cinéma",
+    "text": "Du log au look, sans casser la peau ni les noirs.",
+    "audience": "Tu filmes en Log, ou tes images sortent ternes, et les préréglages te donnent des peaux orange. Tu sais déjà importer et couper.",
+    "outcomes": [
+      "Savoir ce que contient ton fichier et le convertir une seule fois",
+      "Lire les scopes au lieu de te fier à ton œil fatigué",
+      "Équilibrer, raccorder et garder une peau crédible",
+      "Construire un look à toi et l’exporter sans surprise"
+    ],
+    "steps": [
+      {
+        "chapter": "grading/1",
+        "role": "Partir d’une intention et toujours suivre le même ordre."
+      },
+      {
+        "chapter": "grading/3",
+        "role": "Comprendre le Log, les 8 et 10 bits et les codecs."
+      },
+      {
+        "chapter": "grading/4",
+        "role": "Les trois façons d’amener le Log vers ton écran."
+      },
+      {
+        "chapter": "grading/21",
+        "role": "Choisir l’une des deux voies et ne pas convertir deux fois."
+      },
+      {
+        "chapter": "grading/5",
+        "role": "Mesurer l’exposition et les dominantes."
+      },
+      {
+        "chapter": "grading/7",
+        "role": "Régler contraste, balance des blancs et saturation."
+      },
+      {
+        "chapter": "grading/8",
+        "role": "Faire tenir toute une scène ensemble."
+      },
+      {
+        "chapter": "grading/9",
+        "role": "Garder des visages justes, quelle que soit la carnation."
+      },
+      {
+        "chapter": "grading/32",
+        "role": "Préparer lumière et décor, là où le look commence."
+      },
+      {
+        "chapter": "grading/13",
+        "role": "Construire le look à partir d’une référence."
+      },
+      {
+        "chapter": "grading/31",
+        "role": "Ajouter halation et grain, avec ou sans Studio."
+      },
+      {
+        "chapter": "grading/17",
+        "role": "Exporter avec les mêmes couleurs qu’à l’écran."
+      }
+    ],
+    "exercise": {
+      "title": "Un visage près d’une fenêtre",
+      "brief": "Filme trois plans d’une personne près d’une fenêtre, puis donne à la scène une ambiance choisie.",
+      "steps": [
+        "Écris l’ambiance visée en une phrase et choisis une image de référence.",
+        "Convertis le Log avec une seule méthode.",
+        "Corrige le premier plan aux scopes, puis raccorde les deux autres dessus.",
+        "Vérifie la peau sur la ligne de peau du vecteurscope.",
+        "Construis le look sur un nœud à part, puis exporte et regarde sur ton téléphone."
+      ],
+      "success": [
+        "Les trois plans passent l’un après l’autre sans saut de couleur",
+        "Les noirs gardent du détail et la fenêtre n’est pas un aplat blanc sans raison",
+        "La peau reste crédible quand tu coupes le look puis le remets"
+      ]
+    }
+  },
+  {
+    "slug": "clip-qui-frappe",
+    "title": "Un clip qui frappe",
+    "text": "Couper sur le temps, puis savoir quand ne pas le faire.",
+    "audience": "Tu montes sur de la musique : clip, edit de sport, souvenir de vacances. Tu veux que ça tape sans fatiguer.",
+    "outcomes": [
+      "Poser les temps d’un morceau et construire dessus",
+      "Varier le rythme selon les parties de la chanson",
+      "Faire un ralenti et une rampe qui ne saccadent pas",
+      "Choisir un effet par moment fort au lieu de dix partout"
+    ],
+    "steps": [
+      {
+        "chapter": "editing/9",
+        "role": "La durée des plans et les changements de rythme."
+      },
+      {
+        "chapter": "editing/11",
+        "role": "Choisir la musique, superposer les sons, vérifier les droits."
+      },
+      {
+        "chapter": "editing/30",
+        "role": "Synchroniser, poser les temps, suivre la forme du morceau."
+      },
+      {
+        "chapter": "editing/34",
+        "role": "Calculer jusqu’où ralentir et construire une rampe."
+      },
+      {
+        "chapter": "editing/12",
+        "role": "Savoir quand un effet sert et quand la coupe franche suffit."
+      },
+      {
+        "chapter": "grading/28",
+        "role": "Une base propre, puis une ambiance par partie."
+      }
+    ],
+    "exercise": {
+      "title": "Trente secondes sur un morceau",
+      "brief": "Choisis un morceau que tu as le droit d’utiliser et monte un couplet suivi d’un refrain.",
+      "steps": [
+        "Écoute le morceau seul et pose un marqueur à chaque temps fort.",
+        "Monte le couplet avec des plans longs, sans couper sur chaque temps.",
+        "Resserre au refrain et garde une seule rampe de vitesse.",
+        "Ajoute un seul effet, à l’entrée du refrain."
+      ],
+      "success": [
+        "Son coupé, tu sens encore où commence le refrain",
+        "Au moins un plan respire au milieu des coupes rapides",
+        "Le ralenti reste fluide image par image"
+      ]
+    }
+  },
+  {
+    "slug": "interview-nette",
+    "title": "Une interview nette",
+    "text": "Un son propre, des coupes invisibles, un récit clair.",
+    "audience": "Tu dois faire parler quelqu’un : témoignage, portrait, vidéo pour une association ou une petite entreprise.",
+    "outcomes": [
+      "Enregistrer une voix propre et la nettoyer dans Fairlight",
+      "Réduire un long entretien à quelques minutes claires",
+      "Cacher les coupes avec un second angle ou des plans d’illustration",
+      "Garder le même visage et la même couleur sur toute la vidéo"
+    ],
+    "steps": [
+      {
+        "chapter": "editing/5",
+        "role": "Placer la lumière et le micro avant de tourner."
+      },
+      {
+        "chapter": "editing/27",
+        "role": "Écouter, construire sur le papier, puis monter la voix."
+      },
+      {
+        "chapter": "editing/36",
+        "role": "Deux caméras : les synchroniser et couper pendant la lecture."
+      },
+      {
+        "chapter": "editing/24",
+        "role": "La chaîne de nettoyage, en version gratuite."
+      },
+      {
+        "chapter": "editing/14",
+        "role": "Le nom de la personne et des sous-titres lisibles."
+      },
+      {
+        "chapter": "grading/30",
+        "role": "Régler le visage une fois et le reporter partout."
+      },
+      {
+        "chapter": "grading/25",
+        "role": "Faire se ressembler deux caméras différentes."
+      }
+    ],
+    "exercise": {
+      "title": "Trois questions, deux minutes",
+      "brief": "Interroge un proche sur son métier ou sa passion pendant dix minutes, avec son accord pour être filmé.",
+      "steps": [
+        "Prépare trois questions ouvertes et demande des réponses qui reprennent la question.",
+        "Note les phrases à garder avec leur timecode avant de toucher à la timeline.",
+        "Monte la voix seule jusqu’à deux minutes, puis couvre les coupes avec des images.",
+        "Nettoie le son, ajoute le nom de la personne et ses sous-titres."
+      ],
+      "success": [
+        "Les yeux fermés, aucune coupe ne s’entend",
+        "La personne reconnaît ce qu’elle a voulu dire",
+        "Le visage garde la même couleur d’un bout à l’autre"
+      ]
+    }
+  },
+  {
+    "slug": "video-verticale",
+    "title": "Des vidéos verticales qu’on regarde",
+    "text": "Un cadre étroit, une première seconde claire, des textes lisibles.",
+    "audience": "Tu publies sur les Shorts, les Reels ou TikTok, ou tu veux décliner une vidéo horizontale.",
+    "outcomes": [
+      "Cadrer en pensant au format vertical",
+      "Montrer le sujet dès la première seconde",
+      "Placer les textes hors des zones couvertes par l’application",
+      "Exporter un fichier net au bon format"
+    ],
+    "steps": [
+      {
+        "chapter": "editing/3",
+        "role": "Valeurs de plan et cadrage pour plusieurs formats."
+      },
+      {
+        "chapter": "editing/8",
+        "role": "Les modèles d’ouverture."
+      },
+      {
+        "chapter": "editing/31",
+        "role": "Timeline verticale, recadrage et zones sûres."
+      },
+      {
+        "chapter": "editing/35",
+        "role": "Calmer un plan filmé à la main sans l’abîmer."
+      },
+      {
+        "chapter": "grading/26",
+        "role": "Filmer et corriger les images d’un téléphone."
+      },
+      {
+        "chapter": "editing/14",
+        "role": "Des textes lisibles sur un petit écran."
+      },
+      {
+        "chapter": "editing/17",
+        "role": "Exporter et contrôler avant de publier."
+      }
+    ],
+    "exercise": {
+      "title": "Un geste en trente secondes",
+      "brief": "Montre comment faire une chose précise : plier un vêtement, préparer un café, régler une selle.",
+      "steps": [
+        "Commence par le résultat fini, visible dès la première seconde.",
+        "Passe la timeline en 1080 par 1920 et recadre chaque plan.",
+        "Écris trois textes courts au centre de la zone sûre.",
+        "Exporte et regarde sur ton téléphone, son coupé."
+      ],
+      "success": [
+        "Sans le son, on comprend le geste",
+        "Aucun texte n’est caché par les boutons de l’application",
+        "La vidéo tient en trente secondes sans plan d’attente"
+      ]
+    }
+  }
+]

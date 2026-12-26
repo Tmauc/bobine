@@ -17,6 +17,12 @@
   gap: var(--sp-5);
   color: var(--muted);
 }
+.goal-head p:not(.goal-time) {
+  text-decoration: underline transparent;
+}
+.goal-head:hover p:not(.goal-time) {
+  text-decoration-color: currentColor;
+}
 .goal-head .big-link {
   color: var(--ink);
   font-size: var(--fs-row);
@@ -32,12 +38,15 @@
 /* A route is a track: yellow clips edit, magenta clips grade, length is reading time. */
 .track {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--gap);
   margin-top: var(--sp-4);
 }
+/* One row when it fits. A route too long for the screen wraps instead of crushing its titles. */
 .track > li {
-  flex: var(--length) 1 0;
+  flex: var(--length) 1 6.75rem;
   min-width: 0;
+  max-width: 40%;
 }
 .track a {
   display: block;
@@ -69,6 +78,7 @@
     grid-row: 2;
   }
   .track {
+    flex-wrap: nowrap;
     overflow-x: auto;
     margin-inline: calc(-1 * var(--gut));
     padding-inline: var(--gut);
@@ -76,6 +86,7 @@
   }
   .track > li {
     flex: none;
+    max-width: none;
     width: calc(6.5rem + var(--length) * 0.75rem);
   }
 }

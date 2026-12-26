@@ -1,0 +1,122 @@
+---
+import PageBand from "../../components/site/PageBand.astro";
+import Still from "../../components/site/Still.astro";
+import Layout from "../../layouts/Layout.astro";
+import { typeset } from "../../lib/content/typeset";
+import { listRoutes, type Route } from "../../lib/path/routes";
+import "../../styles/route.css";
+export const prerender = true;
+interface Props {
+  route: Route;
+  others: Route[];
+}
+export async function getStaticPaths() {
+  const routes = await listRoutes();
+  return routes.map((route) => ({
+    params: { slug: route.slug },
+    props: { route, others: routes.filter((item) => item !== route) },
+  }));
+}
+const { route, others } = Astro.props;
+const { chapters, exercise } = route;
+---
+
+<Layout
+  title={`Parcours ${route.title.toLowerCase()} avec DaVinci Resolve`}
+  description={`${chapters.length} chapitres dans l’ordre et un exercice final. ${route.text}`}
+>
+  <div class="route" data-route={route.slug} data-section={route.section}>
+    <PageBand title={route.title} text={typeset(route.audience)} size="h1">
+      <p>
+        {chapters.length} chapitres, {route.minutes} min de lecture, puis un exercice
+      </p>
+    </PageBand>
+    <section class="route-outcomes" aria-labelledby="outcomes-title">
+      <h2 id="outcomes-title">À la fin, tu sauras</h2>
+      <ul>
+        {route.outcomes.map((outcome) => (
+          <li>{typeset(outcome)}</li>
+        ))}
+      </ul>
+    </section>
+    <section class="route-steps" aria-labelledby="steps-title">
+      <div class="route-progress">
+        <h2 id="steps-title">Le parcours</h2>
+        <p id="route-count" aria-live="polite">
+          {chapters.length} chapitres
+        </p>
+        <button type="button" class="btn" id="route-clear" disabled>
+          Effacer ma progression
+        </button>
+        <ol class="route-track" aria-hidden="true">
+          {chapters.map((chapter) => (
+            <li
+              data-clip={chapter.key}
+              data-section={chapter.section}
+              style={`--length:${chapter.minutes}`}
+            />
+          ))}
+        </ol>
+      </div>
+      <ol class="route-list">
+        {chapters.map((chapter, index) => (
+          <li data-section={chapter.section}>
+            <a class="route-picture" href={chapter.href} tabindex="-1" aria-hidden="true">
+              <Still id={chapter.still} sizes="(max-width: 45rem) 100vw, 20rem" />
+            </a>
+            <div>
+              <h3>
+                <span>{index + 1}</span> <a href={chapter.href}>{chapter.title}</a>
+              </h3>
+              <p>{typeset(chapter.role)}</p>
+              <p class="route-meta">
+                {chapter.section === "montage" ? "Montage" : "Étalonnage"}, {chapter.minutes} min
+              </p>
+            </div>
+            <label class="route-check">
+              <input type="checkbox" value={chapter.key} disabled />
+              Lu <span class="sr-only">: {chapter.title}</span>
+            </label>
+          </li>
+        ))}
+      </ol>
+    </section>
+    <section class="route-exercise" aria-labelledby="exercise-title">
+      <div>
+        <h2 id="exercise-title">
+          <small>Exercice final</small> {typeset(exercise.title)}
+        </h2>
+        <p>{typeset(exercise.brief)}</p>
+      </div>
+      <div>
+        <ol>
+          {exercise.steps.map((step) => (
+            <li>{typeset(step)}</li>
+          ))}
+        </ol>
+        <h3>C’est réussi si</h3>
+        <ul>
+          {exercise.success.map((line) => (
+            <li>{typeset(line)}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
+    <nav class="route-others" aria-labelledby="others-title">
+      <h2 id="others-title">Les autres parcours</h2>
+      <ul>
+        {others.map((other) => (
+          <li>
+            <a class="big-link" href={`/parcours/${other.slug}`}>
+              {typeset(other.title)}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</Layout>
+<script>
+  import { mountProgress } from "../../lib/path/mount";
+  mountProgress();
+</script>

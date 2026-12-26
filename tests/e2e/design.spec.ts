@@ -3,7 +3,13 @@ import { expect, test } from "@playwright/test";
 
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 
-for (const route of ["/labo", "/recherche?q=fondu", "/effets/coupe-en-j", "/gratuit-ou-studio"]) {
+for (const route of [
+  "/labo",
+  "/recherche?q=fondu",
+  "/effets/coupe-en-j",
+  "/gratuit-ou-studio",
+  "/parcours/premier-vlog",
+]) {
   test(`${route} has 0 WCAG 2.2 AA violations and no horizontal overflow`, async ({ page }) => {
     await page.goto(route, { waitUntil: "load" });
     await expect(page.locator("main h1")).toHaveCount(1);
@@ -92,4 +98,21 @@ test("filters the Studio table from the keyboard and redirects the old address",
   await page.getByRole("radio", { name: "Gratuit" }).focus();
   await page.keyboard.press("Space");
   await expect(page.locator("#features tbody tr:visible")).toHaveCount(15);
+});
+
+test("keeps route progress only once ticked, and clears it", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("link", { name: /Une interview nette/ }).click();
+  await expect(page).toHaveURL(/\/parcours\/interview-nette$/);
+  const stored = () => page.evaluate(() => Object.keys(localStorage).join());
+  await expect(page.locator("#route-count")).toHaveText(/^0 sur/);
+  expect(await stored()).toBe("");
+  const first = page.getByRole("checkbox").first();
+  await first.press("Space");
+  await page.reload();
+  await expect(first).toBeChecked();
+  await expect(page.locator("#route-count")).toHaveText(/^1 sur/);
+  await page.getByRole("button", { name: "Effacer ma progression" }).press("Enter");
+  await expect(first).not.toBeChecked();
+  expect(await stored()).toBe("");
 });

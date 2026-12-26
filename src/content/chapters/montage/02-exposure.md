@@ -76,7 +76,7 @@ L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.
 
 Le nombre d'images par seconde. Choisis la cadence du **projet** en premier, elle est difficile à changer ensuite. Dans Resolve, la cadence du projet ne se change plus dès qu'un fichier est dans le Media Pool. [Manuel Resolve 21, p. 144](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **24 ou 25** : récit, voyage, documentaire.
-- **50, 60 et plus** : seulement pour les plans que tu comptes ralentir.
+- **50, 60 et plus** : seulement pour les plans que tu comptes ralentir. À débit égal, chaque image y reçoit moins de données. [Pile et Face 6:11](https://youtu.be/9jHdmr24IT4?t=371)
 - **VFR** (cadence variable) : fréquente avec les téléphones, elle peut décaler le son ou faire saccader la lecture. Crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste). [Jack 3:56](https://youtu.be/S9OYXrZ69rU?t=236)
 
 ## Couleur à la prise de vue
@@ -92,7 +92,7 @@ Indique à la caméra ce qui est blanc. En kelvins : environ 3200 K pour une amp
 - **Erreur fréquente** : sous-exposer en Log, ce qui salit les ombres.
 
 ### Profondeur de couleur et échantillonnage
-**8 bits** donne 256 niveaux par couche, **10 bits** 1024. Le 10 bits évite les dégradés en escalier (**banding**). **4:2:2** garde deux fois plus d'informations de couleur que **4:2:0**, utile pour un fond vert.
+**8 bits** donne 256 niveaux par couche, **10 bits** 1024. Le 10 bits évite les dégradés en escalier (**banding**). Si tu dois choisir entre 4K en 8 bits et 1080p en 10 bits pour étalonner, prends le 10 bits. [Pile et Face 3:01](https://youtu.be/29b-OXud5iY?t=181) **4:2:2** garde deux fois plus d'informations de couleur que **4:2:0**, utile pour un fond vert.
 
 ### Codec et conteneur
 Le **codec** compresse (H.264, H.265, ProRes), le **conteneur** est la boîte (MP4, MOV). H.265 est léger à stocker mais lourd à lire.
@@ -103,7 +103,7 @@ Le **codec** compresse (H.264, H.265, ProRes), le **conteneur** est la boîte (M
 |---|---|---|---|---|
 | Marche en ville, jour | 25 | 1/50 | f/4 à f/5.6 | ND, ISO natif |
 | Visage, intérieur | 25 | 1/50 | f/2 à f/2.8 | Sujet près d'une fenêtre |
-| Rue la nuit | 25 | 1/50 | la plus grande | Monter l'ISO, chercher les enseignes |
+| Rue la nuit | 25 | 1/50 | la plus grande | Monter l'ISO, chercher les enseignes, pas de ralenti [Pile et Face 2:50](https://youtu.be/FEgG1gaUfYk?t=170) |
 | Ralenti dehors | 100 | 1/200 | f/2.8 | ND plus léger |
 | Temps qui passe | 1 image / 2 à 5 s | 1 s si possible | f/8 | Trépied, tout en manuel |
 

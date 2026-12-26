@@ -18,7 +18,9 @@ Le point de départ est une recette de crêpes filmée à l'horizontale. Elle do
 
 ## Si tu tournes encore
 
-Filme debout quand la vidéo ne sortira que sur téléphone. S'il te faut aussi la version horizontale, filme en 4K, place le sujet au centre et garde de l'air autour : une bande verticale d'une image 16:9 ne conserve qu'environ un tiers de sa largeur. Vois [cadre et composition](/montage/cadre-et-composition).
+Filme debout quand la vidéo ne sortira que sur téléphone. S'il te faut aussi la version horizontale, filme en 4K, place le sujet au centre et garde de l'air autour : une bande verticale d'une image 16:9 ne conserve qu'environ un tiers de sa largeur.
+
+Si ton boîtier a un mode *Open Gate*, il enregistre tout le capteur, donc plus de hauteur pour le vertical. En échange, fichiers plus lourds et souvent 25 ou 30 i/s au plus. [Pile et Face 3:35](https://youtu.be/Gq6BXY1jcCk?t=215) [Pile et Face 10:06](https://youtu.be/Gq6BXY1jcCk?t=606) Affiche la grille des tiers : la colonne du milieu repère la future image verticale. [Pile et Face 5:56](https://youtu.be/Gq6BXY1jcCk?t=356)
 
 ## 1. Régler la timeline
 

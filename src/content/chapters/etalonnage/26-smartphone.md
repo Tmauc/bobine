@@ -34,10 +34,12 @@ Maxime, de Pile et Face, résume : en SDR Apple décide, en Log c'est toi. [Pile
 
 L'application gratuite [Blackmagic Camera](https://www.blackmagicdesign.com/products/blackmagiccamera) permet de fixer cadence, obturation, balance des blancs et ISO, et d'afficher une LUT à l'écran sans l'enregistrer. Pile et Face la conseille aussi pour filmer en Log avec des fichiers plus légers. [Pile et Face 13:16](https://youtu.be/mJF9hddIvPk?t=796)
 
-Deux réflexes avant de filmer :
+Avant de filmer :
 
 1. **Verrouille la balance des blancs.** En automatique, la couleur de départ change d'un plan à l'autre. [Chloé 47:01](https://youtu.be/ITwIkrQQC7c?t=2821)
 2. **Garde un seul profil par tournage** : tu auras une seule conversion.
+3. **Verrouille la caméra**, pour que l'objectif ne change pas en plein plan [Pile et Face 4:20](https://youtu.be/GESz9osKKpo?t=260), et coche *Preserve Settings* [Pile et Face 6:07](https://youtu.be/GESz9osKKpo?t=367).
+4. **Fige l'exposition** d'un appui long [Pile et Face 9:27](https://youtu.be/GESz9osKKpo?t=567). Maxime la baisse de 0,3 à 0,7 diaph pour les ciels [Pile et Face 9:38](https://youtu.be/GESz9osKKpo?t=578).
 
 ## Reconnaître le profil dans Resolve
 

@@ -99,7 +99,10 @@ La zone nette. Elle diminue si tu ouvres, si tu t'approches ou si la focale est 
 - **Règle** : commence et finis chaque mouvement par deux secondes fixes. Tu auras trois plans possibles au montage.
 - Préfère plusieurs plans courts et stables à un grand balayage brusque. [TikTok @dika.arta](https://www.tiktok.com/@dika.arta/video/7446349895323290885)
 - L'effet vertigo doit avoir un sens, pas seulement épater. [Jack 0:16](https://youtu.be/GsuYpTnqul0?t=16)
-- **Tenue** : coudes au corps, genoux souples, pas glissés.
+- **Tenue** à l'arrêt : coudes au corps, poignets bloqués, seul le bassin bouge. En marchant, écarte un peu les bras, genoux souples, pas glissés. [Pile et Face 2:51](https://youtu.be/ye4YIlg1b44?t=171) La sangle au cou, boîtier tendu, donne un troisième appui. [Pile et Face 6:26](https://youtu.be/ye4YIlg1b44?t=386)
+
+### Au drone
+Vole bas : vitesse et relief. [Pile et Face 4:50](https://youtu.be/ZK0e5W_l-Vo?t=290) Baisse la netteté dans ses réglages. [Pile et Face 6:56](https://youtu.be/ZK0e5W_l-Vo?t=416) Haut, le flou de mouvement se voit peu : sans filtre ND, monte l'obturation. [Pile et Face 8:13](https://youtu.be/ZK0e5W_l-Vo?t=493) Au ras de l'eau, les capteurs du dessous peuvent se tromper. [Pile et Face 7:23](https://youtu.be/yriRCkxzTgo?t=443)
 
 ### Hyperlapse
 Une photo par pas en visant toujours le même repère, puis [stabilisation](/montage/stabiliser-sans-abimer) au montage. [TikTok @tarekestla](https://www.tiktok.com/@tarekestla/video/7525806710192213270)
@@ -113,7 +116,3 @@ Une photo par pas en visant toujours le même repère, puis [stabilisation](/mon
 Trace une ligne imaginaire entre deux personnes, ou le long d'un déplacement. Reste du même côté : les regards et les directions restent cohérents.
 - **Franchir l'axe proprement** : filme un plan sur la ligne, montre la caméra qui traverse, ou insère un plan neutre.
 - **Règle des 30°** : entre deux plans du même sujet, déplace-toi d'au moins 30° ou change nettement de valeur.
-
-## Cadrer pour plusieurs formats
-
-Si une version verticale est prévue, garde le sujet et les textes au centre et filme en 4K pour recadrer. Le recadrage est décrit dans [monter pour l'écran vertical](/montage/monter-pour-l-ecran-vertical).

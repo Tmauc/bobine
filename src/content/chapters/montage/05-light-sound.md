@@ -61,6 +61,8 @@ Le spectateur pardonne une image imparfaite, rarement une voix incompréhensible
 - **Vent** : bonnette à poils dehors, toujours.
 - **Contrôle** : écoute au casque avant la prise.
 - **Vêtements** : fixe le micro-cravate sur un tissu qui ne frotte pas.
+- **Bruit caché** : le ventilateur d'un moniteur, près du micro, s'entend. [Pile et Face 9:54](https://youtu.be/HChJ25qIsMY?t=594)
+- **Chute** : leste les pieds, Maxime a cassé un micro faute de sac de sable. [Pile et Face 19:00](https://youtu.be/9caRoYQ7HMo?t=1140)
 
 ### Son seul du lieu (room tone, wild track)
 Trente secondes de silence du lieu, sans parler ni bouger. Ce son comble les trous entre deux phrases et rend les coupes invisibles.

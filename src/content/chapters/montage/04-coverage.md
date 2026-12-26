@@ -71,6 +71,8 @@ Demande de raconter au présent (« je passe la ligne, je ne sens plus mes jambe
 ### Se filmer seul
 Entrer dans le cadre, détails, lignes directrices, centré, plus haut, plus bas. [TikTok @jorgelim__](https://www.tiktok.com/@jorgelim__/video/7435110522019679489) Exemple au bureau en six angles : [TikTok @mathieulpp](https://www.tiktok.com/@mathieulpp/video/7451296017963552023)
 
+En mise au point manuelle, règle-la sur un repère : un sac posé à ta place quand tu te filmes [Pile et Face 9:16](https://youtu.be/-glJlJGfX5w?t=556), un post-it sur la table pour savoir où finir un mouvement [Pile et Face 2:55](https://youtu.be/06HE1QPM4eY?t=175). À deux, convenez du signal de départ. [Pile et Face 2:42](https://youtu.be/06HE1QPM4eY?t=162)
+
 ## Filmer en pensant à l'histoire
 
 - **Filme le doute et le problème**, pas seulement la réussite. Montrer les failles attache au personnage. [Jack 7:57](https://youtu.be/YDOmFWMfZ4E?t=477)

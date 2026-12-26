@@ -45,7 +45,7 @@ Convertis et équilibre chaque plan sans aucun style, avec [la correction primai
 
 **Sur un fichier 8 bits**, la marge est faible. Sur un plan de clip nocturne, Chloé évite le *Qualifier*, dont le masque se morcelle, et déplace la peau avec le *Color Warper* sans rien découper. [Chloé 2:40](https://youtu.be/NCubXqEd-pY?t=160) [Chloé 12:40](https://youtu.be/NCubXqEd-pY?t=760) Travailler en DaVinci Wide Gamut lui donne aussi moins de plaques qu'en Rec.709. [Chloé 4:00](https://youtu.be/NCubXqEd-pY?t=240) Cela ne recrée aucune information absente du fichier.
 
-**Pour faire sortir la chanteuse**, pose une fenêtre très adoucie, ajoute un nœud *Outside* (**Option+O** / **Alt+O**) et assombris le décor. [Chloé 15:40](https://youtu.be/NCubXqEd-pY?t=940) Suis le mouvement avec le tracker : voir [les corrections locales](/etalonnage/les-corrections-locales).
+**Pour faire sortir la chanteuse**, pose une fenêtre très adoucie, ajoute un nœud *Outside* (**Option+O** / **Alt+O**) et assombris le décor. [Chloé 15:40](https://youtu.be/NCubXqEd-pY?t=940) Suis le mouvement avec le tracker : voir [suivre, isoler, incruster](/etalonnage/suivre-isoler-incruster).
 
 ## 3. Une ambiance par section
 

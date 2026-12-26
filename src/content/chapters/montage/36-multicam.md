@@ -53,7 +53,7 @@ Clic droit sur le clip multicaméra dans le Media Pool, *Open in Timeline*. Les 
 3. Décalage constant ? Sélectionne l'angle fautif et déplace-le avec **,** et **.** [Manuel Resolve 21, p. 1066](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 4. Juste au début, faux à la fin ? La prise **dérive**. Coupe la piste en retard pendant un silence et recale la seconde moitié.
 
-Profites-en pour supprimer une piste inutile ou changer l'ordre : la piste du bas est l'angle 1. Referme avec le chemin de navigation, en bas à gauche de la timeline.
+Profites-en pour supprimer une piste inutile, ou pour changer l'ordre des angles (clic droit sur l'en-tête de piste, *Move Track Up* ou *Down*). Referme avec le chemin de navigation, en bas à gauche de la timeline.
 
 ## 4. Couper pendant la lecture
 
@@ -70,7 +70,7 @@ Profites-en pour supprimer une piste inutile ou changer l'ordre : la piste du ba
 
 [Manuel Resolve 21, p. 1066 à 1069](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les raccourcis Windows se déduisent. Sur un clavier français, teste les chiffres avant de lancer une longue prise.
 
-Ne corrige rien pendant la passe. Une erreur ? Continue, puis **Option + clic** sur le bon angle. Pour ajuster le moment d'une coupe, repasse le viseur en *Source* et travaille comme sur n'importe quel raccord.
+Ne corrige rien pendant la passe. Une erreur ? Continue. Ensuite, place la tête de lecture sur le morceau fautif et fais **Option + clic** sur le bon angle. Pour ajuster le moment d'une coupe, repasse le viseur en *Source* et travaille comme sur n'importe quel raccord.
 
 **La mosaïque saccade ?** Affiche quatre cases au lieu de neuf, et crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste) avant de commencer.
 
@@ -88,7 +88,7 @@ Prends-le comme un premier jet. Il suit la parole : le gros plan sur les mains q
 
 Dans un clip multicaméra, chaque angle a son propre étalonnage. Pour les voir tous, utilise *Open in Timeline* avant d'aller sur la page Color. La méthode est dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras).
 
-Une fois le montage figé, clic droit, *Flatten Multicam Clip* transforme chaque morceau en clip ordinaire. Duplique la timeline avant : tu ne pourras plus changer d'angle sur la copie aplatie.
+Une fois le montage figé, clic droit, *Flatten Multicam Clip* transforme chaque morceau en clip ordinaire. Duplique la timeline avant : après, on ne change plus d'angle.
 
 ## Erreurs fréquentes
 

@@ -49,7 +49,7 @@ Une personne qui ne connaît rien à la vidéo dit très bien ce qu'elle a compr
 
 Une seule phrase : « Regarde, je te pose des questions après. »
 
-- **Zéro contexte.** Ni le sujet, ni le temps passé, ni « la fin n'est pas finie ». [Pile et Face 9:56](https://youtu.be/Q4coR7-BMpA?t=596)
+- **Zéro contexte.** Ni le sujet, ni le temps passé, ni « la fin n'est pas finie ». [Pile et Face 9:40](https://youtu.be/Q4coR7-BMpA?t=580)
 - Une seule lecture, sans pause de ta part.
 - Regarde la personne, pas l'écran.
 - Note l'instant de chaque réaction : un regard ailleurs, un sourire, un sourcil froncé, une main vers le téléphone.
@@ -83,7 +83,7 @@ Prends la réaction au sérieux, et la solution proposée avec prudence. « Mets
 | « J'aurais voulu voir sa tête » | Un plan manquant | Fouiller les rushs, sinon le noter pour le prochain tournage |
 | Fait répéter une phrase | La voix est couverte | [Nettoyer la voix](/montage/nettoyer-une-voix-dans-fairlight), baisser la musique |
 
-Maxime dit que deux remarques reviennent sans cesse dans ses relectures : il manque un plan, souvent sur la personne elle-même, et c'est trop long. [Pile et Face 3:00](https://youtu.be/Q4coR7-BMpA?t=180) Vérifie les deux sur ton montage.
+Maxime dit que deux remarques reviennent sans cesse dans ses relectures : il manque un plan, souvent sur la personne elle-même, et c'est trop long. [Pile et Face 3:00](https://youtu.be/Q4coR7-BMpA?t=180) [Pile et Face 5:27](https://youtu.be/Q4coR7-BMpA?t=327) Vérifie les deux sur ton montage.
 
 Chez Nadia : la personne a compris « comment on fait du pain ». Le but était de raconter pourquoi Nadia a repris la boulangerie de sa mère, et la phrase arrivait à la deuxième minute. On la remonte dans les quinze premières secondes.
 

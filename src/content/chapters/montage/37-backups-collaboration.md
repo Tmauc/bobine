@@ -87,7 +87,7 @@ Timeline supprimée ? Menu d'options du Media Pool, *Deleted Timeline Backups*.
 ### Mon disque est mort
 
 1. Copie les rushs depuis ta sauvegarde vers un disque sain.
-2. Dans le *Project Manager*, importe ton dernier `.drp` (glisse-le dans la fenêtre). Pour une archive : clic droit dans le vide, *Restore*, choisis le dossier `.dra`.
+2. Dans le *Project Manager*, importe ton dernier `.drp` (glisse-le dans la fenêtre). Pour une archive : copie d'abord le dossier `.dra` sur le disque où tu veux travailler, car le projet restauré lit ses médias dedans, puis clic droit dans le vide, *Restore*. [Manuel Resolve 21, p. 96](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 3. Clips en rouge ? Sélectionne-les tous dans le Media Pool, clic droit, *Relink Selected Clips*, choisis le dossier des rushs. Accepte la recherche approfondie si Resolve la propose.
 4. Même arborescence sur un nouveau disque ? *Change Source Folder* est plus rapide. [Manuel Resolve 21, p. 416](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

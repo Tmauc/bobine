@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { LOCALES } from "../../i18n/registry";
 import type { Locale } from "../../i18n/types";
-import { resetI18nCellApi, runChunkedTranslation, saveI18nCellsApi } from "./i18nActions";
-import { patchRowCell, patchTranslatedRows, type AdminI18nRow } from "./i18nHelpers";
+import { resetI18nCellApi, saveI18nCellsApi } from "./i18nActions";
+import { patchRowCell, type AdminI18nRow } from "./i18nHelpers";
 
 export interface StatusMsg {
   readonly text: string;
@@ -12,7 +12,6 @@ export interface StatusMsg {
 export function useI18nEditor(initialRows: readonly AdminI18nRow[]) {
   const [rows, setRows] = useState<AdminI18nRow[]>([...initialRows]);
   const [dirtyCells, setDirtyCells] = useState<Set<string>>(() => new Set());
-  const [targetLocale, setTargetLocale] = useState<Locale>("fr");
   const [status, setStatus] = useState<StatusMsg | null>(null);
   const [busyKey, setBusyKey] = useState<string | null>(null);
 
@@ -56,39 +55,13 @@ export function useI18nEditor(initialRows: readonly AdminI18nRow[]) {
     }
   };
 
-  const translateRows = async (batch: readonly AdminI18nRow[], marker: string): Promise<void> => {
-    if (busyKey || batch.length === 0) return;
-    setBusyKey(marker);
-    try {
-      const res = await runChunkedTranslation(
-        batch,
-        targetLocale,
-        (text) => {
-          setStatus({ text, error: false });
-        },
-        (translated) => {
-          setRows((prev) => patchTranslatedRows(prev, targetLocale, translated));
-        },
-      );
-      const summary = res.ok
-        ? `Translated ${res.done} key${res.done > 1 ? "s" : ""} to ${targetLocale.toUpperCase()} (${res.provider}).`
-        : res.error;
-      setStatus({ text: summary, error: !res.ok });
-    } finally {
-      setBusyKey(null);
-    }
-  };
-
   return {
     rows,
-    targetLocale,
-    setTargetLocale,
     status,
     busyKey,
     dirtyLocalesFor,
     updateCell,
     saveKey,
     resetCell,
-    translateRows,
   };
 }

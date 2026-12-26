@@ -7,10 +7,7 @@ import { useI18nEditor } from "./useI18nEditor";
 
 export type { AdminI18nRow } from "./i18nHelpers";
 
-export function I18nPanel(props: {
-  readonly initialRows: readonly AdminI18nRow[];
-  readonly aiEnabled: boolean;
-}) {
+export function I18nPanel(props: { readonly initialRows: readonly AdminI18nRow[] }) {
   const editor = useI18nEditor(props.initialRows);
   const [namespace, setNamespace] = useState("all");
   const [staleOnly, setStaleOnly] = useState(false);
@@ -22,31 +19,22 @@ export function I18nPanel(props: {
   const visibleRows = filterI18nRows(editor.rows, namespace, staleOnly, filter);
   const isFiltered = showAll || namespace !== "all" || filter.trim().length > 0;
   const displayRows = isFiltered ? visibleRows : visibleRows.slice(0, 24);
-  const batchTarget = visibleRows.slice(0, 12);
 
   return (
     <div className="space-y-4">
       <I18nControlsBar
         totalCount={editor.rows.length}
         staleCount={staleCount}
-        batchCount={batchTarget.length}
         namespaces={namespaces}
         namespace={namespace}
         staleOnly={staleOnly}
         filter={filter}
-        targetLocale={editor.targetLocale}
-        aiEnabled={props.aiEnabled}
-        busyKey={editor.busyKey}
         status={editor.status}
         onNamespace={setNamespace}
         onToggleStale={() => {
           setStaleOnly((v) => !v);
         }}
         onFilter={setFilter}
-        onTargetLocale={editor.setTargetLocale}
-        onTranslateBatch={() => {
-          void editor.translateRows(batchTarget, "__batch__");
-        }}
       />
 
       <div className="space-y-3">
@@ -54,8 +42,6 @@ export function I18nPanel(props: {
           <I18nRowCard
             key={row.key}
             row={row}
-            targetLocale={editor.targetLocale}
-            aiEnabled={props.aiEnabled}
             dirtyLocales={editor.dirtyLocalesFor(row.key)}
             busy={editor.busyKey !== null}
             onUpdate={editor.updateCell}
@@ -64,9 +50,6 @@ export function I18nPanel(props: {
             }}
             onResetCell={(k, l) => {
               void editor.resetCell(k, l);
-            }}
-            onTranslateOne={(r) => {
-              void editor.translateRows([r], r.key);
             }}
           />
         ))}

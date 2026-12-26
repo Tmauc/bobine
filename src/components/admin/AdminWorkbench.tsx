@@ -9,10 +9,9 @@ type AdminSection = "i18n" | "analytics";
 interface AdminWorkbenchProps {
   readonly initialI18n: readonly AdminI18nRow[];
   readonly initialAnalytics: AnalyticsSummary;
-  readonly aiEnabled: boolean;
 }
 
-export function AdminWorkbench({ initialI18n, initialAnalytics, aiEnabled }: AdminWorkbenchProps) {
+export function AdminWorkbench({ initialI18n, initialAnalytics }: AdminWorkbenchProps) {
   const [section, setSection] = useState<AdminSection>("i18n");
 
   const signOut = async (): Promise<void> => {
@@ -83,7 +82,7 @@ export function AdminWorkbench({ initialI18n, initialAnalytics, aiEnabled }: Adm
 
       <section aria-label={section === "i18n" ? "Texts & i18n" : "Analytics"}>
         {section === "i18n" ? (
-          <I18nPanel initialRows={initialI18n} aiEnabled={aiEnabled} />
+          <I18nPanel initialRows={initialI18n} />
         ) : (
           <AnalyticsPanel summary={initialAnalytics} />
         )}

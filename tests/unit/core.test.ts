@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { Effect } from "effect";
+
 import { describe, expect, it } from "vitest";
 import { SITE_CONFIG } from "../../src/config/site";
 import {
@@ -8,10 +8,8 @@ import {
   LOCALE_COOKIE_NAME,
   parseAcceptLanguage,
 } from "../../src/i18n/detect";
-import { buildAlternateLinks, isKnownPublicPath, localizedPath } from "../../src/i18n/registry";
+import { DEFAULT_LOCALE, localizedPath } from "../../src/i18n/registry";
 import { hashSourceText, mergeMessageOverrides, t } from "../../src/i18n/translator";
-import { translateEntriesBatch } from "../../src/lib/ai/translator";
-import { callWorkersAiRaw } from "../../src/lib/ai/workersAi";
 import {
   constantTimeEqual,
   hashPasswordPbkdf2,
@@ -30,7 +28,7 @@ import {
   readJsonWithLimit,
   verifySameOriginMutation,
 } from "../../src/lib/security/requestGuard";
-import { normalizeSiteOrigin, parseDailyCap } from "../../src/lib/server/env";
+import { normalizeSiteOrigin } from "../../src/lib/server/env";
 
 describe("Security primitives", () => {
   it("hashes and verifies PBKDF2-SHA256 passwords", async () => {
@@ -113,7 +111,7 @@ describe("Security primitives", () => {
     expect(day1).not.toBe(day2);
   });
 
-  it("validates SITE_URL origin with safe fallback order and fails closed on invalid daily AI caps", () => {
+  it("validates SITE_URL origin with safe fallback order", () => {
     expect(normalizeSiteOrigin("https://site.example/some/path?x=1")).toBe("https://site.example");
     expect(normalizeSiteOrigin(undefined, "https://fallback.example/page")).toBe(
       "https://fallback.example",
@@ -125,15 +123,11 @@ describe("Security primitives", () => {
       SITE_CONFIG.defaultSiteUrl,
     );
     expect(normalizeSiteOrigin("javascript:alert(1)")).toBe(SITE_CONFIG.defaultSiteUrl);
-    expect(parseDailyCap(undefined)).toBe(200);
-    expect(parseDailyCap("50")).toBe(50);
-    expect(parseDailyCap("not-a-number")).toBe(0);
-    expect(parseDailyCap("-5")).toBe(0);
   });
 });
 
-describe("i18n & Workers AI translator contract", () => {
-  it("negotiates locale, checks known public routes, and builds alternate links", () => {
+describe("i18n", () => {
+  it("uses French as the public default without a prefix", () => {
     expect(parseAcceptLanguage("de-DE,fr-FR;q=0.9,en;q=0.5")).toBe("fr");
     expect(
       detectPreferredLocale({
@@ -148,11 +142,10 @@ describe("i18n & Workers AI translator contract", () => {
         acceptLanguage: "fr-FR",
         userAgent: "Googlebot/2.1",
       }),
-    ).toBe("en");
-    expect(localizedPath("fr", "privacy")).toBe("/fr/privacy");
-    expect(isKnownPublicPath("/fr/privacy")).toBe(true);
-    expect(isKnownPublicPath("/arbitrary?email=a@b.com")).toBe(false);
-    expect(buildAlternateLinks("https://example.com", "")).toHaveLength(3);
+    ).toBe("fr");
+    expect(DEFAULT_LOCALE).toBe("fr");
+    expect(localizedPath("fr", "confidentialite")).toBe("/confidentialite");
+    expect(localizedPath("fr", "/montage/le-rythme")).toBe("/montage/le-rythme");
   });
 
   it("merges overrides, interpolates params, and hashes source strings deterministically", () => {
@@ -163,74 +156,5 @@ describe("i18n & Workers AI translator contract", () => {
     );
     expect(hashSourceText("hello")).toBe(hashSourceText("hello"));
     expect(hashSourceText("hello")).not.toBe(hashSourceText("world"));
-  });
-
-  it("enforces known keys, placeholder preservation, and HTML rejection in Workers AI translator", async () => {
-    let capturedSchema: unknown = null;
-    const binding = {
-      run: (_model: string, inputs: Record<string, unknown>) => {
-        capturedSchema = inputs.response_format;
-        return Promise.resolve({
-          response: JSON.stringify({
-            "legal.publisherBody": "Édité par {authorName}. Contact : {contactEmail}.",
-          }),
-        });
-      },
-    };
-    const res = await Effect.runPromise(
-      translateEntriesBatch(
-        { "legal.publisherBody": "Published by {authorName}. Contact: {contactEmail}." },
-        "en",
-        "fr",
-        { binding, model: "@cf/meta/llama-3.3-70b-instruct-fp8-fast" },
-      ),
-    );
-    expect(res.translated["legal.publisherBody"]).toContain("{authorName}");
-    expect(capturedSchema).toMatchObject({ type: "json_schema" });
-
-    // Reject dropped placeholders
-    const droppedPlaceholder = {
-      run: () =>
-        Promise.resolve({
-          response: JSON.stringify({ "legal.publisherBody": "Édité par quelqu'un sans variable." }),
-        }),
-    };
-    const badPlaceholder = await Effect.runPromise(
-      Effect.result(
-        translateEntriesBatch(
-          { "legal.publisherBody": "Published by {authorName}. Contact: {contactEmail}." },
-          "en",
-          "fr",
-          { binding: droppedPlaceholder, model: "m" },
-        ),
-      ),
-    );
-    expect(badPlaceholder._tag).toBe("Failure");
-
-    // Reject unknown keys and HTML output
-    const unknownKey = await Effect.runPromise(
-      Effect.result(
-        translateEntriesBatch({ "unknown.fake": "Hello" }, "en", "fr", { binding, model: "m" }),
-      ),
-    );
-    expect(unknownKey._tag).toBe("Failure");
-
-    const htmlBinding = {
-      run: () => Promise.resolve({ response: JSON.stringify({ "hero.title": "<b>Unsafe</b>" }) }),
-    };
-    const badHtml = await Effect.runPromise(
-      Effect.result(
-        translateEntriesBatch({ "hero.title": "Safe title" }, "en", "fr", {
-          binding: htmlBinding,
-          model: "m",
-        }),
-      ),
-    );
-    expect(badHtml._tag).toBe("Failure");
-
-    const raw = await Effect.runPromise(
-      callWorkersAiRaw({ binding, model: "m" }, "sys", "usr", { timeoutMs: 2000 }),
-    );
-    expect(raw).toContain("{authorName}");
   });
 });

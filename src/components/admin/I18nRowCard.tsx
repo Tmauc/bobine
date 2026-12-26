@@ -9,35 +9,32 @@ import {
 
 interface I18nRowCardProps {
   readonly row: AdminI18nRow;
-  readonly targetLocale: Locale;
-  readonly aiEnabled: boolean;
   readonly dirtyLocales: readonly Locale[];
   readonly busy: boolean;
   readonly onUpdate: (key: string, locale: Locale, value: string) => void;
   readonly onSave: (row: AdminI18nRow) => void;
   readonly onResetCell: (key: string, locale: Locale) => void;
-  readonly onTranslateOne: (row: AdminI18nRow) => void;
 }
 
 const EMPTY_CELL: AdminI18nCell = { value: "", stale: false, overridden: false };
 
 function fieldClass(isSource: boolean, isTarget: boolean): string {
   const tone = isSource
-    ? "border-[var(--app-line)] bg-[#faf9f6]"
+    ? "border-[var(--app-line)] bg-[var(--app-bg)]"
     : isTarget
-      ? "border-[var(--color-app-target)]/45 bg-white"
-      : "border-[var(--app-line)] bg-white";
+      ? "border-[var(--color-app-target)]/45 bg-[var(--app-bg)]"
+      : "border-[var(--app-line)] bg-[var(--app-bg)]";
   return `w-full resize-y rounded-lg border px-2.5 py-2 text-xs leading-relaxed text-[var(--app-ink)] ${tone}`;
 }
 
 export function I18nRowCard(props: I18nRowCardProps) {
-  const { row, targetLocale, aiEnabled, dirtyLocales, busy } = props;
+  const { row, dirtyLocales, busy } = props;
   const dirty = dirtyLocales.length > 0;
   const hasStale = LOCALES.some((l) => row.values[l]?.stale);
   const maxLen = Math.max(...LOCALES.map((l) => row.values[l]?.value.length ?? 0));
   const areaRows = estimateRows("x".repeat(maxLen));
   const saveStyle = dirty
-    ? "border-[var(--app-ink)] bg-[var(--app-ink)] text-white shadow-[2px_2px_0_var(--app-accent)]"
+    ? "border-[var(--app-ink)] bg-[var(--app-ink)] text-[var(--app-bg)] shadow-[2px_2px_0_var(--app-accent)]"
     : "border-[var(--app-line-strong)] bg-[var(--app-surface)] text-[var(--app-ink)]";
 
   return (
@@ -65,19 +62,6 @@ export function I18nRowCard(props: I18nRowCardProps) {
         </div>
 
         <div className="flex items-center gap-1.5">
-          {aiEnabled ? (
-            <button
-              type="button"
-              disabled={busy}
-              aria-label={`AI translate ${row.key} to ${targetLocale.toUpperCase()}`}
-              onClick={() => {
-                props.onTranslateOne(row);
-              }}
-              className="min-h-8 cursor-pointer rounded-[6px] border border-[var(--app-line-strong)] bg-[var(--app-bg)] px-2.5 font-mono text-[11px] font-medium text-[var(--app-ink)] hover:border-[var(--app-ink)] disabled:opacity-45"
-            >
-              AI → {targetLocale.toUpperCase()}
-            </button>
-          ) : null}
           <button
             type="button"
             disabled={busy || !dirty}
@@ -96,7 +80,7 @@ export function I18nRowCard(props: I18nRowCardProps) {
         {LOCALES.map((loc) => {
           const cell = row.values[loc] ?? EMPTY_CELL;
           const isSource = loc === "en";
-          const isTarget = loc === targetLocale;
+          const isTarget = loc === "fr";
           const id = `i18n-${row.key}-${loc}`;
           return (
             <div key={loc} className="space-y-1">

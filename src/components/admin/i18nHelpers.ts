@@ -81,19 +81,3 @@ export function patchRowCell(
       : row,
   );
 }
-
-export function patchTranslatedRows(
-  rows: readonly AdminI18nRow[],
-  locale: Locale,
-  translated: Readonly<Record<string, string>>,
-): AdminI18nRow[] {
-  return rows.map((row) => {
-    const val = translated[row.key];
-    return val
-      ? {
-          ...row,
-          values: { ...row.values, [locale]: { value: val, stale: false, overridden: true } },
-        }
-      : row;
-  });
-}

@@ -73,29 +73,3 @@ export function checkSlidingRateLimit(input: {
     };
   });
 }
-
-export function reserveDailyBudget(
-  counterKey: string,
-  maxDailyCalls: number,
-): Effect.Effect<{ readonly allowed: boolean; readonly count: number }, DbError, SqlDriverTag> {
-  return Effect.gen(function* () {
-    const driver = yield* SqlDriverTag;
-    const day = new Date().toISOString().slice(0, 10);
-    const rows = yield* driver.query(
-      `INSERT INTO daily_counters (day, counter_key, count)
-       VALUES (?, ?, 1)
-       ON CONFLICT(day, counter_key) DO UPDATE SET count = count + 1
-       WHERE count < ?
-       RETURNING count`,
-      [day, counterKey, maxDailyCalls],
-    );
-    if (rows.length > 0) {
-      return { allowed: true, count: Number(rows[0]?.count ?? 1) };
-    }
-    const existing = yield* driver.query(
-      "SELECT count FROM daily_counters WHERE day = ? AND counter_key = ?",
-      [day, counterKey],
-    );
-    return { allowed: false, count: Number(existing[0]?.count ?? maxDailyCalls) };
-  });
-}

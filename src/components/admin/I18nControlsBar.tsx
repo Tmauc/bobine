@@ -1,25 +1,14 @@
-import { LOCALES } from "../../i18n/registry";
-import type { Locale } from "../../i18n/types";
-
-const TARGET_LOCALES: readonly Locale[] = LOCALES.filter((l) => l !== "en");
-
 interface I18nControlsBarProps {
   readonly totalCount: number;
   readonly staleCount: number;
-  readonly batchCount: number;
   readonly namespaces: readonly { readonly name: string; readonly count: number }[];
   readonly namespace: string;
   readonly staleOnly: boolean;
   readonly filter: string;
-  readonly targetLocale: Locale;
-  readonly aiEnabled: boolean;
-  readonly busyKey: string | null;
   readonly status: { readonly text: string; readonly error: boolean } | null;
   readonly onNamespace: (ns: string) => void;
   readonly onToggleStale: () => void;
   readonly onFilter: (value: string) => void;
-  readonly onTargetLocale: (locale: Locale) => void;
-  readonly onTranslateBatch: () => void;
 }
 
 function pillClass(active: boolean): string {
@@ -58,50 +47,6 @@ export function I18nControlsBar(props: I18nControlsBarProps) {
               Stale ({props.staleCount})
             </button>
           ) : null}
-        </div>
-
-        <div className="flex flex-wrap items-center gap-2">
-          {TARGET_LOCALES.length > 1 ? (
-            <div
-              role="group"
-              aria-label="Target translation language"
-              className="inline-flex rounded-lg border border-[var(--app-line-strong)] bg-[var(--app-bg)] p-0.5"
-            >
-              {TARGET_LOCALES.map((loc) => (
-                <button
-                  key={loc}
-                  type="button"
-                  aria-pressed={props.targetLocale === loc}
-                  onClick={() => {
-                    props.onTargetLocale(loc);
-                  }}
-                  className={`min-h-9 cursor-pointer rounded-md px-2.5 font-mono text-xs font-medium uppercase transition-colors ${
-                    props.targetLocale === loc
-                      ? "bg-[var(--app-ink)] text-white"
-                      : "text-[var(--app-muted)] hover:text-[var(--app-ink)]"
-                  }`}
-                >
-                  {loc}
-                </button>
-              ))}
-            </div>
-          ) : null}
-          {props.aiEnabled ? (
-            <button
-              type="button"
-              disabled={props.busyKey !== null || props.batchCount === 0}
-              onClick={props.onTranslateBatch}
-              className="min-h-10 cursor-pointer rounded-[6px] border border-[var(--app-ink)] bg-[var(--app-ink)] px-3.5 font-mono text-xs font-semibold text-white shadow-[3px_3px_0_var(--app-accent)] transition-transform hover:-translate-y-0.5 disabled:opacity-45"
-            >
-              {props.busyKey === "__batch__"
-                ? "Translating..."
-                : `AI Translate ${props.batchCount} → ${props.targetLocale.toUpperCase()}`}
-            </button>
-          ) : (
-            <span className="rounded-lg border border-[var(--app-line)] bg-[var(--app-bg)] px-3 py-2 font-mono text-[11px] text-[var(--app-muted)]">
-              Workers AI optional (env.AI)
-            </span>
-          )}
         </div>
       </div>
 

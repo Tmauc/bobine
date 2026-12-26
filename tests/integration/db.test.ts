@@ -14,7 +14,7 @@ import {
   listAllI18nOverrides,
 } from "../../src/lib/db/i18nRepo";
 import { createNodeSqliteDriver } from "../../src/lib/db/nodeSqliteDriver";
-import { checkSlidingRateLimit, reserveDailyBudget } from "../../src/lib/db/rateLimitRepo";
+import { checkSlidingRateLimit } from "../../src/lib/db/rateLimitRepo";
 import { ensureLocalSchema } from "../../src/lib/db/runtime";
 
 let cleanup: (() => void) | null = null;
@@ -73,7 +73,7 @@ describe("Zero-mock real SQLite integration", () => {
     expect(frMap.has("hero.title")).toBe(false);
   });
 
-  it("enforces atomic rate limits, daily budget reservation, and telemetry analytics", async () => {
+  it("enforces atomic rate limits, and telemetry analytics", async () => {
     const sqlite = await createNodeSqliteDriver(":memory:");
     cleanup = sqlite.close;
     const layer = Layer.succeed(SqlDriverTag, sqlite.driver);
@@ -132,19 +132,6 @@ describe("Zero-mock real SQLite integration", () => {
     expect(hit2.allowed).toBe(true);
     expect(hit3.allowed).toBe(false);
     expect(hit3.retryAfterSec).toBeGreaterThan(0);
-
-    const b1 = await Effect.runPromise(
-      reserveDailyBudget("ai_translations", 2).pipe(Effect.provide(layer)),
-    );
-    const b2 = await Effect.runPromise(
-      reserveDailyBudget("ai_translations", 2).pipe(Effect.provide(layer)),
-    );
-    const b3 = await Effect.runPromise(
-      reserveDailyBudget("ai_translations", 2).pipe(Effect.provide(layer)),
-    );
-    expect(b1).toEqual({ allowed: true, count: 1 });
-    expect(b2).toEqual({ allowed: true, count: 2 });
-    expect(b3).toEqual({ allowed: false, count: 2 });
 
     await Effect.runPromise(purgeExpiredTelemetry(90).pipe(Effect.provide(layer)));
   });

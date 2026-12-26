@@ -12,7 +12,6 @@ describe("AdminWorkbench accessibility and interactions", () => {
     const user = userEvent.setup();
     render(
       <AdminWorkbench
-        aiEnabled={false}
         initialI18n={[
           {
             key: "hero.title",

@@ -8,20 +8,25 @@ test("follows a route from step to step and ticks a chapter from its end", async
     .first()
     .click();
   await expect(page).toHaveURL(/\/parcours\/premier-vlog$/);
-  await page.locator(".route-list h3 a").first().click();
+  // The order comes from the page: chapters get added to a route over time.
+  const titles = page.locator(".route-list h3 a");
+  const total = String(await titles.count());
+  const [first = "", second = ""] = await titles.allTextContents();
+  const href = (await titles.first().getAttribute("href")) ?? "";
+  await titles.first().click();
   const bar = page.getByRole("navigation", { name: "Parcours Mon premier vlog" });
-  await expect(bar).toContainText("Étape 1 sur 12 : Couverture d");
+  await expect(bar).toContainText(`Étape 1 sur ${total} : ${first}`);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     "href",
-    SITE_CONFIG.defaultSiteUrl + "/montage/couverture-d-une-scene",
+    SITE_CONFIG.defaultSiteUrl + href.split("?")[0],
   );
   await page.getByRole("checkbox", { name: /^Lu/ }).check();
   await expect(page.locator(".next-chapter:visible")).toHaveCount(1);
   await page.locator(".next-chapter:visible").click();
-  await expect(bar).toContainText("Étape 2 sur 12 : Organiser et dérusher");
+  await expect(bar).toContainText(`Étape 2 sur ${total} : ${second}`);
   await expect(page.getByRole("checkbox", { name: /^Lu/ })).not.toBeChecked();
   await bar.getByRole("link").click();
-  await expect(page.locator("#route-count")).toHaveText(/^1 sur 12/);
+  await expect(page.locator("#route-count")).toHaveText(`1 sur ${total} chapitres lus`);
 });
 
 test("keeps the guide order when no route is open", async ({ page }) => {

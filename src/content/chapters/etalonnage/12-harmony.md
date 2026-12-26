@@ -41,7 +41,7 @@ Méthode fiable aux courbes (page **Color**, nœud série entre tes primaires et
 5. Réinitialise la roue **HDR** : l'image revient.
 6. Sélectionne **R**, crée un point dans les ombres, sous le pivot, et abaisse-le légèrement. Du **cyan** entre dans les noirs [Chloé 7:26](https://youtu.be/hVQW2hMaBr0?t=446).
 
-Chloé préfère éviter le split tone dans les hautes lumières afin de garder une image plus propre [Chloé 8:23](https://youtu.be/hVQW2hMaBr0?t=503). Reste discret : un excès de cyan dans les ombres donne vite un look artificiel (« pas une scène de Batman ») [Chloé 2:29](https://youtu.be/_bCYuwk5gfM?t=149).
+Chloé préfère éviter le split tone dans les hautes lumières afin de garder une image plus propre [Chloé 8:23](https://youtu.be/hVQW2hMaBr0?t=503). Reste discret : un excès de cyan dans les ombres donne vite un look artificiel, trop sombre et trop appuyé pour une scène ordinaire [Chloé 2:29](https://youtu.be/_bCYuwk5gfM?t=149).
 
 Deux autres options :
 - **L'effet Split Tone**, disponible depuis DaVinci Resolve 20.1 (modes **Natural**, **Strong**, **Custom** et option **Protect Neutrals** [Manuel Resolve 21, p. 3638](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)) [Chloé 0:46](https://youtu.be/qRpT-H46eYQ?t=46) [Chloé 0:54](https://youtu.be/qRpT-H46eYQ?t=54) [Chloé 1:59](https://youtu.be/qRpT-H46eYQ?t=119). Avant la 20.1, il n'existait que dans **Film Look Creator** (**Studio**, Resolve 19+), où Chloé regrette de ne pas voir les courbes [Chloé 10:11](https://youtu.be/hVQW2hMaBr0?t=611) [Chloé 10:32](https://youtu.be/hVQW2hMaBr0?t=632). Pour comprendre ce que fait l'effet, pose-le sur une rampe de gris et regarde la forme d'onde.

@@ -65,7 +65,7 @@ Montrer discrètement un élément au début, l'utiliser à la fin. Jack parle a
 Après une séquence positive, montrer la contrainte correspondante : le travail avance, le frigo ne marche plus. Le vlog en van de Jack repose sur ce balancement. [Jack 4:40](https://youtu.be/u7qOHhde060?t=280)
 
 ### Métaphore visuelle
-Une image qui traduit une idée. Elle remplace une explication, elle ne la répète pas. [Jack 4:27](https://youtu.be/YDOmFWMfZ4E?t=267) Elle peut aussi se tourner après coup, comme la scène du tableau dans une vidéo que Jack commente. [Jack 2:26](https://youtu.be/DJPS7m7O0-M?t=146)
+Une image qui traduit une idée. Elle remplace une explication, elle ne la répète pas. [Jack 4:27](https://youtu.be/YDOmFWMfZ4E?t=267) Elle peut aussi se tourner après coup, comme dans une vidéo sur la création d'une chanson : un tableau que l'on peint y sert de fil d'un bout à l'autre. [Jack 2:26](https://youtu.be/DJPS7m7O0-M?t=146)
 
 ## Garder l'attention au milieu
 

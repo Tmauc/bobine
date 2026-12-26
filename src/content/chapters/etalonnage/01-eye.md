@@ -45,7 +45,7 @@ Chloé le montre en caméra : sa main paraît sombre et peu contrastée devant u
 Pour garder un regard frais :
 1. Fais une pause de 5 à 10 minutes toutes les deux heures. Chloé le conseille, même si elle reconnaît peiner à tenir cette règle sur des sessions publicitaires de quinze jours. [Chloé 63:08](https://youtu.be/ITwIkrQQC7c?t=3788)
 2. Quitte régulièrement la couleur en affichant un plan neutre ou une référence connue.
-3. Pour comparer avant/après, coupe tout l'étalonnage avec `Maj + D` plutôt que d'annuler tes réglages. [Manuel Resolve 21, p. 621](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+3. Pour comparer avant/après, coupe tout l'étalonnage avec `Maj + D` plutôt que d'annuler tes réglages. [Manuel Resolve 21, p. 3124](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 4. En cas de doute sur une scène longue, reviens le lendemain avant l'export final.
 
 ## Travailler avec des références

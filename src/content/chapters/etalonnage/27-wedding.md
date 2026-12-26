@@ -75,7 +75,7 @@ Pour les discours, découpés dans une longue prise, les **versions distantes** 
 
 **Le bruit du soir.** La réduction de bruit est réservée à **Studio**. [Blackmagic, fonctions Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) En version gratuite, accepte des ombres sombres plutôt que de les remonter et de révéler le grain numérique.
 
-**Le look trop marqué.** Ce film sera regardé dans vingt ans. Pose un look discret en *Group Post-Clip* ou sur la timeline, et compare avec et sans avec **Maj + D**. [Manuel Resolve 21, p. 621](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+**Le look trop marqué.** Ce film sera regardé dans vingt ans. Pose un look discret en *Group Post-Clip* ou sur la timeline, et compare avec et sans en coupant son nœud avec **Cmd + D** / **Ctrl + D** (**Maj + D** couperait tout l'étalonnage). [Manuel Resolve 21, p. 3124 et 3454](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 **La mise à jour en cours de route.** Un retour des mariés peut arriver des semaines plus tard. Chloé déconseille de changer de version de Resolve avant la validation finale. [Chloé 3:35](https://youtu.be/PZG0hWRdso8?t=215)
 

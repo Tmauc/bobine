@@ -61,7 +61,7 @@ Les valeurs entre parenthèses viennent des plans de Chloé. Elles donnent un or
 3. Passe sur **Primaries, Color Wheels** : règle `Lift` et `Gain` pour poser les noirs et les blancs (ex. `Lift -0.04`, `Gain 1.07` sur son plan studio).
 4. Ajoute un nœud `WB` : aligne les trois canaux dans les hautes lumières avec **RGB Mixer** [Chloé 5:37](https://youtu.be/1fTauVWpZQw?t=337) (ex. `Blue Output > Blue: 1.05` sur son plan de démo).
 5. Place `Pivot` à **`0.336`** en DWG et ajuste `Contrast` selon le sujet [Chloé 6:03](https://youtu.be/vvzI6IIMD0g?t=363) (ex. `1.138` sur son plan monochromatique).
-6. Ajoute un nœud saturation/densité (**ColorSlice** avec `Sat.Balance: -1.00`, ou `Color Boost` léger), puis compare avant/après [Chloé 5:13](https://youtu.be/_NHOm_4Zgtc?t=313) : `Cmd + D` / `Ctrl + D` coupe le nœud sélectionné [Manuel Resolve 21, p. 3454](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf), `Maj + D` tout l'étalonnage [Manuel Resolve 21, p. 621](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf).
+6. Ajoute un nœud saturation/densité (**ColorSlice** avec `Sat.Balance: -1.00`, ou `Color Boost` léger), puis compare avant/après [Chloé 5:13](https://youtu.be/_NHOm_4Zgtc?t=313) : `Cmd + D` / `Ctrl + D` coupe le nœud sélectionné [Manuel Resolve 21, p. 3454](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf), `Maj + D` tout l'étalonnage [Manuel Resolve 21, p. 3124](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf).
 
 ## Contrôle
 

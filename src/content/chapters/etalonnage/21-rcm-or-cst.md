@@ -76,7 +76,7 @@ Sur la page Color, clic droit sur sa vignette puis **Bypass Color Management**. 
 4. Termine par un nœud `OUT`, de DaVinci vers ta sortie, avec *Tone Mapping* sur **DaVinci**. Des couleurs de néon se bouchent ? Passe *Gamut Mapping* sur **Saturation Mapping**. [Manuel Resolve 21, p. 3614](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 5. Travaille toujours entre les deux.
 
-[Manuel Resolve 21, p. 2192 et 2193](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+[Manuel Resolve 21, p. 3613 et 3614](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ### Ne pas répéter `IN` sur cent plans
 

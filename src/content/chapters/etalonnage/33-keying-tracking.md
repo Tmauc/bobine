@@ -48,7 +48,7 @@ La fenêtre suit la position, la taille et la rotation de ce qu'elle entoure. [M
 
 ## Isoler
 
-**Une couleur.** Palette **Qualifier**, prélève la veste, puis affiche la sélection avec **Maj + H**. [Manuel Resolve 21, p. 3308](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Nettoie avec *Denoise* et un très léger *Blur Radius*. Trop de flou dessine un halo autour du sujet. [Manuel Resolve 21, p. 3317](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Limite la sélection avec une fenêtre suivie si la même couleur existe ailleurs dans le décor.
+**Une couleur.** Palette **Qualifier**, prélève la veste, puis affiche la sélection avec **Maj + H**. [Manuel Resolve 21, p. 3308](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Nettoie avec *Denoise* et un très léger *Blur Radius*. Trop de flou dessine un halo autour du sujet. [Manuel Resolve 21, p. 3317 et 3318](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Limite la sélection avec une fenêtre suivie si la même couleur existe ailleurs dans le décor.
 
 **Une personne.** *Magic Mask* est réservé à **Studio**. Dans sa palette, clique sur le sujet (point bleu), puis sur ce qu'il faut exclure (point rouge), et lance le suivi. Les pinceaux corrigent quelques images. [Manuel Resolve 21, p. 3339 à 3341](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Chloé obtient avec cette version des sélections qui incluent les reflets dans un miroir. [Chloé 3:12](https://youtu.be/Z2tyZq12pAY?t=192)
 

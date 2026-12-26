@@ -30,7 +30,7 @@ Maxime, de Pile et Face, résume : en SDR Apple décide, en Log c'est toi. [Pile
 
 - **HDR** : les iPhone compatibles filment en Dolby Vision. Pour du SDR, coupe *HDR Video* dans les réglages de l'appareil photo, section *Record Video*. [Apple](https://support.apple.com/guide/iphone/adjust-hdr-camera-settings-iph2cafe2ebc/ios)
 - **Log** : il passe par le format ProRes, sur certains modèles Pro seulement. [Apple, ProRes](https://support.apple.com/en-us/109041) Sur les iPhone 17 Pro et 18 Pro, on choisit entre *Log* et *Log 2*. [Apple](https://support.apple.com/guide/iphone/record-prores-video-iphde02c478d/ios)
-- **Poids** : un fichier ProRes pèse jusqu'à 30 fois plus qu'un HEVC. [Apple](https://support.apple.com/guide/iphone/record-prores-video-iphde02c478d/ios)
+- **Poids** : un fichier ProRes pèse jusqu'à 30 fois plus qu'un HEVC. [Apple, ProRes](https://support.apple.com/en-us/109041)
 
 L'application gratuite [Blackmagic Camera](https://www.blackmagicdesign.com/products/blackmagiccamera) permet de fixer cadence, obturation, balance des blancs et ISO, et d'afficher une LUT à l'écran sans l'enregistrer. Pile et Face la conseille aussi pour filmer en Log avec des fichiers plus légers. [Pile et Face 13:16](https://youtu.be/mJF9hddIvPk?t=796)
 

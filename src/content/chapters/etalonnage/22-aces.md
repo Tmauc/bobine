@@ -79,7 +79,7 @@ Tu veux ACES sans changer tout le projet ? Laisse *Color science* sur *DaVinci Y
 
 [Manuel Resolve 21, p. 3611](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 9:10](https://youtu.be/O36mhnZLAsw?t=550)
 
-N'utilise pas *Color Space Transform* pour cela : il sait convertir vers ACES, mais sans les transformations de l'Académie. Le manuel le signale comme incorrect pour une chaîne ACES. [Manuel Resolve 21, p. 2193](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+N'utilise pas *Color Space Transform* pour cela : il sait convertir vers ACES, mais sans les transformations de l'Académie. Le manuel le signale comme incorrect pour une chaîne ACES. [Manuel Resolve 21, p. 3614](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Le piège des LUT
 

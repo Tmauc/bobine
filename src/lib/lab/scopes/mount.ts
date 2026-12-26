@@ -128,6 +128,8 @@ export function mount(root: HTMLElement): void {
     index = (index + step + EXERCISES.length) % EXERCISES.length;
     writeShared(root, { exercice: String(index + 1) });
     load();
+    // On a phone the answers sit far below: the next question starts from its picture.
+    frame.scrollIntoView({ block: "nearest" });
   });
   load();
 }

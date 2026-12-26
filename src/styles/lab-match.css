@@ -76,3 +76,16 @@
     margin-top: 1.5rem;
   }
 }
+
+/* On a phone the desk sits far below: both shots stay in sight, small, while it moves. */
+@media (max-width: 45rem) and (min-height: 35rem) {
+  .match-screen {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--well);
+  }
+  html:has(.match-screen) {
+    scroll-padding-top: 13rem;
+  }
+}

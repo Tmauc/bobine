@@ -1,7 +1,7 @@
 ---
 title: "Monter un vlog"
 seoTitle: "Comment monter un vlog en trois séances"
-description: "Passe d'un week-end de rushes à une vidéo publiée en trois séances : trier sur la page Cut, construire sur la parole, habiller, exporter."
+description: "Passe d'un week-end de rushs à une vidéo publiée en trois séances : trier sur la page Cut, construire sur la parole, habiller, exporter."
 slug: "monter-un-vlog"
 guide: "editing"
 track: "Selon ton projet"

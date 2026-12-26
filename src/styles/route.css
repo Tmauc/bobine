@@ -11,13 +11,13 @@
   line-height: 1;
   letter-spacing: var(--track-title);
 }
-.route-outcomes ul {
+.route-outcomes > ul {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
   gap: var(--sp-5) var(--sp-6);
   margin-top: var(--sp-6);
 }
-.route-outcomes li {
+.route-outcomes > ul > li {
   padding-top: var(--sp-3);
   border-top: var(--playhead) solid var(--section);
   font-size: var(--fs-read);
@@ -152,12 +152,15 @@
   font-size: var(--fs-read);
 }
 
-.route-others ul {
+.route-workshops {
+  margin-top: var(--sp-6);
+}
+.route-others > ul {
   display: grid;
   gap: var(--sp-4);
   margin-top: var(--sp-5);
 }
-.route-others a {
+.route-others > ul a {
   display: inline-block;
   font-size: var(--fs-row);
 }

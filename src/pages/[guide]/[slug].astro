@@ -12,6 +12,7 @@ import Layout from "../../layouts/Layout.astro";
 import { renderChapter } from "../../lib/content/chapter";
 import { listChapters, type Chapter } from "../../lib/content/guides";
 import { siteLinks } from "../../lib/content/siteLinks";
+import { listWorkshops } from "../../lib/content/workshops";
 import { mentionsStudio } from "../../lib/studio/areas";
 import "../../styles/reading.css";
 export const prerender = true;
@@ -43,6 +44,9 @@ const links = (await siteLinks()).chapter.get(chapter.href);
 const studio = mentionsStudio(body)
   ? [{ href: "/gratuit-ou-studio", label: "Ce qui est gratuit, ce qui demande Studio" }]
   : [];
+const workshops = (await listWorkshops())
+  .filter((item) => item.chapters.includes(chapter.href))
+  .map(({ href, title }) => ({ href, label: title }));
 ---
 
 <Layout
@@ -66,6 +70,7 @@ const studio = mentionsStudio(body)
   </article>
   <LinkGroups
     groups={[
+      { title: "À faire en atelier", links: workshops },
       { title: "Effets liés à ce chapitre", links: links?.effects ?? [] },
       { title: "Les mots du chapitre", links: links?.terms ?? [] },
       { title: "Gratuit ou Studio", links: studio },

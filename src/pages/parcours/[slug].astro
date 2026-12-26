@@ -1,8 +1,10 @@
 ---
 import PageBand from "../../components/site/PageBand.astro";
 import Still from "../../components/site/Still.astro";
+import WorkshopList from "../../components/workshops/WorkshopList.astro";
 import Layout from "../../layouts/Layout.astro";
 import { typeset } from "../../lib/content/typeset";
+import { listWorkshops } from "../../lib/content/workshops";
 import { listRoutes, type Route } from "../../lib/path/routes";
 import "../../styles/route.css";
 export const prerender = true;
@@ -19,6 +21,7 @@ export async function getStaticPaths() {
 }
 const { route, others } = Astro.props;
 const { chapters, exercise } = route;
+const workshops = (await listWorkshops()).filter((item) => item.routes.includes(route.slug));
 ---
 
 <Layout
@@ -102,6 +105,14 @@ const { chapters, exercise } = route;
         </ul>
       </div>
     </section>
+    {workshops.length > 0 && (
+      <section class="route-outcomes" aria-labelledby="workshops-title">
+        <h2 id="workshops-title">Les ateliers de ce parcours</h2>
+        <div class="route-workshops">
+          <WorkshopList workshops={workshops} />
+        </div>
+      </section>
+    )}
     <nav class="route-others" aria-labelledby="others-title">
       <h2 id="others-title">Les autres parcours</h2>
       <ul>

@@ -11,7 +11,12 @@
   ["peau orange", ["/etalonnage/la-peau"]],
   [
     "couper sur la musique",
-    ["/labo/rythme", "/montage/monter-un-clip-musical", "/effets/coupes-calees-sur-le-rythme"]
+    [
+      "/ateliers/couper-sur-la-musique",
+      "/labo/rythme",
+      "/montage/monter-un-clip-musical",
+      "/effets/coupes-calees-sur-le-rythme"
+    ]
   ],
   [
     "export flou youtube",

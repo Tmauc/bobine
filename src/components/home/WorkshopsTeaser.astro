@@ -1,0 +1,16 @@
+---
+import { listWorkshops } from "../../lib/content/workshops";
+import WorkshopList from "../workshops/WorkshopList.astro";
+const workshops = await listWorkshops();
+---
+
+<section class="pad" data-section="ateliers" aria-labelledby="workshops-title">
+  <h2 id="workshops-title" class="teaser-title">
+    {workshops.length} ateliers à faire dans Resolve
+  </h2>
+  <p class="teaser-lead">
+    Des plans libres ou filmés chez toi, des étapes à cocher et des critères pour te juger.{" "}
+    <a href="/ateliers">Voir tous les ateliers</a>
+  </p>
+  <WorkshopList workshops={workshops} />
+</section>

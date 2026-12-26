@@ -2,6 +2,7 @@ import { getCollection } from "astro:content";
 import { guides, labPath, labTools, type LabToolId } from "../../config/navigation";
 import hints from "../../data/search-hints.json" with { type: "json" };
 import { listChapters } from "../content/guides";
+import { listWorkshops } from "../content/workshops";
 import { listRoutes } from "../path/routes";
 import type { SearchEntry } from "./match";
 
@@ -64,6 +65,14 @@ async function pageEntries(): Promise<SearchEntry[]> {
     text: `${text} ${audience}`,
     href: "/parcours/" + slug,
   }));
+  const workshops = (await listWorkshops()).map((item) => ({
+    section: "ateliers",
+    kind: "Atelier",
+    title: item.title,
+    text: `${item.description} ${item.result}`,
+    href: item.href,
+    boost: 0.8,
+  }));
   const tools = (Object.keys(labTools) as LabToolId[]).map((id) => ({
     section: "labo",
     kind: "Labo",
@@ -79,7 +88,7 @@ async function pageEntries(): Promise<SearchEntry[]> {
     text: "Ai-je besoin de DaVinci Resolve Studio, la version payante ?",
     href: "/gratuit-ou-studio",
   };
-  return [...routes, ...tools, studio];
+  return [...routes, ...workshops, ...tools, studio];
 }
 
 /** Everything the site search looks into. */

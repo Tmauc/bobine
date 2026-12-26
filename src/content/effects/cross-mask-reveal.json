@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : empile le nouveau plan sur V2 au-dessus de l'ancien plan sur V1.",
     "Ouvre le plan V2 dans Fusion et ajoute un nœud Rectangle relié en masque au MediaIn1.",
-    "Ajoute un second Rectangle horizontal relié au premier en Paint Mode: Add.",
+    "Ajoute un second Rectangle horizontal, branche le premier dans son entrée et laisse Paint Mode sur Merge.",
     "Anime Width et Height par keyframes sur 3 à 6 images, puis coupe plein écran."
   ],
   "avoid": "Faire durer l'animation plus de 10 images ou la répéter à chaque coupe.",

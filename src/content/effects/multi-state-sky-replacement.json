@@ -10,7 +10,7 @@
     "Page Edit : place ton plan principal sur V2 et les ciels de remplacement sur V1.",
     "Coupe les clips de V1 en coupes franches calées sur la musique.",
     "Ouvre V2 dans Color et isole le ciel avec Qualifier en mode Luma ou HSL.",
-    "Inverse la sélection pour rendre le ciel transparent et ajuste Softness sur l'horizon."
+    "Fais un clic droit dans le Node Editor, Add Alpha Output, et relie la sortie clé du nœud à cette sortie. Inverse la clé pour rendre le ciel transparent et adoucis l'horizon."
   ],
   "avoid": "Un liseré dur sur l'horizon ou des ciels à l'exposition trop différente.",
   "difficulty": 2,

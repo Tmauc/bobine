@@ -8,7 +8,7 @@
   "shooting": "Laisse des zones simples ou calmes dans le cadrage pour poser le texte.",
   "steps": [
     "Sur la page Edit, duplique ton modèle Text+ pour chaque segment correspondant à un nouveau cadrage.",
-    "Sélectionne un segment et ouvre Inspector > Video > Transform.",
+    "Sélectionne un segment et ouvre l'Inspector, onglet Settings, section Transform.",
     "Ajuste uniquement Position Y pour placer le texte dans le ciel, au centre ou au tiers bas selon l'espace libre.",
     "Laisse Position X identique pour garder un alignement horizontal cohérent."
   ],

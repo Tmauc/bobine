@@ -10,7 +10,7 @@
     "Page Color : équilibre chaque plan sur un premier nœud avant de poser le rendu froid.",
     "Ajoute un nœud global (ou passe en mode Timeline Node) et baisse Temp vers le bleu.",
     "Dans Primaries > Color Wheels, tire Lift et Gamma vers le bleu-vert ou l'ardoise.",
-    "Descends Saturation entre 35 et 45 et garde Contrast autour de 1.05 à 1.15.",
+    "Descends Saturation (essaie 35 à 45) et monte à peine Contrast (essaie 1,05 à 1,15).",
     "Dans Curves > Hue vs Sat, remonte un peu les tons chauds pour garder une peau naturelle."
   ],
   "avoid": "Tout refroidir sans préserver un peu les tons chair.",

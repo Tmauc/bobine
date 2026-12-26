@@ -8,7 +8,7 @@
   "shooting": "Colle l'objectif près d'un mur ou d'un poteau puis glisse latéralement vers la scène.",
   "steps": [
     "Page Edit : coupe le début figé contre le mur pour démarrer dès que le glissement commence.",
-    "Si le début semble trop lent, active Inspector > Retime and Scaling ou Retime Controls pour accélérer légèrement les 10 premières images.",
+    "Si le début semble trop lent, ouvre Retime Controls (Ctrl/Cmd+R) et accélère légèrement les 10 premières images.",
     "Au besoin, ouvre le plan dans Fusion et ajoute un nœud Directional Blur léger décroissant sur les premières images."
   ],
   "avoid": "Faire un mouvement trop lent qui laisse l'écran bloqué longtemps.",

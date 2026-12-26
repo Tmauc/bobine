@@ -8,9 +8,9 @@
   "shooting": "",
   "steps": [
     "Page Edit : place la tête de lecture sur la dernière image nette et coupe.",
-    "Fais clic droit sur ce morceau > Change Clip Speed > Freeze Frame.",
+    "Fais un clic droit sur ce morceau, Change Clip Speed, et coche Freeze Frame.",
     "Dans Inspector > Transform, réduis Zoom pour dégager des marges noires tout autour.",
-    "Ajoute logo et Text+ avec contour (Shading > Outline) sur environ deux secondes."
+    "Ajoute le logo et un Text+ d'environ deux secondes. Pour un contour, active l'élément 2 dans l'onglet Shading."
   ],
   "avoid": "Figer une image floue ou surcharger l'écran de texte trop petit.",
   "difficulty": 1,

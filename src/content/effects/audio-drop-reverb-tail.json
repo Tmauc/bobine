@@ -9,9 +9,9 @@
   "steps": [
     "Page Edit, pose un marqueur (M) sur la coupe qui bascule vers le plan calme.",
     "Coupe la piste musicale ou le riser exactement sur ce marqueur.",
-    "Ajoute un effet Reverb depuis Effects sur la piste ou sur le bout de clip juste avant la coupe.",
+    "Page Fairlight : ajoute un effet Reverb sur la piste elle-même, pas sur le clip, pour que l'écho continue après la coupe.",
     "Règle une réverbe courte à moyenne et vérifie qu'elle déborde proprement après la coupe.",
-    "Sur une piste séparée, place un impact grave si besoin ou lance le piano calme juste après."
+    "Garde le piano calme ou l'impact sur une autre piste, pour qu'ils ne passent pas dans la réverbe."
   ],
   "avoid": "Laisser la queue de réverbe trop longue et brouiller le plan suivant.",
   "difficulty": 2,

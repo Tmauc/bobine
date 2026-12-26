@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : place le plan B sur V1 et le plan A avec le passant sur V2.",
     "Aligne le début de la traversée de l'obstacle avec le début de la révélation.",
-    "En page Fusion ou Color (Power Window), trace un masque Polygon le long du bord du passant.",
+    "Ouvre V2 dans Fusion et trace un masque Polygon le long du bord du passant. En Color, une Power Window courbe marche aussi, avec Add Alpha Output dans le Node Editor.",
     "Monte Soft Edge pour flouter le bord du masque et anime sa position image par image."
   ],
   "avoid": "Laisser un bord de masque trop dur ou en retard sur le mouvement de l'obstacle.",

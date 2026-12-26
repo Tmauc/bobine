@@ -7,10 +7,10 @@
   "when": "Passer d'une archive ou d'un vieux format vers un plan principal.",
   "shooting": "Cadre la même silhouette ou architecture au centre des deux plans.",
   "steps": [
-    "Page Edit : aligne le sujet centré entre le plan A et le plan B via Transform.",
-    "Sélectionne le début du plan B et ouvre la page Color (ou Inspector > Exposure).",
-    "Pose une première keyframe de Gain ou Exposure très haute au début du clip.",
-    "Pose une seconde keyframe 6 à 12 images plus loin pour revenir à l'exposition normale."
+    "Page Edit : aligne le sujet centré entre le plan A et le plan B avec Transform.",
+    "Ouvre la page Color sur le plan B et affiche la palette Keyframes, avec Auto Keyframe sur ton nœud.",
+    "Sur la première image du clip, monte fortement Gain avec la molette principale.",
+    "Avance de 6 à 12 images et ramène Gain à 1,00."
   ],
   "avoid": "Prolonger la surexposition trop longtemps au point de masquer le sujet.",
   "difficulty": 2,

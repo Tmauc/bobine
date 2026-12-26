@@ -8,7 +8,7 @@
   "shooting": "",
   "steps": [
     "Page Color : crée un nœud dédié (ou utilise un Adjustment Clip sur V2).",
-    "Ajoute Effects > Prism Blur et baisse Strength à une valeur légère.",
+    "Ajoute Effects > Prism Blur et baisse Aberration Strength à une valeur légère.",
     "Ajoute une Power Window circulaire inversée avec un fort Softness pour garder le centre net.",
     "Ajuste l'intensité jusqu'à voir de fines franges seulement vers les bords."
   ],

@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : empile tes clips sur des pistes parallèles (V1, V2, V3, etc.) dès 00:00:00.",
     "Pour chaque clip, ouvre Inspector > Video > Cropping et rogne Left/Right (ou Top/Bottom) pour créer des bandes égales.",
-    "Ajuste Position dans Inspector > Transform pour centrer chaque sujet dans sa case.",
+    "Ajuste Position dans Inspector > Transform pour centrer chaque sujet dans sa case. Vérifie que rien ne se chevauche.",
     "Synchronise l'arrivée des actions ou des autres personnages sur la musique."
   ],
   "avoid": "Surcharger l'écran avec des clips trop actifs et désynchronisés dès le départ.",

@@ -9,7 +9,7 @@
   "steps": [
     "Sur la page Edit, place le Text+ sur V2 au-dessus d'un plan sombre.",
     "Ouvre le clip dans la page Fusion et ajoute un nœud Soft Glow ou Glow après Text+.",
-    "Règle Glow Size autour de 10 à 20 pour obtenir un halo progressif.",
+    "Règle Glow Size pour obtenir un halo progressif. Commence vers 10 à 20.",
     "Baisse Blend ou Gain pour éviter de brûler les lettres et garder des contours lisibles."
   ],
   "avoid": "Pousser le halo trop fort au point de rendre les lettres illisibles.",

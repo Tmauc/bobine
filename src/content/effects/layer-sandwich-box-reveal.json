@@ -9,13 +9,13 @@
   "steps": [
     "Page Edit : garde l'ancien fond sur V1, place les nouveaux plans sur V2 et duplique le sujet sur V3.",
     "Sur V2, réduis la zone visible avec Inspector > Cropping ou un masque Rectangle dans Fusion.",
-    "Sur V3, isole le sujet dans Color avec Magic Mask (Studio).",
+    "Sur V3, isole le sujet dans Fusion avec un masque Polygon sur MediaIn1. En Studio, Magic Mask va plus vite, avec Add Alpha Output sur la page Color.",
     "Coupe V2 sur le rythme ou anime le masque de V2 pour l'ouvrir en plein écran."
   ],
   "avoid": "Enchaîner un détourage instable qui clignote autour des cheveux ou épaules.",
   "difficulty": 2,
   "mustHave": 2,
-  "studioOnly": true,
+  "studioOnly": false,
   "recipeStatus": "reconstructed",
   "tutorials": [],
   "examples": [

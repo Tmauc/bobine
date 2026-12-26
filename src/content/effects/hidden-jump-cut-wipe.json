@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : empile la prise avant sur V1 et la prise après sur V2.",
     "Vérifie que le décor est aligné, sinon ajuste Position et Rotation dans Transform.",
-    "Coupe V1 et V2 exactement au moment où le véhicule masque tout l'écran.",
+    "Coupe V1 et V2 au moment où le véhicule masque tout l'écran. Garde la prise d'avant avant la coupe et la prise d'après après.",
     "Garde le son continu du passage pour renforcer l'illusion d'une seule prise."
   ],
   "avoid": "Déplacer la caméra ou laisser changer l'ombre et la lumière entre les deux prises.",

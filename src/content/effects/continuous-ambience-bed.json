@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit ou Fairlight, crée une piste audio nommée Ambience en dessous de tes pistes principales.",
     "Glisse un fichier d'ambiance neutre ou naturel et étire-le sur toute la durée de la scène.",
-    "Baisse son volume dans Inspector > Audio > Volume (souvent entre -24 et -16 dB) pour qu'il reste discret.",
+    "Baisse Inspector > Audio > Volume jusqu'à ce qu'elle reste discrète. Essaie vers -20 dB et ajuste à l'oreille.",
     "Ajoute des fondus doux aux bords et superpose une seconde ambiance si l'espace change."
   ],
   "avoid": "Mettre l'ambiance trop fort au point de couvrir l'action ou la voix.",

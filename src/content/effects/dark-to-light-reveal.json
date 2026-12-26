@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : pose un Adjustment Clip (Effects > Effects) sur V2 au-dessus de la première 1,5 seconde.",
     "Passe en page Color et sélectionne l'Adjustment Clip.",
-    "Dans le panneau Color Wheels, pose une keyframe sur Lift et Gain vers le bas à l'image 0 (image presque noire).",
+    "Ouvre la palette Keyframes, active Auto Keyframe sur ton nœud, puis à l'image 0 baisse Lift et Gain jusqu'à une image presque noire.",
     "Avance à 1,5 s et remets Lift et Gain à leurs valeurs normales (0,00 et 1,00).",
     "Reviens en Edit pour faire apparaître le titre quand l'image devient lisible."
   ],

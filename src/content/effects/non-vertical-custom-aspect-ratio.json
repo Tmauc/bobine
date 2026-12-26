@@ -9,7 +9,7 @@
   "steps": [
     "Ouvre Project Settings > Master Settings > Timeline resolution.",
     "Saisis une résolution personnalisée : 1440×1080 (4:3), 1080×864 (5:4) ou 1080×1080 (carré).",
-    "Sinon, garde ta timeline standard et ajoute Timeline > Output Blanking ou Crop Top/Bottom.",
+    "Sinon, garde ta timeline standard et choisis Timeline > Output Blanking (1.33 pour le 4:3), ou rogne avec Crop Left et Right.",
     "Vérifie le cadrage de chaque plan avec Inspector > Transform > Position et Zoom."
   ],
   "avoid": "Mélanger des ratios sans intention claire ou couper le haut des têtes.",

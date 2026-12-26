@@ -8,8 +8,8 @@
   "shooting": "Une lumière naturelle douce évite des écarts trop durs dans les hautes lumières.",
   "steps": [
     "Page Color : crée un nœud et ouvre Curves > Custom Curves (chaîne activée sur YRGB).",
-    "Remonte doucement le point tout en bas à gauche de la courbe entre 0.05 et 0.12 pour casser les noirs purs.",
-    "Baisse un peu Contrast vers 0.90 à 0.95 et Saturation entre 40 et 46 dans Primaries > Color Wheels.",
+    "Remonte doucement le point tout en bas à gauche de la courbe pour casser les noirs purs. Commence très bas et ajuste à l'œil.",
+    "Dans Primaries > Color Wheels, baisse un peu Contrast (vers 0,9) et Saturation (vers 43) pour commencer.",
     "Pousse légèrement Gamma ou Gain vers le jaune-ambre ou le jaune-vert selon l'ambiance voulue.",
     "Si les verts paraissent vifs, calme-les avec Curves > Hue vs Sat."
   ],

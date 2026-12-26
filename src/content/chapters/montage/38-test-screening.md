@@ -32,6 +32,8 @@ Il ajoute une nuance utile. Un plan flou ou un son saturé se voit, et tu le cor
 
 ## 1. Préparer un fichier
 
+L'export rapide, les marqueurs et le plein écran sont dans la version gratuite : le manuel ne les marque pas « Studio Version Only ».
+
 1. Termine un montage regardable : voix audible, musique posée, titres présents. La couleur peut attendre.
 2. *File > Quick Export*, choisis un préréglage, *Export*. Depuis n'importe quelle page. [Manuel Resolve 21, p. 4177](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 3. Copie le fichier sur l'appareil où le public le verra : un téléphone pour du vertical.

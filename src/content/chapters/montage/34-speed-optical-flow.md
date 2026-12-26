@@ -74,7 +74,7 @@ Sélectionne le clip, ouvre l'Inspecteur, section *Retime and Scaling*, *Retime 
 
 Avec *Optical Flow*, un second menu apparaît : *Motion Estimation*. Essaie *Standard Better*, puis *Enhanced Better* si des défauts restent. *Speed Warp* utilise l'IA et va plus loin : il est réservé à [Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio). Aucun mode ne gagne sur tous les plans, le manuel le dit lui-même. [Manuel Resolve 21, p. 1265 et 1266](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Pour tout le projet d'un coup : *Project Settings*, *Master Settings*, groupe *Frame Interpolation*. Je préfère le réglage clip par clip : tu ne paies le calcul que là où il sert.
+Pour tout le projet d'un coup : *Project Settings*, *Master Settings*, groupe *Frame Interpolation*. Préfère le réglage clip par clip : tu ne paies le calcul que là où il sert.
 
 **La lecture se met à ramer ?** C'est le calcul. Laisse Resolve préparer les images avec le cache de rendu, voir [un montage fluide](/montage/un-montage-fluide-sur-une-machine-modeste).
 

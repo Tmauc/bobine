@@ -16,6 +16,8 @@ L'exemple est inventé : le film d'un mariage, 300 Go de rushs sur un disque ext
 
 ![Ce que chaque sauvegarde emporte : presque toutes gardent le montage, seule l'archive emporte les rushs](diagram:backup-scope)
 
+Les sauvegardes, l'archive et la copie des cartes sont dans la version gratuite : le manuel ne les marque pas « Studio Version Only ».
+
 ## 1. Savoir où vit ton travail
 
 Un projet Resolve n'est pas un fichier posé à côté de tes rushs. Il est rangé dans une **bibliothèque de projets** (project library), une base de données. Par défaut elle est locale, sur le disque de ta machine. [Manuel Resolve 21, p. 82](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)

@@ -21,7 +21,7 @@ Commence par préciser ton intention. [Jack 0:00](https://youtu.be/pttknI7MowU?t
 ![Les étapes du montage](diagram:workflow)
 ```
 
-Dossiers montage (editing) et etalonnage (grading). Niveau de 1 à 3. Un module s’insère seul sur sa ligne avec `::lab{id="nom-du-module"}`.
+Dossiers montage (editing) et etalonnage (grading). Niveau de 1 à 3. Une barre oblique inverse s’affiche telle quelle : elle n’échappe aucun signe. Un module s’insère seul sur sa ligne avec `::lab{id="nom-du-module"}`.
 
 ## effects/sound-bridge.json
 

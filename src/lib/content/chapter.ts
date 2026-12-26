@@ -64,7 +64,9 @@ export async function renderChapter(body: string) {
     if (!references.has(reference.source.url)) references.set(reference.source.url, reference);
     return reference;
   });
-  const parts = split(new Marked().lexer(typeset(body))).map(({ id, title, tokens }) => {
+  // Authors write a backslash to show the key: doubled, Markdown no longer reads it as an escape.
+  const source = typeset(body).replaceAll("\\", "\\\\");
+  const parts = split(new Marked().lexer(source)).map(({ id, title, tokens }) => {
     cited = [];
     const blocks = toBlocks(tokens, parse);
     const length = tokens.reduce((sum, { raw }) => sum + raw.length, 0);

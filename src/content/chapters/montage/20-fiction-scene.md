@@ -12,6 +12,8 @@ updated: "2026-12-26"
 
 Une scène de six répliques, où le public comprend ce que ressent un personnage sans qu'il le dise. Tu vas choisir un point de vue, raccorder les regards, trier les prises et placer chaque coupe.
 
+Tout ce qui suit se fait dans la version gratuite : ces outils ne figurent pas dans la liste des [fonctions Studio de Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf).
+
 ## La scène et son découpage
 
 Le **découpage** est la liste des plans prévus pour une scène. Imagine celle-ci. Sam a vendu le piano de leur mère. Inès rentre et ne le sait pas encore.

@@ -3,6 +3,7 @@
   "term": "Effet sonore",
   "termEn": "Sound effects (SFX)",
   "definition": "Son ajouté, souvent artificiel, qui souligne un mouvement ou une émotion : souffle, impact, montée, nappe. Contrairement au bruitage réaliste, il n'a pas forcément de source visible. Placé sur chaque coupe, il devient prévisible et perd son effet.",
+  "example": "Tu ajoutes un bref souffle sur l'apparition du titre, mais pas sur chaque coupe.",
   "related": ["whoosh", "riser", "foley"],
   "sources": []
 }

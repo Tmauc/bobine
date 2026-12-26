@@ -3,6 +3,7 @@
   "term": "Smart Reframe",
   "termEn": "Smart Reframe",
   "definition": "Fonction de Resolve qui recadre automatiquement un plan horizontal vers un autre format, vertical ou carré, en suivant le sujet principal. Blackmagic la range dans la version Studio. On peut corriger la zone suivie ou recadrer à la main avec des images clés.",
+  "example": "Ta vidéo horizontale devient un format vertical et le recadrage suit ton sujet qui marche.",
   "related": ["vertical-video", "aspect-ratio", "davinci-resolve-studio"],
   "sources": ["web-645892c01dd6"]
 }

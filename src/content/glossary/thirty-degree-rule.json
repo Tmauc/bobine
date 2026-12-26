@@ -3,6 +3,7 @@
   "term": "Règle des 30 degrés",
   "termEn": "30-degree rule",
   "definition": "Repère qui demande de déplacer la caméra d'au moins 30 degrés autour du sujet, ou de changer nettement de valeur de plan, entre deux plans consécutifs du même sujet. Sinon, la coupe ressemble à un saut involontaire de l'image.",
+  "example": "Deux plans presque identiques de la même personne font un saut: tu déplaces la caméra de côté entre les deux.",
   "related": ["jump-cut", "axis-rule", "shot-size"],
   "sources": []
 }

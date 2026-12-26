@@ -3,6 +3,7 @@
   "term": "Image fixe",
   "termEn": "Still",
   "definition": "Capture d'une image et de son étalonnage, rangée dans la galerie de la page Color. Elle sert à comparer un plan à une référence en volet, ou à recopier tout ou partie de son arbre de nœuds sur un autre plan.",
+  "example": "Tu captures le plan de référence, tu l'affiches en volet avec le plan en cours et tu règles jusqu'à ce qu'ils collent.",
   "related": ["gallery", "shot-matching", "powergrade"],
   "sources": []
 }

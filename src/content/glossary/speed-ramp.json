@@ -3,6 +3,7 @@
   "term": "Rampe de vitesse",
   "termEn": "Speed ramp",
   "definition": "Changement progressif de vitesse à l'intérieur d'un même plan : rapide sur le trajet, lent sur le geste important, puis rapide à nouveau. Elle demande souvent un tournage à cadence élevée. Dans Resolve, les commandes de vitesse permettent d'ajouter des points puis d'adoucir la courbe.",
+  "example": "Ton skateur accélère sur la piste, ralentit au moment du saut puis reprend de la vitesse.",
   "related": ["slow-motion", "optical-flow", "keyframe"],
   "sources": []
 }

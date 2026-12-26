@@ -3,6 +3,7 @@
   "term": "Pic réel",
   "termEn": "True peak, dBTP",
   "definition": "Niveau maximal du signal audio une fois reconverti en analogique, mesuré en dBTP. Il peut dépasser le pic lu sur les échantillons numériques. La recommandation EBU R 128 fixe un maximum de -1 dBTP, une marge souvent reprise pour le web.",
+  "example": "Ton fichier ne sature pas sur les échantillons mais dépasse une fois converti: tu mesures le pic réel pour t'en assurer.",
   "related": ["loudness", "limiter", "dbfs"],
   "sources": ["web-b33024f348bc"]
 }

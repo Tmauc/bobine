@@ -3,6 +3,7 @@
   "term": "Cadence variable",
   "termEn": "Variable frame rate (VFR)",
   "definition": "Enregistrement où le nombre d'images par seconde change en cours de prise, fréquent sur les téléphones et les captures d'écran. Le logiciel de montage peut alors décaler le son ou saccader. Convertir le fichier en cadence fixe avant l'import évite la plupart des problèmes.",
+  "example": "L'enregistrement d'écran de ton téléphone se décale du son dès que tu le poses sur la timeline.",
   "related": ["frame-rate", "proxy", "audio-sync"],
   "sources": []
 }

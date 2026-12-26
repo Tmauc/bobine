@@ -3,6 +3,7 @@
   "term": "Volet",
   "termEn": "Wipe",
   "definition": "Transition où une image en pousse ou en recouvre une autre selon une forme qui traverse l'écran : ligne, cercle, bandes. Très visible, elle convient à un ton léger ou rétro. Le volet naturel obtient le même effet avec un objet qui passe devant l'objectif.",
+  "example": "Un volet en cercle ouvre la vidéo de voyage, pour un ton léger et un peu rétro.",
   "related": ["natural-wipe", "cross-dissolve"],
   "sources": []
 }

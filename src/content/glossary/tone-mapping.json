@@ -3,6 +3,7 @@
   "term": "Mappage des tons",
   "termEn": "Tone mapping",
   "definition": "Compression progressive d'une grande plage de luminosité vers une plage plus petite, par exemple d'un espace de travail large vers un écran SDR. Les hautes lumières sont ramenées en douceur au lieu d'être coupées net. Dans Resolve, il se règle dans le CST ou dans la gestion des couleurs du projet.",
+  "example": "Un soleil couchant tourné en grande plage de luminosité arrive sur un écran SDR sans que la lumière devienne un aplat blanc.",
   "related": ["gamut-mapping", "color-space-transform", "hdr"],
   "sources": []
 }

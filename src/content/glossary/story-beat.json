@@ -3,6 +3,7 @@
   "term": "Jalon",
   "termEn": "Story beat",
   "definition": "Petite unité de récit qui fait avancer l'histoire : une découverte, une décision, un obstacle. Découper une vidéo en jalons aide à vérifier que chaque passage apporte quelque chose de nouveau. Une séquence sans jalon est souvent celle où le spectateur décroche.",
+  "example": "Dans ton vlog, la découverte de la plage fermée est un jalon et la décision de partir en est un autre.",
   "related": ["story-arc", "pacing"],
   "sources": []
 }

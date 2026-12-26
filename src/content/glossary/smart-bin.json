@@ -3,6 +3,7 @@
   "term": "Chutier intelligent",
   "termEn": "Smart bin",
   "definition": "Chutier qui se remplit tout seul selon des critères : mots-clés, type de clip, caméra, date. Dans Resolve, il s'appuie sur les métadonnées et se met à jour quand de nouveaux médias correspondent. Utile pour retrouver d'un coup tous les plans de drone ou toutes les interviews.",
+  "example": "Un chutier rassemble tous les plans de drone dès que tu leur ajoutes le bon mot-clé.",
   "related": ["bin", "media-pool"],
   "sources": []
 }

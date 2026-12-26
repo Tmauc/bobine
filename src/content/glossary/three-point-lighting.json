@@ -3,6 +3,7 @@
   "term": "Éclairage trois points",
   "termEn": "Three-point lighting",
   "definition": "Schéma d'éclairage classique en trois sources : une lumière principale qui modèle le visage, un débouchage plus faible de l'autre côté, et un contre derrière le sujet pour le détacher du fond. Une fenêtre, un carton blanc et une petite lampe suffisent à le reproduire.",
+  "example": "Une fenêtre fait la lumière principale, un carton blanc de l'autre côté débouche et une petite lampe derrière toi détache ta silhouette.",
   "related": ["key-light", "fill-light", "rim-light"],
   "sources": []
 }

@@ -3,6 +3,7 @@
   "term": "Coulissement",
   "termEn": "Slide edit",
   "definition": "Ajustement qui déplace un clip entre ses deux voisins en gardant son contenu et sa durée. Le clip précédent s'allonge et le suivant raccourcit, ou l'inverse. La durée totale de la séquence ne change pas.",
+  "example": "Tu déplaces ton plan de coupe plus tôt entre ses deux voisins sans toucher à son contenu.",
   "related": ["slip-edit", "roll-edit", "trim-edit"],
   "sources": []
 }

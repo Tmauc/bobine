@@ -36,7 +36,9 @@ export const counters: Record<string, Definition> = {
     {},
     (f) => {
       f.fx({ exposure: 0.62 });
-      const value = Math.round(1284 * out(f.t, 0.05, 0.78));
+      // Five values per second: large digits that change at every picture flash.
+      const time = Math.floor(f.time * 5 + 1e-6) / 5;
+      const value = Math.round(1284 * out(time, 0.17, 2.65));
       write(f.c, `${value.toLocaleString("fr-FR")} km`, 480, 320, { size: 150 });
     },
   ),

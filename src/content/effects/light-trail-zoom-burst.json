@@ -11,7 +11,7 @@
     "Ajoute Open FX > Zoom Blur et un léger Glow sur l'Adjustment Clip.",
     "Anime l'intensité par keyframes en pic rapide exactement sur la coupe."
   ],
-  "avoid": "Utiliser cet effet sur des plans de jour peu contrastés où il paraît plat.",
+  "avoid": "Utiliser cet effet sur des plans de jour peu contrastés où il paraît plat. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

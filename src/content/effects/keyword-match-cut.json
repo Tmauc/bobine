@@ -12,7 +12,7 @@
     "Aligne précisément le mot au centre avec Inspector > Transform (Position et Zoom).",
     "Pose un Adjustment Clip au-dessus avec Zoom Blur léger et vignettage pour accentuer la vitesse."
   ],
-  "avoid": "Laisser un décalage visible d'alignement qui casse l'effet fixe du mot.",
+  "avoid": "Laisser un décalage visible d'alignement qui casse l'effet fixe du mot. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

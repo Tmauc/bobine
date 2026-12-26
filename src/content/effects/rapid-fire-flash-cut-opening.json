@@ -13,7 +13,7 @@
     "Place des marqueurs (M) sur la piste audio A1 pour caler les coupes sur le rythme.",
     "Termine par un plan plus long (1 à 2 s) pour marquer la pause après la rafale."
   ],
-  "avoid": "Enchaîner trop de plans similaires sans varier l'échelle ni le rythme.",
+  "avoid": "Enchaîner trop de plans similaires sans varier l'échelle ni le rythme. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

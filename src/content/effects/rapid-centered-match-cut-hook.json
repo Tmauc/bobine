@@ -13,7 +13,7 @@
     "Coupe chaque clip à 2 ou 3 images avec Blade (B), en coupes sèches.",
     "Ajoute si besoin un léger flou directionnel dans Fusion (Directional Blur) pour lier les coupes."
   ],
-  "avoid": "Décaler le motif d'un plan à l'autre, ce qui casse l'enchaînement.",
+  "avoid": "Décaler le motif d'un plan à l'autre, ce qui casse l'enchaînement. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

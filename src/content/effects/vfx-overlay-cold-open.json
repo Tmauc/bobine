@@ -12,7 +12,7 @@
     "Dans Inspector > Video > Composite > Composite Mode, passe sur Screen ou Add pour masquer le noir.",
     "Ajuste Opacity (autour de 80 à 100 %) et place un plan serré avant la deuxième seconde."
   ],
-  "avoid": "Laisser un fond noir visible autour de l'effet ou abuser des incrustations.",
+  "avoid": "Laisser un fond noir visible autour de l'effet ou abuser des incrustations. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

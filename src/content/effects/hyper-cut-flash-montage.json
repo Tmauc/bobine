@@ -12,7 +12,7 @@
     "Place-les bout à bout sur V1 sans transition, avec Snapping (N) actif.",
     "Pour un rythme irrégulier, alterne 2 à 3 flashs de 2 images avec un plan plus lisible de 6 images."
   ],
-  "avoid": "Enchaîner des plans sombres ou confus que l'œil n'a pas le temps de lire.",
+  "avoid": "Enchaîner des plans sombres ou confus que l'œil n'a pas le temps de lire. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

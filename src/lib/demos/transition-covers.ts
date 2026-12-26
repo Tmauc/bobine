@@ -90,7 +90,8 @@ export const covers: Record<string, Definition> = {
         f.shot("junkyard");
       });
       smear(f, pulse(f.t, 0.5, 0.4) * 70, (c) => {
-        reel(c, x, 270, x / 330);
+        // Slower than a rolling reel, whose holes would flash.
+        reel(c, x, 270, x / 900);
       });
     },
     { duration: 2.6 },
@@ -102,7 +103,7 @@ export const covers: Record<string, Definition> = {
       const inside = f.t > 0.44 && f.t < 0.6;
       f.shot(f.t < 0.52 ? "house" : "rope", { zoom: 1.02 + 0.05 * f.t, look: [0.41, 0.5] });
       if (!inside) return;
-      const step = Math.floor(f.t * 60);
+      const step = Math.floor(f.t * 25);
       f.fx({
         radial: 1.7,
         center: [0.36 + 0.28 * noise(step), 0.45],

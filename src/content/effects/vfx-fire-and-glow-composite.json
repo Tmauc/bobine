@@ -12,7 +12,7 @@
     "Utilise un Tracker sur la main et connecte son suivi au Transform de chaque effet.",
     "Ajoute un SoftGlow et un Color Corrector chaud masqué autour du bras pour simuler la lumière."
   ],
-  "avoid": "Oublier le reflet lumineux sur le sujet, ce qui trahit l'incrustation.",
+  "avoid": "Oublier le reflet lumineux sur le sujet, ce qui trahit l'incrustation. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 3,
   "mustHave": 1,
   "studioOnly": false,

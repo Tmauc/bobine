@@ -12,7 +12,7 @@
     "Aligne taille et Position des deux mots via Inspector > Transform.",
     "Alterne les deux clips toutes les 4 à 6 images en coupes sèches avec Blade (B)."
   ],
-  "avoid": "Désaligner les deux mots, ce qui casse l'effet de bascule.",
+  "avoid": "Désaligner les deux mots, ce qui casse l'effet de bascule. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 1,
   "mustHave": 1,
   "studioOnly": false,

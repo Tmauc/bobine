@@ -38,10 +38,14 @@ function speedPanel(
 
 /** Seconds of footage already played, for a speed that varies along the demo. */
 function played(speed: (t: number) => number, t: number, duration: number) {
-  const steps = 48;
+  // Fixed steps: with steps that grow with t, a frozen picture trembles between two frames.
+  const step = 1 / 480;
   let sum = 0;
-  for (let i = 0; i < steps; i++) sum += speed(((i + 0.5) / steps) * t);
-  return (sum / steps) * t * duration;
+  for (let from = 0; from < t; from += step) {
+    const length = Math.min(step, t - from);
+    sum += speed(from + length / 2) * length;
+  }
+  return sum * duration;
 }
 
 function retimed(
@@ -80,10 +84,10 @@ export const demos: Record<string, Definition> = {
     [0, 1.2],
   ),
   "speed-constant": define(
-    "La même marche deux fois : en haut à vitesse réelle, en bas à deux fois et demie. En bas, le décor défile plus vite pendant le même temps.",
+    "La même marche deux fois : en haut à vitesse réelle, en bas deux fois plus vite. En bas, le décor défile plus vite pendant le même temps.",
     ["walk"],
     (f) => {
-      const rows = [1, 2.5] as const;
+      const rows = [1, 2] as const;
       rows.forEach((speed, i) => {
         const y = i * 271;
         const area: Area = [0, y, 960, 269];
@@ -93,7 +97,7 @@ export const demos: Record<string, Definition> = {
         write(f.c, `${String(speed * 100)} %`, 18, y + 253, style);
       });
     },
-    { duration: 1.2, poster: 0.9 },
+    { duration: 1.5, poster: 0.9 },
   ),
   "speed-stutter": define(
     "La marche avance par à-coups réguliers : chaque image reste affichée un instant, comme une rafale de photos.",

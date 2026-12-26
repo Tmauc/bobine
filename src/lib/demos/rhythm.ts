@@ -35,7 +35,7 @@ export const demos: Record<string, Definition> = {
   "rhythm-volley": edit(
     "Vingt plans de quelques images chacun défilent en rafale, sans aucune transition.",
     {
-      length: 3.3,
+      length: 4,
       cuts: run(
         [
           ...(["bridge", "rope", "city", "house", "trio", "robot", "dunes", "junkyard"] as const),
@@ -43,9 +43,9 @@ export const demos: Record<string, Definition> = {
           ...(["trio", "junkyard", "robot", "house", "dunes"] as const),
         ],
         0,
-        1 / 6,
+        0.2,
       ),
-      sounds: [music(0, 3.3)],
+      sounds: [music(0, 4)],
       poster: 0.5,
     },
   ),

@@ -12,7 +12,7 @@
     "Dans Inspector > Video > Transform, ajuste Position et Zoom pour centrer le mot-clé au même endroit sur chaque image.",
     "Ajoute sur A1 un bref bruitage de papier ou d'obturateur calé sur la série."
   ],
-  "avoid": "Mélanger des mots illisibles ou laisser les captures à des tailles inégales.",
+  "avoid": "Mélanger des mots illisibles ou laisser les captures à des tailles inégales. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 1,
   "mustHave": 1,
   "studioOnly": false,

@@ -79,7 +79,7 @@ export const drawn: Record<string, Definition> = {
     "Le même mot tracé à la main reste au centre. Le papier et l’épaisseur du trait changent plusieurs fois par seconde.",
     [],
     (f) => {
-      const step = Math.floor(f.time * 7);
+      const step = Math.floor(f.time * 5);
       const papers = ["#f3efe6", "#e6cdb6", "#d8dcd5", "#f7e7a8", "#cfd9e6"];
       rect(f.c, papers[step % papers.length] ?? white);
       f.c.translate(150 + 8 * noise(step), 20 + 8 * noise(step + 9));
@@ -94,7 +94,7 @@ export const drawn: Record<string, Definition> = {
     "Le mot écrit à la main sur du papier alterne très vite avec sa version tapée à l’écran, suivie d’un curseur.",
     [],
     (f) => {
-      const step = Math.floor(f.time * 5);
+      const step = Math.floor(f.time * 4);
       if (step % 2) {
         rect(f.c, black);
         write(f.c, "ici", 470, 318, { size: 170, face: "text", weight: 500 });

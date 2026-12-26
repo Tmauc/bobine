@@ -12,7 +12,7 @@
     "Dans Inspector > Cropping et Transform, alterne ratios horizontaux, carrés et verticaux.",
     "Décale les positions pour laisser apparaître les couches précédentes derrière chaque nouveau cadre."
   ],
-  "avoid": "Recouvrir entièrement les cadres précédents ou tenir un rythme illisible.",
+  "avoid": "Recouvrir entièrement les cadres précédents ou tenir un rythme illisible. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

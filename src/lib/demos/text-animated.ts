@@ -30,7 +30,8 @@ export const animated: Record<string, Definition> = {
     { look: [0.3, 0.4] },
     (f) => {
       f.fx({ exposure: 0.3 });
-      const flicker = f.t < 0.3 && Math.floor(f.t * 60) % 3 === 0 ? 0.2 : 1;
+      // A single flicker: a sign that hesitates longer flashes too fast.
+      const flicker = f.t > 0.2 && f.t < 0.24 ? 0.2 : 1;
       const on = f.t < 0.12 ? 0.15 : flicker;
       f.c.globalAlpha = on;
       write(f.c, "Hôtel", 480, 324, { size: 170, color: "#ffd9ef" });

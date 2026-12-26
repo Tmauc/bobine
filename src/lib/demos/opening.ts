@@ -46,17 +46,17 @@ export const demos: Record<string, Definition> = {
   "opening-black-flashes": edit(
     "Des plans très brefs clignotent entre de courtes images noires. Le titre, lui, reste fixe devant.",
     {
-      length: 3.6,
+      length: 4.1,
       cuts: [
         ...(["rope", "city", "portrait", "rocket", "junkyard"] as const).flatMap((shot, i) => [
-          take(shot, i * 0.4),
-          { start: i * 0.4 + 0.25 },
+          take(shot, i * 0.5),
+          { start: i * 0.5 + 0.3 },
         ]),
-        take("dunes", 2),
+        take("dunes", 2.5),
       ],
-      sounds: [music(0, 3.6)],
+      sounds: [music(0, 4.1)],
       overlay: (f, [, , w, h]) => {
-        if (f.time < 2.6)
+        if (f.time < 3.1)
           write(f.c, "Orage", w / 2, h / 2 + 44, { size: 140, stretch: "expanded" });
       },
       poster: 0.25,

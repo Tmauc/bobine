@@ -26,6 +26,7 @@ export function mountHero(): void {
   let width = root.clientWidth;
   let [low, high]: [number, number] = [...RANGE];
   let roll = 0;
+  let touched = false;
   let onCut: ((cut: number) => void) | undefined;
 
   function set(next: number): void {
@@ -56,8 +57,15 @@ export function mountHero(): void {
     set(cut);
   }
 
+  /** Any gesture ends the arrival, even one made before the fonts are ready. */
+  function take(next: number): void {
+    touched = true;
+    cancelAnimationFrame(roll);
+    set(next);
+  }
+
   function arrive(): void {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (touched || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const began = performance.now();
     const frame = (now: number) => {
       const t = Math.min(1, (now - began) / ROLL_MS);
@@ -68,8 +76,7 @@ export function mountHero(): void {
   }
 
   function drag(event: PointerEvent): void {
-    cancelAnimationFrame(roll);
-    set((event.clientX - (root?.getBoundingClientRect().left ?? 0)) / width);
+    take((event.clientX - (root?.getBoundingClientRect().left ?? 0)) / width);
   }
   for (const surface of [slider, picture]) {
     surface.addEventListener("pointerdown", (event) => {
@@ -93,8 +100,7 @@ export function mountHero(): void {
     const next = moves[event.key];
     if (next === undefined) return;
     event.preventDefault();
-    cancelAnimationFrame(roll);
-    set(next);
+    take(next);
   });
 
   void document.fonts.load("800 100px 'Anybody Variable'").then(() => {

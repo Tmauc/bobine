@@ -143,7 +143,8 @@
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    /* Zero, not almost zero: any duration would put every property in transition. */
+    transition-duration: 0s !important;
     scroll-behavior: auto !important;
   }
 }

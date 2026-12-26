@@ -29,6 +29,27 @@ test("rolls the home cut from the keyboard and refits both words", async ({ page
   expect((await word.boundingBox())?.width ?? 0).toBeGreaterThan(before);
 });
 
+test("lets the keyboard interrupt the opening roll", async ({ page }) => {
+  await page.goto("/");
+  const cut = page.getByRole("slider", { name: /coupe/ });
+  await expect(page.locator(".hero-words b").first()).toHaveAttribute("style", /font-stretch/);
+  await cut.press("End");
+  const max = (await cut.getAttribute("aria-valuemax")) ?? "";
+  // Longer than the roll itself: nothing may move the cut back.
+  await page.evaluate(
+    () =>
+      new Promise<void>((done) => {
+        const start = performance.now();
+        const frame = (now: number) => {
+          if (now - start > 1200) done();
+          else requestAnimationFrame(frame);
+        };
+        requestAnimationFrame(frame);
+      }),
+  );
+  await expect(cut).toHaveAttribute("aria-valuenow", max);
+});
+
 test("keeps a look across pages and removes it on request", async ({ page }) => {
   await page.goto("/labo");
   await page.getByRole("button", { name: "Noir et blanc" }).click();

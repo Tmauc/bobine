@@ -52,21 +52,22 @@
 }
 
 @media (max-width: 45rem) {
-  .filter-types,
-  .filter-more {
+  .filter-types {
     flex-wrap: nowrap;
     overflow-x: auto;
     margin-inline: calc(-1 * var(--gut));
     padding-inline: var(--gut);
     scrollbar-width: none;
   }
-  .filters :is(.btn, select) {
+  .filter-types .btn {
     flex: none;
   }
-  #count {
-    order: -1;
-    flex: none;
-    margin: 0;
-    color: var(--ink);
+  /* Every control stays on screen: two lists, then the two buttons and the count. */
+  .filter-more select {
+    flex: 1 1 40%;
+    min-width: 0;
+  }
+  .filter-more .btn {
+    padding-inline: var(--sp-3);
   }
 }

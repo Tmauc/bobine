@@ -8,6 +8,8 @@ import { hasPicture } from "../../data/effect-stills";
 import Layout from "../../layouts/Layout.astro";
 import { typeset } from "../../lib/content/typeset";
 import { effectMeta } from "../../lib/seo/meta";
+import LinkGroups from "../../components/site/LinkGroups.astro";
+import { siteLinks } from "../../lib/content/siteLinks";
 import "../../styles/effect-page.css";
 export const prerender = true;
 type Effect = CollectionEntry<"effects">["data"];
@@ -19,12 +21,16 @@ export async function getStaticPaths() {
   const all = await getCollection("effects");
   return all.map(({ id, data }) => {
     const linked = all.filter((item) => data.related.includes(item.id));
-    const siblings = all.filter((item) => item.id !== id && item.data.type === data.type);
+    // The siblings that follow this one, going round, so that every effect gets suggested.
+    const family = all.filter((item) => item.data.type === data.type);
+    const at = family.findIndex((item) => item.id === id);
+    const siblings = [...family.slice(at + 1), ...family.slice(0, at)];
     const related = [...new Set([...linked, ...siblings])].slice(0, 4).map((item) => item.data);
     return { params: { slug: data.slug }, props: { effect: data, related } };
   });
 }
 const { effect, related } = Astro.props;
+const links = (await siteLinks()).effect.get("/effets/" + effect.slug);
 const longest = Math.max(...effect.name.split(/[\s-]/).map((word) => word.length));
 const notes: Partial<Record<string, string>> = demoNotes;
 const note = effect.demo && notes[effect.slug];
@@ -96,6 +102,12 @@ const status = {
       <p>{typeset(effect.avoid)}</p>
     </aside>
   </div>
+  <LinkGroups
+    groups={[
+      { title: "Le chapitre qui va avec", links: links?.chapter ?? [] },
+      { title: "Les mots de cette fiche", links: links?.terms ?? [] },
+    ]}
+  />
   <CitedClips title="Tutoriels" clips={effect.tutorials} />
   <CitedClips title="Vu chez" clips={effect.examples} />
   <section class="effect-related" aria-labelledby="related-title">

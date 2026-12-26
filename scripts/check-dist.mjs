@@ -111,4 +111,16 @@ for (const file of files)
     const path = file === "/index.html" ? "/" : file.slice(0, -5);
     assert(routes.has(path), "Missing sitemap entry: " + path);
   }
+// No orphan: every page is linked from at least one other page.
+const linked = new Set();
+for (const path of routes)
+  for (const [, value] of read(pageFile(path)).matchAll(/<a\s[^>]*?href="([^"]+)"/g)) {
+    const { origin: host, pathname } = new URL(value, origin + path);
+    if (host === origin && pathname !== path) linked.add(pathname);
+  }
+assert.deepEqual(
+  [...routes].filter((path) => path !== "/" && !linked.has(path)),
+  [],
+  "Orphan pages",
+);
 console.log({ output, pages: routes.size, count, bytes: total });

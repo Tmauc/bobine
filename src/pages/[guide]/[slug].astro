@@ -4,11 +4,13 @@ import ChapterBand from "../../components/chapter/ChapterBand.astro";
 import MarginNotes from "../../components/chapter/MarginNotes.astro";
 import NextChapter from "../../components/chapter/NextChapter.astro";
 import Timeline from "../../components/chapter/Timeline.astro";
+import LinkGroups from "../../components/site/LinkGroups.astro";
 import SourceList from "../../components/SourceList.astro";
 import { guides } from "../../config/navigation";
 import Layout from "../../layouts/Layout.astro";
 import { renderChapter } from "../../lib/content/chapter";
 import { listChapters, type Chapter } from "../../lib/content/guides";
+import { siteLinks } from "../../lib/content/siteLinks";
 import "../../styles/reading.css";
 export const prerender = true;
 interface Props {
@@ -35,6 +37,7 @@ export async function getStaticPaths() {
 }
 const { chapter, body, next } = Astro.props;
 const { parts, references } = await renderChapter(body);
+const links = (await siteLinks()).chapter.get(chapter.href);
 ---
 
 <Layout
@@ -53,6 +56,12 @@ const { parts, references } = await renderChapter(body);
       </section>
     ))}
   </article>
+  <LinkGroups
+    groups={[
+      { title: "Effets liés à ce chapitre", links: links?.effects ?? [] },
+      { title: "Les mots du chapitre", links: links?.terms ?? [] },
+    ]}
+  />
   {next && <NextChapter chapter={next} />}
   {references.length > 0 && (
     <section class="chapter-sources pad">

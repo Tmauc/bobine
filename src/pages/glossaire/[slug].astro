@@ -6,6 +6,8 @@ import Layout from "../../layouts/Layout.astro";
 import { getSources } from "../../lib/content/sources";
 import { typeset } from "../../lib/content/typeset";
 import { termMeta } from "../../lib/seo/meta";
+import LinkGroups from "../../components/site/LinkGroups.astro";
+import { siteLinks } from "../../lib/content/siteLinks";
 export const prerender = true;
 type Term = CollectionEntry<"glossary">["data"];
 interface Props {
@@ -24,6 +26,7 @@ export async function getStaticPaths() {
 }
 const { entry, related } = Astro.props;
 const lookup = await getSources();
+const links = (await siteLinks()).term.get("/glossaire/" + entry.slug);
 ---
 
 <Layout {...termMeta(entry)}>
@@ -66,4 +69,11 @@ const lookup = await getSources();
       </>
     )}
   </article>
+  <LinkGroups
+    groups={[
+      { title: "Chapitres qui en parlent", links: links?.chapters ?? [] },
+      { title: "Effets qui s’en servent", links: links?.effects ?? [] },
+      { title: "À côté dans le glossaire", links: links?.neighbours ?? [] },
+    ]}
+  />
 </Layout>

@@ -1,0 +1,14 @@
+.link-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: var(--sp-7) var(--sp-6);
+  padding: var(--sp-7) var(--gut) var(--sp-8);
+}
+.link-groups h2 {
+  margin-bottom: var(--sp-4);
+  font-size: var(--fs-read);
+}
+.link-groups a {
+  display: inline-block;
+  padding-block: var(--sp-2);
+}

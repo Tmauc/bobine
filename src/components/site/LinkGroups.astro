@@ -1,0 +1,25 @@
+---
+import type { Link } from "../../lib/content/siteLinks";
+import "../../styles/link-groups.css";
+interface Props {
+  groups: { title: string; links: Link[] }[];
+}
+const groups = Astro.props.groups.filter(({ links }) => links.length > 0);
+---
+
+{groups.length > 0 && (
+  <div class="link-groups">
+    {groups.map(({ title, links }) => (
+      <section>
+        <h2>{title}</h2>
+        <ul>
+          {links.map(({ href, label }) => (
+            <li>
+              <a href={href}>{label}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+)}

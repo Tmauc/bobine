@@ -53,7 +53,7 @@ Les coupes ont été détectées automatiquement sur 47 vidéos longues. Dans 45
 
 - Des titres fins et blancs parfois illisibles. [Jack 15:20](https://youtu.be/Nnvzjy24_Uk?t=920)
 - Des scènes très sombres portées par le seul son. [Jack 8:00](https://youtu.be/tdAOxvETnbg?t=480)
-- Une même transition répétée.
+- Une même transition répétée à chaque changement de lieu.
 - Des bilans de fin trop longs. [Jack 33:20](https://youtu.be/u7qOHhde060?t=2000)
 
 ## Trois vidéos à voir en premier

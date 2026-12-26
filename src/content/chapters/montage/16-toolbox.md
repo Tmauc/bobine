@@ -52,7 +52,7 @@ Trié selon l'utilité. Les outils viennent de Jack et de la sélection Tools, j
 
 ## L'IA dans le montage
 
-Jack résume : automatiser environ 80 % et garder 20 % de goût. [Jack 0:20](https://youtu.be/M3oH5gITmsI?t=20) Il l'emploie pour créer des éléments visuels uniques [Jack 1:00](https://youtu.be/S9OYXrZ69rU?t=60), mais la déconseille pour trouver les idées. [Jack 28:40](https://youtu.be/kdEo0YxzmD8?t=1720)
+Jack résume : automatiser environ 80 % et garder 20 % de goût. [Jack 0:20](https://youtu.be/M3oH5gITmsI?t=20) Il l'emploie pour créer des éléments visuels uniques [Jack 1:00](https://youtu.be/S9OYXrZ69rU?t=60), mais il déconseille de s'en servir pour écrire à ta place quand tu écris déjà bien : les tournures sonnent « IA ». [Jack 29:00](https://youtu.be/kdEo0YxzmD8?t=1740)
 
 **À confier** : transcription, recherche dans les rushs, détourage, sous-titres, liste de contrôle.
 **À garder** : intention, choix des moments, rythme, dernière écoute.

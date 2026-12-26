@@ -83,7 +83,7 @@ Un bout de plan de quelques images entre deux B-rolls fait saccader. Jack cite u
 - Alterne parole, action, silence et musique.
 - Change la **valeur** de plan avant de changer la vitesse.
 - Ralentis avant un moment important.
-- Pour adapter une image à une phrase, une variation légère passe inaperçue : Jack utilise 104 % [Jack 14:00](https://youtu.be/5-OV-f82AQ0?t=840), ou 118 % et 91 % pour caler des gestes [Jack 23:40](https://youtu.be/5-OV-f82AQ0?t=1420).
+- Pour adapter une image à une phrase, une variation légère passe inaperçue : Jack accélère un segment à 118 % puis ralentit le suivant à 91 % pour caler chaque pompe sur l'autre. [Jack 23:40](https://youtu.be/5-OV-f82AQ0?t=1420)
 - Sur un face caméra, il ajoute un élément visuel environ toutes les 7 secondes. [Jack 4:00](https://youtu.be/2hgc2-rulco?t=240) C'est utile en tutoriel, trop agité pour un récit calme.
 
 ## Diagnostiquer un ventre mou

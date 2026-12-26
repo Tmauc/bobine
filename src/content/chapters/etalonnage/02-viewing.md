@@ -40,7 +40,7 @@ Une pièce blanche ou aux murs peints reflète sa propre couleur dans ton champ 
 
 ## Calibration : pourquoi une sonde est obligatoire
 
-Un écran sorti d'usine dérive toujours légèrement, et vieillit au fil des mois. La calibration consiste à mesurer ce que la dalle affiche réellement, puis à corriger l'écart. Chloé utilise une sonde de calibration (*colorimeter*) externe posée sur l'écran pour ramener les couleurs vers une cible précise. [Chloé 69:40](https://youtu.be/ITwIkrQQC7c?t=4180)
+Un écran sorti d'usine dérive toujours légèrement, et vieillit au fil des mois. La calibration consiste à mesurer ce que la dalle affiche réellement, puis à corriger l'écart. Chloé conseille d'acheter une sonde de calibration (*colorimeter*) pour ramener les couleurs de l'écran vers une cible précise adaptée à l'étalonnage. [Chloé 69:40](https://youtu.be/ITwIkrQQC7c?t=4180)
 
 1. Laisse l'écran chauffer 20 à 30 minutes avant la mesure.
 2. Coupe toute lumière parasite dans la pièce.

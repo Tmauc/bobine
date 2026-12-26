@@ -39,7 +39,7 @@ Chloé préfère **ColorSlice** au HSV au quotidien par rapidité, et réserve l
 Le rendu exact du canal 2 en **HSV** dépend de l'espace de travail actif de la timeline (et de la version de Resolve).
 
 ### 3. Courbes Hue vs Sat et Hue vs Lum (par teinte)
-Méthode que Chloé juge la moins pratique, mais universelle [Chloé 7:40](https://youtu.be/IwDWgUJqHCU?t=460). Palette **Curves** : sélectionne une teinte dans **Hue Vs Sat** pour augmenter sa saturation, puis la même teinte dans **Hue Vs Lum** pour abaisser sa luminosité [Chloé 8:40](https://youtu.be/IwDWgUJqHCU?t=520).
+Méthode que Chloé juge la moins pratique, à garder en secours si les autres techniques ne marchent pas. [Chloé 7:40](https://youtu.be/IwDWgUJqHCU?t=460) Palette **Curves** : sélectionne une teinte dans **Hue Vs Sat** pour augmenter sa saturation, puis la même teinte dans **Hue Vs Lum** pour abaisser sa luminosité [Chloé 8:40](https://youtu.be/IwDWgUJqHCU?t=520).
 
 ### 4. Chroma Warp (par teinte, Resolve 20+)
 Dans **Color Warper** > **Chroma Warp**, tire un point vers l'extérieur pour saturer une teinte et baisse **Exposure** pour la densifier simultanément [Chloé 9:40](https://youtu.be/IwDWgUJqHCU?t=580) [Chloé 10:00](https://youtu.be/IwDWgUJqHCU?t=600).

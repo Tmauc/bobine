@@ -61,7 +61,7 @@ Garde aussi en tête la cohérence du flux : si un plan est irrémédiablement a
 ## Erreurs de débutant à éviter
 
 - **Sursaturer les peaux** : c'est le défaut le plus courant relevé par Chloé, souvent copié des images très denses des réseaux sociaux, qui rend les visages orange. [Chloé 62:00](https://youtu.be/ITwIkrQQC7c?t=3720)
-- **Empiler les effets avant les bases** : miser sur des outils « brillants » (*Film Look Creator*, DCTLs) plutôt que sur les corrections primaires détourne des fondamentaux. [Chloé 20:20](https://youtu.be/1M2uPbBnBoE?t=1220)
+- **Empiler les effets avant les bases** : Chloé raconte qu'à ses débuts elle adorait les outils « brillants » comme les DCTL, puis qu'elle fait aujourd'hui presque tout avec les couleurs primaires. [Chloé 20:20](https://youtu.be/1M2uPbBnBoE?t=1220)
 - **Chercher une solution miracle** : aucune LUT ni aucun préréglage ne remplace la lecture de la scène. [Chloé 67:00](https://youtu.be/K96rqXEQfjs?t=4020)
 - **Juger un plan isolé** : un réglage flatteur sur une image figée peut casser le raccord avec le plan suivant.
 - **Mettre des rushes de banque vus partout dans un portfolio** : Chloé déconseille les clips Log d'Artgrid dans une bande démo (*showreel*), que les clients reconnaissent immédiatement. [Chloé 37:20](https://youtu.be/ITwIkrQQC7c?t=2240)

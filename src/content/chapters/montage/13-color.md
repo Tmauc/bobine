@@ -71,7 +71,7 @@ Un tableau qui transforme des couleurs en d'autres. Une **LUT technique** conver
 - **Power Window** : un masque de forme, avec bord doux et suivi. Assombrir les bords, éclaircir un visage. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7435961976095788320)
 - **Qualifier** : sélectionne une couleur. Peau, sable, vêtement trop vif. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7437802788257565984)
 - **Teinte contre teinte** (Hue vs Hue) : décale une seule teinte, par exemple un ciel. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7455317641788427525)
-- **Un détail qui attire l'œil** : Jack désature jusqu'à des chaussettes trop voyantes. [Jack 31:00](https://youtu.be/94zpDVGey-c?t=1860)
+- **Un raccord à cacher** : Jack désature des chaussettes rouges pour que le cycliste filmé ressemble à celui vu plus tôt dans la vidéo. [Jack 31:00](https://youtu.be/94zpDVGey-c?t=1860)
 - **Saturation douce** par un nœud en HSV, canal 2 seul. [TikTok @_mightymad](https://www.tiktok.com/@_mightymad/video/7448413375924604206)
 
 ## Le style de la sélection Inspiration

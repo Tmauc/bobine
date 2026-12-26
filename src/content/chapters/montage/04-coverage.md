@@ -74,7 +74,7 @@ Entrer dans le cadre, détails, lignes directrices, centré, plus haut, plus bas
 
 - **Filme le doute et le problème**, pas seulement la réussite. Montrer les failles attache au personnage. [Jack 7:40](https://youtu.be/YDOmFWMfZ4E?t=460)
 - **Note la situation de départ** avec un chiffre ou une image simple, pour pouvoir comparer à la fin. [Jack 12:40](https://youtu.be/5-OV-f82AQ0?t=760)
-- **Capte à chaud** : difficile au moment où ça va mal, mais c'est ce qui donne les meilleures séquences selon Jack.
+- **Capte à chaud** : difficile au moment où ça va mal, mais c'est souvent ce qui donne les meilleures séquences.
 - **Refilme des illustrations** après coup quand une idée manque d'image. [Jack 27:40](https://youtu.be/94zpDVGey-c?t=1660)
 
 ## Matériel : le strict utile

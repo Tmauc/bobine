@@ -53,7 +53,7 @@ Avancer deux fils en alternance : une action et son explication, un atelier et l
 Qui raconte, et que sait cette personne ? Choisis-le volontairement. [Jack 5:40](https://youtu.be/YDOmFWMfZ4E?t=340)
 
 ### Jalons (story beats)
-De petits indices semés dès l'ouverture : un regard, une phrase, un aperçu. Chacun est léger, mais leur somme donne envie de voir la suite.
+De petits indices semés dès l'ouverture : un regard, une phrase, un aperçu. Chacun est léger, mais leur somme donne envie de voir la suite. [Jack 15:20](https://youtu.be/5-OV-f82AQ0?t=920)
 
 ### Mise en place et paiement (setup / payoff)
 Montrer discrètement un élément au début, l'utiliser à la fin. Jack parle aussi de cacher un indice en plein jour. [Jack 20:00](https://youtu.be/94zpDVGey-c?t=1200)

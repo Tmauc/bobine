@@ -25,7 +25,7 @@ Objectif : transformer un plan de jour en nuit bleutée morose et texturée. Chl
    - Branche basse : `BLANCS` (`Power Window` sur les blancs trop vifs, `HDR Highlight Exp` négatif).
 4. En série après le mixer, ajoute `B&W` (`RGB Mixer` > `Monochrome` coché, opacité `Key Output` autour de `0.474`) pour creuser le contraste façon bichromie froide. [Chloé 6:40](https://youtu.be/oF9vfGS9uMY?t=400) [Chloé 7:00](https://youtu.be/oF9vfGS9uMY?t=420)
 5. Ajoute `BLEU` (`RGB Mixer` non monochrome) pour doser la teinte froide et corriger si besoin l'excès de cyan en remontant légèrement la chaîne rouge. [Chloé 11:20](https://youtu.be/oF9vfGS9uMY?t=680)
-6. Termine avec une LUT douce désaturante *(Chloé utilise sa propre LUT gratuite `Bangkok DWG`, plus discrète qu'un gros `Kodak 2383`)* et un `Film Look Creator` en mode `Clean Slate` (`Bleach Bypass` modéré + `Grain`). [Chloé 9:00](https://youtu.be/oF9vfGS9uMY?t=540)
+6. Termine avec un `Film Look Creator` en mode `Clean Slate` (`Bleach Bypass` modéré + `Grain`). [Chloé 9:00](https://youtu.be/oF9vfGS9uMY?t=540) *(Chloé pose sa LUT gratuite `Bangkok`, plus discrète qu'un gros `Kodak 2383`, au début de l'étalonnage et pas à la fin.)* [Chloé 2:40](https://youtu.be/oF9vfGS9uMY?t=160)
 
 ## 2. Horreur : blockbuster vs *elevated horror*
 

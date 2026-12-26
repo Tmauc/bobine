@@ -45,7 +45,7 @@ La main ferme un plan et en ouvre un autre. Simple, à garder pour un moment imp
 
 - **Fondu enchaîné** (cross dissolve) : temps qui passe, douceur. Pas entre deux morceaux d'un même face caméra, où l'on voit la coupe à travers. [Jack 4:40](https://youtu.be/kdEo0YxzmD8?t=280)
 - **Fondu au noir** (fade to black) : fin de chapitre.
-- **Fuite de lumière** (light leak), **brûlure de pellicule** (film burn) : souvenir. Vite répétitif : dans une capsule de Jack, le même flash rose revient cinq fois.
+- **Fuite de lumière** (light leak), **brûlure de pellicule** (film burn) : souvenir. Vite répétitif si le même flash revient à chaque changement de lieu.
 - **Glitch** : numérique, futuriste. **Super 8** : archives, nostalgie. [Jack 0:40](https://youtu.be/S9OYXrZ69rU?t=40)
 - **Clignotement** (flicker) : des fragments du plan B sur le plan A, calés sur un son. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7442666794013216055)
 
@@ -94,7 +94,7 @@ Plusieurs plans fixes, du large au serré, emboîtés dans Fusion. [TikTok @etie
 
 ## Plusieurs images à la fois
 
-- **Incrustation** (picture-in-picture, PiP) : montre une preuve pendant qu'on raconte. Une vidéo verticale bordée d'une couleur constante est plus propre que des bandes noires.
+- **Incrustation** (picture-in-picture, PiP) : montre une preuve pendant qu'on raconte. Une vidéo verticale bordée d'une couleur constante est plus propre que des bandes noires. [Jack 2:40](https://youtu.be/n1SGGcNGxnA?t=160)
 - **Écran partagé** (split screen) : comparer, ou séparer deux chapitres en cinq secondes.
 - **Cadre arrondi** sur fond noir : signature fréquente dans la collection Inspiration, à garder constante. [TikTok @amryraw](https://www.tiktok.com/@amryraw/video/7430885464502062369)
 

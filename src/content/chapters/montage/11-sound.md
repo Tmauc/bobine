@@ -34,10 +34,10 @@ Méthode en trois couches ambiance, foley, artificiel : [TikTok @ckstudiio](http
 - Couper **sur** chaque temps devient vite mécanique. Place les moments importants sur les temps forts et laisse les autres vivre.
 - Remonte le morceau **sur les mesures** pour l'adapter à ta durée. [Jack 1:20](https://youtu.be/YDOmFWMfZ4E?t=80)
 - Fais coïncider le drop avec l'**émotion**, qui n'est pas toujours l'événement attendu. [Jack 38:20](https://youtu.be/94zpDVGey-c?t=2300)
-- Ne laisse pas une seule musique épique sur toute la vidéo : garde-la pour le sommet. [Jack 15:00](https://youtu.be/5-OV-f82AQ0?t=900)
+- Évite une musique épique sur toute une longue séquence : garde-la pour les dernières secondes les plus intenses, comme Jack le fait sur les dernières répétitions. [Jack 15:00](https://youtu.be/5-OV-f82AQ0?t=900)
 
 ### Couper la musique
-Le geste le plus fort est parfois le silence. Jack la coupe net quand on revient au terrain. Même procédé avant une scène tendue. [Jack 5:00](https://youtu.be/tdAOxvETnbg?t=300)
+Le geste le plus fort est parfois le silence : couper net la musique quand on revient au terrain. Le même geste prépare une scène tendue. [Jack 5:00](https://youtu.be/tdAOxvETnbg?t=300)
 
 ### Finir un morceau
 - **Réverbération** : la dernière note résonne, plus élégante qu'un fondu. [Jack 1:20](https://youtu.be/YDOmFWMfZ4E?t=80) [TikTok @multiply.sound](https://www.tiktok.com/@multiply.sound/video/7437918341232102686)

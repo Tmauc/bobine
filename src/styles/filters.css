@@ -8,6 +8,10 @@
   padding: var(--sp-3) var(--gut);
   background: var(--page);
 }
+/* A fieldset refuses to be narrower than its content by default, so it would never scroll. */
+.filter-types {
+  min-inline-size: 0;
+}
 .filter-types,
 .filter-more {
   display: flex;
@@ -52,6 +56,16 @@
   color: var(--muted);
 }
 
+/* The filters stick to the top: focus must land below them. */
+html:has(#filters) {
+  scroll-padding-top: 9rem;
+}
+/* On a short window, zoomed in or not, they would hide most of the wall. */
+@media (max-height: 30rem) {
+  .filters {
+    position: static;
+  }
+}
 @media (max-width: 45rem) {
   .filter-types {
     flex-wrap: nowrap;

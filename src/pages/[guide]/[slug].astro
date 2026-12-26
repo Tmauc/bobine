@@ -12,6 +12,7 @@ import { renderChapter } from "../../lib/content/chapter";
 import { listChapters, type Chapter } from "../../lib/content/guides";
 import { siteLinks } from "../../lib/content/siteLinks";
 import "../../styles/reading.css";
+import { mentionsStudio } from "../../lib/studio/areas";
 export const prerender = true;
 interface Props {
   chapter: Chapter;
@@ -39,6 +40,9 @@ const { chapter, body, next } = Astro.props;
 const { parts, references } = await renderChapter(body);
 const links = (await siteLinks()).chapter.get(chapter.href);
 ---
+const studio = mentionsStudio(body)
+  ? [{ href: "/gratuit-ou-studio", label: "Ce qui est gratuit, ce qui demande Studio" }]
+  : [];
 
 <Layout
   title={chapter.seoTitle ?? `${chapter.title}, ${guides[chapter.section]}`}
@@ -64,6 +68,7 @@ const links = (await siteLinks()).chapter.get(chapter.href);
     ]}
   />
   {next && <NextChapter chapter={next} />}
+      { title: "Gratuit ou Studio", links: studio },
   {references.length > 0 && (
     <section class="chapter-sources pad">
       <h2>Sources du chapitre</h2>

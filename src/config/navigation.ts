@@ -6,6 +6,7 @@ export const references = {
   createurs: "Créateurs",
   ressources: "Ressources",
   recherche: "Recherche",
+  "gratuit-ou-studio": "Gratuit ou Studio",
 };
 export const information = {
   sources: "Sources",

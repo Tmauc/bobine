@@ -1,0 +1,102 @@
+---
+import { getCollection } from "astro:content";
+import freeWays from "../../data/studio-free-ways.json" with { type: "json" };
+import { fold } from "../../lib/search/match";
+import { areaOf, areas } from "../../lib/studio/areas";
+import "../../styles/filters.css";
+
+const ways: Partial<Record<string, { text: string; href: string }>> = freeWays;
+/** The two sentences most functions carry. The page says them once, above the table. */
+const USUAL = /^(Mention « Studio Version Only »|Décrit dans le manuel 21 sans la mention)/;
+const rows = (await getCollection("resolve-features"))
+  .map(({ id, data }) => ({ id, ...data, area: areaOf(id, data.sources[0]?.page ?? 0) }))
+  .sort((a, b) => a.name.localeCompare(b.name, "fr"));
+---
+
+<form class="filters" id="feature-filters" aria-label="Filtrer les fonctions">
+  <input
+    type="search"
+    name="q"
+    aria-label="Chercher une fonction, en français ou en anglais"
+    placeholder="Magic mask, grain, sous-titres…"
+    autocomplete="off"
+    spellcheck="false"
+  />
+  <div class="filter-more">
+    <select name="area" aria-label="Page de Resolve">
+      <option value="">Toute page</option>
+      {Object.entries(areas).map(([key, label]) => (
+        <option value={key}>{label}</option>
+      ))}
+    </select>
+    <fieldset class="filter-types">
+      <legend class="sr-only">Version</legend>
+      {[
+        ["", "Tout"],
+        ["free", "Gratuit"],
+        ["studio", "Studio"],
+      ].map(([value, label]) => (
+        <label class="btn">
+          <input type="radio" name="version" value={value} checked={value === ""} />
+          {label}
+        </label>
+      ))}
+    </fieldset>
+    <button type="reset" class="btn">
+      Réinitialiser
+    </button>
+    <p id="feature-count" aria-live="polite">
+      {rows.length} fonctions
+    </p>
+  </div>
+</form>
+<table id="features" class="features">
+  <caption class="sr-only">Fonctions de DaVinci Resolve, gratuites ou réservées à Studio</caption>
+  <thead>
+    <tr>
+      <th scope="col">Fonction</th>
+      <th scope="col">Page</th>
+      <th scope="col">Version</th>
+      <th scope="col">Source</th>
+      <th scope="col">Et sans Studio ?</th>
+    </tr>
+  </thead>
+  <tbody>
+    {rows.map((row) => (
+      <tr
+        data-text={fold(`${row.name} ${row.nameEn}`)}
+        data-area={row.area}
+        data-version={row.availability}
+      >
+        <th scope="row">
+          {row.name}
+          {row.nameEn !== row.name && <span lang="en">{row.nameEn}</span>}
+          {!USUAL.test(row.note) && <small>{row.note}</small>}
+        </th>
+        <td data-label="Page">{areas[row.area]}</td>
+        <td data-label="Version">
+          <b class={row.availability}>{row.availability === "studio" ? "Studio" : "Gratuit"}</b>
+        </td>
+        <td data-label="Source">
+          {row.sources.map((source) => (
+            <a href={source.url}>
+              {source.url.includes("UserManual") ? "Manuel" : "Liste Studio"} {source.version}, p.{" "}
+              {source.page}
+            </a>
+          ))}
+        </td>
+        <td data-label={ways[row.id] ? "Sans Studio" : undefined}>
+          {ways[row.id] && <a href={ways[row.id]?.href}>{ways[row.id]?.text}</a>}
+        </td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+<p id="feature-empty" class="features-empty" hidden>
+  Aucune fonction ne correspond. Essaie le nom anglais. Une fonction absente de la table n’est pas
+  forcément gratuite.
+</p>
+<script>
+  import { mountFeatureTable } from "../../lib/studio/mount";
+  mountFeatureTable();
+</script>

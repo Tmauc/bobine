@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 
-for (const route of ["/labo", "/recherche?q=fondu", "/effets/coupe-en-j"]) {
+for (const route of ["/labo", "/recherche?q=fondu", "/effets/coupe-en-j", "/gratuit-ou-studio"]) {
   test(`${route} has 0 WCAG 2.2 AA violations and no horizontal overflow`, async ({ page }) => {
     await page.goto(route, { waitUntil: "load" });
     await expect(page.locator("main h1")).toHaveCount(1);
@@ -78,4 +78,18 @@ test("finds an English term and redirects the old glossary chapters", async ({ p
   await expect(page.locator(".search-hit").first()).toBeVisible();
   await page.goto("/montage/glossaire");
   await expect(page).toHaveURL(/\/glossaire$/);
+});
+
+test("filters the Studio table from the keyboard and redirects the old address", async ({
+  page,
+}) => {
+  await page.goto("/agents/fonctions-resolve");
+  await expect(page).toHaveURL(/\/gratuit-ou-studio$/);
+  await page.getByRole("searchbox", { name: /Chercher une fonction/ }).fill("magic mask");
+  await expect(page.locator("#feature-count")).toHaveText("1 fonction");
+  await page.getByRole("button", { name: "Réinitialiser" }).press("Enter");
+  await expect(page.locator("#feature-count")).toHaveText("112 fonctions");
+  await page.getByRole("radio", { name: "Gratuit" }).focus();
+  await page.keyboard.press("Space");
+  await expect(page.locator("#features tbody tr:visible")).toHaveCount(15);
 });

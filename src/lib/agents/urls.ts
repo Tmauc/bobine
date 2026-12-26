@@ -6,7 +6,13 @@ export const markdownPath = (path: string) => (path === "/" ? "/index.md" : path
 const TWINNED =
   /^\/(?:(?:montage|etalonnage|effets|glossaire|createurs)(?:\/[^/]+)?|sources|agents)?$/;
 
+/** Pages whose Markdown twin lives under another address. */
+const ELSEWHERE: Partial<Record<string, string>> = {
+  "/gratuit-ou-studio": "/agents/fonctions-resolve.md",
+};
+
 /** The Markdown twin of an HTML page, when it has one. */
 export function markdownTwin(path: string) {
+  if (ELSEWHERE[path]) return ELSEWHERE[path];
   return TWINNED.test(path || "/") ? markdownPath(path || "/") : undefined;
 }

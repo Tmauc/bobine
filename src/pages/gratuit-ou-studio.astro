@@ -1,0 +1,56 @@
+---
+import PageBand from "../components/site/PageBand.astro";
+import FeatureTable from "../components/studio/FeatureTable.astro";
+import { answers, PRICE, verdicts } from "../data/studio-answers";
+import Layout from "../layouts/Layout.astro";
+import { typeset } from "../lib/content/typeset";
+import "../styles/studio.css";
+export const prerender = true;
+---
+
+<Layout
+  title="DaVinci Resolve gratuit ou Studio : ai-je besoin de Studio ?"
+  description="La réponse selon ce que tu veux faire, puis la table des fonctions de DaVinci Resolve, gratuites ou Studio, avec la page du manuel."
+>
+  <PageBand title="Gratuit ou Studio" size="h1">
+    <p>
+      Pour débuter, la version gratuite suffit presque toujours. Studio sert à quelques outils
+      précis. Commence sans payer, et n’achète que le jour où l’un d’eux te manque.
+    </p>
+  </PageBand>
+  <section class="studio-answers" aria-labelledby="answers-title">
+    <h2 id="answers-title">Ai-je besoin de Studio ?</h2>
+    <ul>
+      {answers.map(({ need, verdict, text, links }) => (
+        <li>
+          <p class:list={["verdict", verdict]}>{verdicts[verdict]}</p>
+          <h3>{typeset(need)}</h3>
+          <p>{typeset(text)}</p>
+          {links.map(({ href, label }) => (
+            <a href={href}>{label}</a>
+          ))}
+        </li>
+      ))}
+    </ul>
+    <p class="studio-price">
+      DaVinci Resolve Studio est affiché à <a href={PRICE.euros.url}>{PRICE.euros.label}</a> sur la
+      page en français de Blackmagic, et à <a href={PRICE.dollars.url}>{PRICE.dollars.label}</a> sur
+      la page en anglais. Relevé le {PRICE.checked}.
+    </p>
+  </section>
+  <section aria-labelledby="table-title">
+    <div class="features-head">
+      <h2 id="table-title">Fonction par fonction</h2>
+      <p>
+        Sauf précision, «&nbsp;Studio&nbsp;» veut dire que le manuel 21 porte la mention
+        «&nbsp;Studio Version Only&nbsp;», et «&nbsp;Gratuit&nbsp;» qu’il décrit la fonction sans
+        elle (certaines options peuvent différer). La liste est partielle. La page de Resolve est
+        celle de la partie du manuel qui décrit la fonction.
+      </p>
+      <p>
+        <a href="/agents/fonctions-resolve.md">La même table en Markdown, pour un agent</a>
+      </p>
+    </div>
+    <FeatureTable />
+  </section>
+</Layout>

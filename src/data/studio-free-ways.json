@@ -1,0 +1,110 @@
+{
+  "ai-animated-subtitles": {
+    "text": "Des titres Text+ placés à la main",
+    "href": "/effets/sous-titres-dynamiques-courts"
+  },
+  "ai-audio-assistant": {
+    "text": "La chaîne de nettoyage à la main",
+    "href": "/montage/nettoyer-une-voix-dans-fairlight"
+  },
+  "audio-classification": {
+    "text": "Ranger ses sons à la main",
+    "href": "/montage/organiser-et-derusher"
+  },
+  "audio-transcription": {
+    "text": "Structurer l’entretien sur papier",
+    "href": "/montage/monter-une-interview"
+  },
+  "beat-detector": {
+    "text": "Poser les marqueurs à l’oreille",
+    "href": "/montage/monter-un-clip-musical"
+  },
+  "beauty": { "text": "Adoucir avec Midtone Detail", "href": "/etalonnage/texture" },
+  "dcp": {
+    "text": "Essai d’easyDCP, avec des limites, ou un laboratoire",
+    "href": "/etalonnage/livrer-web-client-festival"
+  },
+  "deband": { "text": "Pousser moins les dégradés", "href": "/etalonnage/etalonner-un-clip" },
+  "dialogue-separator": {
+    "text": "Réduire le bruit autour de la voix",
+    "href": "/montage/nettoyer-une-voix-dans-fairlight"
+  },
+  "dolby-vision": { "text": "Livrer en SDR", "href": "/etalonnage/hdr-comprendre-avant-de-livrer" },
+  "face-refinement": { "text": "Adoucir avec Midtone Detail", "href": "/etalonnage/texture" },
+  "false-color": {
+    "text": "Lire l’exposition sur les scopes",
+    "href": "/etalonnage/lire-les-scopes"
+  },
+  "film-grain": { "text": "Un scan de grain posé en incrustation", "href": "/etalonnage/texture" },
+  "film-look-creator": {
+    "text": "Courbes et LUT fournies avec Resolve",
+    "href": "/etalonnage/construire-un-look"
+  },
+  "halation": {
+    "text": "La recette à la main, ou l’effet Glow",
+    "href": "/etalonnage/halation-et-grain"
+  },
+  "hdr-grading": { "text": "Livrer en SDR", "href": "/etalonnage/hdr-comprendre-avant-de-livrer" },
+  "intellisearch": {
+    "text": "Noter et ranger ses rushs",
+    "href": "/montage/organiser-et-derusher"
+  },
+  "intellitrack-point-tracker": {
+    "text": "Le Tracker de la page Color",
+    "href": "/etalonnage/suivre-isoler-incruster"
+  },
+  "magic-mask": {
+    "text": "Une fenêtre suivie, large et douce",
+    "href": "/etalonnage/suivre-isoler-incruster"
+  },
+  "multicam-smartswitch": {
+    "text": "Couper au clavier pendant la lecture",
+    "href": "/montage/monter-a-plusieurs-cameras"
+  },
+  "noise-reduction-effect": {
+    "text": "Pas d’équivalent : exposer juste au tournage",
+    "href": "/montage/exposition-et-reglages-camera"
+  },
+  "relight": {
+    "text": "Une Power Window et les roues HDR",
+    "href": "/etalonnage/les-corrections-locales"
+  },
+  "remove-silence": {
+    "text": "Couper à la main sur la page Edit",
+    "href": "/montage/la-page-edit-en-profondeur"
+  },
+  "sharpen": { "text": "La palette Blur / Sharpen", "href": "/etalonnage/texture" },
+  "sharpen-edges": { "text": "La palette Blur / Sharpen", "href": "/etalonnage/texture" },
+  "smart-reframe": {
+    "text": "Position, Zoom et images clés",
+    "href": "/montage/monter-pour-l-ecran-vertical"
+  },
+  "soften-and-sharpen": { "text": "La palette Blur / Sharpen", "href": "/etalonnage/texture" },
+  "spatial-noise-reduction": {
+    "text": "Pas d’équivalent : exposer juste au tournage",
+    "href": "/montage/exposition-et-reglages-camera"
+  },
+  "speech-generator": {
+    "text": "Enregistrer sa propre voix",
+    "href": "/montage/la-voix-off-et-la-parole"
+  },
+  "speed-warp": { "text": "Optical Flow", "href": "/montage/ralentis-et-rampes-propres" },
+  "subtitles-from-audio": {
+    "text": "Des titres Text+ placés à la main",
+    "href": "/effets/sous-titres-dynamiques-courts"
+  },
+  "temporal-noise-reduction": {
+    "text": "Pas d’équivalent : exposer juste au tournage",
+    "href": "/montage/exposition-et-reglages-camera"
+  },
+  "texture-pop": { "text": "Midtone Detail", "href": "/etalonnage/texture" },
+  "ultranr-noise-reduction": {
+    "text": "Pas d’équivalent : exposer juste au tournage",
+    "href": "/montage/exposition-et-reglages-camera"
+  },
+  "ultrasharpen": { "text": "La palette Blur / Sharpen", "href": "/etalonnage/texture" },
+  "voice-isolation": {
+    "text": "Noise Reduction et Dialogue Leveler",
+    "href": "/montage/nettoyer-une-voix-dans-fairlight"
+  }
+}

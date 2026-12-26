@@ -31,6 +31,7 @@ export default defineConfig({
   // Cloudflare KV session driver and a SESSION KV namespace gets provisioned at deploy.
   session: false,
   redirects: {
+    "/agents/fonctions-resolve": "/gratuit-ou-studio",
     "/montage/glossaire": "/glossaire",
     "/etalonnage/glossaire": "/glossaire",
   },

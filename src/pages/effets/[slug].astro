@@ -10,6 +10,7 @@ import { typeset } from "../../lib/content/typeset";
 import { effectMeta } from "../../lib/seo/meta";
 import LinkGroups from "../../components/site/LinkGroups.astro";
 import { siteLinks } from "../../lib/content/siteLinks";
+import { mentionsStudio } from "../../lib/studio/areas";
 import "../../styles/effect-page.css";
 export const prerender = true;
 type Effect = CollectionEntry<"effects">["data"];
@@ -88,6 +89,12 @@ const status = {
         <br />
         {effect.studioOnly ? "Studio uniquement" : "Fonctionne en version gratuite"}
         <br />
+        {mentionsStudio(JSON.stringify(effect)) && (
+          <>
+            <a href="/gratuit-ou-studio">Ce que Studio ajoute</a>
+            <br />
+          </>
+        )}
         {status}
       </p>
       <h2>Quand l’utiliser</h2>

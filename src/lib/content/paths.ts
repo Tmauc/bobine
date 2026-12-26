@@ -7,6 +7,7 @@ async function collectPaths() {
   for (const { href } of await listChapters()) pages.push(href);
   for (const [collection, path] of [
     ["effects", "effets"],
+    ["workshops", "ateliers"],
     ["glossary", "glossaire"],
     ["creators", "createurs"],
   ] as const) {

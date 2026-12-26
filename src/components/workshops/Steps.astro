@@ -1,0 +1,65 @@
+---
+import { typeset } from "../../lib/content/typeset";
+import type { Workshop } from "../../lib/content/workshops";
+import MenuText from "./MenuText.astro";
+interface Props {
+  workshop: Workshop;
+}
+const { slug, steps } = Astro.props.workshop;
+const manual =
+  "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=";
+---
+
+<section
+  class="workshop-block"
+  aria-labelledby="steps-title"
+  data-route={"atelier-" + slug}
+  data-unit="étapes faites"
+>
+  <div class="route-progress">
+    <h2 id="steps-title">Les étapes</h2>
+    <p id="route-count" aria-live="polite">
+      {steps.length} étapes
+    </p>
+    <button type="button" class="btn" id="route-clear" disabled>
+      Effacer ma progression
+    </button>
+    <ol class="route-track" aria-hidden="true">
+      {steps.map((_, index) => (
+        <li data-clip={String(index)} style="--length:1" />
+      ))}
+    </ol>
+  </div>
+  <ol class="workshop-steps">
+    {steps.map((step, index) => (
+      <li>
+        <h3>
+          <span>{index + 1}</span> {typeset(step.title)}
+        </h3>
+        <ol>
+          {step.actions.map((action) => (
+            <li>
+              <MenuText text={action} />
+            </li>
+          ))}
+        </ol>
+        <p class="workshop-see">
+          <b>Tu dois voir</b>
+          <span>
+            <MenuText text={step.see} />
+          </span>
+        </p>
+        <p class="workshop-links">
+          {step.chapter && <a href={step.chapter.href}>Chapitre : {step.chapter.title}</a>}
+          {step.pages.map((page) => (
+            <a href={manual + page}>Manuel 21, p. {page}</a>
+          ))}
+        </p>
+        <label class="route-check">
+          <input type="checkbox" value={String(index)} disabled />
+          Fait <span class="sr-only">: {step.title}</span>
+        </label>
+      </li>
+    ))}
+  </ol>
+</section>

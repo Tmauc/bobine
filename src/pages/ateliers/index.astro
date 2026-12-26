@@ -1,0 +1,20 @@
+---
+import PageBand from "../../components/site/PageBand.astro";
+import WorkshopList from "../../components/workshops/WorkshopList.astro";
+import Layout from "../../layouts/Layout.astro";
+import { listWorkshops } from "../../lib/content/workshops";
+import "../../styles/workshop.css";
+export const prerender = true;
+const workshops = await listWorkshops();
+const description =
+  "Huit projets à faire dans DaVinci Resolve gratuit, avec des plans libres ou filmés chez toi, des étapes à cocher et des critères pour juger le résultat.";
+---
+
+<Layout title="Ateliers DaVinci Resolve à faire chez toi" description={description}>
+  <PageBand title="Ateliers" text={description}>
+    <p>Aucun atelier n’a encore été essayé dans Resolve : un menu peut différer chez toi.</p>
+  </PageBand>
+  <section class="workshop-index pad" aria-label="Les ateliers, du plus simple au plus demandant">
+    <WorkshopList workshops={workshops} detailed />
+  </section>
+</Layout>

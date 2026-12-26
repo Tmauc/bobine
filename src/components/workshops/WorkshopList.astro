@@ -1,0 +1,36 @@
+---
+import { LEVELS, type Workshop } from "../../lib/content/workshops";
+import { typeset } from "../../lib/content/typeset";
+import Still from "../site/Still.astro";
+import "../../styles/workshop-list.css";
+interface Props {
+  workshops: Workshop[];
+  /** A picture and the promised result on each row. */
+  detailed?: boolean;
+}
+const { workshops, detailed = false } = Astro.props;
+---
+
+<ul class:list={["workshop-list", detailed && "workshop-list-detailed"]}>
+  {workshops.map((item) => (
+    <li data-section={item.section}>
+      {detailed && (
+        <a class="workshop-picture" href={item.href} tabindex="-1" aria-hidden="true">
+          <Still id={item.still} sizes="(max-width: 45rem) 100vw, 20rem" />
+        </a>
+      )}
+      <div>
+        <h3>
+          <a class="big-link" href={item.href}>
+            {typeset(item.title)}
+          </a>
+        </h3>
+        {detailed && <p>{typeset(item.result)}</p>}
+        <p class="workshop-meta">
+          {item.section === "montage" ? "Montage" : "Étalonnage"},{" "}
+          {LEVELS[item.level - 1]?.toLowerCase()}, {typeset(item.duration)}
+        </p>
+      </div>
+    </li>
+  ))}
+</ul>

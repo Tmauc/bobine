@@ -1,0 +1,76 @@
+---
+import { typeset } from "../../lib/content/typeset";
+import type { Workshop } from "../../lib/content/workshops";
+interface Props {
+  workshop: Workshop;
+}
+const { gear, downloads, shooting } = Astro.props.workshop;
+const date = (day: string) => new Date(day).toLocaleDateString("fr-FR", { dateStyle: "long" });
+const external = (href: string) => href.startsWith("https:");
+---
+
+<section class="workshop-block" aria-labelledby="gear-title">
+  <h2 id="gear-title">Avant de commencer</h2>
+  <ul class="workshop-gear">
+    {gear.map((item) => (
+      <li>{typeset(item)}</li>
+    ))}
+  </ul>
+</section>
+
+{downloads.length > 0 && (
+  <section class="workshop-block" aria-labelledby="files-title">
+    <h2 id="files-title">Les fichiers</h2>
+    <p>
+      Tu les télécharges chez leur éditeur. La lecture par Resolve gratuit sur Mac et Windows est
+      vérifiée dans la{" "}
+      <a href="https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf">
+        liste des codecs de Blackmagic
+      </a>
+      .
+    </p>
+    <ul class="workshop-files">
+      {downloads.map((item) => (
+        <li>
+          <h3>{typeset(item.name)}</h3>
+          <p>
+            <b>{typeset(item.use)}.</b> {item.author}, {item.license}
+          </p>
+          <p>
+            {typeset(item.format)}. {typeset(item.size)}.
+          </p>
+          <p>{typeset(item.terms)}</p>
+          <p class="workshop-links">
+            <a class="btn" href={item.file} download={external(item.file) ? undefined : true}>
+              Télécharger <span class="sr-only">: {item.name}</span>
+            </a>
+            <a href={item.page}>
+              Page de l’éditeur <span class="sr-only">de {item.name}</span>
+            </a>
+            <span>Vérifié le {date(item.checked)}</span>
+          </p>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+{shooting && (
+  <section class="workshop-block" aria-labelledby="shots-title">
+    <h2 id="shots-title">La liste des plans</h2>
+    <p>{typeset(shooting.intro)}</p>
+    <ol class="workshop-shots">
+      {shooting.shots.map((shot) => (
+        <li>
+          <b>{typeset(shot.name)}</b>
+          <span>{typeset(shot.action)}</span>
+          <span>{typeset(`${shot.seconds} s`)}</span>
+        </li>
+      ))}
+    </ol>
+    <p class="workshop-note">
+      Si ton téléphone filme : 1080p, 25 ou 30 images par seconde, H.264, HDR désactivé. Sur iPhone,
+      choisis Réglages, Appareil photo, Formats, Le plus compatible.
+    </p>
+  </section>
+)}

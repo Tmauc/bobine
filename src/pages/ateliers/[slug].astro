@@ -1,0 +1,120 @@
+---
+import Still from "../../components/site/Still.astro";
+import Materials from "../../components/workshops/Materials.astro";
+import MenuText from "../../components/workshops/MenuText.astro";
+import Steps from "../../components/workshops/Steps.astro";
+import WorkshopList from "../../components/workshops/WorkshopList.astro";
+import { goals } from "../../data/goals";
+import Layout from "../../layouts/Layout.astro";
+import { typeset } from "../../lib/content/typeset";
+import { LEVELS, listWorkshops, type Workshop } from "../../lib/content/workshops";
+import "../../styles/chapter-band.css";
+import "../../styles/route.css";
+import "../../styles/workshop.css";
+export const prerender = true;
+interface Props {
+  workshop: Workshop;
+  next: Workshop[];
+}
+export async function getStaticPaths() {
+  const all = await listWorkshops();
+  return all.map((workshop, index) => ({
+    params: { slug: workshop.slug },
+    // The two that follow, wrapping at the end.
+    props: { workshop, next: [1, 2].flatMap((step) => all[(index + step) % all.length] ?? []) },
+  }));
+}
+const { workshop, next } = Astro.props;
+const { title, result, section, level, duration, troubleshooting, criteria, harder } = workshop;
+const routes = goals.filter(({ slug }) => workshop.routes.includes(slug));
+const longest = Math.max(...title.split(/[\s-]/).map((word) => word.length));
+---
+
+<Layout
+  title={`${title}, atelier DaVinci Resolve`}
+  description={workshop.description}
+  subject={{ heading: title, type: "TechArticle", modified: workshop.updated }}
+>
+  <div class="route workshop" data-section={section}>
+    <header class="chapter-band" style={`--chars:${longest}`}>
+      <div>
+        <h1>{typeset(title)}</h1>
+        <ul>
+          <li>
+            <a href="/ateliers">Atelier {workshop.order}</a>
+          </li>
+          <li>{LEVELS[level - 1]}</li>
+          <li>Durée estimée : {typeset(duration)}</li>
+        </ul>
+      </div>
+      <Still id={workshop.still} eager sizes="(max-width: 60rem) 100vw, 50vw" />
+    </header>
+    <div class="workshop-intro">
+      <p class="workshop-result">{typeset(result)}</p>
+      <p>
+        Cet atelier n’a pas encore été essayé dans DaVinci Resolve : les gestes viennent du manuel
+        21 et un menu peut différer chez toi.
+      </p>
+      <button type="button" class="btn" id="workshop-print">
+        Imprimer la fiche
+      </button>
+    </div>
+    <Materials workshop={workshop} />
+    <Steps workshop={workshop} />
+    <section class="workshop-block" aria-labelledby="trouble-title">
+      <h2 id="trouble-title">Si ça ne marche pas</h2>
+      <dl class="workshop-trouble">
+        {troubleshooting.map(({ problem, fix }) => (
+          <div>
+            <dt>{typeset(problem)}</dt>
+            <dd>
+              <MenuText text={fix} />
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+    <section class="route-exercise" aria-labelledby="judge-title">
+      <div>
+        <h2 id="judge-title">Juge ton résultat</h2>
+        <p>
+          Coche seulement ce que tu vois ou entends vraiment. Ces cases ne sont pas enregistrées.
+        </p>
+        <ul class="workshop-criteria">
+          {criteria.map((line) => (
+            <li>
+              <label>
+                <input type="checkbox" />
+                <span>{typeset(line)}</span>
+              </label>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h2>
+          <small>Plus difficile</small> {typeset(harder.title)}
+        </h2>
+        <p>{typeset(harder.text)}</p>
+      </div>
+    </section>
+    <nav class="route-others" aria-labelledby="next-title">
+      <h2 id="next-title">Ensuite</h2>
+      {routes.length > 0 && (
+        <p class="workshop-links">
+          {routes.map((route) => (
+            <a href={`/parcours/${route.slug}`}>Parcours : {typeset(route.title)}</a>
+          ))}
+        </p>
+      )}
+      <WorkshopList workshops={next} />
+    </nav>
+  </div>
+</Layout>
+<script>
+  import { mountProgress } from "../../lib/path/mount";
+  mountProgress();
+  document.querySelector("#workshop-print")?.addEventListener("click", () => {
+    window.print();
+  });
+</script>

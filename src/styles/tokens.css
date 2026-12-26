@@ -83,6 +83,7 @@
 [data-section="effets"] {
   --section: var(--effects);
 }
+[data-section="ateliers"],
 [data-section="labo"] {
   --section: var(--lab);
 }

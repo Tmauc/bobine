@@ -12,7 +12,7 @@ export function mountProgress(): void {
   function paint(): void {
     if (!root || !count || !clear) return;
     const done = boxes.filter((box) => box.checked);
-    count.textContent = `${done.length} sur ${boxes.length} chapitres lus`;
+    count.textContent = `${done.length} sur ${boxes.length} ${root.dataset.unit ?? "chapitres lus"}`;
     clear.disabled = done.length === 0;
     for (const box of boxes)
       root.querySelector(`[data-clip="${box.value}"]`)?.toggleAttribute("data-done", box.checked);

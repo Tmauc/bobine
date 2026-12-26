@@ -1,0 +1,57 @@
+/* Workshops as rows: a colour mark for the guide, the title, then the honest duration. */
+.teaser-title {
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  font-stretch: var(--wd-title);
+  line-height: 1;
+}
+.teaser-lead {
+  max-width: 60ch;
+  margin-block: var(--sp-4) var(--sp-7);
+}
+.teaser-lead a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.workshop-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: var(--sp-6) var(--gut);
+}
+.workshop-list li {
+  padding-top: var(--sp-3);
+  border-top: var(--playhead) solid var(--section);
+}
+.workshop-list h3 a {
+  display: inline-block;
+  font-size: var(--fs-h3);
+}
+.workshop-list p {
+  max-width: 60ch;
+  margin-top: var(--sp-2);
+}
+.workshop-list .workshop-meta {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+.workshop-list-detailed {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-5);
+}
+.workshop-list-detailed li {
+  display: grid;
+  grid-template-columns: 16rem minmax(0, 1fr);
+  gap: var(--sp-5);
+  align-items: center;
+  padding-top: var(--sp-4);
+}
+.workshop-picture .still {
+  height: 8.5rem;
+}
+
+@media (max-width: 45rem) {
+  .workshop-list-detailed li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

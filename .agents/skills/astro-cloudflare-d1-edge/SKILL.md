@@ -74,6 +74,7 @@ export async function resolveSqlDriver(env?: RuntimeDbEnv): Promise<SqlDriver> {
 ```
 
 Key design choices:
+
 - **Fail closed in production**: if `env.DB` is missing when `import.meta.env.PROD` is true, throw immediately rather than silently falling back to ephemeral storage.
 - **Dynamic import `node:sqlite`**: keep Node-only built-ins out of the Cloudflare Workers bundle (load with `/* @vite-ignore */`).
 - **One schema source of truth**: read `db/migrations/0001_init.sql?raw` for local/test auto-init, and apply versioned SQL migrations (`cf d1 migrations apply` / `wrangler d1 migrations apply`) in production.

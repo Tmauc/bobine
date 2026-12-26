@@ -17,7 +17,7 @@ describe("Rebrand guardrail", () => {
 
   it("keeps the Cloudflare Worker and D1 names synchronized with SITE_CONFIG.id", async () => {
     const { default: config } = await import("../../cloudflare.config");
-    const { worker } = config({ mode: "production", isPreview: false });
+    const { worker } = config();
     expect(worker.name).toBe(SITE_CONFIG.id);
     expect(worker.env.DB.name).toBe(`${SITE_CONFIG.id}-db`);
   });

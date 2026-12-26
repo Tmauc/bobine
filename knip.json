@@ -1,11 +1,6 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
-  "entry": [
-    "cloudflare.config.ts",
-    "src/content.config.ts",
-    "src/pages/**/*.{astro,ts}",
-    "scripts/**/*.mjs"
-  ],
+  "entry": ["cloudflare.config.ts", "src/pages/**/*.{astro,ts}", "scripts/**/*.mjs"],
   "project": ["src/**/*.{ts,tsx,astro}"],
   "exclude": ["types"],
   "ignoreDependencies": [

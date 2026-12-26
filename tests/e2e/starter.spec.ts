@@ -2,16 +2,39 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { SITE_CONFIG } from "../../src/config/site";
 
-const PUBLIC_ROUTES = ["/", "/fr/", "/legal", "/fr/legal", "/privacy", "/fr/privacy"];
-
+const chapter = "/montage/penser-comme-un-monteur";
+const effect = "/effets/halo-lumineux-sur-hautes-lumieres";
+const PUBLIC_ROUTES = [
+  "/",
+  "/montage",
+  chapter,
+  "/etalonnage",
+  "/etalonnage/lire-les-scopes",
+  "/effets",
+  effect,
+  "/glossaire",
+  "/createurs",
+  "/createurs/chloe-tavel",
+  "/ressources",
+  "/sources",
+  "/credits",
+  "/mentions-legales",
+  "/confidentialite",
+];
 test.describe(`${SITE_CONFIG.name} E2E, i18n, security & WCAG 2.2 AA`, () => {
   for (const route of PUBLIC_ROUTES) {
     test(`renders ${route} with 0 WCAG 2.2 AA violations and no horizontal overflow`, async ({
       page,
     }) => {
-      const response = await page.goto(route, { waitUntil: "networkidle" });
+      const response = await page.goto(route, { waitUntil: "load" });
       expect(response?.status()).toBe(200);
 
+      await expect(page.locator("html")).toHaveAttribute("lang", "fr");
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+        "href",
+        SITE_CONFIG.defaultSiteUrl + route,
+      );
+      await expect(page.locator("main h1")).toHaveCount(1);
       const overflow = await page.evaluate(
         () => document.documentElement.scrollWidth > window.innerWidth + 1,
       );
@@ -24,23 +47,16 @@ test.describe(`${SITE_CONFIG.name} E2E, i18n, security & WCAG 2.2 AA`, () => {
     });
   }
 
-  test("blocks /en open redirects, serves sitemap.xml & robots.txt, and gates /admin", async ({
-    request,
-  }) => {
-    const enRes = await request.get("/en", { maxRedirects: 0 });
-    expect(enRes.status()).toBe(301);
-
-    const openRedirect = await request.get("/en//outside.example/evil", { maxRedirects: 0 });
-    expect(openRedirect.status()).toBe(301);
-    const loc = openRedirect.headers().location ?? "";
-    expect(new URL(loc).hostname).toBe("127.0.0.1");
-
+  test("serves only French public routes and gates admin", async ({ request }) => {
+    for (const path of ["/en", "/fr", "/legal", "/privacy"]) {
+      expect((await request.get(path)).status()).toBe(404);
+    }
     const sitemap = await request.get("/sitemap.xml");
     expect(sitemap.status()).toBe(200);
     const xml = await sitemap.text();
-    expect(xml).toContain('hreflang="fr"');
-    expect(xml).toContain('hreflang="x-default"');
-
+    for (const path of PUBLIC_ROUTES)
+      expect(xml).toContain("<loc>" + SITE_CONFIG.defaultSiteUrl + path + "</loc>");
+    expect(xml).not.toContain("/admin");
     const robots = await request.get("/robots.txt");
     expect(robots.status()).toBe(200);
     expect(await robots.text()).toContain("Sitemap:");
@@ -56,29 +72,38 @@ test.describe(`${SITE_CONFIG.name} E2E, i18n, security & WCAG 2.2 AA`, () => {
     expect(adminApi.status()).toBe(401);
   });
 
-  test("switches FR -> EN cleanly via ?lang= without redirect loop even with Accept-Language: fr", async ({
-    browser,
-    baseURL,
-  }) => {
-    const context = await browser.newContext({
-      baseURL,
-      locale: "fr-FR",
-      userAgent:
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0",
+  for (const [path, host] of [
+    [chapter, "www.youtube-nocookie.com"],
+    [effect, "www.tiktok.com"],
+  ] as const) {
+    test("loads " + host + " only on explicit activation", async ({ page, context, baseURL }) => {
+      const external: string[] = [];
+      page.on("request", (request) => {
+        if (new URL(request.url()).origin !== baseURL) external.push(request.url());
+      });
+      await page.goto(path);
+      await expect(page.locator("iframe")).toHaveCount(0);
+      expect(external).toEqual([]);
+      await context.setOffline(true);
+      await page.locator("button[data-player]").first().click();
+      const src = await page.locator("iframe").getAttribute("src");
+      expect(new URL(src ?? "").hostname).toBe(host);
     });
-    const page = await context.newPage();
-    await page.goto("/", { waitUntil: "networkidle" });
-    expect(new URL(page.url()).pathname).toBe("/fr/");
+  }
 
-    await page.getByRole("link", { name: "EN", exact: true }).click();
-    await page.waitForURL((u) => u.pathname === "/");
-    expect(new URL(page.url()).pathname).toBe("/");
-    expect(await page.locator("html").getAttribute("lang")).toBe("en-US");
-    await context.close();
+  test("combines and resets effect filters", async ({ page }) => {
+    await page.goto("/effets");
+    const rows = page.locator("#effects li:visible");
+    const count = await rows.count();
+    await page.locator('select[name="studio"]').selectOption("true");
+    expect(await rows.count()).toBeGreaterThan(0);
+    expect(await rows.count()).toBeLessThan(count);
+    await page.getByRole("button", { name: "Réinitialiser" }).click();
+    await expect(rows).toHaveCount(count);
   });
 
   test("renders /admin/login with 0 WCAG 2.2 AA violations", async ({ page }) => {
-    const response = await page.goto("/admin/login", { waitUntil: "networkidle" });
+    const response = await page.goto("/admin/login", { waitUntil: "load" });
     expect(response?.status()).toBe(200);
     const axeResults = await new AxeBuilder({ page })
       .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])

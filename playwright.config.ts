@@ -26,7 +26,10 @@ export default defineConfig({
     userAgent:
       "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0",
     trace: "on-first-retry",
-    ...(CHROMIUM_EXECUTABLE ? { launchOptions: { executablePath: CHROMIUM_EXECUTABLE } } : {}),
+    launchOptions: {
+      args: ["--use-gl=swiftshader", "--enable-unsafe-swiftshader"],
+      executablePath: CHROMIUM_EXECUTABLE,
+    },
   },
   projects: [
     {

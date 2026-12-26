@@ -25,7 +25,7 @@ Objectif : transformer un plan de jour en nuit bleutée morose et texturée. Chl
    - Branche basse : `BLANCS` (`Power Window` sur les blancs trop vifs, `HDR Highlight Exp` négatif).
 4. En série après le mixer, ajoute `B&W` (`RGB Mixer` > `Monochrome` coché, opacité `Key Output` autour de `0.474`) pour creuser le contraste façon bichromie froide. [Chloé 6:40](https://youtu.be/oF9vfGS9uMY?t=400) [Chloé 7:00](https://youtu.be/oF9vfGS9uMY?t=420)
 5. Ajoute `BLEU` (`RGB Mixer` non monochrome) pour doser la teinte froide et corriger si besoin l'excès de cyan en remontant légèrement la chaîne rouge. [Chloé 11:20](https://youtu.be/oF9vfGS9uMY?t=680)
-6. Termine avec un `Film Look Creator` en mode `Clean Slate` (`Bleach Bypass` modéré + `Grain`). [Chloé 9:00](https://youtu.be/oF9vfGS9uMY?t=540) *(Chloé pose sa LUT gratuite `Bangkok`, plus discrète qu'un gros `Kodak 2383`, au début de l'étalonnage et pas à la fin.)* [Chloé 2:40](https://youtu.be/oF9vfGS9uMY?t=160)
+6. Termine avec un `Film Look Creator` (réservé à Studio, [Manuel Resolve 21, p. 3630](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)) en mode `Clean Slate` (`Bleach Bypass` modéré + `Grain`). [Chloé 9:00](https://youtu.be/oF9vfGS9uMY?t=540) *(Chloé pose sa LUT gratuite `Bangkok`, plus discrète qu'un gros `Kodak 2383`, au début de l'étalonnage et pas à la fin.)* [Chloé 2:40](https://youtu.be/oF9vfGS9uMY?t=160)
 
 ## 2. Horreur : blockbuster vs *elevated horror*
 
@@ -51,7 +51,7 @@ Chloé ne propose pas de recette ici, mais une **grille d'audit en cinq points**
 
 1. **Support** : la pellicule négative `Kodak Vision 500T` pré-imprime contraste et couleur, alors que le Log numérique laisse une « presque page blanche » exigeant une direction forte. [Chloé 3:40](https://youtu.be/gEBD2tv5JbE?t=220)
 2. **Lumière** : les LED diffusées produisent un rendu plus mou que les projecteurs tungstène historiques. [Chloé 5:00](https://youtu.be/gEBD2tv5JbE?t=300)
-3. **Profondeur de champ** : un fond très flou accentue l'aspect numérique et cache les décors. [Chloé 5:40](https://youtu.be/gEBD2tv5JbE?t=340) *(Rappel optique : elle dépend de l'ouverture, de la focale et du capteur, pas du support numérique.)*
+3. **Profondeur de champ** : un fond très flou accentue l'aspect numérique et cache les décors. [Chloé 5:40](https://youtu.be/gEBD2tv5JbE?t=340) *(Rappel optique : elle dépend de l'ouverture, de la focale, de la distance de mise au point et de la taille du capteur, pas du support numérique.)*
 4. **Harmonie** : la palette complémentaire cyan/chaud appliquée par défaut exprime la dualité et contredit la chaleur analogue attendue dans une scène d'émerveillement. [Chloé 6:20](https://youtu.be/gEBD2tv5JbE?t=380) [Chloé 7:20](https://youtu.be/gEBD2tv5JbE?t=440)
 5. **Livraison HDR → SDR** : selon Chloé, un upload YouTube sans métadonnées ou *tone mapping* SDR vérifié rend l'image grisâtre. [Chloé 8:20](https://youtu.be/gEBD2tv5JbE?t=500) *(Hypothèse plausible, non vérifiée par lecture de métadonnées dans la vidéo.)*
 
@@ -62,9 +62,9 @@ Chloé ne propose pas de recette ici, mais une **grille d'audit en cinq points**
 Dans son analyse de *Projet Dernière Chance* (*Project Hail Mary*), Chloé dénonce la frilosité hollywoodienne du rendu plat et « clinique ». [Chloé 0:40](https://youtu.be/B8tHYfPqk48?t=40) [Chloé 2:40](https://youtu.be/B8tHYfPqk48?t=160) Elle y lit trois leviers narratifs : séparation thermique (Terre froide/clinique vs espace chaud/saturé), passage par un processus labo (*filmout* / rescan pellicule FotoKem pour l'« âme ») [Chloé 8:00](https://youtu.be/B8tHYfPqk48?t=480), et séquences climax monochromatiques inspirées de l'infrarouge (vert gardant le rouge du casque comme alerte, rouge-magenta plus doux à l'œil). [Chloé 8:20](https://youtu.be/B8tHYfPqk48?t=500) [Chloé 10:40](https://youtu.be/B8tHYfPqk48?t=640) *(Note : l'extrait vidéo FotoKem montré illustre en réalité des bandes IMAX de Sinners.)*
 
 **Recette refaisable (dualisme + accent)** :
-1. Pose l'effet `Color Palette` (*Resolve FX Generate*, `8` couleurs) pour auditer objectivement tes scènes dominantes.
+1. Pose l'effet `Color Palette` (*Resolve FX Generate*, réservé à Studio, `8` couleurs par défaut, [Manuel Resolve 21, p. 3640](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)) pour auditer objectivement tes scènes dominantes.
 2. Crée deux looks de groupe : `TERRE` (saturation baissée, `Temp` froide, contraste propre) et `ESPACE` (saturation soustractive + chaleur ambrée).
-3. Pour une scène monochrome à signal d'alerte : réduis la palette vers un vert-jaune ou un rouge-magenta au `RGB Mixer`, puis isole l'élément critique au `Color Warper` ou via `Magic Mask` pour préserver sa teinte d'origine.
+3. Pour une scène monochrome à signal d'alerte : réduis la palette vers un vert-jaune ou un rouge-magenta au `RGB Mixer`, puis isole l'élément critique au `Color Warper` ou via `Magic Mask` (réservé à Studio) pour préserver sa teinte d'origine.
 
 ## 5. Challengers : la retenue sur pellicule
 

@@ -1,0 +1,90 @@
+import { edit } from "./edit";
+import type { Definition } from "./model";
+import { ambience, effect, music, run, take, voice } from "./shots-kit";
+
+/** Several sounds living together, or arriving in a given order. */
+
+export const mixes: Record<string, Definition> = {
+  "sound-mix": edit(
+    "La musique porte la séquence. Les sons réels restent dessous, plus bas, mais on les entend toujours.",
+    {
+      length: 5.4,
+      cuts: run(["forest", "bridge", "cliffs"], 0, 1.8),
+      sounds: [music(0, 5.4, [[0, 0.8]]), ambience(0, 5.4, [[0, 0.35]])],
+    },
+  ),
+  "sound-layers": edit(
+    "Quatre pistes se superposent : une ambiance continue, des bruitages, un souffle puis un impact, et la musique qui entre à la fin.",
+    {
+      length: 5.4,
+      cuts: [take("forest", 0), take("junkyard", 1.8), take("rocket", 3.6)],
+      sounds: [
+        music(3.6, 5.4),
+        ambience(0, 5.4, [[0, 0.6]]),
+        effect("whoosh", 1.2, 2.4),
+        effect("impact", 3.6, 5.2),
+      ],
+      poster: 0.7,
+    },
+  ),
+  "sound-music-only": edit(
+    "Une seule piste sous les images : la musique. Aucun son de tournage ne vient s’y ajouter.",
+    {
+      length: 4.8,
+      cuts: run(["dunes", "city", "rope", "cliffs"], 0, 1.2),
+      sounds: [music(0, 4.8)],
+    },
+  ),
+  "sound-no-music": edit(
+    "Pas de musique. À chaque plan, l’ambiance change franchement avec le lieu.",
+    {
+      length: 4.8,
+      cuts: run(["forest", "cliffs", "bridge"], 0, 1.6),
+      sounds: [
+        ambience(0, 1.6),
+        { ...ambience(1.6, 3.2), wave: "wind" },
+        ambience(3.2, 4.8, undefined, 7),
+      ],
+    },
+  ),
+  "sound-bed": edit(
+    "Une nappe d’ambiance court sous toute la séquence. Elle remplit les silences entre les phrases.",
+    {
+      length: 5.4,
+      cuts: [take("thom", 0, { look: [0.32, 0.45] }), take("celia", 2), take("trio", 3.9)],
+      sounds: [voice(0.2, 1.7), voice(2.3, 3.5), voice(4.1, 5.2), ambience(0, 5.4, [[0, 0.3]])],
+      notes: [
+        { from: 1.7, to: 2.3, text: "Pas de trou" },
+        { from: 3.5, to: 4.1, text: "Ici non plus" },
+      ],
+    },
+  ),
+  "sound-hits": edit("Un bruitage sec tombe sur l’apparition de chaque plan, à l’image près.", {
+    length: 4.4,
+    cuts: run(["robot", "portrait", "junkyard", "rope"], 0, 1.1),
+    sounds: [0, 1.1, 2.2, 3.3].map((at) => effect("impact", at, at + 0.7)),
+  }),
+  "sound-reactions": edit(
+    "La musique porte les images. Deux fois, une réaction réelle perce par-dessus et la musique baisse un instant.",
+    {
+      length: 5.4,
+      cuts: [take("rope", 0), take("trio", 1.2), take("city", 2.4), take("portrait", 3.6)],
+      sounds: [
+        voice(1.2, 2),
+        voice(3.6, 4.5),
+        music(0, 5.4, [
+          [0, 0.9],
+          [1.1, 0.9],
+          [1.2, 0.3],
+          [2, 0.3],
+          [2.2, 0.9],
+          [3.5, 0.9],
+          [3.6, 0.3],
+          [4.5, 0.3],
+          [4.7, 0.9],
+        ]),
+      ],
+      poster: 0.3,
+    },
+  ),
+};

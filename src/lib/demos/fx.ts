@@ -29,7 +29,7 @@ const neutral = {
   saturation: 1,
   contrast: 1,
   exposure: 1,
-  /** 1 protects saturated warm colors from `saturation`. */
+  /** 1 protects warm colors from `saturation` and `shadows`, like a qualifier on skin. */
   keep: 0,
   lift: [0, 0, 0] as Vector,
   gamma: [1, 1, 1] as Vector,

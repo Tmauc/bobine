@@ -112,4 +112,20 @@ export const subjects: Record<string, Definition> = {
     },
     { duration: 3.4, poster: 0.7 },
   ),
+  "image-silhouette": define(
+    "Une femme détourée, assombrie jusqu’à la silhouette, se détache devant un coucher de soleil très flou qui remplace le décor d’origine.",
+    ["cliffs", "bridge"],
+    (f) => {
+      f.shot("cliffs", { zoom: 1.5 + 0.1 * f.t, look: [0.4, 0.5] });
+      f.fx({ defocus: 0.06, saturation: 1.4, exposure: 1.2 });
+      const dark = f.sheet((sheet) => {
+        const land = [0.62 - 0.2 * ease(f.t), 0.52] as const;
+        sheet.shot("bridge", { zoom: 1.6, look: [0.535, 0.36], land, mask: "celia" });
+        sheet.c.globalCompositeOperation = "source-atop";
+        rect(sheet.c, "rgba(16,8,10,0.86)");
+      });
+      f.c.drawImage(dark, 0, 0, 960, 540);
+    },
+    { duration: 3.4, poster: 0.6 },
+  ),
 };

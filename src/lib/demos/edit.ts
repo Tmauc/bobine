@@ -10,7 +10,7 @@ export interface Edit extends Sequence {
 }
 
 /** Paints the current shot of a sequence. */
-export function program(f: Frame, cuts: readonly Cut[], area: Area) {
+function program(f: Frame, cuts: readonly Cut[], area: Area) {
   const cut = cuts[cutIndex(cuts, f.time)];
   if (!cut?.shot) return;
   const elapsed = Math.max(0, f.time - cut.start);

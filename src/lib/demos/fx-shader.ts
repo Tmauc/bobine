@@ -89,10 +89,12 @@ vec3 grade(vec3 c) {
   c = pow(max(c * uGain + uLift * (1.0 - c), 0.0), 1.0 / uGamma) * uExposure;
   c = (c - 0.42) * uContrast + 0.42;
   float y = dot(c, LUMA);
-  c += uShadows * (1.0 - smoothstep(0.0, 0.62, y)) + uLights * smoothstep(0.3, 0.95, y);
-  float warm = smoothstep(0.1, 0.32, c.r - max(c.g * 0.95, c.b * 1.05));
+  float warm = uKeep * smoothstep(0.1, 0.32, c.r - max(c.g * 0.95, c.b * 1.05));
+  float skin = uKeep * smoothstep(0.02, 0.12, c.r - c.b);
+  c += uShadows * (1.0 - smoothstep(0.0, 0.62, y)) * (1.0 - skin);
+  c += uLights * smoothstep(0.3, 0.95, y);
   y = dot(c, LUMA);
-  return mix(vec3(y), c, mix(uSaturation, 1.0, warm * uKeep));
+  return mix(vec3(y), c, mix(uSaturation, 1.0, warm));
 }
 
 void main() {

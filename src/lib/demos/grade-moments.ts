@@ -14,9 +14,9 @@ export const moments: Record<string, Definition> = {
       f.shot("house", { zoom: 1.1 + 0.05 * f.t, look: [0.41, 0.5] });
       if (f.t < 0.3 || f.t > 0.82) return;
       const seed = Math.floor(f.time * 24);
-      const tint = { gain: [0.18, 1, 0.3], shadows: [0, 0.05, 0], vignette: 1, grain: 0.35 };
+      const tint = { gain: [0.18, 1, 0.3], shadows: [0, 0.05, 0], vignette: 1, grain: 0.16 };
       f.fx({ saturation: 0, exposure: 1.7, contrast: 1.2 });
-      f.fx({ ...tint, seed, glow: 0.5 });
+      f.fx({ ...tint, seed, glow: 0.25 });
     },
     { duration: 3.2, poster: 0.6 },
   ),
@@ -26,7 +26,7 @@ export const moments: Record<string, Definition> = {
     (f) => {
       f.shot("rope", { zoom: 1.03 + 0.06 * f.t, look: [0.5, 0.45] });
       if (f.t < 0.32 || f.t > 0.72) return;
-      f.fx({ saturation: 0, contrast: 1.5, exposure: 0.86, grain: 0.08 });
+      f.fx({ saturation: 0, contrast: 1.5, exposure: 0.7, grain: 0.08 });
       write(f.c, "Et puis, plus rien", 480, 480, { size: 66, width: 880 });
     },
     { duration: 3.4, poster: 0.5 },

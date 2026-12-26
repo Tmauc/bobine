@@ -21,7 +21,7 @@ export function tram(c: Context, x: number, width: number, height = 520) {
 }
 
 /** Open hand reaching for the lens, centered on 0,0. */
-export function hand(c: Context, x: number, y: number, scale: number, color = "#3a2119") {
+export function hand(c: Context, x: number, y: number, scale: number, color = "#1c1310") {
   layer(c, () => {
     c.translate(x, y);
     c.scale(scale, scale);

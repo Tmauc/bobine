@@ -1,0 +1,1962 @@
+[
+  {
+    "effectId": "halo-lumineux-sur-hautes-lumieres",
+    "contentId": "bloom-halation",
+    "demo": "image-halation",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "coupes-calees-sur-le-rythme",
+    "contentId": "beat-synced-cuts",
+    "demo": "rhythm-beat",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "etalonnage-sarcelle-et-ambre",
+    "contentId": "teal-and-orange-grade",
+    "demo": "grade-teal-orange",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "panoramique-file",
+    "contentId": "whip-pan",
+    "demo": "transition-whip",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "cadre-noir-a-coins-arrondis",
+    "contentId": "rounded-corner-film-matte",
+    "demo": "frame-rounded",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "ouverture-rafale-en-coupes-seches",
+    "contentId": "rapid-fire-flash-cut-opening",
+    "demo": "rhythm-burst",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "boucle-visuelle-ouverture-fin",
+    "contentId": "bookend-framing",
+    "demo": "structure-loop",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "coupe-par-occlusion-plein-cadre",
+    "contentId": "occlusion-wipe",
+    "demo": "transition-occlusion",
+    "params": {},
+    "honesty": "faithful",
+    "note": "L’obstacle est un tram dessiné."
+  },
+  {
+    "effectId": "sous-titres-dynamiques-courts",
+    "contentId": "dynamic-short-captions",
+    "demo": "text-captions",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "serie-de-plans-fixes-contemplatifs",
+    "contentId": "static-postcard-montage",
+    "demo": "rhythm-still",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "texte-derriere-le-sujet",
+    "contentId": "text-behind-subject",
+    "demo": "text-behind",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "raccord-dans-l-action",
+    "contentId": "cut-on-action",
+    "demo": "transition-action",
+    "params": {},
+    "honesty": "faithful",
+    "note": "Deux vrais plans du même geste."
+  },
+  {
+    "effectId": "raccord-graphique-aligne",
+    "contentId": "graphic-match-cut",
+    "demo": "transition-shape",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-empile-multi-polices",
+    "contentId": "stacked-multi-font-title",
+    "demo": "text-stacked",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "fuite-de-lumiere-et-brulure-de-pellicule",
+    "contentId": "light-leak-film-burn",
+    "demo": "transition-leak",
+    "params": {},
+    "honesty": "faithful",
+    "note": "Voile coloré sans perforations."
+  },
+  {
+    "effectId": "plan-fixe-d-ouverture-prolonge",
+    "contentId": "establishing-holding-shot",
+    "demo": "opening-hold",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "musique-et-ambiance-reelle-mixees",
+    "contentId": "music-bed-diegetic-ambience",
+    "demo": "sound-mix",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-serif-a-interlettrage-large",
+    "contentId": "wide-tracked-serif-title",
+    "demo": "text-serif",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "cadre-dans-le-cadre",
+    "contentId": "frame-within-a-frame",
+    "demo": "frame-doorway",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le cadre naturel est souligné par un tracé et un assombrissement."
+  },
+  {
+    "effectId": "rampe-de-vitesse",
+    "contentId": "speed-ramp",
+    "demo": "speed-ramp",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "drop-musical-sur-la-coupe",
+    "contentId": "beat-drop-hard-cut",
+    "demo": "sound-drop",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "alternance-rafales-et-plans-tenus",
+    "contentId": "fast-slow-pacing-contrast",
+    "demo": "rhythm-alternate",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-cumulatif-mot-par-mot",
+    "contentId": "word-by-word-reveal",
+    "demo": "text-build",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "metadonnees-et-credits-persistants",
+    "contentId": "persistent-metadata-overlay",
+    "demo": "text-corners",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "jump-cut-sur-plan-fixe",
+    "contentId": "locked-off-jump-cut",
+    "demo": "transition-jump",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "grille-22",
+    "contentId": "2x2-split-screen-grid",
+    "demo": "frame-grid",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "bandes-horizontales-empilees",
+    "contentId": "stacked-horizontal-split-screen",
+    "demo": "frame-rows",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Montré en cadre horizontal, pas vertical."
+  },
+  {
+    "effectId": "bandes-noires-cinema",
+    "contentId": "letterbox-and-pillarbox-framing",
+    "demo": "frame-bars",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "incrustation-video-centree",
+    "contentId": "picture-in-picture-overlay",
+    "demo": "frame-inset",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "zoom-avant-progressif",
+    "contentId": "slow-push-in",
+    "demo": "image-push",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "ouverture-en-pleine-action",
+    "contentId": "action-cold-open",
+    "demo": "opening-action",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-differe-sur-plan-d-ouverture",
+    "contentId": "delayed-title-reveal",
+    "demo": "opening-late-title",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "coupe-en-j",
+    "contentId": "audio-j-cut",
+    "demo": "sound-j-cut",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "voix-off-mixee-sur-musique",
+    "contentId": "voiceover-music-bed",
+    "demo": "sound-ducking",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "progression-d-echelle-de-plan",
+    "contentId": "scale-arc-progression",
+    "demo": "structure-scale",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "sous-titres-a-mot-cle-colore",
+    "contentId": "dual-color-captions",
+    "demo": "text-keyword",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "etiquette-de-chapitre-mise-a-jour-au-cut",
+    "contentId": "chapter-lower-third",
+    "demo": "text-tags",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "accroche-texte-fixe-d-ouverture",
+    "contentId": "pov-hook-title",
+    "demo": "text-hook",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "carton-texte-sur-fond-noir",
+    "contentId": "black-title-card",
+    "demo": "text-card",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "fondu-au-noir",
+    "contentId": "fade-to-black",
+    "demo": "transition-fade-out",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "recadrage-sec-dans-l-axe",
+    "contentId": "punch-in-cut",
+    "demo": "transition-axial",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "bandes-verticales-cote-a-cote",
+    "contentId": "side-by-side-split-screen",
+    "demo": "frame-columns",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "alignement-du-sujet-sur-reperes",
+    "contentId": "center-weighted-eye-trace",
+    "demo": "frame-guides",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "noir-et-blanc-ponctuel",
+    "contentId": "selective-b-w-punch",
+    "demo": "grade-mono-hit",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "double-exposition-en-mode-de-fusion",
+    "contentId": "double-exposure",
+    "demo": "image-double-exposure",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "annotation-tracee-sur-arret-sur-image",
+    "contentId": "freeze-frame-annotation",
+    "demo": "image-annotation",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "accroche-brute-avant-entree-musicale",
+    "contentId": "cold-open-to-beat-drop",
+    "demo": "opening-raw-hook",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "revelation-par-premier-plan-mobile",
+    "contentId": "foreground-wipe-reveal",
+    "demo": "transition-pass",
+    "params": {},
+    "honesty": "faithful",
+    "note": "Le véhicule est dessiné."
+  },
+  {
+    "effectId": "voix-filtree-radio-en-ouverture",
+    "contentId": "filtered-radio-voiceover-intro",
+    "demo": "opening-radio",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le filtrage ne s’entend pas, la voix est dessinée plus étroite."
+  },
+  {
+    "effectId": "coupe-franche-du-large-vers-le-serre",
+    "contentId": "axial-cut-in-opening",
+    "demo": "transition-axial",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "alternance-d-echelles-et-d-inserts",
+    "contentId": "wide-and-macro-rhythm",
+    "demo": "structure-inserts",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "match-cut-de-cadrage",
+    "contentId": "match-cut",
+    "demo": "transition-shape",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "accroche-parlee-puis-montage-musical",
+    "contentId": "vo-to-music-montage-payoff",
+    "demo": "opening-spoken-hook",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "texte-pont-a-cheval-sur-les-coupes",
+    "contentId": "text-bridge-across-cuts",
+    "demo": "structure-bridge-line",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-en-fondu-d-opacite",
+    "contentId": "fade-in-title",
+    "demo": "text-fade",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-en-mode-de-fusion",
+    "contentId": "blend-mode-title",
+    "demo": "text-blend",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "flash-blanc-surexpose",
+    "contentId": "white-flash-transition",
+    "demo": "transition-flash",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "zoom-flou-radial",
+    "contentId": "zoom-blur-transition",
+    "demo": "transition-zoom-blur",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "harmonisation-multi-plans",
+    "contentId": "multi-clip-color-matching",
+    "demo": "grade-match",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "revelation-log-vers-etalonne",
+    "contentId": "log-to-graded-reveal",
+    "demo": "grade-log",
+    "params": {},
+    "honesty": "faithful",
+    "note": "Vrai plan log et vraie version étalonnée."
+  },
+  {
+    "effectId": "censure-par-mosaique-pixelisee",
+    "contentId": "pixelated-mosaic-censor",
+    "demo": "image-mosaic",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "vignettage-doux-peripherique",
+    "contentId": "soft-vignette",
+    "demo": "image-vignette",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "piste-d-ajustement-globale",
+    "contentId": "adjustment-clip-sharpen",
+    "demo": "structure-adjustment",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le calque est signalé par un repère, pas par une piste."
+  },
+  {
+    "effectId": "clonage-de-sujet-sur-plan-fixe",
+    "contentId": "locked-off-clone-mask",
+    "demo": "image-clones",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Sujet et décor dessinés."
+  },
+  {
+    "effectId": "raccord-serre-dans-l-axe",
+    "contentId": "axial-cut-punch-in",
+    "demo": "transition-axial",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Montre la coupe dans l’axe, sans le geste qui la traverse."
+  },
+  {
+    "effectId": "transition-main-devant-l-objectif",
+    "contentId": "hand-cover-transition",
+    "demo": "transition-hand",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "La main est une silhouette dessinée."
+  },
+  {
+    "effectId": "zoom-avant-d-ouverture-sur-impact",
+    "contentId": "push-in-opener",
+    "demo": "image-punch",
+    "params": {},
+    "honesty": "faithful",
+    "note": "Démo muette."
+  },
+  {
+    "effectId": "ouverture-par-fondu-depuis-le-noir",
+    "contentId": "fade-in-from-black",
+    "demo": "transition-fade-in",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "coupe-en-l",
+    "contentId": "audio-l-cut",
+    "demo": "sound-l-cut",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "fondus-audio-et-fondus-croises",
+    "contentId": "audio-fade-handles",
+    "demo": "sound-fades",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "raccord-d-action-multi-angles",
+    "contentId": "match-on-action",
+    "demo": "structure-angles",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "decoupage-multi-angles-sur-dialogue",
+    "contentId": "multi-angle-dialogue-cut",
+    "demo": "structure-dialogue",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "fondu-enchaine-sur-plan-fixe",
+    "contentId": "cross-dissolve-time-jump",
+    "demo": "transition-dissolve",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "format-paysage-pivote-en-vertical",
+    "contentId": "rotated-widescreen-vertical",
+    "demo": "frame-rotated",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "rendu-mat-a-noirs-releves",
+    "contentId": "matte-faded-look",
+    "demo": "grade-matte",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "clics-et-bruitages-cales-a-l-image",
+    "contentId": "synced-click-foley-sfx",
+    "demo": "sound-hits",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "bascule-de-palette-par-scene",
+    "contentId": "per-scene-color-mood-shift",
+    "demo": "grade-palettes",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "montee-sonore-vers-impact",
+    "contentId": "riser-to-hit",
+    "demo": "sound-riser",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "intro-en-ambiance-puis-musique",
+    "contentId": "cold-open-ambience-to-music",
+    "demo": "sound-ambience-first",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "emulation-pellicule-par-lut",
+    "contentId": "film-emulation-lut",
+    "demo": "grade-film",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Look calculé par notre shader, pas par une LUT."
+  },
+  {
+    "effectId": "etalonnage-froid-desature",
+    "contentId": "moody-cool-grade",
+    "demo": "grade-cold",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "flou-de-mouvement-en-obturation-lente",
+    "contentId": "slow-shutter-motion-blur",
+    "demo": "image-slow-shutter",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Traînées calculées après coup, pas prises à la caméra."
+  },
+  {
+    "effectId": "montee-musicale-synchronisee",
+    "contentId": "audio-swell-sync",
+    "demo": "sound-swell",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "musique-continue-sans-son-direct",
+    "contentId": "music-only-bed",
+    "demo": "sound-music-only",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "plan-repere-recurrent",
+    "contentId": "recurring-visual-motif",
+    "demo": "structure-motif",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "montage-rafale-ultra-court",
+    "contentId": "hyper-cut-flash-montage",
+    "demo": "rhythm-volley",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "mots-cinetiques-disperses",
+    "contentId": "scattered-kinetic-text",
+    "demo": "text-kinetic",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-editorial-persistant-multi-plans",
+    "contentId": "multi-shot-persistent-title",
+    "demo": "text-editorial",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "format-global-4-3-5-4-ou-carre",
+    "contentId": "non-vertical-custom-aspect-ratio",
+    "demo": "frame-square",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "incrustation-reaction-face-camera",
+    "contentId": "picture-in-picture-reaction",
+    "demo": "frame-reaction",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "accent-chromatique-selectif",
+    "contentId": "selective-color-pop",
+    "demo": "grade-selective",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "ouverture-coulisses-vers-resultat",
+    "contentId": "behind-the-scenes-reveal",
+    "demo": "opening-backstage",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Les coulisses sont des recadrages du plan log."
+  },
+  {
+    "effectId": "impact-vers-noir-silencieux",
+    "contentId": "hit-to-black",
+    "demo": "sound-impact-black",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "whoosh-centre-sur-la-coupe",
+    "contentId": "transition-whoosh-sfx",
+    "demo": "sound-whoosh",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "design-sonore-en-couches",
+    "contentId": "layered-sound-design",
+    "demo": "sound-layers",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "accroche-vocale-vers-drop-musical",
+    "contentId": "voiceover-hook-to-beat-drop",
+    "demo": "sound-voice-first",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "plan-final-prolonge",
+    "contentId": "final-held-shot",
+    "demo": "rhythm-last-shot",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "rupture-rapide-vers-lent",
+    "contentId": "fast-to-slow-pacing-shift",
+    "demo": "rhythm-break",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-scinde-autour-du-sujet",
+    "contentId": "staggered-split-title",
+    "demo": "text-around",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "carton-de-fin-sur-dernier-plan",
+    "contentId": "outro-end-title",
+    "demo": "text-end-card",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "pont-par-plan-floute",
+    "contentId": "motion-blur-bridge-cut",
+    "demo": "transition-blur-bridge",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "transition-glitch-rvb",
+    "contentId": "rgb-glitch-transition",
+    "demo": "transition-glitch",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "premier-plan-flou",
+    "contentId": "dirty-foreground-framing",
+    "demo": "frame-foreground",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le feuillage flou est dessiné."
+  },
+  {
+    "effectId": "revelation-en-sandwich-derriere-sujet",
+    "contentId": "layer-sandwich-box-reveal",
+    "demo": "image-sandwich",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "apparition-en-stop-motion-sur-plan-fixe",
+    "contentId": "stop-motion-prop-burst",
+    "demo": "image-stop-motion",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Scène dessinée."
+  },
+  {
+    "effectId": "rayons-lumineux-volumetriques",
+    "contentId": "volumetric-light-rays",
+    "demo": "image-rays",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "aberration-chromatique-en-bordure",
+    "contentId": "edge-chromatic-aberration",
+    "demo": "image-fringe",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "stop-motion-de-variations-papier",
+    "contentId": "paper-stop-motion-jitter",
+    "demo": "text-paper",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "revelation-par-parallaxe",
+    "contentId": "parallax-reveal",
+    "demo": "image-parallax",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le premier plan est dessiné."
+  },
+  {
+    "effectId": "rafale-flash-avec-ecrans-noirs",
+    "contentId": "flash-cut-opening-with-black-frames",
+    "demo": "opening-black-flashes",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "introduction-lente-en-deux-plans-longs",
+    "contentId": "slow-build-two-shot-intro",
+    "demo": "opening-two-long",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Plans raccourcis à trois secondes pour la démo."
+  },
+  {
+    "effectId": "micro-scene-dialoguee-en-ouverture",
+    "contentId": "dialogue-cold-open",
+    "demo": "opening-dialogue",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "flou-directionnel-d-entree",
+    "contentId": "whip-in-motion-blur-opening",
+    "demo": "transition-blur-in",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "revelation-camera-acceleree",
+    "contentId": "tilt-up-speed-ramp-reveal",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Il faut un vrai mouvement de révélation filmé."
+  },
+  {
+    "effectId": "compteur-chiffre-sur-l-ouverture",
+    "contentId": "countdown-or-time-counter-hook",
+    "demo": "text-number",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titres-cales-sur-la-musique",
+    "contentId": "beat-synced-titles",
+    "demo": "text-beat",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "rupture-musicale-avec-reverbe",
+    "contentId": "audio-drop-reverb-tail",
+    "demo": "sound-reverb-tail",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "L’écho est représenté par une traîne d’impact."
+  },
+  {
+    "effectId": "montage-rapide-groupe-par-chapitres",
+    "contentId": "chaptered-rapid-montage",
+    "demo": "rhythm-groups",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "rafale-de-plans-macro-et-details",
+    "contentId": "rapid-detail-montage",
+    "demo": "structure-details",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "intro-longue-puis-montage-rythme",
+    "contentId": "slow-intro-to-beat-montage",
+    "demo": "opening-long-then-cut",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "ecriture-et-croquis-animes-au-trait",
+    "contentId": "write-on-animation",
+    "demo": "text-handwriting",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "effet-machine-a-ecrire-avec-curseur",
+    "contentId": "typewriter-text-reveal",
+    "demo": "text-typewriter",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "compteur-de-plans-en-coin",
+    "contentId": "sequence-counter",
+    "demo": "text-shot-count",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "presentation-de-personne-avec-fleche",
+    "contentId": "character-intro-lower-third",
+    "demo": "text-person",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "raccord-par-vitesse-et-direction",
+    "contentId": "motion-match-cut",
+    "demo": "transition-speed-match",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Scènes dessinées."
+  },
+  {
+    "effectId": "volet-par-masque-suivi",
+    "contentId": "foreground-mask-wipe",
+    "demo": "transition-pass",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "rotation-rapide-floutee",
+    "contentId": "spin-transition",
+    "demo": "transition-spin",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "transition-par-objet-detoure",
+    "contentId": "passing-object-wipe",
+    "demo": "transition-object",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "revelation-par-masque-en-croix",
+    "contentId": "cross-mask-reveal",
+    "demo": "transition-cross",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "arret-sur-image-de-fin-cadre",
+    "contentId": "framed-freeze-frame-outro",
+    "demo": "frame-end-freeze",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "incrustation-derriere-une-fenetre",
+    "contentId": "window-frame-matte",
+    "demo": "frame-porthole",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "cadre-blanc-facon-archive",
+    "contentId": "white-bordered-archive-frame",
+    "demo": "frame-archive",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "frise-panoramique-defilante",
+    "contentId": "seamless-horizontal-scroll",
+    "demo": "frame-frieze",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "sujet-detoure-sur-fonds-en-rafale",
+    "contentId": "rotoscoped-background-swap",
+    "demo": "image-backgrounds",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "remplacement-de-ciel-par-paliers",
+    "contentId": "multi-state-sky-replacement",
+    "demo": "image-sky",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Scène dessinée, la lumière du décor change avec le ciel."
+  },
+  {
+    "effectId": "sujets-detoures-sur-carte-animee",
+    "contentId": "keyed-subjects-on-animated-map",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Pas de carte libre dans nos médias."
+  },
+  {
+    "effectId": "debordement-de-sujet-en-split-screen",
+    "contentId": "rotoscoped-split-screen-overlap",
+    "demo": "image-overflow",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "effet-saccade-rafale-photo",
+    "contentId": "step-frame-shutter-stutter",
+    "demo": "speed-stutter",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "time-slice-en-bandes-verticales",
+    "contentId": "time-slice-effect",
+    "demo": "image-time-slices",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Paysage dessiné."
+  },
+  {
+    "effectId": "match-cut-sur-mot-cle-centre",
+    "contentId": "keyword-match-cut",
+    "demo": "text-keyword-pages",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Pages dessinées, texte symbolisé."
+  },
+  {
+    "effectId": "indicateur-rec-de-viseur",
+    "contentId": "rec-viewfinder-overlay",
+    "demo": "image-rec",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "arret-sur-image-selectif",
+    "contentId": "selective-freeze-frame-mask",
+    "demo": "speed-selective",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Scène dessinée."
+  },
+  {
+    "effectId": "flash-jour-nuit-sur-plan-fixe",
+    "contentId": "day-to-night-flash-cut",
+    "demo": "image-day-night",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "La nuit est simulée par l’étalonnage."
+  },
+  {
+    "effectId": "acceleration-constante",
+    "contentId": "speed-up-timelapse",
+    "demo": "speed-constant",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "volet-naturel-de-premier-plan",
+    "contentId": "natural-foreground-wipe",
+    "demo": "transition-occlusion",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "L’obstacle passe devant une caméra fixe."
+  },
+  {
+    "effectId": "rafale-match-cut-sur-motif-centre",
+    "contentId": "rapid-centered-match-cut-hook",
+    "demo": "opening-motif",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "revelation-par-glissement-hors-cache",
+    "contentId": "occluded-reveal-pan",
+    "demo": "image-parallax",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le cache est dessiné."
+  },
+  {
+    "effectId": "ouverture-par-geste-declencheur",
+    "contentId": "play-button-intro",
+    "demo": "opening-play",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le doigt est remplacé par un bouton qui s’enfonce."
+  },
+  {
+    "effectId": "bascule-de-point-sur-impact-sonore",
+    "contentId": "rack-focus-hit-hook",
+    "demo": "image-focus-hit",
+    "params": {},
+    "honesty": "faithful",
+    "note": "Démo muette."
+  },
+  {
+    "effectId": "ouverture-par-montee-de-luminosite",
+    "contentId": "dark-to-light-reveal",
+    "demo": "image-exposure",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "cartons-duree-et-destination",
+    "contentId": "travel-hook-cards",
+    "demo": "opening-place-cards",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "insert-texte-surligne-synchronise",
+    "contentId": "highlighted-print-cut-in",
+    "demo": "text-highlight",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "accroche-par-zoom-satellite",
+    "contentId": "satellite-map-zoom-hook",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Demande une vraie vue satellite."
+  },
+  {
+    "effectId": "ouverture-directe-en-grille",
+    "contentId": "full-grid-split-screen-opening",
+    "demo": "frame-columns",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Les bandes arrivent une à une, pas dès la première image."
+  },
+  {
+    "effectId": "apparition-par-sauts-sur-trepied",
+    "contentId": "jump-cut-appearance",
+    "demo": "transition-jump",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Les postures sautent, le décor n’est jamais vide."
+  },
+  {
+    "effectId": "animation-calee-sur-le-dialogue",
+    "contentId": "voice-synced-motion-graphics",
+    "demo": "text-captions",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Montre le calage du texte, pas d’autres éléments graphiques."
+  },
+  {
+    "effectId": "lit-d-ambiance-continu",
+    "contentId": "continuous-ambience-bed",
+    "demo": "sound-bed",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "boucle-infinie-par-inversion-video",
+    "contentId": "reverse-seamless-loop",
+    "demo": "speed-reverse",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "acceleration-progressive-des-coupes",
+    "contentId": "accelerated-hard-cut-montage",
+    "demo": "rhythm-accelerate",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "rupture-avant-le-refrain",
+    "contentId": "drop-break",
+    "demo": "structure-hold-breath",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "arc-narratif-matin-soir",
+    "contentId": "day-in-a-life-structure",
+    "demo": "structure-day",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "sequence-d-action-multi-angles",
+    "contentId": "action-montage-sequence",
+    "demo": "structure-action",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "structure-teaser-ultra-courte",
+    "contentId": "short-teaser-arc",
+    "demo": "structure-teaser",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "chute-visuelle-decalee",
+    "contentId": "comedic-button-shot",
+    "demo": "structure-fall",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "fermeture-par-plan-sombre-et-fondu-au-noir",
+    "contentId": "dark-fade-out",
+    "demo": "structure-dark-end",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "texte-suivi-en-perspective",
+    "contentId": "planar-tracked-text",
+    "demo": "text-page",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Carnet dessiné."
+  },
+  {
+    "effectId": "placement-vertical-adaptatif-des-sous-titres",
+    "contentId": "adaptive-caption-placement",
+    "demo": "text-adaptive",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "remplacement-mot-a-mot-au-centre",
+    "contentId": "word-by-word-flash-text",
+    "demo": "text-one-word",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "compte-a-rebours-d-accroche",
+    "contentId": "countdown-overlay",
+    "demo": "text-countdown",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-lumineux-a-halo",
+    "contentId": "glowing-title",
+    "demo": "text-glow",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "texte-sur-bandeau-translucide",
+    "contentId": "translucent-box-title",
+    "demo": "text-band",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "coupe-cachee-sur-trepied-par-passage",
+    "contentId": "hidden-jump-cut-wipe",
+    "demo": "transition-tripod",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "insert-de-coupe-entre-deux-poses",
+    "contentId": "cutaway-match-cut",
+    "demo": "transition-insert",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "raccord-derriere-premier-plan-flou",
+    "contentId": "foreground-framing-cut",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Il faut plusieurs angles d’une même action derrière un vrai obstacle."
+  },
+  {
+    "effectId": "raccord-par-motif-et-couleur",
+    "contentId": "visual-motif-match-cut",
+    "demo": "structure-same-color",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "raccord-par-ecran-d-appareil",
+    "contentId": "camera-screen-match-cut",
+    "demo": "transition-screen",
+    "params": {},
+    "honesty": "faithful",
+    "note": "L’appareil est dessiné."
+  },
+  {
+    "effectId": "insert-macro-en-coupe-franche",
+    "contentId": "macro-insert-cut",
+    "demo": "transition-insert",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "L’insert relie ici deux moments de la même scène."
+  },
+  {
+    "effectId": "coupe-de-contraste-lumiere",
+    "contentId": "contrast-cut",
+    "demo": "structure-contrast",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "trou-noir-avec-texte-maintenu",
+    "contentId": "black-flash-with-text-hold",
+    "demo": "transition-black-hole",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "atterrissage-surexpose-en-raccord",
+    "contentId": "exposure-flash-match-cut",
+    "demo": "transition-landing",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Montre la surexposition d’arrivée, sans sujet aligné."
+  },
+  {
+    "effectId": "ouverture-par-masque-rectangle",
+    "contentId": "expanding-box-reveal",
+    "demo": "transition-rectangle",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "fermeture-geometrique-au-noir",
+    "contentId": "soft-edge-wipe-to-black",
+    "demo": "transition-shutter",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "etalonnage-chaud-contraste",
+    "contentId": "warm-contrast-grade",
+    "demo": "grade-warm",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "ecran-scinde-video-et-timeline",
+    "contentId": "timeline-breakdown-split-screen",
+    "demo": "rhythm-beat",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "L’image est au-dessus de la timeline, avec notre dessin de timeline et non l’interface de Resolve."
+  },
+  {
+    "effectId": "percees-de-son-direct-sur-musique",
+    "contentId": "diegetic-audio-punch-through",
+    "demo": "sound-reactions",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "voix-filtree-effet-radio",
+    "contentId": "band-pass-radio-voice",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Un filtre de voix s’entend, il ne se voit pas."
+  },
+  {
+    "effectId": "titre-a-echo-et-bascule-de-couleur",
+    "contentId": "color-shift-echo-title",
+    "demo": "text-echo",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "silhouette-en-contre-jour",
+    "contentId": "backlit-silhouette-grade",
+    "demo": "grade-silhouette",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Rochers à la place d’une personne."
+  },
+  {
+    "effectId": "incrustation-dans-l-iris",
+    "contentId": "iris-object-composite",
+    "demo": "frame-iris",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Œil dessiné."
+  },
+  {
+    "effectId": "bascule-de-mise-au-point",
+    "contentId": "rack-focus",
+    "demo": "image-focus",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "paysage-sonore-sans-musique",
+    "contentId": "natural-ambience-bed",
+    "demo": "sound-no-music",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "collage-typographique-facon-rancon",
+    "contentId": "ransom-note-cutout",
+    "demo": "text-ransom",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "bandeau-incline-depliable",
+    "contentId": "slanted-lower-third-ribbon",
+    "demo": "text-banner",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "revelation-par-bandes-multiples",
+    "contentId": "blinds-wipe",
+    "demo": "transition-bands",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "mosaique-multi-plans",
+    "contentId": "multi-panel-collage",
+    "demo": "frame-mosaic",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "encart-4-3-camescope-retro",
+    "contentId": "4-3-pillarbox-dv-insert",
+    "demo": "frame-camcorder",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "cadre-circulaire-fisheye",
+    "contentId": "circular-fisheye-frame",
+    "demo": "frame-fisheye",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "collage-rapide-sur-texture",
+    "contentId": "stacked-frame-collage",
+    "demo": "frame-collage",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Fond uni à la place du papier texturé."
+  },
+  {
+    "effectId": "cadrage-zenithal-symetrique",
+    "contentId": "overhead-symmetrical-framing",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Choix de tournage, aucun plan zénithal libre."
+  },
+  {
+    "effectId": "mise-en-abyme-sur-ecran",
+    "contentId": "screen-in-frame-mockup",
+    "demo": "frame-monitor",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Montré en cadre horizontal."
+  },
+  {
+    "effectId": "silhouette-detouree-sur-fond-floute",
+    "contentId": "cutout-silhouette-composite",
+    "demo": "image-silhouette",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "comparaison-avant-apres-au-volet",
+    "contentId": "before-after-wipe-fade",
+    "demo": "grade-split",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "desaturation-progressive-trackee",
+    "contentId": "tracked-selective-desaturation",
+    "demo": "grade-desaturate",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Toute l’image perd ses couleurs, pas un seul objet."
+  },
+  {
+    "effectId": "simulation-vision-nocturne-verte",
+    "contentId": "green-night-vision-look",
+    "demo": "grade-night-vision",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "texte-incruste-dans-un-reflet",
+    "contentId": "lens-reflection-composite",
+    "demo": "text-glasses",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Lunettes dessinées."
+  },
+  {
+    "effectId": "revelation-par-interrupteur-anime",
+    "contentId": "toggle-switch-reveal",
+    "demo": "image-switch",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "cadre-autofocus-suivi-sur-sujet",
+    "contentId": "camera-af-box-overlay",
+    "demo": "image-autofocus",
+    "params": {},
+    "honesty": "faithful",
+    "note": "Démo muette."
+  },
+  {
+    "effectId": "incrustation-vfx-feu-et-eclairs",
+    "contentId": "vfx-fire-and-glow-composite",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Aucun élément de feu ou d’éclair libre dans nos médias."
+  },
+  {
+    "effectId": "onde-de-choc-par-distorsion",
+    "contentId": "shockwave-distortion-ripple",
+    "demo": "image-shockwave",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "anneau-de-particules-incandescentes",
+    "contentId": "spark-portal-draw-on",
+    "demo": "image-embers",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "impact-d-explosion-avec-secousse",
+    "contentId": "explosion-impact-combo",
+    "demo": "image-shake",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Sans incrustation d’explosion."
+  },
+  {
+    "effectId": "reflet-prisme-en-bande-floue",
+    "contentId": "prism-reflection-overlay",
+    "demo": "image-prism",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "rupture-fixe-vers-camera-portee",
+    "contentId": "static-to-handheld-tracking",
+    "demo": "image-handheld",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le tremblement est ajouté par calcul."
+  },
+  {
+    "effectId": "rafale-de-captures-sur-mot-cle",
+    "contentId": "keyword-flash-intro",
+    "demo": "text-keyword-pages",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Pages dessinées à la place de captures d’articles."
+  },
+  {
+    "effectId": "superposition-lumineuse-en-ouverture",
+    "contentId": "vfx-overlay-cold-open",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Aucun éclair ou flamme libre dans nos médias."
+  },
+  {
+    "effectId": "accroche-par-chute-d-objet",
+    "contentId": "object-drop-hook",
+    "demo": "opening-drop",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Une réception au sol remplace l’objet lâché."
+  },
+  {
+    "effectId": "empilement-typographique-rapide",
+    "contentId": "stacked-text-intro",
+    "demo": "text-repeat",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "credits-symetriques-facon-affiche",
+    "contentId": "editorial-title-card-credits",
+    "demo": "text-credits",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "alternance-rapide-papier-et-numerique",
+    "contentId": "analog-digital-flicker-hook",
+    "demo": "text-paper-screen",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "revelation-par-paliers-sur-le-rythme",
+    "contentId": "beat-synced-stepped-reveals",
+    "demo": "transition-rectangle",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Paliers secs montrés sans la musique."
+  },
+  {
+    "effectId": "action-multi-pistes-sur-le-temps",
+    "contentId": "beat-synced-multi-layer-reveal",
+    "demo": "frame-sync",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "nappe-de-tension-etouffee",
+    "contentId": "muffled-low-pass-bed",
+    "demo": "sound-heartbeat",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Le battement est représenté par des impacts courts."
+  },
+  {
+    "effectId": "coupure-musicale-sur-arret-sur-image",
+    "contentId": "audio-stop-on-freeze-frame",
+    "demo": "sound-freeze",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "boucle-infinie-en-defilement-continu",
+    "contentId": "seamless-scrolling-loop",
+    "demo": "frame-frieze",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "boucle-de-routine-en-acceleration",
+    "contentId": "accelerating-loop-montage",
+    "demo": "rhythm-loop-faster",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Trois plans de lieux à la place de gestes."
+  },
+  {
+    "effectId": "intertitre-de-chapitre-suivi-d-un-triplet",
+    "contentId": "chapter-card-and-triplet",
+    "demo": "structure-chapters",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "rafale-de-captures-d-ecran",
+    "contentId": "screenshot-flash-montage",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Aucune capture d’écran libre à montrer."
+  },
+  {
+    "effectId": "deceleration-progressive-des-coupes",
+    "contentId": "pacing-deceleration",
+    "demo": "rhythm-decelerate",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "alternance-de-rythme-et-de-format",
+    "contentId": "pacing-and-aspect-ratio-contrast",
+    "demo": "structure-format",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "alternance-jour-et-nuit",
+    "contentId": "day-night-contrast-cutting",
+    "demo": "structure-day-night",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Certaines nuits sont simulées par l’étalonnage."
+  },
+  {
+    "effectId": "blocs-et-alternance-chromatiques",
+    "contentId": "color-blocking",
+    "demo": "structure-colors",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "progression-lumineuse-crepuscule-nuit",
+    "contentId": "dusk-to-night-sequence",
+    "demo": "structure-dusk",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Nuit simulée par l’étalonnage."
+  },
+  {
+    "effectId": "teaser-mosaique-puis-plein-ecran",
+    "contentId": "preview-to-sequence",
+    "demo": "structure-grid-then-full",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "diffusion-integrale-puis-analyse-commentee",
+    "contentId": "play-then-breakdown-structure",
+    "demo": "structure-analysis",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "plans-d-interface-d-etalonnage",
+    "contentId": "grading-ui-b-roll",
+    "demo": null,
+    "params": {},
+    "honesty": "none",
+    "note": "Montrerait l’interface de Resolve, que nous ne reproduisons pas."
+  },
+  {
+    "effectId": "revelation-de-lettres-dans-le-desordre",
+    "contentId": "random-letter-reveal",
+    "demo": "text-shuffle",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "titre-en-contour-puis-plein",
+    "contentId": "outline-to-fill-title",
+    "demo": "text-outline",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "mot-central-qui-change-de-police-en-rafale",
+    "contentId": "font-cycling-title",
+    "demo": "text-fonts",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "fondu-masque-circulaire",
+    "contentId": "concentric-circle-dissolve",
+    "demo": "transition-iris",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "insert-flash-d-accent",
+    "contentId": "single-beat-flash-insert",
+    "demo": "image-accent",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "flash-de-trainees-lumineuses",
+    "contentId": "light-trail-zoom-burst",
+    "demo": "transition-streaks",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Lampes d’intérieur à la place de néons."
+  },
+  {
+    "effectId": "tourbillon-floute",
+    "contentId": "swirl-blur-transition",
+    "demo": "transition-swirl",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "transition-kaleidoscope",
+    "contentId": "kaleidoscope-transition",
+    "demo": "transition-kaleidoscope",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "balayage-organique-a-bord-doux",
+    "contentId": "feathered-organic-wipe",
+    "demo": "transition-soft-edge",
+    "params": {},
+    "honesty": "faithful",
+    "note": ""
+  },
+  {
+    "effectId": "superposition-liquide-en-fondu",
+    "contentId": "water-overlay-dissolve",
+    "demo": "transition-liquid",
+    "params": {},
+    "honesty": "illustrative",
+    "note": "Eau et bulles dessinées."
+  }
+]

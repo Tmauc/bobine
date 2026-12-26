@@ -89,4 +89,20 @@ export const cameraMoves: Record<string, Definition> = {
     },
     { duration: 2.8, poster: 0.5 },
   ),
+  "image-handheld": define(
+    "Le plan est d’abord posé sur trépied, parfaitement stable. Il passe ensuite à la main : le cadre flotte et respire.",
+    ["house"],
+    (f) => {
+      const loose = f.t < 0.42 ? 0 : 1;
+      const time = f.time * 1.7;
+      f.shot("house", { zoom: loose ? 1.7 : 1.08, look: [0.41, 0.5] });
+      if (!loose) return;
+      f.fx({
+        offset: [wobble(time) * 0.03, wobble(time, 3) * 0.04],
+        angle: wobble(time * 0.8, 7) * 0.035,
+        motion: [wobble(time * 2, 5) * 0.006, wobble(time * 2, 6) * 0.006],
+      });
+    },
+    { duration: 4.4, poster: 0.7 },
+  ),
 };

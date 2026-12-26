@@ -2,6 +2,7 @@ import type { Effect } from "./fx";
 import type { ShotName } from "./media";
 import { define, type Definition, type Frame, type View } from "./model";
 import { cuts } from "./transition-cuts";
+import { bridges } from "./transition-bridges";
 import { covers } from "./transition-covers";
 import { fades } from "./transition-fades";
 import { shapes } from "./transition-shapes";
@@ -129,6 +130,7 @@ export const demos: Record<string, Definition> = {
     },
     { duration: 2.4, poster: 0.47 },
   ),
+  ...bridges,
   ...covers,
   ...fades,
   ...shapes,

@@ -38,9 +38,3 @@ export function circle(c: Context, color: string, x: number, y: number, r: numbe
   c.arc(x, y, r, 0, Math.PI * 2);
   c.fill();
 }
-export function center(c: Context, zoom: number, angle = 0) {
-  c.translate(480, 270);
-  c.rotate(angle);
-  c.scale(zoom, zoom);
-  c.translate(-480, -270);
-}

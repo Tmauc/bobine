@@ -42,10 +42,20 @@ export const layers: Record<string, Definition> = {
     ["trio"],
     (f) => {
       f.shot("trio", { zoom: 1.04, look: [0.35, 0.45] });
-      const y = 560 - ease(f.t, 0.05, 0.95) * 860;
-      f.c.globalAlpha = 0.62;
-      f.fx({ offset: [0.16, 0.06], defocus: 0.012, exposure: 1.2 }, [0, y, 960, 250]);
-      f.fx({ offset: [-0.12, -0.05], fringe: 1.6, exposure: 1.15 }, [0, y + 60, 960, 130]);
+      const y = 640 - ease(f.t, 0.02, 0.98) * 860;
+      const band = f.sheet((sheet) => {
+        sheet.shot("trio", { zoom: 1.04, look: [0.35, 0.45] });
+        sheet.fx({ offset: [0.2, 0.07], defocus: 0.014, exposure: 1.25 });
+        const edge = sheet.c.createLinearGradient(0, y - 130, 0, y + 130);
+        edge.addColorStop(0, "rgba(0,0,0,0)");
+        edge.addColorStop(0.35, "rgba(0,0,0,0.8)");
+        edge.addColorStop(0.65, "rgba(0,0,0,0.8)");
+        edge.addColorStop(1, "rgba(0,0,0,0)");
+        sheet.c.globalCompositeOperation = "destination-in";
+        sheet.c.fillStyle = edge;
+        sheet.c.fillRect(0, 0, 960, 540);
+      });
+      f.c.drawImage(band, 0, 0, 960, 540);
     },
     { duration: 3.4, poster: 0.55 },
   ),

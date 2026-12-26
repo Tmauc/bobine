@@ -7,13 +7,20 @@ import type { Definition } from "../../../src/lib/demos/model";
 import { frameAt, frameRate } from "../../../src/lib/demos/playback";
 import { level } from "../../../src/lib/demos/timeline";
 import { peak } from "../../../src/lib/demos/waves";
+import effectMap from "./effect-map.json";
 import { record } from "./recorder";
 
 let demos: Record<string, Definition>;
 beforeAll(async () => {
   Object.assign(globalThis, {
     Path2D: class {
-      constructor(readonly path = "") {}
+      constructor(public path = "") {}
+      moveTo(x: number, y: number) {
+        this.path += `M${String(x)} ${String(y)}`;
+      }
+      lineTo(x: number, y: number) {
+        this.path += `L${String(x)} ${String(y)}`;
+      }
     },
   });
   demos = await allDemos();
@@ -63,6 +70,19 @@ describe("demo catalog", () => {
     for (const file of readdirSync(folder)) {
       const { demo } = JSON.parse(readFileSync(`${folder}/${file}`, "utf8")) as { demo?: string };
       if (demo) expect(Object.hasOwn(demos, demo), `${file}: ${demo}`).toBe(true);
+    }
+  });
+});
+
+describe("effect map", () => {
+  it("points every covered effect to an existing demo, and explains the others", () => {
+    expect(effectMap).toHaveLength(245);
+    expect(new Set(effectMap.map(({ effectId }) => effectId)).size).toBe(245);
+    for (const { effectId, contentId, demo, honesty, note } of effectMap) {
+      expect(existsSync(`src/content/effects/${contentId}.json`), effectId).toBe(true);
+      expect(demo === null, effectId).toBe(honesty === "none");
+      if (demo) expect(Object.hasOwn(demos, demo), `${effectId}: ${demo}`).toBe(true);
+      if (honesty !== "faithful") expect(note.length, effectId).toBeGreaterThan(10);
     }
   });
 });

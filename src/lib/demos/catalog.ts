@@ -4,6 +4,13 @@ const families = {
   transition: () => import("./transition"),
   image: () => import("./image"),
   grade: () => import("./grade"),
+  speed: () => import("./speed"),
+  frame: () => import("./frame"),
+  rhythm: () => import("./rhythm"),
+  sound: () => import("./sound"),
+  structure: () => import("./structure"),
+  opening: () => import("./opening"),
+  text: () => import("./text"),
 };
 
 function isFamily(key: string): key is keyof typeof families {

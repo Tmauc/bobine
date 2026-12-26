@@ -10,7 +10,7 @@
     "Ouvre le plan dans la page Fusion et ajoute un nœud Planar Tracker après MediaIn.",
     "Dessine un contour autour de la surface plane puis lance le suivi avant et arrière.",
     "Clique sur Create Planar Transform dans l'Inspector du Planar Tracker pour obtenir un nœud de suivi réutilisable.",
-    "Crée un nœud Text+, passe son Merge en mode Multiply et relie-le entre le Planar Transform et MediaIn.",
+    "Crée un nœud Text+, fais-le passer par le Planar Transform, puis pose-le sur MediaIn avec un Merge. Essaie Apply Mode Multiply pour un texte sombre.",
     "Si la surface est fixe, remplace le suivi par un nœud Corner Positioner."
   ],
   "avoid": "Suivre une surface lisse ou floue qui fait glisser le texte.",

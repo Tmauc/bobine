@@ -10,7 +10,7 @@
     "Ouvre la page Edit et fais un clic droit sur le clip à accélérer.",
     "Choisis Change Clip Speed (ou ouvre Retime Controls avec Ctrl/Cmd+R).",
     "Fixe une vitesse constante entre 200 % et 800 % selon le rythme voulu.",
-    "Ajuste Retime Process dans Inspector sur Frame Blend ou Optical Flow si l'image saccade."
+    "Si l'image saccade, essaie Retime Process sur Frame Blend. Optical Flow sert surtout aux ralentis."
   ],
   "avoid": "Accélérer un plan instable à main levée sans le stabiliser au préalable.",
   "difficulty": 1,

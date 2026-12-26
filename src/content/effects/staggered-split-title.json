@@ -8,7 +8,7 @@
   "shooting": "Centre le sujet et prévois de l'espace libre de chaque côté du cadre.",
   "steps": [
     "Sur la page Edit, empile trois ou quatre clips Text+ sur les pistes V2 à V5.",
-    "Positionne chaque groupe à gauche, à droite ou en bas autour du sujet via Transform > Position X et Y.",
+    "Positionne chaque groupe autour du sujet avec Position X et Y, dans l'Inspector, onglet Settings, section Transform.",
     "Décale leurs points d'entrée de 6 à 18 images pour créer une apparition en plusieurs temps.",
     "Laisse les entrées en coupe sèche sur la musique ou ajoute un fondu court de 4 à 6 images."
   ],

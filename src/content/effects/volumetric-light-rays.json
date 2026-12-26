@@ -7,15 +7,15 @@
   "when": "Accentuer l'ambiance dramatique d'un intérieur sombre ou d'une montée visuelle.",
   "shooting": "Un vrai contre-jour et une légère brume renforcent le rendu naturel.",
   "steps": [
-    "Page Color : ajoute un nœud dédié et glisse OpenFX Light Rays (Studio).",
-    "Règle Source sur Bright Regions pour partir des zones déjà lumineuses.",
-    "Ajuste Threshold, Length et Brightness par petites touches.",
+    "Page Color : ajoute un nœud dédié et glisse Resolve FX Light Rays dessus.",
+    "Règle Source of Rays sur Bright Regions pour partir des zones déjà lumineuses.",
+    "Ajuste Source Threshold, Length et Brightness par petites touches.",
     "Pour des colonnes verticales ciblées, limite la zone avec une Power Window ou un masque Polygon."
   ],
   "avoid": "Pousser Brightness au maximum et noyer le sujet dans un voile blanc.",
   "difficulty": 2,
   "mustHave": 2,
-  "studioOnly": true,
+  "studioOnly": false,
   "recipeStatus": "reconstructed",
   "tutorials": [],
   "examples": [

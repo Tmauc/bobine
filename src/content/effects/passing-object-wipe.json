@@ -8,9 +8,9 @@
   "shooting": "",
   "steps": [
     "Page Edit : importe un PNG détouré ou un clip sur fond uni sur la piste V2 au-dessus de la coupe.",
-    "Si le fond est uni, ouvre Fusion et supprime-le avec un nœud Delta Keyer.",
-    "Anime Position X (et Scale/Rotation si besoin) pour traverser tout l'écran en activant Motion Blur.",
-    "Coupe en dessous au passage central, ou anime un masque Polygon suivant le bord arrière de l'objet."
+    "Ouvre ce clip dans la page Fusion. Si le fond est uni, supprime-le avec un nœud Delta Keyer.",
+    "Ajoute un nœud Transform, anime Center (et Size ou Angle) pour traverser l'écran, puis coche Motion Blur dans ses Settings.",
+    "Coupe en dessous au passage central, ou anime un masque Polygon qui suit le bord arrière de l'objet."
   ],
   "avoid": "Oublier le flou de mouvement, ce qui rend le passage de l'objet rigide.",
   "difficulty": 3,

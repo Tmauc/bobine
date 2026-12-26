@@ -8,7 +8,7 @@
   "shooting": "Compose des plans avec de l'espace libre autour des sujets.",
   "steps": [
     "Sur la page Edit, crée un clip Text+ par mot ou groupe sur des pistes empilées.",
-    "Place chaque bloc dans une zone choisie avec Inspector > Video > Transform > Position X et Y.",
+    "Place chaque bloc dans la zone choisie avec Position X et Y, dans l'Inspector, onglet Settings, section Transform.",
     "Ajuste la taille des mots importants pour créer du relief visuel.",
     "Cale l'entrée de chaque bloc en coupe sèche sur la forme d'onde vocale ou sur les coupes d'un écran divisé."
   ],

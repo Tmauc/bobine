@@ -8,7 +8,7 @@
   "shooting": "",
   "steps": [
     "Page Edit : ajoute une Fusion Composition au-dessus de toute la séquence sur V2.",
-    "Dans Fusion, crée un nœud Ellipse rouge et un nœud Text+ blanc écrit REC.",
+    "Dans Fusion, crée un Background rouge avec un masque Ellipse, et un nœud Text+ blanc écrit REC.",
     "Assemble-les via Merge puis place l'ensemble en haut à gauche avec Transform.",
     "Option : anime Blend de l'Ellipse par keyframes pour un clignotement régulier."
   ],

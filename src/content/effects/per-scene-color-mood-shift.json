@@ -8,7 +8,7 @@
   "shooting": "Si possible, tourne déjà une scène en lumière chaude et l'autre en lumière froide.",
   "steps": [
     "Page Edit : repère les changements de séquence ou place un Adjustment Clip au-dessus de chaque bloc.",
-    "Page Color : tu peux aussi classer les plans par ambiance avec clic droit > Add into a New Group.",
+    "Page Color : tu peux aussi classer les plans par ambiance avec un clic droit, Add Into New Group.",
     "Sur le premier bloc ou groupe (Post-Clip), tire Lift et Gamma vers le bleu-cyan et baisse un peu Saturation.",
     "Sur le second bloc, réchauffe Temp et Gain vers l'ambre doré avec Primaries > Color Wheels.",
     "Vérifie l'exposition entre les deux blocs pour que seule la couleur change franchement."

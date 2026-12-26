@@ -9,13 +9,13 @@
   "steps": [
     "Page Edit : place le clip du sujet sur V2 et tes fonds courts (0,15 à 0,35 s) sur V1.",
     "Aligne chaque coupe de V1 sur les marqueurs du rythme audio.",
-    "Ouvre V2 dans Color et isole le sujet avec Magic Mask (Studio).",
-    "Affine les bords du masque pour éviter les franges du fond d'origine."
+    "Ouvre V2 dans Fusion et détoure le sujet avec un masque Polygon animé. C'est long mais gratuit.",
+    "En Studio, Magic Mask va plus vite : ajoute alors Add Alpha Output sur la page Color. Dans les deux cas, affine les bords."
   ],
   "avoid": "Garder des fonds trop longs ou un contour de sujet qui bave.",
   "difficulty": 2,
   "mustHave": 2,
-  "studioOnly": true,
+  "studioOnly": false,
   "recipeStatus": "reconstructed",
   "tutorials": [],
   "examples": [

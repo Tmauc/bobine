@@ -8,7 +8,7 @@
   "shooting": "Règle une obturation lente (1/25 s à 1/10 s, avec filtre ND de jour) pour obtenir de vraies traînées.",
   "steps": [
     "Pour simuler en post, ouvre le plan dans Color ou Edit.",
-    "Ajoute Effects > Directional Blur et oriente l'angle dans le sens du mouvement.",
+    "Ajoute Effects > Directional Blur et règle Blur Angle dans le sens du mouvement.",
     "Garde Blur Strength bas à moyen pour ne pas rendre le plan illisible.",
     "Sinon, dans Inspector > Retime and Scaling, essaie Frame Blend sur un ralenti."
   ],

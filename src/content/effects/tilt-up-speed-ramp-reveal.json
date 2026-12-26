@@ -11,7 +11,7 @@
     "Ajoute un point de vitesse (Add Speed Point) juste avant et juste après le redressement ou le recul.",
     "Monte le segment intermédiaire à 200 % ou 300 % pour accélérer la révélation.",
     "Coupe à l'endroit où le mouvement ralentit ou atteint son pic d'élan.",
-    "Pour lisser le rendu, active Inspector > Retime and Scaling > Retime Process sur Optical Flow."
+    "Si le rendu saccade, ajoute un léger Directional Blur. Optical Flow sert surtout aux ralentis."
   ],
   "avoid": "Accélérer un plan déjà instable sans vérifier les saccades.",
   "difficulty": 2,

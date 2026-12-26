@@ -8,7 +8,7 @@
   "shooting": "Place un objet proche de l'objectif et décale la caméra latéralement ou verticalement sans à-coup.",
   "steps": [
     "Ouvre la page Edit et place le plan continu sur la timeline.",
-    "Active Inspector > Stabilization si le glissement de la caméra tremble.",
+    "Si le glissement tremble, ouvre Inspector > Stabilization et clique sur Stabilize.",
     "Si le mouvement traîne, utilise Retime Controls pour accélérer le début jusqu'à 150 %.",
     "Accentue la dérive au besoin avec deux keyframes de Position dans Inspector > Transform."
   ],

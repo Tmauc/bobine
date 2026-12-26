@@ -73,3 +73,31 @@ test("paints the poster of a sound demo even when its clips cannot be read", asy
     await expect(tile.locator(".effect-name")).toHaveCSS("clip-path", "none");
   }
 });
+
+test("an effect waits at the start under a telling picture, and plays from there", async ({
+  page,
+}) => {
+  await page.goto("/effets/texte-incruste-dans-un-reflet");
+  const canvas = page.locator("canvas[data-player][data-ready]");
+  const position = page.getByRole("slider", { name: "Position" });
+  const picture = () => canvas.evaluate((node: HTMLCanvasElement) => node.toDataURL());
+  await expect(canvas).toBeVisible();
+  await expect(position).toHaveValue("0");
+  const waiting = await picture();
+  await canvas.press("Home");
+  expect(await picture()).not.toBe(waiting);
+
+  await page.reload();
+  await expect(canvas).toBeVisible();
+  const start = await position.evaluate((range: HTMLInputElement) => {
+    range.closest(".effect-player")?.querySelector("button")?.click();
+    return new Promise<number>((resolve) => {
+      const look = () => {
+        if (range.valueAsNumber > 0) resolve(range.valueAsNumber);
+        else requestAnimationFrame(look);
+      };
+      look();
+    });
+  });
+  expect(start).toBeLessThan(0.2);
+});

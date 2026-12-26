@@ -27,7 +27,8 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
 
   const clock = createPlayback((position) => {
     const context = canvas.getContext("2d");
-    if (context && demo) demo.draw(context, position);
+    // At rest the clock waits at the start, under a picture that shows the effect.
+    if (context && demo) demo.draw(context, resting ? demo.poster : position);
     options.onFrame?.(position, clock.playing);
   });
   function refresh() {
@@ -35,7 +36,7 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
   }
   function rest() {
     resting = true;
-    clock.seek(demo?.poster ?? 0);
+    clock.seek(0);
   }
   function describe({ description }: Demo) {
     const density = Math.min(2, window.devicePixelRatio || 1);
@@ -65,7 +66,6 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
       demo = loaded;
       usesClips = loaded.media.some((source) => typeof source !== "string");
       clock.setDuration(loaded.duration);
-      if (resting) clock.seek(loaded.poster);
       refresh();
       options.onReady?.(loaded);
     } catch (error) {

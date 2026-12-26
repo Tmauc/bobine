@@ -108,13 +108,12 @@ export function mountHero(): void {
     new ResizeObserver(layout).observe(root);
     arrive();
   });
-  void import("./hero-live")
-    .then(({ mountLive }) => mountLive(root))
-    .then((live) => {
-      onCut = live;
-      live(cut);
-    })
-    .catch(() => {
-      root.dataset.static = "";
-    });
+  // The pictures and the words come first, the scopes fill in when the page is quiet.
+  const fill = async () => {
+    const { mountScopes } = await import("./hero-scopes");
+    onCut = await mountScopes(root);
+    onCut(cut);
+  };
+  if ("requestIdleCallback" in window) requestIdleCallback(() => void fill());
+  else setTimeout(() => void fill(), 300);
 }

@@ -54,6 +54,8 @@ test("keeps a look across pages and removes it on request", async ({ page }) => 
   await page.goto("/labo");
   await page.getByRole("button", { name: "Noir et blanc" }).click();
   await expect(page.locator('input[name="saturation"]')).toHaveValue("0");
+  await page.goto("/");
+  await expect(page.locator("#hero")).toHaveAttribute("data-live", "");
   await page.goto("/etalonnage/lire-les-scopes");
   await expect(page.locator(".chapter-band canvas.graded")).toBeVisible();
   const menu = page.getByRole("button", { name: "Menu", exact: true });

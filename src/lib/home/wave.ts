@@ -1,23 +1,28 @@
 import { createGradeTransform, type Look } from "../grade";
 import { PLATE_INPUT } from "./plate";
 
-const COLUMNS = 640;
+const MAX_COLUMNS = 640;
 /** Coarser than the 8-bit codes, so a stretched signal leaves no empty lines. */
 const ROWS = 84;
 const SAMPLE_ROWS = 200;
 
-type Pixels = Uint8ClampedArray;
-
-export function samplePlate(plate: HTMLImageElement): Pixels | undefined {
+/** Shrink a picture, by default to at most one column per screen pixel. */
+export function samplePicture(
+  picture: HTMLImageElement,
+  screen: number,
+  rows = SAMPLE_ROWS,
+): ImageData {
+  const columns = Math.min(MAX_COLUMNS, screen);
   const canvas = document.createElement("canvas");
-  canvas.width = COLUMNS;
-  canvas.height = SAMPLE_ROWS;
+  canvas.width = columns;
+  canvas.height = rows;
   const context = canvas.getContext("2d", { willReadFrequently: true });
-  context?.drawImage(plate, 0, 0, COLUMNS, SAMPLE_ROWS);
-  return context?.getImageData(0, 0, COLUMNS, SAMPLE_ROWS).data;
+  if (!context) throw new Error("Canvas is unavailable");
+  context.drawImage(picture, 0, 0, columns, rows);
+  return context.getImageData(0, 0, columns, rows);
 }
 
-export function gradePixels(pixels: Pixels, look: Look): Pixels {
+export function gradePixels({ data: pixels, width, height }: ImageData, look: Look): ImageData {
   const transform = createGradeTransform(look, PLATE_INPUT);
   const graded = new Uint8ClampedArray(pixels.length);
   for (let i = 0; i < pixels.length; i += 4) {
@@ -25,24 +30,25 @@ export function gradePixels(pixels: Pixels, look: Look): Pixels {
     const [r, g, b] = transform([rgb[0] / 255, rgb[1] / 255, rgb[2] / 255]);
     graded.set([r * 255, g * 255, b * 255, 255], i);
   }
-  return graded;
+  return new ImageData(graded, width, height);
 }
 
 /** RGB waveform, one column per picture column, so it lines up with the frame above it. */
-export function paintWave(canvas: HTMLCanvasElement, pixels: Pixels): void {
-  canvas.width = COLUMNS;
+export function paintWave(canvas: HTMLCanvasElement, sample: ImageData): void {
+  const columns = sample.width;
+  canvas.width = columns;
   canvas.height = ROWS;
   const context = canvas.getContext("2d");
   if (!context) return;
-  const image = context.createImageData(COLUMNS, ROWS);
+  const image = context.createImageData(columns, ROWS);
   const { data } = image;
   data.fill(0);
-  const counts = new Uint16Array(COLUMNS * ROWS * 3);
-  pixels.forEach((value, i) => {
+  const counts = new Uint16Array(columns * ROWS * 3);
+  sample.data.forEach((value, i) => {
     const channel = i & 3;
     if (channel === 3) return;
     const row = ROWS - 1 - Math.round((value / 255) * (ROWS - 1));
-    const at = (row * COLUMNS + ((i >> 2) % COLUMNS)) * 3 + channel;
+    const at = (row * columns + ((i >> 2) % columns)) * 3 + channel;
     counts[at] = (counts[at] ?? 0) + 1;
   });
   counts.forEach((count, i) => {

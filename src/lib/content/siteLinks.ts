@@ -1,21 +1,16 @@
 import { getCollection } from "astro:content";
+import { homeChapter } from "./effect-homes";
 import { listChapters } from "./guides";
-import { mentions, rank, words, type TextPage } from "./links";
+import { mentions, rank, type TextPage } from "./links";
 
 export interface Link {
   href: string;
   label: string;
 }
 
-/** Practice and review tracks talk about everything, so no effect belongs to them. */
-const CATCH_ALL = "Progresser";
 const MAX = { effectTerms: 6, chapterTerms: 10, chapterEffects: 12, termPages: 6 };
 /** Below this closeness, a chapter and an effect have only small words in common. */
 const RELATED = 0.08;
-/** Effect types a grading chapter may own. Every other type belongs to editing. */
-const GRADED = new Set(["couleur", "effet"]);
-/** A chapter whose heading names the effect type wins a close call. */
-const NAMED_IN_HEADING = 0.05;
 
 async function loadPages() {
   const bodies = new Map(
@@ -24,8 +19,6 @@ async function loadPages() {
   const chapters = (await listChapters()).map((chapter) => ({
     id: chapter.href,
     label: chapter.title,
-    track: chapter.track,
-    guide: chapter.guide,
     // The heading says more about the subject than any sentence of the text.
     text: `${`${chapter.title} `.repeat(5)} ${bodies.get(`${chapter.guide}/${chapter.slug}`) ?? ""}`,
   }));
@@ -53,24 +46,11 @@ async function loadPages() {
 
 type Pages = Awaited<ReturnType<typeof loadPages>>;
 
-/** The one chapter each effect belongs to. */
+/** The one chapter each effect belongs to, when there is a clear one. */
 function homes(chapters: Pages["chapters"], effects: Pages["effects"]) {
-  const scores = rank(
-    effects,
-    chapters.filter(({ track }) => track !== CATCH_ALL),
-  );
-  const byId = new Map(chapters.map((chapter) => [chapter.id, chapter]));
+  const scores = rank(effects, chapters);
   return new Map(
-    effects.map((effect) => {
-      const [type = ""] = words(effect.type);
-      const scored = (scores.get(effect.id) ?? []).flatMap(({ id, score }) => {
-        const chapter = byId.get(id);
-        if (!chapter || (chapter.guide === "grading" && !GRADED.has(effect.type))) return [];
-        const bonus = words(chapter.label).includes(type) ? NAMED_IN_HEADING : 0;
-        return [{ id, score: score + bonus }];
-      });
-      return [effect.id, scored.sort((a, b) => b.score - a.score)[0]] as const;
-    }),
+    effects.map(({ id, type }) => [id, homeChapter(type, scores.get(id) ?? [])] as const),
   );
 }
 

@@ -1,4 +1,6 @@
 import { describe, expect, it } from "vitest";
+import { globSync, readFileSync } from "node:fs";
+import { homeChapter, teachers } from "../../src/lib/content/effect-homes";
 import { mentions, rank } from "../../src/lib/content/links";
 
 describe("internal links", () => {
@@ -23,5 +25,26 @@ describe("internal links", () => {
       ],
     );
     expect(ranked.get("effect")?.[0]?.id).toBe("sound");
+  });
+
+  it("links an effect to a chapter that teaches it, or to none", () => {
+    const hardware = { id: "/montage/choisir-son-materiel", score: 0.3 };
+    const music = { id: "/montage/musique-et-sound-design", score: 0.2 };
+    expect(homeChapter("son", [hardware, music])).toBe(music);
+    expect(homeChapter("son", [hardware, { ...music, score: 0.02 }])).toBeUndefined();
+    const titles = { id: "/montage/textes-et-habillage", score: 0.02 };
+    expect(homeChapter("texte", [hardware, titles])).toBe(titles);
+  });
+
+  it("only names existing chapters and covers every type of effect", () => {
+    const chapters = globSync("src/content/chapters/*/*.md").map((file) => {
+      const slug = /^slug: "?([\w-]+)"?$/m.exec(readFileSync(file, "utf8"))?.[1] ?? "";
+      return `/${file.split("/").at(-2) ?? ""}/${slug}`;
+    });
+    expect(chapters).toEqual(expect.arrayContaining(Object.values(teachers).flat()));
+    const types = globSync("src/content/effects/*.json").map(
+      (file) => /"type": "(\w+)"/.exec(readFileSync(file, "utf8"))?.[1],
+    );
+    expect(Object.keys(teachers).sort()).toEqual([...new Set(types)].sort());
   });
 });

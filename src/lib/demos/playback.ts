@@ -40,7 +40,8 @@ export function createPlayback(paint: (position: number) => void) {
     const running = active;
     active = false;
     stop();
-    if (running && visible) paint(position);
+    // Off screen too: the page must know that it stopped.
+    if (running) paint(position);
   }
   function seek(t: number) {
     active = false;

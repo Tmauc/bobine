@@ -1,0 +1,93 @@
+---
+import { still, type StillId } from "../../data/stills";
+import { BPM, PRESETS } from "../../lib/lab/rhythm/model";
+import "../../styles/lab-tool.css";
+import "../../styles/lab-rhythm.css";
+interface Props {
+  share?: boolean;
+}
+const { share = false } = Astro.props;
+const reel: StillId[] = [
+  "walk",
+  "city",
+  "celia",
+  "rope",
+  "bridge",
+  "landing",
+  "thomClose",
+  "junkyard",
+];
+const presets = { every: "Chaque temps", bar: "Chaque mesure", breathe: "Laisser respirer" };
+---
+
+<div class="tool rhythm" data-section="labo" data-tool="rhythm" data-share={share ? "" : undefined}>
+  <div class="rhythm-stage">
+    {reel.map(still).map(({ src, avif, height, alt, focus }, index) => (
+      <picture>
+        <source type="image/avif" srcset={avif} sizes="100vw" />
+        <img
+          src={src}
+          alt={alt}
+          width="1280"
+          height={height}
+          loading="lazy"
+          style={`object-position:${focus}`}
+          data-on={index === 0 ? "" : undefined}
+        />
+      </picture>
+    ))}
+  </div>
+  <div class="rhythm-beats" role="group" aria-label="Coupes, temps par temps">
+    {PRESETS.every.map((beat) => (
+      <button
+        type="button"
+        data-beat={beat}
+        data-shot={beat % 2}
+        aria-pressed="true"
+        aria-label={`Mesure ${Math.floor(beat / 4) + 1}, temps ${(beat % 4) + 1}`}
+        disabled={beat === 0}
+      >
+        {beat % 4 === 0 ? beat / 4 + 1 : ""}
+      </button>
+    ))}
+  </div>
+  <p class="rhythm-legend">
+    Quatre mesures de quatre temps. Appuie sur un temps pour y poser ou retirer une coupe.
+  </p>
+  <p class="tool-bar tool-status" aria-live="polite"></p>
+  <div class="tool-bar">
+    <button type="button" class="btn btn-main" data-play>
+      Lire
+    </button>
+    <div class="tool-group" role="group" aria-label="Placement des coupes">
+      {Object.entries(presets).map(([key, label]) => (
+        <button type="button" class="btn" data-preset={key} aria-pressed="false">
+          {label}
+        </button>
+      ))}
+    </div>
+    <div class="rhythm-tempo">
+      <label for="rhythm-bpm">Tempo</label>
+      <input
+        id="rhythm-bpm"
+        type="range"
+        name="bpm"
+        min={BPM.min}
+        max={BPM.max}
+        value={BPM.start}
+        step="1"
+      />
+      <output for="rhythm-bpm">{BPM.start} BPM</output>
+      <button type="button" class="btn" data-action="tap">
+        Tape le tempo
+      </button>
+    </div>
+  </div>
+  <p class="tool-credit">
+    Images : (CC) Blender Foundation | mango.blender.org. Son CC0 : hornpipe2, via OpenGameArt.
+  </p>
+</div>
+<script>
+  import { startTools } from "../../lib/lab/start";
+  startTools();
+</script>

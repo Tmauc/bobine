@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-Le rythme n'est pas la vitesse. C'est l'alternance entre tension et repos. Jack conseille d'**écouter** la timeline sans la regarder : on entend tout de suite où elle s'essouffle. [Jack 7:00](https://youtu.be/YDOmFWMfZ4E?t=420)
+Le rythme n'est pas la vitesse. C'est l'alternance entre tension et repos. Jack conseille d'**écouter** la timeline sans la regarder : on entend tout de suite où elle s'essouffle. [Jack 7:00](https://youtu.be/YDOmFWMfZ4E?t=420) Tu vas choisir la durée de tes plans, placer tes coupes et soigner les passages où l'on décroche.
 
 ## Combien de temps garder un plan ?
 
@@ -24,9 +24,9 @@ Le temps de lire l'information, plus une respiration si l'émotion compte. Un pl
 | 3 à 6 s | Respiration | Carte postale, émotion |
 | Plus de 6 s | Contemplation ou malaise | Plan très fort, silence |
 
-Ces fourchettes sont des repères issus des vidéos analysées, à ajuster à l'oreille.
+Ce sont des repères relevés dans les vidéos analysées, à ajuster à l'oreille.
 
-## Les deux rythmes de la sélection
+## Deux rythmes à connaître
 
 ![Deux rythmes : quelques plans longs, ou beaucoup de plans courts](diagram:two-rhythms)
 
@@ -63,6 +63,8 @@ Coupe dans une même prise, qui fait sauter le sujet. Pour un face caméra, Jack
 - **Resolve** : page Edit, délie image et son, puis tire un seul des deux bords. Sur la page Cut ou en mode Trim, l'outil adapte les clips voisins.
 - **Erreur fréquente** : tout couper image et son au même instant, ce qui donne une suite de blocs.
 
+::lab{id="sound-cut"}
+
 ### Raccorder sur une respiration
 Un rire ou une respiration en fin de phrase laisse un trou. Garde ce son, baisse-le de quelques décibels et fais commencer la phrase suivante par-dessus, avec ou sans son image. Répété, ce geste rend la parole continue. [Jack 8:20](https://youtu.be/K6sjbTjd83I?t=500)
 - **À éviter** quand le silence porte l'émotion.
@@ -73,11 +75,13 @@ Alterner deux actions simultanées pour faire monter la tension.
 ### Images orphelines
 Un bout de plan de quelques images entre deux B-rolls fait saccader. Jack cite un reste de 8 images et prolonge le B-roll jusqu'à la coupe suivante. [Jack 17:40](https://youtu.be/wfuzaWH3D8Q?t=1060)
 
-## Trois opérations à maîtriser
+## Trois gestes à maîtriser
 
-- **Suppression avec décalage** (ripple delete) : enlève et referme le trou.
-- **Déplacement du point de coupe** (roll) : avance ou recule la coupe sans changer la durée totale.
-- **Glissement interne** (slip) : change le moment montré sans bouger le clip.
+- **Supprimer et refermer le trou** (ripple delete).
+- **Déplacer le point de coupe** (roll) : avance ou recule la coupe sans changer la durée totale.
+- **Changer le moment montré** (slip) : le clip reste à sa place, son contenu glisse.
+
+Tu peux les essayer et les apprendre dans [la page Edit](/montage/la-page-edit-en-profondeur).
 
 ## Varier sans agiter
 

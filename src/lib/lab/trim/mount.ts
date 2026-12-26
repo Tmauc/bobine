@@ -1,18 +1,8 @@
 import { part, parts, readShared, writeShared } from "../dom";
+import { mountHandle } from "../drag";
 import { decode, encode, GESTURES, START, trim, type Sequence } from "./model";
 import { createPlayer } from "./player";
 import { createView, SPAN } from "./view";
-
-const STEPS: Partial<Record<string, number>> = {
-  ArrowRight: 1,
-  ArrowUp: 1,
-  ArrowLeft: -1,
-  ArrowDown: -1,
-  PageUp: 5,
-  PageDown: -5,
-  End: SPAN,
-  Home: -SPAN,
-};
 
 export function mount(root: HTMLElement): void {
   const track = part(root, ".trim-track", HTMLElement);
@@ -59,27 +49,21 @@ export function mount(root: HTMLElement): void {
 
   for (const handle of view.handles) {
     const id = handle.dataset.handle ?? "";
-    let grabbed = 0;
     handle.addEventListener("focus", settle);
-    handle.addEventListener("pointerdown", (event) => {
-      if (event.button !== 0) return;
-      handle.setPointerCapture(event.pointerId);
-      grabbed = event.clientX;
-      settle();
-      show(sequence);
-    });
-    handle.addEventListener("pointermove", (event) => {
-      if (!handle.hasPointerCapture(event.pointerId)) return;
-      const next = trim(before, id, ((event.clientX - grabbed) / track.clientWidth) * SPAN);
-      if (encode(next) !== encode(sequence)) show(next);
-    });
-    handle.addEventListener("lostpointercapture", remember);
-    handle.addEventListener("keydown", (event) => {
-      const step = STEPS[event.key];
-      if (step === undefined) return;
-      event.preventDefault();
-      show(trim(sequence, id, event.shiftKey ? step * 5 : step));
-      remember();
+    mountHandle(handle, {
+      track,
+      grab() {
+        settle();
+        show(sequence);
+      },
+      drag(fraction) {
+        const next = trim(before, id, fraction * SPAN);
+        if (encode(next) !== encode(sequence)) show(next);
+      },
+      step(count) {
+        show(trim(sequence, id, count));
+      },
+      done: remember,
     });
   }
 

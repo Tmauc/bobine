@@ -1,0 +1,160 @@
+.cut [data-shot="a"] {
+  --shot: var(--editing);
+}
+.cut [data-shot="b"] {
+  --shot: var(--effects);
+}
+
+/* At rest both pictures meet at the cut. While playing, only the current one shows. */
+.cut-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--playhead);
+  aspect-ratio: 2.8;
+  background: var(--ink);
+}
+.cut-stage figure {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+.cut-stage img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cut-stage figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: var(--sp-1) var(--sp-4);
+  background: var(--shot);
+  color: var(--on-flat);
+  font-weight: 600;
+}
+.cut[data-picture="a"] .cut-stage [data-shot="b"],
+.cut[data-picture="b"] .cut-stage [data-shot="a"] {
+  display: none;
+}
+.cut[data-playing] .cut-stage {
+  grid-template-columns: 1fr;
+}
+.cut .tool-status {
+  min-height: 5rem;
+}
+
+.cut-time {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  gap: var(--gap) 0;
+  align-items: center;
+  padding: var(--sp-5) var(--gut);
+}
+.cut-time > span {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.cut-row {
+  position: relative;
+  height: 3.5rem;
+}
+.cut-track {
+  height: 6rem;
+}
+.cut-row b {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: calc(var(--edge) * 100%);
+  padding: var(--sp-1) var(--sp-3);
+  background: var(--shot);
+  color: var(--on-flat);
+  font-size: var(--fs-small);
+}
+.cut-row b[data-shot="b"] {
+  left: calc(var(--edge) * 100%);
+  width: calc((1 - var(--edge)) * 100%);
+  padding-left: var(--sp-5);
+}
+.cut-picture {
+  --edge: 0.5;
+}
+.cut-track {
+  --edge: var(--sound);
+}
+.cut-track canvas {
+  position: absolute;
+  inset: 1.6rem 0 0;
+  width: 100%;
+  height: calc(100% - 1.6rem);
+}
+.cut-handle {
+  position: absolute;
+  z-index: 2;
+  inset-block: 0;
+  left: calc(var(--sound) * 100%);
+  width: 1.5rem;
+  translate: -50%;
+  background: var(--ink);
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.cut-handle::after {
+  content: "";
+  position: absolute;
+  inset: 30% 50%;
+  width: var(--gap);
+  margin-left: -1px;
+  background: var(--on-flat);
+}
+.cut-handle:focus-visible {
+  outline: 3px solid var(--lab);
+}
+.cut-marks {
+  position: absolute;
+  inset: var(--sp-3) var(--gut) var(--sp-3) calc(var(--gut) + 4rem);
+  pointer-events: none;
+}
+.cut-marks i {
+  position: absolute;
+  inset-block: 0;
+  width: var(--gap);
+  background: var(--ink);
+}
+.cut-line {
+  left: calc(50% - 1px);
+}
+.cut-marks .cut-head {
+  z-index: 3;
+  left: calc(var(--at, 0) * 100%);
+  width: var(--playhead);
+  background: var(--lab);
+  visibility: hidden;
+}
+.cut[data-playing] .cut-head {
+  visibility: visible;
+}
+
+@container (max-width: 40rem) {
+  .cut-stage {
+    aspect-ratio: 1.8;
+  }
+  .cut-time {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cut-marks {
+    left: var(--gut);
+  }
+  .cut .tool-status {
+    min-height: 9rem;
+  }
+}
+@container (min-width: 64rem) {
+  .cut-stage {
+    aspect-ratio: 3.6;
+  }
+}

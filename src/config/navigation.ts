@@ -23,6 +23,18 @@ export const labTools = {
     seoTitle: "Trim : ripple, roll, slip et slide à manipuler",
     text: "Tire une coupe entre trois plans et regarde ce qui bouge, ce qui change et ce qui reste en place.",
   },
+  "sound-cut": {
+    slug: "son-et-coupe",
+    title: "Son et coupe",
+    seoTitle: "Coupe en J et coupe en L à écouter et à régler",
+    text: "Décale l’entrée du son par rapport à l’image et écoute la coupe en J, la coupe franche et la coupe en L.",
+  },
+  rhythm: {
+    slug: "rythme",
+    title: "Rythme",
+    seoTitle: "Couper sur la musique : trouve le tempo et pose tes coupes",
+    text: "Tape un tempo, pose tes coupes sur les temps, puis compare un montage mécanique et un montage qui respire.",
+  },
   grade: {
     slug: "etalonneur",
     title: "Étalonneur",

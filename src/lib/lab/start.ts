@@ -4,6 +4,8 @@ type Mount = (root: HTMLElement) => void;
 const modules: Partial<Record<string, () => Promise<{ mount: Mount }>>> = {
   grade: () => import("./mount"),
   trim: () => import("./trim/mount"),
+  "sound-cut": () => import("./sound/mount"),
+  rhythm: () => import("./rhythm/mount"),
 };
 
 function start(root: HTMLElement): void {

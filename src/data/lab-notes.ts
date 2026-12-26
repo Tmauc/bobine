@@ -23,6 +23,34 @@ export const labNotes: Record<LabToolId, Notes> = {
       ["/montage/le-rythme", "Le rythme"],
     ],
   },
+  "sound-cut": {
+    tries: [
+      "Écoute la coupe franche, puis la coupe en J. Regarde à quel moment tu t’attends à changer de lieu.",
+      "Passe en coupe en L : la forêt reste dans l’oreille alors que l’image a changé.",
+      "Réduis le décalage à trois ou quatre images et cherche à partir de quand tu l’entends.",
+    ],
+    limits:
+      "L’image change toujours au même endroit, seul le son se déplace. Les deux sons se suivent sans se mélanger, avec un fondu trop court pour s’entendre. Dans un vrai montage, tu peux aussi les faire se chevaucher.",
+    chapters: [
+      ["/montage/le-rythme", "Le rythme"],
+      ["/montage/musique-et-sound-design", "Musique et sound design"],
+      ["/effets/coupe-en-j", "La coupe en J, pas à pas"],
+    ],
+  },
+  rhythm: {
+    tries: [
+      "Lis « Chaque temps », puis « Laisser respirer », au même tempo.",
+      "Mets une musique que tu aimes, tape son tempo avec le bouton, puis pose tes coupes.",
+      "Pars de « Chaque mesure » et ajoute une seule série rapide. Cherche l’endroit où elle surprend.",
+    ],
+    limits:
+      "Le tempo s’arrête à 170 BPM pour ne jamais dépasser trois changements d’image par seconde, le seuil retenu pour les personnes photosensibles. Le tambour est rejoué à chaque temps : sa hauteur ne change pas avec le tempo.",
+    chapters: [
+      ["/montage/le-rythme", "Le rythme"],
+      ["/montage/musique-et-sound-design", "Musique et sound design"],
+      ["/effets/coupes-calees-sur-le-rythme", "Coupes calées sur le rythme"],
+    ],
+  },
   grade: {
     tries: [
       "Pousse le point d’une roue : il teinte l’image dans la même direction que sur le vecteurscope.",

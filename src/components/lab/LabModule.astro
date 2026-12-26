@@ -1,6 +1,8 @@
 ---
 import type { LabToolId } from "../../config/navigation";
 import GradeLab from "./GradeLab.astro";
+import SoundCutLab from "./SoundCutLab.astro";
+import RhythmLab from "./RhythmLab.astro";
 import TrimLab from "./TrimLab.astro";
 interface Props {
   id: LabToolId;
@@ -11,6 +13,8 @@ const { id, page = false } = Astro.props;
 ---
 
 {id === "trim" && <TrimLab share={page} />}
+{id === "sound-cut" && <SoundCutLab share={page} />}
+{id === "rhythm" && <RhythmLab share={page} />}
 {id === "grade" && (
   <GradeLab plates={page ? ["trio", "house", "city", "thom", "cliffs"] : ["trio"]} />
 )}

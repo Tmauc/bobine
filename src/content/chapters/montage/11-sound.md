@@ -37,6 +37,8 @@ Méthode en trois couches ambiance, foley, artificiel : [TikTok @ckstudiio](http
 - Fais coïncider le drop avec l'**émotion**, qui n'est pas toujours l'événement attendu. [Jack 38:20](https://youtu.be/94zpDVGey-c?t=2300)
 - Évite une musique épique sur toute une longue séquence : garde-la pour les dernières secondes les plus intenses, comme Jack le fait sur les dernières répétitions. [Jack 15:00](https://youtu.be/5-OV-f82AQ0?t=900)
 
+::lab{id="rhythm"}
+
 ### Couper la musique
 Le geste le plus fort est parfois le silence : couper net la musique quand on revient au terrain. Le même geste prépare une scène tendue. [Jack 5:00](https://youtu.be/tdAOxvETnbg?t=300)
 

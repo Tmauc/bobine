@@ -65,3 +65,40 @@ test("ripples with the pointer and plays the sequence", async ({ page }) => {
   await expect(page.locator(".trim-picture").nth(3)).toHaveAttribute("data-on-air", "");
   await expect(page.getByRole("button", { name: "Lire la séquence" })).toBeVisible();
 });
+
+test("shifts the sound entry and plays only after a click", async ({ page }) => {
+  const sounds: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().includes("/media/audio/")) sounds.push(request.url());
+  });
+  await open(page, "/labo/son-et-coupe");
+  await page.getByRole("button", { name: "Coupe franche" }).click();
+  const handle = page.getByRole("slider", { name: /Entrée du son/ });
+  await handle.press("Shift+ArrowRight");
+  await expect(page.locator(".tool-status")).toContainText("Coupe en L");
+  await expect(page).toHaveURL(/decalage=5/);
+  expect(sounds).toEqual([]);
+  await page.getByRole("button", { name: "Écouter la coupe" }).click();
+  await expect(page.locator("[data-picture=b]")).toBeVisible();
+  expect(sounds).toHaveLength(2);
+  await page.getByRole("button", { name: "Arrêter" }).click();
+  await expect(page.getByRole("button", { name: "Écouter la coupe" })).toBeVisible();
+});
+
+test("places cuts, taps a tempo and plays the rhythm", async ({ page }) => {
+  await open(page, "/labo/rythme");
+  await page.getByRole("button", { name: "Chaque mesure" }).click();
+  await page.getByRole("button", { name: "Mesure 1, temps 3", exact: true }).press("Enter");
+  await expect(page.locator(".tool-status")).toContainText("5 plans");
+  await expect(page).toHaveURL(/coupes=0\.2\.4\.8\.12/);
+  const tap = page.getByRole("button", { name: "Tape le tempo" });
+  for (let count = 0; count < 5; count++) {
+    await tap.click();
+    await page.waitForTimeout(400);
+  }
+  await expect(page.locator("output")).not.toHaveText("100 BPM");
+  await page.getByRole("button", { name: "Lire", exact: true }).click();
+  await expect(page.locator(".rhythm-stage img").nth(1)).toHaveAttribute("data-on", "");
+  await page.getByRole("button", { name: "Arrêter" }).click();
+  await expect(page.locator(".rhythm-stage img").first()).toHaveAttribute("data-on", "");
+});

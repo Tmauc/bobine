@@ -1,0 +1,97 @@
+---
+import { still } from "../../data/stills";
+import { PRESETS } from "../../lib/lab/sound/model";
+import "../../styles/lab-tool.css";
+import "../../styles/lab-cut.css";
+interface Props {
+  share?: boolean;
+}
+const { share = false } = Astro.props;
+const shots = [
+  { key: "a", name: "La forêt", sound: "Ambiance", picture: still("forest") },
+  { key: "b", name: "La décharge", sound: "Tambours", picture: still("junkyard") },
+];
+const labels = { j: "Coupe en J", straight: "Coupe franche", l: "Coupe en L" };
+---
+
+<div
+  class="tool cut"
+  data-section="labo"
+  data-tool="sound-cut"
+  data-share={share ? "" : undefined}
+  style="--sound: 0.375"
+>
+  <div class="cut-stage">
+    {shots.map(({ key, name, picture }) => (
+      <figure data-shot={key}>
+        <picture>
+          <source type="image/avif" srcset={picture.avif} sizes="100vw" />
+          <img
+            src={picture.src}
+            alt={picture.alt}
+            width="1280"
+            height={picture.height}
+            loading="lazy"
+            style={`object-position:${picture.focus}`}
+          />
+        </picture>
+        <figcaption>{name}</figcaption>
+      </figure>
+    ))}
+  </div>
+  <p class="tool-bar tool-status" aria-live="polite"></p>
+  <div class="cut-time">
+    <span aria-hidden="true">Image</span>
+    <div class="cut-row cut-picture" aria-hidden="true">
+      {shots.map(({ key, name }) => (
+        <b data-shot={key}>{name}</b>
+      ))}
+    </div>
+    <span aria-hidden="true">Son</span>
+    <div class="cut-row cut-track">
+      {shots.map(({ key, sound }) => (
+        <b data-shot={key} aria-hidden="true">
+          {sound}
+        </b>
+      ))}
+      <canvas width="1440" height="120" aria-hidden="true"></canvas>
+      <div
+        class="cut-handle"
+        role="slider"
+        tabindex="0"
+        aria-label="Entrée du son du deuxième plan"
+        aria-orientation="horizontal"
+        aria-valuemin="-36"
+        aria-valuemax="36"
+        aria-valuenow={PRESETS.j}
+      ></div>
+    </div>
+    <div class="cut-marks" aria-hidden="true">
+      <i class="cut-line"></i>
+      <i class="cut-head"></i>
+    </div>
+  </div>
+  <div class="tool-bar">
+    <button type="button" class="btn btn-main" data-play>
+      Écouter la coupe
+    </button>
+    <div class="tool-group" role="group" aria-label="Type de coupe">
+      {Object.entries(PRESETS).map(([key, offset]) => (
+        <button type="button" class="btn" data-preset={offset} aria-pressed="false">
+          {labels[key as keyof typeof labels]}
+        </button>
+      ))}
+    </div>
+    <p class="tool-hint">
+      Tire la poignée blanche de la piste son, ou sélectionne-la et utilise les flèches.
+    </p>
+  </div>
+  <p class="tool-credit">
+    Sons CC0 : TinyWorlds et hornpipe2, via OpenGameArt. Image de la décharge : (CC) Blender
+    Foundation | mango.blender.org. Détail dans les <a href="/credits">crédits</a>.
+  </p>
+</div>
+<script>
+  import { startTools } from "../../lib/lab/start";
+  startTools();
+</script>

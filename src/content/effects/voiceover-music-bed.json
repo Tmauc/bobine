@@ -9,7 +9,7 @@
   "steps": [
     "Page Fairlight, place la voix off en mono centré sur A1 et la musique sur A2.",
     "Sur A1, active EQ (Low Cut ~80 Hz) et Dynamics > Compressor pour stabiliser le niveau de la voix.",
-    "Baisse la musique A2 de -12 à -26 dB sous la voix (manuellement par keyframes ou avec le sidechain).",
+    "Baisse la musique sous la voix, à la main avec des keyframes ou avec le sidechain. Essaie 12 à 26 dB de moins.",
     "Creuse légèrement les fréquences de la voix dans l'EQ de la musique pour dégager la clarté.",
     "Page Edit, aligne les changements de plans sur les respirations et pauses de la voix."
   ],

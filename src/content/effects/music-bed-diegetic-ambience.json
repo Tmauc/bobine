@@ -7,7 +7,7 @@
   "when": "Garder de la vie et du réalisme dans une vidéo portée par la musique.",
   "shooting": "Capte un son témoin propre avec un micro caméra correct.",
   "steps": [
-    "Page Fairlight, place la musique sur A2 (entre -16 et -12 dB) et garde l'audio caméra sur A1 (entre -24 et -18 dB).",
+    "Page Fairlight : place la musique sur A2 et l'audio caméra sur A1. Commence avec la musique vers -16 à -12 dB et la caméra vers -24 à -18 dB, puis juge à l'oreille.",
     "Ajoute des Cross Fade courts (4 à 8 images) entre les clips d'ambiance sur A1 pour gommer les clics.",
     "Ouvre l'EQ de la piste d'ambiance et active un filtre Low Cut léger (80 à 120 Hz) contre le vent ou le grondement.",
     "Utilise des keyframes de Volume sur A1 ou A2 pour laisser ressortir un son marquant au bon moment."

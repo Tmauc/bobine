@@ -1,7 +1,10 @@
 import { compare } from "./compare";
 import { cameraMoves } from "./image-camera";
+import { cleanup } from "./image-cleanup";
 import { layers } from "./image-layers";
+import { local } from "./image-local";
 import { marks } from "./image-marks";
+import { passer } from "./image-passer";
 import { scenes } from "./image-scenes";
 import { subjects } from "./image-subjects";
 import type { Definition } from "./model";
@@ -31,8 +34,11 @@ export const demos: Record<string, Definition> = {
     { rays: 2.6, center: [0.95, 0.12], threshold: 0.5, glowTint: [1, 0.84, 0.55], exposure: 0.82 },
   ),
   ...cameraMoves,
+  ...cleanup,
   ...layers,
+  ...local,
   ...marks,
+  ...passer,
   ...scenes,
   ...subjects,
 };

@@ -1,9 +1,5 @@
 import { describe, expect, it } from "vitest";
-import {
-  analyzeScopes,
-  VECTORSCOPE_SKIN_LINE,
-  VECTORSCOPE_TARGETS,
-} from "../../../src/lib/grade/scopes";
+import { analyzeScopes, VECTORSCOPE_SKIN_LINE, VECTORSCOPE_TARGETS } from "../../../src/lib/grade";
 
 function index(x: number, y: number, size: number): number {
   return Math.round(y * (size - 1)) * size + Math.round(x * (size - 1));

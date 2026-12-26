@@ -1,13 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { exportCube } from "../../../src/lib/grade/cube";
-import { gamutMatrix } from "../../../src/lib/grade/gamut";
-import type { Gamut } from "../../../src/lib/grade/gamut";
-import { LOOK_PRESETS, parseLook } from "../../../src/lib/grade/look";
-import { createGradeTransform, INPUT_PROFILES } from "../../../src/lib/grade/pipeline";
-import { decodeTransfer, encodeTransfer } from "../../../src/lib/grade/transfer";
-import type { Transfer } from "../../../src/lib/grade/transfer";
+import {
+  createGradeTransform,
+  decodeTransfer,
+  encodeTransfer,
+  exportCube,
+  gamutMatrix,
+  INPUT_PROFILES,
+  LOOK_PRESETS,
+  parseLook,
+} from "../../../src/lib/grade";
+import type { Gamut, RGB, Transfer } from "../../../src/lib/grade";
 import { transform } from "../../../src/lib/grade/vector";
-import type { RGB } from "../../../src/lib/grade/vector";
 
 describe("manufacturer transfer curves", () => {
   it.each([

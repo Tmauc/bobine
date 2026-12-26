@@ -69,6 +69,7 @@ export function createScopePainter(canvases: ScopeCanvases): (frame: ScopeFrame)
   const hist = canvases.histogram?.getContext("2d");
   const owner = (waveform ?? parade ?? vector ?? hist)?.canvas.ownerDocument;
   const scratch = owner?.createElement("canvas").getContext("2d");
+  let image: ImageData | undefined;
 
   function draw(
     ctx: CanvasRenderingContext2D,
@@ -81,9 +82,13 @@ export function createScopePainter(canvases: ScopeCanvases): (frame: ScopeFrame)
   ) {
     if (!scratch) return;
     const { width: binsX, height: binsY, counts } = plot;
-    scratch.canvas.width = binsX;
-    scratch.canvas.height = binsY;
-    const data = scratch.createImageData(binsX, binsY);
+    if (image?.width !== binsX || image.height !== binsY) {
+      scratch.canvas.width = binsX;
+      scratch.canvas.height = binsY;
+      image = scratch.createImageData(binsX, binsY);
+    }
+    const data = image;
+    data.data.fill(0);
     const scale = 255 / Math.log1p(Math.max(1, peak(counts)));
     counts.forEach((count, index) => {
       if (count === 0) return;

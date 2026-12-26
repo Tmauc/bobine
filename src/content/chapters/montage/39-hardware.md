@@ -43,9 +43,9 @@ Téléphones, hybrides et drones enregistrent surtout ces formats compressés. I
 | Windows | Seulement les formats que Windows lit lui-même : 8 bits en H.264, 8 ou 10 bits en H.265 | Plus de profils et accélération |
 | Linux | Pas de lecture | Lecture, accélérée sur carte NVIDIA |
 
-Chez Sami, c'est peut-être là que ça bloque. Avant de changer d'ordinateur : ses fichiers sont-ils en 10 bits en H.264 ? Un plan lui donne-t-il une image noire ou *Media Offline* ? Alors la machine n'est pas en cause. Deux sorties : convertir les rushs, ou passer à Studio.
+Chez Sami, c'est peut-être là que ça bloque. Avant de changer d'ordinateur : ses fichiers sont-ils en 10 bits en H.264 ? Un plan ne s'importe-t-il pas, ou reste-t-il sans image ? Alors la machine n'est pas en cause. Deux sorties : convertir les rushs, ou passer à Studio.
 
-Pour connaître le format d'un rush : dans le Media Pool, clic droit, *Clip Attributes*, ou lis le panneau *Metadata*.
+Pour connaître le codec d'un rush, sélectionne-le sur la page Media : l'en-tête de l'éditeur de métadonnées l'affiche avec la résolution et la cadence. [Manuel Resolve 21, p. 365](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Pour savoir s'il est en 8 ou en 10 bits, regarde le réglage d'enregistrement de ton appareil.
 
 ### ProRes et DNxHR
 

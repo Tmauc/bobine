@@ -71,7 +71,7 @@ Une **version** garde un second étalonnage du même plan : *Color > Grade Versi
 
 **Les aplats en escalier.** Un ciel ou un mur dégradé poussé fort fait des bandes. L'effet *Deband* les atténue, sur un nœud à part, avec une fenêtre pour épargner le sujet. Il est réservé à **Studio**. [Manuel Resolve 21, p. 3710](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 17:20](https://youtu.be/NCubXqEd-pY?t=1040) En version gratuite, pousse moins.
 
-**La surenchère de texture.** Halation, gros grain, bloom : Chloé voit en publicité des clients les demander puis reculer en séance. [Chloé 28:20](https://youtu.be/qBv4stfM8gU?t=1700) Fais une version dosée avant la version sale. Les deux chemins, avec et sans Studio, sont dans [texture](/etalonnage/texture).
+**La surenchère de texture.** Halation, gros grain, bloom : Chloé voit en publicité des clients les demander puis reculer en séance. [Chloé 28:20](https://youtu.be/qBv4stfM8gU?t=1700) Fais une version dosée avant la version sale. Les deux chemins, avec et sans Studio, sont dans [halation et grain](/etalonnage/halation-et-grain).
 
 **Le jugement en pause.** Un clip va vite. Un plan très stylisé qui dure peu peut passer en lecture et choquer à l'arrêt, ou l'inverse. Juge avec le son.
 

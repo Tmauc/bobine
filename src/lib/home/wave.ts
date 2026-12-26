@@ -5,6 +5,13 @@ const MAX_COLUMNS = 640;
 /** Coarser than the 8-bit codes, so a stretched signal leaves no empty lines. */
 const ROWS = 84;
 const SAMPLE_ROWS = 200;
+const rowForByte = Uint8Array.from(
+  { length: 256 },
+  (_, value) => ROWS - 1 - Math.round((value / 255) * (ROWS - 1)),
+);
+const densityOpacity = Uint8ClampedArray.from({ length: SAMPLE_ROWS + 1 }, (_, count) =>
+  count ? 28 + 40 * Math.log2(1 + count) : 0,
+);
 
 /** Shrink a picture, by default to at most one column per screen pixel. */
 export function samplePicture(
@@ -42,21 +49,25 @@ export function paintWave(canvas: HTMLCanvasElement, sample: ImageData): void {
   if (!context) return;
   const image = context.createImageData(columns, ROWS);
   const { data } = image;
-  data.fill(0);
+  const pixels = sample.data;
   const counts = new Uint16Array(columns * ROWS * 3);
-  sample.data.forEach((value, i) => {
-    const channel = i & 3;
-    if (channel === 3) return;
-    const row = ROWS - 1 - Math.round((value / 255) * (ROWS - 1));
-    const at = (row * columns + ((i >> 2) % columns)) * 3 + channel;
-    counts[at] = (counts[at] ?? 0) + 1;
-  });
-  counts.forEach((count, i) => {
-    const pixel = Math.floor(i / 3) * 4;
-    if (!count) return;
-    const level = Math.min(255, 28 + 40 * Math.log2(1 + count));
-    data[pixel + (i % 3)] = 255;
-    data[pixel + 3] = Math.max(data[pixel + 3] ?? 0, level);
-  });
+  const stride = columns * 3;
+  for (let y = 0, i = 0; y < sample.height; y++) {
+    for (let x = 0; x < stride; x += 3, i += 4) {
+      for (let channel = 0; channel < 3; channel++) {
+        const row = rowForByte[pixels[i + channel] ?? 0] ?? 0;
+        const at = row * stride + x + channel;
+        counts[at] = (counts[at] ?? 0) + 1;
+      }
+    }
+  }
+  for (let i = 0, pixel = 0; i < counts.length; i += 3, pixel += 4) {
+    for (let channel = 0; channel < 3; channel++) {
+      const count = counts[i + channel] ?? 0;
+      if (!count) continue;
+      data[pixel + channel] = 255;
+      data[pixel + 3] = Math.max(data[pixel + 3] ?? 0, densityOpacity[count] ?? 255);
+    }
+  }
   context.putImageData(image, 0, 0);
 }

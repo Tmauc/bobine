@@ -1,0 +1,33 @@
+{
+  "slug": "texte-qui-ondule",
+  "type": "texte",
+  "name": "Texte qui ondule",
+  "nameEn": "Wavy text",
+  "summary": "Fast Noise sur un titre fait ondoyer les lettres sans une seule image clé.",
+  "when": "Habiller un mot sur l'eau, le rêve ou un ton rétro.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : pose un titre Text+ sur la timeline.",
+    "Depuis la bibliothèque Effects, glisse le Resolve FX Fast Noise sur ce titre.",
+    "Choisis le Preset Water Surface et vérifie que Output est sur Use to Warp Image.",
+    "Règle la forme (exemple sur son plan : Scale 1,116, H/V Ratio 0,000, Detail Level 5,000, Contrast 0,800).",
+    "Dans Auto-Animation, baisse Seethe (exemple : 0,140) pour un mouvement lent."
+  ],
+  "avoid": "Un Seethe trop fort : les lettres tremblent et deviennent illisibles.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7696895304792067329",
+      "start": 0,
+      "end": 22,
+      "observed": "Fast Noise Water Surface sur un Text+ : Scale 1,116, Detail Level 5,000, Contrast 0,800, Seethe 0,140.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

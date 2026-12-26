@@ -1,0 +1,34 @@
+{
+  "slug": "reeclairer-seulement-le-sujet",
+  "type": "effet",
+  "name": "Rééclairer seulement le sujet",
+  "nameEn": "Depth map isolated relight",
+  "summary": "Une carte de profondeur sert de masque à Relight pour que la lumière ajoutée ne tombe pas sur le fond.",
+  "when": "Un portrait ou un musicien est éclairé trop à plat et le mur derrière doit rester sombre.",
+  "shooting": "",
+  "steps": [
+    "Page Color : avant ton look, sur un nœud, pose Resolve FX > Relight (réservé à Studio), choisis Spotlight et place la lumière dans le Viewer.",
+    "Monte Gain sur ce nœud : Relight n'éclaire pas tout seul, il dirige tes réglages.",
+    "Crée un second nœud branché sur la même image et pose-lui Depth Map (Studio aussi).",
+    "Coche Adjust Map Levels et règle Far Limit et Near Limit : sujet en blanc, fond en noir.",
+    "Décoche Depth Map Preview, puis clic droit sur ce nœud > Use OFX Alpha.",
+    "Relie la sortie bleue du nœud Depth Map à l'entrée bleue du nœud Relight."
+  ],
+  "avoid": "Ne pas vérifier les bords en lecture : un masque instable fait scintiller la lumière autour des cheveux.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": true,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7712111912137379102",
+      "start": 0,
+      "end": 39,
+      "observed": "Un nœud Relight en Spotlight reçoit un nœud Depth Map sur son entrée bleue (Brightness 1,000, Reach 0,500, Shadow Softness 0,350 sur son plan).",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

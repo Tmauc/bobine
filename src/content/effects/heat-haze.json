@@ -1,0 +1,33 @@
+{
+  "slug": "air-chaud-qui-tremble",
+  "type": "effet",
+  "name": "Air chaud qui tremble",
+  "nameEn": "Heat haze",
+  "summary": "Le bruit de Fast Noise déforme légèrement l'image comme l'air au-dessus d'une route brûlante.",
+  "when": "Renforcer une canicule, un bitume chaud ou le voisinage d'une flamme.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : depuis la bibliothèque Effects, glisse le Resolve FX Fast Noise sur le clip.",
+    "Dans Preset, choisis Heat Haze.",
+    "Vérifie que Output est sur Use to Warp Image : le bruit doit tordre l'image, pas se poser dessus.",
+    "Ajuste Scale (taille des ondes) et Seethe (vitesse) en regardant la lecture : reste discret.",
+    "Pour ne toucher que le lointain, applique plutôt l'effet sur la page Color, dans un nœud limité par une Power Window."
+  ],
+  "avoid": "Déformer les visages du premier plan : la chaleur se voit au loin, près du sol.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7716951725483068703",
+      "start": 0,
+      "end": 15,
+      "observed": "Le préréglage Heat Haze de Fast Noise est appliqué à un plan puis ajusté.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

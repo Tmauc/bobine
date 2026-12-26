@@ -81,7 +81,7 @@ Clic droit dans le champ d'un Text+, *Character Level Styling*, puis réglages d
 Effet *Transform*, mode *Interactive - Canvas*, déplace les coins. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7441216368214641975)
 
 ### Texte ou logo sur un tissu
-Fusion, *Surface Tracker*, suivi avant puis arrière, mode *Softlight*. **Studio.** [Manuel Resolve 21, p. 3775](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7451977887411965190)
+Fusion, *Surface Tracker*, suivi avant puis arrière, mode *Softlight*. **Studio.** [Manuel Resolve 21, p. 3775](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7451977887411965190) Sur la peau, pour un faux tatouage, le même outil suit les plis : *Soft Light* laisse passer le grain de peau et les ombres [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7630132972787633430). Autre démonstration [TikTok @resolvedtools](https://www.tiktok.com/@resolvedtools/video/7715097286417632525).
 
 ### Texte en négatif
 Titre au-dessus du clip, mode de fusion *Difference*. [TikTok @resolvedtools](https://www.tiktok.com/@resolvedtools/video/7432351554885225771)
@@ -103,7 +103,7 @@ Fairlight, zoom maximal jusqu'aux échantillons, redessine la pointe. [TikTok @c
 ## Image
 
 ### Flou d'arrière-plan simulé
-*Depth Map*, puis un flou relié à son masque. **Studio.** [TikTok @spirit.raw](https://www.tiktok.com/@spirit.raw/video/7446466532848225558)
+*Depth Map*, puis un flou relié à son masque. **Studio.** [TikTok @spirit.raw](https://www.tiktok.com/@spirit.raw/video/7446466532848225558) Resolve 21 réunit tout dans **CineFocus** : tu choisis le point net puis la profondeur de champ. **Studio.** [TikTok @resolvedtools](https://www.tiktok.com/@resolvedtools/video/7719916543085202719) [Manuel Resolve 21, p. 3599](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ### Contours animés
 Copie du clip, *Edge Detect*, mode *Add*, puis zoom animé. Un accent, pas un style. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7445359891650268421)

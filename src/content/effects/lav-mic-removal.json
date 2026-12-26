@@ -1,0 +1,33 @@
+{
+  "slug": "effacer-un-micro-cravate",
+  "type": "effet",
+  "name": "Effacer un micro-cravate",
+  "nameEn": "Tracked lavalier mic removal",
+  "summary": "Un masque suivi et Object Removal remplacent le petit micro par le tissu reconstruit.",
+  "when": "Un micro, un câble ou un autocollant gêne sur un plan face caméra.",
+  "shooting": "",
+  "steps": [
+    "Page Color : sur un premier nœud, dessine une Power Window serrée autour du micro et suis-la dans les deux sens.",
+    "Crée un second nœud et pose-lui Resolve FX Revival > Object Removal (réservé à Studio).",
+    "Relie la sortie bleue du premier nœud à l'entrée bleue du second.",
+    "Clique sur Scene Analysis et attends la fin du calcul.",
+    "Si la zone reste grise par endroits, clique sur Build Clean Plate. Vérifie ensuite image par image."
+  ],
+  "avoid": "Dessiner une fenêtre trop large : le remplissage mord sur le col ou le menton. Sur un tissu qui bouge beaucoup, le résultat peut rester visible.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": true,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7702637202731289876",
+      "start": 0,
+      "end": 37,
+      "observed": "Un micro noir sur un sweat est entouré d'un masque suivi puis effacé avec Object Removal et Build Clean Plate.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

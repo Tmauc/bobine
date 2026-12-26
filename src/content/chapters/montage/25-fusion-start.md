@@ -10,9 +10,7 @@ level: 3
 updated: "2026-12-26"
 ---
 
-À la fin, tu auras fabriqué un titre qui grandit à l'écran, puis qui se cache derrière un objet de l'image.
-
-L'exemple est inventé : un plan fixe de l'atelier de poterie, caméra sur trépied, un pot au premier plan et le mot « TOURNER » au mur. Rien de ce chapitre n'est marqué « Studio Version Only » dans le manuel.
+Tu vas fabriquer un titre qui grandit à l'écran, puis qui se cache derrière un objet de l'image. Il te faut un plan fixe, caméra sur trépied. Ici, un pot au premier plan et le mot « TOURNER » au mur. La version gratuite suffit.
 
 ## Quand rester sur Edit
 
@@ -91,7 +89,7 @@ Clique sur la page **Edit**. Le plan porte un badge Fusion et montre le titre. [
 | Titre présent dans Fusion, absent sur Edit | La chaîne ne finit pas sur *MediaOut1* | Relie le dernier Merge à *MediaOut1* |
 | Animation brusque | Courbe droite | Lisse les points dans *Spline* |
 
-## À cocher
+## Contrôle
 
 - [ ] Je sais dire ce que fait chaque nœud de mon montage
 - [ ] Le texte est devant le fond et derrière le pot

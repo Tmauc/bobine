@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tes rushs se liront sans à-coups, et tu sauras quel réglage a fait la différence.
+Ta lecture saccade ? Tu vas trouver ce qui bloque, puis appliquer le bon remède, du plus rapide au plus lourd. Les proxys, le cache et la résolution de travail sont dans la version gratuite.
 
-L'exemple est inventé : une heure de rushs en 4K H.265 tournés au téléphone, sur un portable de 8 Go de mémoire. Les proxys, le cache et la résolution proxy de timeline ne sont pas marqués « Studio Version Only » dans le manuel. Une différence compte, et elle dépend de ton système. Pour lire le H.264 et le H.265, la version gratuite se sert déjà de la puce graphique sur Mac. Sous Windows, cette accélération est réservée à Studio. Sous Linux, ces formats ne se lisent qu'avec Studio. [Blackmagic, formats et codecs](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf) En gratuit sous Windows, le H.265 pèse donc souvent plus lourd. Le détail est dans [choisir son matériel](/montage/choisir-son-materiel).
+Prenons un cas courant : une heure de rushs en 4K H.265 tournés au téléphone, sur un portable de 8 Go de mémoire. En version gratuite, ce format est accéléré sur Mac, mais pas sous Windows, où il pèse souvent plus lourd. Sous Linux, il ne se lit qu'avec Studio. [Blackmagic, formats et codecs](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf) Le tableau par système est dans [choisir son matériel](/montage/choisir-son-materiel).
 
 ![Quel remède selon l'endroit qui saccade](diagram:playback-diagnosis)
 
@@ -101,7 +101,7 @@ Le **cache** (render cache) calcule à l'avance les passages lourds et les garde
 | Export en petite qualité | *Use proxy media* coché | Décoche avant de relancer |
 | Le disque se remplit | Cache et proxys conservés | *Delete Render Cache*, supprime les vieux proxys à la main |
 
-## À cocher
+## Contrôle
 
 - [ ] Je sais si c'est la lecture, les effets ou le disque qui bloque
 - [ ] La résolution de travail est réduite quand il le faut

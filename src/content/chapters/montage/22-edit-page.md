@@ -10,9 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu sauras dire avant de cliquer ce que chaque geste va déplacer dans ta timeline, et tu auras resserré une séquence sans décaler le son par accident.
-
-L'exemple est inventé : la suite de l'atelier de poterie de [la page Cut](/montage/la-page-cut-pour-aller-vite). Toutes les fonctions de ce chapitre sont dans la version gratuite : le manuel ne les marque pas « Studio Version Only ». Les raccourcis Windows se déduisent de sa règle : Cmd devient Ctrl, Option devient Alt. [Manuel Resolve 21, p. 56](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Avant chaque clic, tu sauras dire ce qui va bouger dans ta timeline et ce qui restera en place. On reprend l'atelier de poterie monté sur [la page Cut](/montage/la-page-cut-pour-aller-vite), pour resserrer une séquence sans décaler le son. Tout se fait en version gratuite.
 
 ## Avant de toucher
 
@@ -55,7 +53,7 @@ Chacune se lance au clavier, par le menu *Edit*, ou en tirant le clip sur le vie
 Deux poses méritent un exemple.
 
 - **Replace** : la main du potier touche la terre à un instant précis dans ta timeline. Place la tête de lecture dessus. Dans le rush d'une autre prise, place la sienne sur le même contact. F11 : les deux instants coïncident. [Manuel Resolve 21, p. 1006](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-- **Fit to Fill** : il reste un trou de 3 secondes et ton plan du tour n'en dure que 2. Marque le trou avec **X**, tête de lecture dedans, marque le rush, puis Maj + F11. Le plan passe au ralenti. [Manuel Resolve 21, p. 994 et 1009](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) S'il saccade, vois [le rythme](/montage/le-rythme) et préfère un autre plan.
+- **Fit to Fill** : il reste un trou de 3 secondes et ton plan du tour n'en dure que 2. Marque le trou avec **X**, tête de lecture dedans, marque le rush, puis Maj + F11. Le plan passe au ralenti. [Manuel Resolve 21, p. 994 et 1009](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) S'il saccade, vois [ralentis et rampes](/montage/ralentis-et-rampes-propres) ou prends un autre plan.
 
 ## 3. Les raccords : ce qui bouge
 
@@ -92,7 +90,7 @@ Trois plans se suivent : les mains (A), le bol qui monte (B), le visage (C).
 3. **,** et **.** déplacent d'une image vers la gauche ou la droite, avec Maj de cinq.
 4. **/** relit autour de la coupe. [Manuel Resolve 21, p. 1095 et 1096](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Deux autres gestes, qui raccourcissent jusqu'à la tête de lecture et referment le trou : **Cmd + Maj + [** (Ctrl + Maj + [) pour le début du clip, **Cmd + Maj + ]** pour la fin. [Manuel Resolve 21, p. 1097](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur un clavier français, ces crochets sont mal placés : réassigne-les dans *Keyboard Customization*, voir [les raccourcis](/montage/les-raccourcis-qui-changent-tout).
+Deux autres gestes, qui raccourcissent jusqu'à la tête de lecture et referment le trou : **Cmd + Maj + [** (Ctrl + Maj + [ sous Windows) pour le début du clip, **Cmd + Maj + ]** pour la fin. [Manuel Resolve 21, p. 1097](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur un clavier français, ces crochets sont mal placés : réassigne-les dans *Keyboard Customization*, voir [les raccourcis](/montage/les-raccourcis-qui-changent-tout).
 
 ## 5. Le piège du ripple
 
@@ -113,7 +111,7 @@ Deux autres gestes, qui raccourcissent jusqu'à la tête de lecture et referment
 | Le plan arrive sur la mauvaise piste | Commande rouge ailleurs | Clique la piste voulue avant de poser |
 | Le son du rush a écrasé la voix off | Image et son posés ensemble | Désactive la commande audio bleue |
 
-## Avant de passer à la suite
+## Contrôle
 
 - [ ] La timeline est dupliquée
 - [ ] Je choisis la pose avant de cliquer

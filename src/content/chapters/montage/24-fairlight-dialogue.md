@@ -10,22 +10,20 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, ta voix sera claire, régulière d'une phrase à l'autre et à un volume mesuré.
-
-L'exemple est inventé : trente secondes de voix off sur l'atelier de poterie, enregistrée dans une chambre, avec un léger souffle et des « s » qui sifflent. Pour écrire et enregistrer, vois [la voix off](/montage/la-voix-off-et-la-parole).
+Une voix claire, régulière d'une phrase à l'autre et à un volume mesuré : voilà ce que tu vas obtenir, étape par étape. Prenons trente secondes de voix off enregistrées dans une chambre, avec un léger souffle et des « s » qui sifflent. Pour écrire et enregistrer, vois [la voix off](/montage/la-voix-off-et-la-parole).
 
 ![Ordre du traitement par défaut dans Fairlight](diagram:fairlight-voice-path)
 
 ## Gratuit ou Studio
 
-Toute la chaîne ci-dessous existe en gratuit : *Dialogue Leveler* est marqué disponible dans le tableau officiel, daté de la version 19 [Blackmagic, Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf). Le manuel 21 ne marque pas *Noise Reduction*, *De-Hummer*, *De-Esser*, *Dynamics* ni l'égaliseur comme réservés. *Voice Isolation*, *Dialogue Separator* et *Audio Assistant* sont Studio. [Manuel Resolve 21, p. 3982](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Manuel Resolve 21, p. 4045](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Manuel Resolve 21, p. 4093](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Toute la chaîne ci-dessous se fait en version gratuite, *Dialogue Leveler* compris. [Blackmagic, fonctions Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) *Voice Isolation*, *Dialogue Separator* et *Audio Assistant* demandent Studio. [Manuel Resolve 21, p. 3982](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Manuel Resolve 21, p. 4045](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Manuel Resolve 21, p. 4093](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Avant de traiter
 
 1. Écoute la voix au casque, en entier, et note ce qui gêne : souffle, ronflement, sifflement, volume inégal, écho.
 2. L'écho d'une pièce ne se retire pas proprement avec ces outils. S'il est fort, réenregistre : Maxime recommande de se mettre sous une couette. [Pile et Face 2:40](https://youtu.be/X7E95hAIJ3M?t=160)
 3. Monte d'abord : retire les silences, les hésitations et les bruits de bouche sur la page Edit.
-4. Ouvre la page **Fairlight** (Maj + 7, d'après l'ordre des pages [Manuel Resolve 21, p. 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)). Les pistes sont en haut, le mixeur à droite : une tranche par piste.
+4. Ouvre la page **Fairlight** (Maj + 7). [Manuel Resolve 21, p. 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les pistes sont en haut, le mixeur à droite : une tranche par piste.
 
 **Le mixeur n'apparaît pas ?** Affiche-le par le bouton *Mixer* de la barre du haut. [Manuel Resolve 21, p. 3818](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -33,7 +31,7 @@ Toute la chaîne ci-dessous existe en gratuit : *Dialogue Leveler* est marqué d
 
 1. Sélectionne tous les clips de la piste voix.
 2. Clic droit, *Normalize Audio Levels*.
-3. Choisis le mode *True Peak* et un niveau de référence de **−6 dBFS**, un repère de départ de notre chapitre [son](/montage/musique-et-sound-design), pas du manuel.
+3. Choisis le mode *True Peak* et un niveau de référence de **−6 dBFS**, un bon point de départ.
 4. Valide. Les formes d'onde ont des sommets de même hauteur.
 
 C'est un réglage de volume, sans aucune dynamique : les passages les plus forts de chaque clip arrivent au même niveau. [Manuel Resolve 21, p. 3997](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) **Une phrase reste faible ?** Elle est faible au milieu d'un clip fort : coupe-la et normalise-la à part.
@@ -89,7 +87,7 @@ Tu préfères partir d'un réglage tout fait ? Le menu des préréglages de la f
 3. Voix sourde : baisse un peu vers 200 à 400 Hz.
 4. Manque de clarté : monte un peu vers 3 à 5 kHz.
 
-Les fréquences 2 à 4 sont nos points de départ, à régler à l'oreille.
+Ces fréquences sont des points de départ, à régler à l'oreille.
 
 L'ordre par défaut d'une tranche est effets, *Dynamics*, puis *EQ*. [Manuel Resolve 21, p. 4015](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Si les graves font réagir le compresseur, change-le avec le bouton *Effects Order*.
 
@@ -101,9 +99,9 @@ L'ordre par défaut d'une tranche est effets, *Dynamics*, puis *EQ*. [Manuel Res
 2. Dans *Project Settings*, *General Options*, règle *Target Loudness level* sur **−14 LUFS**. Les LUFS mesurent le volume perçu. [Manuel Resolve 21, p. 4135](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 3. Lis toute la vidéo, voix et musique, et regarde la valeur *Integrated* du mètre de sonie. [Manuel Resolve 21, p. 4136](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 4. Ajuste les faders, puis recommence la mesure.
-5. Vérifie que le mètre *Control Room* n'indique pas plus de **−1 dBTP** en vrai pic (*true peak*), notre repère. [Manuel Resolve 21, p. 4134](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+5. Vérifie que le mètre *Control Room* n'indique pas plus de **−1 dBTP** en vrai pic (*true peak*). [Manuel Resolve 21, p. 4134](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Le manuel donne −14 LUFS pour YouTube [Manuel Resolve 21, p. 4044](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf), mais YouTube ne publie pas ce chiffre dans son aide : prends-le comme un usage.
+Le manuel donne −14 LUFS pour YouTube. [Manuel Resolve 21, p. 4044](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) YouTube ne publie pas ce chiffre dans son aide : prends-le comme un usage. Pour la télévision ou un festival, la cible change : voir [livrer](/etalonnage/livrer-web-client-festival).
 
 ## Erreurs fréquentes
 
@@ -115,7 +113,7 @@ Le manuel donne −14 LUFS pour YouTube [Manuel Resolve 21, p. 4044](https://doc
 | Saturation dans les éclats | Trop de gain après compression | Baisse *Make Up Gain*, limiteur actif |
 | La voix se noie sous la musique | Musique trop forte | Baisse la musique plutôt que de pousser la voix |
 
-## À cocher
+## Contrôle
 
 - [ ] La voix est montée, puis normalisée
 - [ ] Aucune syllabe mangée par la réduction de bruit

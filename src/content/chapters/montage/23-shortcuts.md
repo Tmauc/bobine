@@ -10,9 +10,9 @@ level: 1
 updated: "2026-12-26"
 ---
 
-Dans une semaine, tu monteras une courte séquence avec une main sur le clavier et les yeux sur l'image.
+Dans une semaine, tu monteras une courte séquence avec une main sur le clavier et les yeux sur l'image. Voici vingt raccourcis d'usine, valables en version gratuite, et l'ordre pour les apprendre.
 
-Ces vingt raccourcis sont ceux des réglages d'usine, relevés dans le manuel de Resolve 21. Le manuel n'imprime que la version Mac. La colonne Windows est **déduite** de sa règle : Cmd devient Ctrl, Option devient Alt. [Manuel Resolve 21, p. 56](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les touches seules sont identiques. Aucun de ces raccourcis ne demande la version Studio.
+Le manuel n'imprime que les touches du Mac. Pour Windows, il donne la règle : Cmd devient Ctrl, Option devient Alt. [Manuel Resolve 21, p. 56](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les touches seules sont identiques.
 
 ![Les lettres à connaître sur un clavier français](diagram:keyboard-azerty)
 
@@ -26,7 +26,7 @@ Ces vingt raccourcis sont ceux des réglages d'usine, relevés dans le manuel de
 
 ## Lire et se déplacer
 
-| Geste | Mac | Windows (déduit) | Page |
+| Geste | Mac | Windows | Page |
 |---|---|---|---|
 | 1. Lire, arrêter | Espace | Espace | [885](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | 2. Arrière, stop, avant | J, K, L | J, K, L | [885](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
@@ -38,7 +38,7 @@ Appuie plusieurs fois sur **L** pour accélérer, sur **J** pour remonter plus v
 
 ## Marquer et poser
 
-| Geste | Mac | Windows (déduit) | Page |
+| Geste | Mac | Windows | Page |
 |---|---|---|---|
 | 6. Entrée, sortie | I, O | I, O | [885](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | 7. Effacer entrée et sortie | Option + X | Alt + X | [992](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
@@ -50,7 +50,7 @@ Le marqueur se pose sans arrêter la lecture : utile pour noter les temps d'une 
 
 ## Couper et resserrer
 
-| Geste | Mac | Windows (déduit) | Page |
+| Geste | Mac | Windows | Page |
 |---|---|---|---|
 | 11. Outil sélection | A | A | [963](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | 12. Outil raccord (*Trim*) | T | T | [1087](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
@@ -60,11 +60,11 @@ Le marqueur se pose sans arrêter la lecture : utile pour noter les temps d'une 
 | 16. Raccourcir le début jusqu'à la tête | Cmd + Maj + [ | Ctrl + Maj + [ | [1097](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | 17. Raccourcir la fin jusqu'à la tête | Cmd + Maj + ] | Ctrl + Maj + ] | [1097](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 
-Les deux derniers referment le trou tout seuls, quel que soit l'outil actif.
+Les deux derniers referment le trou tout seuls, quel que soit l'outil actif. Pour couper à la tête de lecture, **Cmd + B** (*Razor*) marche aussi. [Manuel Resolve 21, p. 3947](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Nettoyer et revenir
 
-| Geste | Mac | Windows (déduit) | Page |
+| Geste | Mac | Windows | Page |
 |---|---|---|---|
 | 18. Supprimer et refermer le trou | Suppr avant (Fn + Retour arrière sur portable) | Suppr | [933](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | 19. Désactiver un clip sans l'effacer | D | D | [963](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
@@ -76,7 +76,7 @@ En plus : **Maj + Espace** ouvre la recherche d'effets et de transitions. [Manue
 
 ## Sept jours pour les prendre
 
-Travaille sur une copie d'un vrai projet, ou sur quelques plans de l'[atelier de poterie](/montage/la-page-cut-pour-aller-vite) inventé. Vingt minutes par jour, à notre estime.
+Travaille sur une copie d'un vrai projet, ou sur quelques plans à toi. Compte une vingtaine de minutes par jour.
 
 1. **Jour 1, lire.** 1 à 5. Regarde tous tes rushs sans toucher la souris. Tu dois pouvoir t'arrêter pile sur un geste avec K.
 2. **Jour 2, marquer.** 6 à 8. Marque une entrée et une sortie sur dix plans. Pose un marqueur sur chaque temps fort.
@@ -102,7 +102,7 @@ Maxime, de Pile et Face, a reprogrammé ses touches pour dérusher à deux mains
 | Les coupes collent toutes au même endroit | Aimantation active | N |
 | Vingt touches apprises, aucune retenue | Tout le même jour | Trois ou quatre par séance |
 
-## À cocher
+## Contrôle
 
 - [ ] Le jeu de raccourcis actif est celui de Resolve
 - [ ] Je navigue avec J, K, L sans regarder

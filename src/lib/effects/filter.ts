@@ -21,6 +21,8 @@ export function mountEffectFilters(): void {
   });
   form.addEventListener("reset", () => {
     requestAnimationFrame(filter);
+    // The row scrolls on a phone: the active choice, the first one, comes back in view.
+    form.querySelector(".filter-types")?.scrollTo({ left: 0 });
   });
   filter();
 }

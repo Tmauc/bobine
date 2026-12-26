@@ -24,7 +24,11 @@ const description =
   description={`${effects.length} effets et transitions vus chez des créateurs, avec les étapes pour les refaire dans DaVinci Resolve.`}
 >
   <PageBand title="Effets" text={description}>
-    <p>Les plus utiles sont les plus grands. Survole ou touche une image pour la lire.</p>
+    <p>
+      Les plus utiles sont les plus grands.{" "}
+      <span class="with-mouse">Survole une image pour la lire.</span>
+      <span class="with-finger">Touche une image pour ouvrir sa fiche.</span>
+    </p>
     <p>{triedLine(effects)}</p>
   </PageBand>
   <Filters types={types} total={effects.length} />

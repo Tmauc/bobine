@@ -5,10 +5,9 @@ import {
   exportCube,
   INPUT_PROFILES,
   LOOK_PRESETS,
-  readLook,
   type Look,
 } from "../grade";
-import { onLook, saveLook, shareLook } from "../look/state";
+import { currentLook, onLook, saveLook, shareLook } from "../look/state";
 import { mountPanel } from "./panel";
 
 function isPreset(name: string | undefined): name is keyof typeof LOOK_PRESETS {
@@ -47,8 +46,13 @@ export function mount(root: HTMLElement): void {
 
   const panel = mountPanel(root, saveLook);
   const share = root.querySelector<HTMLInputElement>("input[name=share]");
-  onLook((look, shared) => {
+  const unsaved = root.querySelector<HTMLElement>("[data-unsaved]");
+  onLook((look, shared, kept) => {
     panel.show(look);
+    if (unsaved)
+      unsaved.textContent = kept
+        ? ""
+        : "Ton navigateur refuse d’enregistrer ce réglage. Il disparaîtra quand tu quitteras la page.";
     if (share) share.checked = shared;
     renderer.setLook(look);
   });
@@ -63,7 +67,10 @@ export function mount(root: HTMLElement): void {
     const preset = button?.dataset.preset;
     if (isPreset(preset)) saveLook(LOOK_PRESETS[preset]);
     if (button?.dataset.action === "cube")
-      download(readLook(), root.querySelector<HTMLSelectElement>("select[name=encoding]")?.value);
+      download(
+        currentLook(),
+        root.querySelector<HTMLSelectElement>("select[name=encoding]")?.value,
+      );
   });
   root.addEventListener("change", ({ target }) => {
     if (!(target instanceof HTMLInputElement)) return;

@@ -1,4 +1,4 @@
-import { LOOK_PRESETS, readLook, writeLook, type Look } from "../grade";
+import { LOOK_PRESETS, parseLook, readLook, writeLook, type Look } from "../grade";
 
 const CHANGE = "bobine:look";
 const SHARED = "bobine.look.site.v1";
@@ -8,8 +8,13 @@ export function isNeutral(look: Look): boolean {
   return JSON.stringify(look) === neutral;
 }
 
+/** The last look the browser refused to store: it lives as long as this page. */
+let unsaved: Look | undefined;
+
+export const currentLook = (): Look => unsaved ?? readLook();
+
 export function saveLook(look: Look): void {
-  writeLook(look);
+  unsaved = writeLook(look) ? undefined : (parseLook(look) ?? unsaved);
   document.dispatchEvent(new CustomEvent(CHANGE));
 }
 
@@ -33,9 +38,9 @@ export function shareLook(on: boolean): void {
 }
 
 /** Report the lab look now, then after each change in this tab or another one. */
-export function onLook(listener: (look: Look, shared: boolean) => void): void {
+export function onLook(listener: (look: Look, shared: boolean, kept: boolean) => void): void {
   const report = () => {
-    listener(readLook(), isShared());
+    listener(currentLook(), isShared(), !unsaved);
   };
   document.addEventListener(CHANGE, report);
   window.addEventListener("storage", report);

@@ -40,13 +40,13 @@ const { name, contactEmail } = SITE_CONFIG;
       ton adresse IP.
     </p>
     <p>
-      Cette trace détaillée est effacée au bout de 24 heures, par un nettoyage qui passe toutes les
-      heures. Il reste des totaux par jour (pages, provenances, types d’appareil, visiteurs), gardés
-      90 jours.
+      Un nettoyage passe toutes les heures et efface les traces détaillées de plus de 24 heures. Une
+      trace peut donc rester jusqu’à 25 heures. Il reste des totaux par jour (pages, provenances,
+      types d’appareil, visiteurs), gardés 90 jours.
     </p>
     <p>
-      Pour bloquer les abus, un second code, calculé à partir de ton adresse IP seule, est aussi
-      gardé 24 heures.
+      Pour bloquer les abus, un second code est calculé à partir de ton adresse IP seule. Le même
+      nettoyage l’efface, ou une nouvelle visite avant lui.
     </p>
     <p>
       Si ton navigateur envoie le signal « Global Privacy Control » ou « Ne pas me suivre » (DNT),
@@ -66,6 +66,15 @@ const { name, contactEmail } = SITE_CONFIG;
       ou la case, et rien n’est envoyé à notre serveur. Le bouton «&nbsp;Neutre&nbsp;» remplace ton
       réglage par des valeurs neutres. Pour l’effacer complètement, supprime les données du site
       dans les réglages de ton navigateur.
+    </p>
+
+    <h2>Les réglages dans l’adresse</h2>
+    <p>
+      Certains outils du Labo inscrivent tes choix dans l’adresse de la page, par exemple le tempo
+      ou les coupes, pour que tu puisses partager ton exercice. La recherche y inscrit tes mots, et
+      un chapitre ouvert depuis un parcours y garde le nom du parcours. Notre serveur reçoit cette
+      adresse quand tu ouvres le lien, quand tu recharges la page ou quand tu passes à une autre
+      page du site. La mesure d’audience n’enregistre pas ces réglages.
     </p>
 
     <h2>Ta progression dans un parcours ou un atelier</h2>

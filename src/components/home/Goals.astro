@@ -2,6 +2,8 @@
 import { typeset } from "../../lib/content/typeset";
 import { listRoutes, stepHref } from "../../lib/path/routes";
 import "../../styles/goals.css";
+/** Beyond, a route takes two rows of equal clips: lengths no longer compare. */
+const ONE_ROW = 8;
 const routes = await listRoutes();
 ---
 
@@ -18,7 +20,11 @@ const routes = await listRoutes();
           <span>{minutes} min</span>
           <a href={`/parcours/${slug}`}>Voir les {chapters.length} étapes et l’exercice</a>
         </p>
-        <ol class="track" aria-label={"Parcours " + title}>
+        <ol
+          class:list={["track", chapters.length > ONE_ROW && "track-rows"]}
+          style={`--columns:${Math.ceil(chapters.length / 2)}`}
+          aria-label={"Parcours " + title}
+        >
           {chapters.map((clip) => (
             <li style={`--length:${clip.minutes}`} data-section={clip.section}>
               <a href={stepHref(slug, clip.href)}>{clip.title}</a>

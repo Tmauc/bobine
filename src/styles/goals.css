@@ -50,16 +50,26 @@
 
 /* A route is a track: yellow clips edit, magenta clips grade, length is reading time. */
 .track {
+  counter-reset: step;
   display: flex;
-  flex-wrap: wrap;
   gap: var(--gap);
   margin-top: var(--sp-4);
 }
-/* One row when it fits. A route too long for the screen wraps instead of crushing its titles. */
 .track > li {
+  counter-increment: step;
   flex: var(--length) 1 6.75rem;
   min-width: 0;
-  max-width: 40%;
+}
+.track a::before {
+  content: counter(step);
+  display: block;
+  font-weight: 800;
+}
+@media (min-width: 60.01rem) {
+  .track-rows {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  }
 }
 .track a {
   display: block;
@@ -87,7 +97,6 @@
     gap: var(--sp-1);
   }
   .track {
-    flex-wrap: nowrap;
     overflow-x: auto;
     margin-inline: calc(-1 * var(--gut));
     padding-inline: var(--gut);
@@ -95,7 +104,6 @@
   }
   .track > li {
     flex: none;
-    max-width: none;
     width: calc(6.5rem + var(--length) * 0.75rem);
   }
 }

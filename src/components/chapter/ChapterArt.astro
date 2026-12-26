@@ -14,7 +14,8 @@ const { stills, diagram: name } = chapter.art;
 const lesson = chapter.section === "etalonnage" ? "" : undefined;
 // Small copies drop the words, too small to read: the caption beside them says it all.
 const drawing =
-  name && diagram(name).replace(opening ? /<title>.*?<\/title>/gs : /<(title|text)\b.*?<\/\1>/gs, "");
+  name &&
+  diagram(name).replace(opening ? /<title>.*?<\/title>/gs : /<(title|text)\b.*?<\/\1>/gs, "");
 ---
 
 {stills && (

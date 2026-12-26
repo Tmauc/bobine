@@ -3,8 +3,7 @@ import { isNeutral, onSiteLook, shareLook } from "./state";
 import type { Darkroom } from "./darkroom";
 
 /** Lessons on colour keep their pictures as they are, whatever the visitor chose. */
-const GRADABLE =
-  'body:not([data-section="etalonnage"]) img[data-gradable]:not([data-lesson] *)';
+const GRADABLE = 'body:not([data-section="etalonnage"]) img[data-gradable]:not([data-lesson] *)';
 
 /** Apply the visitor's look to every still, one at a time, only when it comes on screen. */
 export function followLook(): void {

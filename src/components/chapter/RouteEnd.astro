@@ -25,7 +25,11 @@ const home = "/parcours/" + route.slug;
     </label>
   </div>
   {next ? (
-    <NextChapter chapter={next} href={stepHref(route.slug, next.href)} label={`Étape ${number + 1} sur ${total}`} />
+    <NextChapter
+      chapter={next}
+      href={stepHref(route.slug, next.href)}
+      label={`Étape ${number + 1} sur ${total}`}
+    />
   ) : (
     <p class="route-last">
       <a class="big-link" href={home + "#exercise-title"}>

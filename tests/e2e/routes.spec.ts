@@ -3,7 +3,10 @@ import { SITE_CONFIG } from "../../src/config/site";
 
 test("follows a route from step to step and ticks a chapter from its end", async ({ page }) => {
   await page.goto("/parcours");
-  await page.getByRole("link", { name: /Mon premier vlog/ }).first().click();
+  await page
+    .getByRole("link", { name: /Mon premier vlog/ })
+    .first()
+    .click();
   await expect(page).toHaveURL(/\/parcours\/premier-vlog$/);
   await page.locator(".route-list h3 a").first().click();
   const bar = page.getByRole("navigation", { name: "Parcours Mon premier vlog" });

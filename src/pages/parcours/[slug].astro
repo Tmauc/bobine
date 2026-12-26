@@ -65,12 +65,18 @@ const workshops = (await listWorkshops()).filter((item) => item.routes.includes(
       <ol class="route-list">
         {chapters.map((chapter, index) => (
           <li data-section={chapter.section}>
-            <a class="route-picture" href={stepHref(route.slug, chapter.href)} tabindex="-1" aria-hidden="true">
+            <a
+              class="route-picture"
+              href={stepHref(route.slug, chapter.href)}
+              tabindex="-1"
+              aria-hidden="true"
+            >
               <ChapterArt chapter={chapter} sizes="(max-width: 45rem) 100vw, 20rem" />
             </a>
             <div>
               <h3>
-                <span>{index + 1}</span> <a href={stepHref(route.slug, chapter.href)}>{chapter.title}</a>
+                <span>{index + 1}</span>{" "}
+                <a href={stepHref(route.slug, chapter.href)}>{chapter.title}</a>
               </h3>
               <p>{typeset(chapter.role)}</p>
               <p class="route-meta">

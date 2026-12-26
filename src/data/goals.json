@@ -20,12 +20,12 @@
         "role": "Les cinq plans à rapporter pour ne pas être coincé au montage."
       },
       {
-        "chapter": "editing/6",
-        "role": "Ranger et dérusher, pour ne monter que le bon."
+        "chapter": "editing/21",
+        "role": "La page Cut : importer, poser, raccourcir. Ses gestes roll et slip resservent à l’étape 7."
       },
       {
-        "chapter": "editing/21",
-        "role": "La page Cut, pour poser tes premiers plans sans te perdre."
+        "chapter": "editing/6",
+        "role": "Ranger et dérusher, pour ne monter que le bon. Les proxys ne servent que si la lecture saccade."
       },
       {
         "chapter": "editing/7",
@@ -33,15 +33,15 @@
       },
       {
         "chapter": "editing/8",
-        "role": "Construire les premières secondes."
+        "role": "Les modèles d’ouverture."
       },
       {
         "chapter": "editing/9",
-        "role": "Régler la durée des plans et repérer les longueurs."
+        "role": "Régler la durée des plans. Les coupes en J et en L se font sur la page Edit, dans la barre du bas."
       },
       {
         "chapter": "editing/10",
-        "role": "Écrire et enregistrer la voix qui relie tes images."
+        "role": "Écrire et enregistrer la voix. Fairlight est la page son de Resolve, dans la barre du bas."
       },
       {
         "chapter": "editing/29",
@@ -49,11 +49,11 @@
       },
       {
         "chapter": "editing/14",
-        "role": "Des titres et des sous-titres lisibles."
+        "role": "Des textes lisibles sur un petit écran."
       },
       {
         "chapter": "grading/29",
-        "role": "Trois gestes de couleur pour des plans de téléphone."
+        "role": "Trois gestes de couleur pour des plans de téléphone. La suite du chapitre sert le jour où tu filmes en Log."
       },
       {
         "chapter": "editing/38",
@@ -61,7 +61,7 @@
       },
       {
         "chapter": "editing/17",
-        "role": "Relire, exporter, et savoir s’arrêter."
+        "role": "Exporter et contrôler avant de publier."
       }
     ],
     "exercise": {
@@ -75,9 +75,9 @@
         "Exporte et montre la vidéo à une personne sans rien lui expliquer."
       ],
       "success": [
-        "La personne raconte ton histoire en une phrase",
-        "La voix garde le même niveau du début à la fin",
-        "Aucun plan n’est là seulement parce qu’il est joli"
+        "La phrase d’une personne qui découvre la vidéo contient le problème et la fin que tu avais écrits",
+        "Tu regardes toute la vidéo sur ton téléphone sans toucher au volume",
+        "Pour chaque plan, tu peux dire laquelle de tes trois phrases il sert"
       ]
     }
   },
@@ -85,7 +85,7 @@
     "slug": "image-de-cinema",
     "title": "Une image de cinéma",
     "text": "Du log au look, sans casser la peau ni les noirs.",
-    "audience": "Tu filmes en Log, ou tes images sortent ternes, et les préréglages te donnent des peaux orange. Tu sais déjà importer et couper.",
+    "audience": "Tu filmes en Log, ou tes images sortent ternes, et les préréglages te donnent des peaux orange. Tu sais déjà importer et couper, sinon commence par le parcours « Mon premier vlog ».",
     "outcomes": [
       "Savoir ce que contient ton fichier et le convertir une seule fois",
       "Lire les scopes au lieu de te fier à ton œil fatigué",
@@ -95,23 +95,27 @@
     "steps": [
       {
         "chapter": "grading/1",
-        "role": "Partir d’une intention et toujours suivre le même ordre."
+        "role": "Partir d’une intention. Les nœuds et les sélecteurs dont il parle prennent forme à l’étape 6."
       },
       {
         "chapter": "grading/3",
         "role": "Comprendre le Log, les 8 et 10 bits et les codecs."
       },
       {
+        "chapter": "grading/5",
+        "role": "Lire la lumière et la couleur sur des graphes : tu t’en sers à toutes les étapes suivantes."
+      },
+      {
         "chapter": "grading/4",
-        "role": "Les trois façons d’amener le Log vers ton écran."
+        "role": "Amener le Log vers ton écran, avec un premier réglage."
       },
       {
         "chapter": "grading/21",
-        "role": "Choisir l’une des deux voies et ne pas convertir deux fois."
+        "role": "Choisir une voie et ne pas convertir deux fois. Les nœuds et les groupes qu’il cite arrivent à l’étape 6."
       },
       {
-        "chapter": "grading/5",
-        "role": "Mesurer l’exposition et les dominantes."
+        "chapter": "grading/6",
+        "role": "Ranger tes réglages dans des nœuds et des groupes, avant de régler quoi que ce soit."
       },
       {
         "chapter": "grading/7",
@@ -131,7 +135,7 @@
       },
       {
         "chapter": "grading/13",
-        "role": "Construire le look à partir d’une référence."
+        "role": "Construire le look à partir d’une référence. Les harmonies et la densité qu’il cite ont chacune leur chapitre."
       },
       {
         "chapter": "grading/31",
@@ -153,9 +157,9 @@
         "Construis le look sur un nœud à part, puis exporte et regarde sur ton téléphone."
       ],
       "success": [
-        "Les trois plans passent l’un après l’autre sans saut de couleur",
-        "Les noirs gardent du détail et la fenêtre n’est pas un aplat blanc sans raison",
-        "La peau reste crédible quand tu coupes le look puis le remets"
+        "En passant d’un plan à l’autre, les noirs et les blancs restent à la même hauteur sur la parade",
+        "Sur la forme d’onde, aucune bande plate en bas, et en haut seulement à l’endroit de la fenêtre",
+        "La joue, isolée par une fenêtre de masque, reste près de la ligne de peau, look coupé comme remis"
       ]
     }
   },
@@ -163,7 +167,7 @@
     "slug": "clip-qui-frappe",
     "title": "Un clip qui frappe",
     "text": "Couper sur le temps, puis savoir quand ne pas le faire.",
-    "audience": "Tu montes sur de la musique : clip, edit de sport, souvenir de vacances. Tu veux que ça tape sans fatiguer.",
+    "audience": "Tu montes sur de la musique : clip, edit de sport, souvenir de vacances. Tu veux que ça tape sans fatiguer. Le parcours part de l’installation.",
     "outcomes": [
       "Poser les temps d’un morceau et construire dessus",
       "Varier le rythme selon les parties de la chanson",
@@ -172,8 +176,12 @@
     ],
     "steps": [
       {
+        "chapter": "editing/40",
+        "role": "Installer Resolve et sortir un premier fichier. Passe à la suite si c’est déjà fait."
+      },
+      {
         "chapter": "editing/9",
-        "role": "La durée des plans et les changements de rythme."
+        "role": "La durée des plans et les changements de rythme. Ses coupes se font sur la page Edit, dans la barre du bas."
       },
       {
         "chapter": "editing/11",
@@ -192,8 +200,12 @@
         "role": "Savoir quand un effet sert et quand la coupe franche suffit."
       },
       {
+        "chapter": "grading/6",
+        "role": "Les nœuds et les groupes, dont l’étape suivante a besoin. En image normale, sans Log, saute les conversions."
+      },
+      {
         "chapter": "grading/28",
-        "role": "Une base propre, puis une ambiance par partie."
+        "role": "Une base propre, puis une ambiance par partie. Pour la base : Gamma pour la lumière, Temp pour la chaleur, Color Boost pour la couleur."
       }
     ],
     "exercise": {
@@ -206,9 +218,9 @@
         "Ajoute un seul effet, à l’entrée du refrain."
       ],
       "success": [
-        "Son coupé, tu sens encore où commence le refrain",
-        "Au moins un plan respire au milieu des coupes rapides",
-        "Le ralenti reste fluide image par image"
+        "Sur la timeline, les clips du refrain sont nettement plus courts que ceux du couplet",
+        "Au moins un plan du refrain dure plus de trois secondes",
+        "En avançant image par image dans le ralenti, aucune image ne se répète et rien ne se tord"
       ]
     }
   },
@@ -216,7 +228,7 @@
     "slug": "interview-nette",
     "title": "Une interview nette",
     "text": "Un son propre, des coupes invisibles, un récit clair.",
-    "audience": "Tu dois faire parler quelqu’un : témoignage, portrait, vidéo pour une association ou une petite entreprise.",
+    "audience": "Tu dois faire parler quelqu’un : témoignage, portrait, vidéo pour une association ou une petite entreprise. Le parcours part de l’installation. Filmé sans profil Log, tu n’as aucune couleur à convertir.",
     "outcomes": [
       "Enregistrer une voix propre et la nettoyer dans Fairlight",
       "Réduire un long entretien à quelques minutes claires",
@@ -225,16 +237,20 @@
     ],
     "steps": [
       {
+        "chapter": "editing/40",
+        "role": "Installer Resolve et sortir un premier fichier. Passe à la suite si c’est déjà fait."
+      },
+      {
         "chapter": "editing/5",
         "role": "Placer la lumière et le micro avant de tourner."
       },
       {
-        "chapter": "editing/27",
-        "role": "Écouter, construire sur le papier, puis monter la voix."
+        "chapter": "editing/36",
+        "role": "Deux caméras : les synchroniser et couper pendant la lecture. Avec une seule caméra, lis-le pour comprendre le clip multicaméra."
       },
       {
-        "chapter": "editing/36",
-        "role": "Deux caméras : les synchroniser et couper pendant la lecture."
+        "chapter": "editing/27",
+        "role": "Écouter, construire sur le papier, puis monter la voix."
       },
       {
         "chapter": "editing/24",
@@ -242,15 +258,23 @@
       },
       {
         "chapter": "editing/14",
-        "role": "Le nom de la personne et des sous-titres lisibles."
+        "role": "Des textes lisibles sur un petit écran."
+      },
+      {
+        "chapter": "grading/5",
+        "role": "Les graphes qui mesurent lumière et couleur, avant de toucher au visage."
+      },
+      {
+        "chapter": "grading/6",
+        "role": "Ranger les réglages dans des nœuds et des groupes. En image normale, sans Log, saute les conversions."
+      },
+      {
+        "chapter": "grading/8",
+        "role": "Choisir un plan de référence et comparer deux caméras côte à côte."
       },
       {
         "chapter": "grading/30",
-        "role": "Régler le visage une fois et le reporter partout."
-      },
-      {
-        "chapter": "grading/25",
-        "role": "Faire se ressembler deux caméras différentes."
+        "role": "Régler le visage une fois et le reporter partout. Tourné en Log ? Lis d’abord « RCM ou CST », cité dans le chapitre."
       }
     ],
     "exercise": {
@@ -263,9 +287,9 @@
         "Nettoie le son, ajoute le nom de la personne et ses sous-titres."
       ],
       "success": [
-        "Les yeux fermés, aucune coupe ne s’entend",
-        "La personne reconnaît ce qu’elle a voulu dire",
-        "Le visage garde la même couleur d’un bout à l’autre"
+        "Sur la forme d’onde, aucune coupe de voix ne traverse un mot",
+        "Chaque phrase gardée, réécoutée dans le rush avec ce qui l’entoure, veut dire la même chose",
+        "La joue de la première et de la dernière réponse tombe au même endroit sur le vecteurscope"
       ]
     }
   },
@@ -273,7 +297,7 @@
     "slug": "video-verticale",
     "title": "Des vidéos verticales qu’on regarde",
     "text": "Un cadre étroit, une première seconde claire, des textes lisibles.",
-    "audience": "Tu publies sur les Shorts, les Reels ou TikTok, ou tu veux décliner une vidéo horizontale.",
+    "audience": "Tu publies sur les Shorts, les Reels ou TikTok, ou tu veux décliner une vidéo horizontale. Le parcours part de l’installation.",
     "outcomes": [
       "Cadrer en pensant au format vertical",
       "Montrer le sujet dès la première seconde",
@@ -281,6 +305,10 @@
       "Exporter un fichier net au bon format"
     ],
     "steps": [
+      {
+        "chapter": "editing/40",
+        "role": "Installer Resolve et sortir un premier fichier. Passe à la suite si c’est déjà fait."
+      },
       {
         "chapter": "editing/3",
         "role": "Valeurs de plan et cadrage pour plusieurs formats."
@@ -299,7 +327,7 @@
       },
       {
         "chapter": "grading/26",
-        "role": "Filmer et corriger les images d’un téléphone."
+        "role": "Filmer et corriger les images d’un téléphone. En SDR, l’image normale, saute les conversions. Un nœud est une case de réglage de la page Color."
       },
       {
         "chapter": "editing/14",
@@ -320,9 +348,10 @@
         "Exporte et regarde sur ton téléphone, son coupé."
       ],
       "success": [
-        "Sans le son, on comprend le geste",
-        "Aucun texte n’est caché par les boutons de l’application",
-        "La vidéo tient en trente secondes sans plan d’attente"
+        "La première image montre le résultat fini",
+        "Les trois textes, lus seuls et dans l’ordre, disent comment faire",
+        "Avec le gabarit posé par-dessus, aucun texte ne sort de la zone libre",
+        "La vidéo dure 30 secondes au plus et chaque plan montre une étape différente"
       ]
     }
   }

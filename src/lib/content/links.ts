@@ -10,7 +10,7 @@ export interface TermNames {
 }
 
 /** Lower case words without accents or plural marks. */
-export function words(text: string): string[] {
+function words(text: string): string[] {
   const plain = text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   return (plain.match(/[a-z0-9]+/g) ?? []).map((word) =>
     word.length > 3 ? word.replace(/[sx]$/, "") : word,

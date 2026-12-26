@@ -1,0 +1,32 @@
+---
+import { Effect } from "effect";
+import { AdminWorkbench } from "../../components/admin/AdminWorkbench";
+import { SITE_CONFIG } from "../../config/site";
+import AdminLayout from "../../layouts/AdminLayout.astro";
+import { getAnalyticsSummary, purgeExpiredTelemetry } from "../../lib/db/analyticsRepo";
+import { buildAdminI18nRows, listAllI18nOverrides } from "../../lib/db/i18nRepo";
+import { runDb } from "../../lib/db/runtime";
+import { readServerEnv, resolveWorkersAiConfig } from "../../lib/server/env";
+
+const env = readServerEnv();
+const [overrides, analytics] = await runDb(
+  Effect.gen(function* () {
+    yield* purgeExpiredTelemetry(90);
+    const ov = yield* listAllI18nOverrides();
+    const stats = yield* getAnalyticsSummary(30);
+    return [ov, stats] as const;
+  }),
+);
+
+const i18nRows = buildAdminI18nRows(overrides);
+const aiEnabled = resolveWorkersAiConfig(env) !== undefined;
+---
+
+<AdminLayout title={`Admin Studio · ${SITE_CONFIG.name}`}>
+  <AdminWorkbench
+    client:load
+    initialI18n={i18nRows}
+    initialAnalytics={analytics}
+    aiEnabled={aiEnabled}
+  />
+</AdminLayout>

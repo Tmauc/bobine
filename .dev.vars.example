@@ -1,0 +1,5 @@
+# Admin secrets for local dev (or use .dev.vars). In production, set them as Worker secrets.
+# Generate the hash with: pnpm run hash-password
+ADMIN_PASSWORD_HASH=
+ADMIN_SESSION_SECRET=
+RATE_LIMIT_SECRET=

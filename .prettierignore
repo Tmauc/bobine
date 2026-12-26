@@ -1,0 +1,10 @@
+dist/
+.astro/
+.source/
+.wrangler/
+.cloudflare/
+.data/
+pnpm-lock.yaml
+coverage/
+playwright-report/
+test-results/

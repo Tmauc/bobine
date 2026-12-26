@@ -12,7 +12,7 @@
     "sourceUrl": "https://media.xiph.org/tearsofsteel/tearsofsteel-frames-exr/04_2b/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "True log conversion from 16-bit half-float scene-linear OpenEXR (04_2b_000430.exr) using ARRI LogC3 EI 800 transfer function, resized to 1920px and 1280px, encoded to AVIF and JPEG",
+    "modifications": "Conversion en Log depuis un OpenEXR linéaire en demi-flottant 16 bits (04_2b_000430.exr) avec la fonction de transfert ARRI LogC3 EI 800, redimensionnement à 1920 et 1280 px, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -29,7 +29,7 @@
     "sourceUrl": "https://media.xiph.org/tearsofsteel/tearsofsteel-frames-exr/04_2b/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Graded from the LogC3 plate with the grading engine of this site (exposure, contrast, balance, highlight shoulder), encoded to AVIF and JPEG at 1920px and 1280px",
+    "modifications": "Étalonnage de l’image LogC3 avec le moteur de ce site (exposition, contraste, balance, épaule des hautes lumières), encodé en AVIF et JPEG en 1920 et 1280 px",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -46,7 +46,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_04_2b.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -63,7 +63,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_09_1a.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -80,7 +80,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_04_3e.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -97,7 +97,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_01_2a.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -114,7 +114,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_03_1a.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -131,7 +131,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_07_3f.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -148,7 +148,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_04_5h.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -165,7 +165,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_05_6a.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -182,7 +182,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_00_1c.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 3840 × 1600 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -199,7 +199,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mist_over_a_dark_forest_(Unsplash).jpg",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "modifications": "Resized from 5472x3080 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 5472 × 3080 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "Paul Gilmore, CC0 1.0 via Wikimedia Commons"
   },
@@ -216,7 +216,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_Ursa_Beach_(246278841).jpeg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Resized from 2048x1333 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 2048 × 1333 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "Nuno Miguel Valente, CC BY 3.0 via Wikimedia Commons"
   },
@@ -233,7 +233,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muscat_desert_sunset_(Unsplash).jpg",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "modifications": "Resized from 5155x3437 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "modifications": "Redimensionnement de 5155 × 3437 à 1920 et 1280 px de large, encodé en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "Giorgio Parravicini, CC0 1.0 via Wikimedia Commons"
   },
@@ -245,7 +245,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 03:05.00 to 03:09.40 (4.4s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Extrait de 03:05,00 à 03:09,40 (4,4 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -262,7 +262,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 03:09.60 to 03:12.95 (3.35s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
+    "modifications": "Extrait de 03:09,60 à 03:12,95 (3,35 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -279,7 +279,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 02:34.80 to 02:38.45 (3.65s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
+    "modifications": "Extrait de 02:34,80 à 02:38,45 (3,65 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -296,7 +296,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 02:38.60 to 02:43.00 (4.4s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
+    "modifications": "Extrait de 02:38,60 à 02:43,00 (4,4 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -313,7 +313,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 05:56.50 to 06:01.30 (4.8s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
+    "modifications": "Extrait de 05:56,50 à 06:01,30 (4,8 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -330,7 +330,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 06:02.20 to 06:04.40 (2.2s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
+    "modifications": "Extrait de 06:02,20 à 06:04,40 (2,2 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -342,7 +342,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 00:30.50 to 00:35.50 (5.0s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Extrait de 00:30,50 à 00:35,50 (5,0 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -359,7 +359,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 05:15.60 to 05:19.80 (4.2s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
+    "modifications": "Extrait de 05:15,60 à 05:19,80 (4,2 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -376,7 +376,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 04:30.00 to 04:35.00 (5.0s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM, still frame extracted as AVIF and JPEG",
+    "modifications": "Extrait de 04:30,00 à 04:35,00 (5,0 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en AVIF et JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -391,7 +391,7 @@
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Excerpt 01:10.10 to 01:13.95 (3.85s) from tears_of_steel_1080p.mov, audio removed, scaled to 1280x534, encoded to H.264 MP4 and VP9 WebM",
+    "modifications": "Extrait de 01:10,10 à 01:13,95 (3,85 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -403,7 +403,7 @@
     "sourceUrl": "https://opengameart.org/content/forest-ambience",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "modifications": "Trimmed to 10s (00:02 to 00:12), loudnorm to -16 LUFS with 0.4s fade-in and 0.6s fade-out, encoded to M4A AAC and Opus",
+    "modifications": "Coupe à 10 s (de 00:02 à 00:12), normalisation à -16 LUFS avec un fondu d’entrée de 0,4 s et de sortie de 0,6 s, encodage en M4A AAC et Opus",
     "accessed": "2026-12-26",
     "attribution": "TinyWorlds, CC0 1.0 via OpenGameArt"
   },
@@ -418,7 +418,7 @@
     "sourceUrl": "https://opengameart.org/content/metal-impact-sounds",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "modifications": "Normalized to -14 LUFS with 0.3s fade-out tail from bong1.wav, encoded to M4A AAC and Opus",
+    "modifications": "Normalisation de bong1.wav à -14 LUFS avec un fondu de sortie de 0,3 s, encodage en M4A AAC et Opus",
     "accessed": "2026-12-26",
     "attribution": "BMacZero, CC0 1.0 via OpenGameArt"
   },
@@ -430,7 +430,7 @@
     "sourceUrl": "https://opengameart.org/content/air-whoosh",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "modifications": "Trimmed to 3.2s with 0.4s fade-out from whoosh2_0.wav, normalized to -14 LUFS, encoded to M4A AAC and Opus",
+    "modifications": "Coupe de whoosh2_0.wav à 3,2 s avec un fondu de sortie de 0,4 s, normalisation à -14 LUFS, encodage en M4A AAC et Opus",
     "accessed": "2026-12-26",
     "attribution": "pyranostudios, CC0 1.0 via OpenGameArt"
   },
@@ -445,7 +445,7 @@
     "sourceUrl": "https://opengameart.org/content/prehistoric-drum-loop",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "modifications": "Normalized to -14 LUFS from select.wav (5.65s loop), encoded to M4A AAC and Opus",
+    "modifications": "Normalisation de select.wav à -14 LUFS (boucle de 5,65 s), encodage en M4A AAC et Opus",
     "accessed": "2026-12-26",
     "attribution": "hornpipe2, CC0 1.0 via OpenGameArt"
   },
@@ -457,7 +457,7 @@
     "sourceUrl": "https://opengameart.org/content/wind-whoosh-loop",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "modifications": "Normalized to -16 LUFS from wind woosh loop.ogg (5.96s loop), encoded to M4A AAC and Opus",
+    "modifications": "Normalisation de wind woosh loop.ogg à -16 LUFS (boucle de 5,96 s), encodage en M4A AAC et Opus",
     "accessed": "2026-12-26",
     "attribution": "SketchMan3, CC0 1.0 via OpenGameArt"
   },
@@ -476,7 +476,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Tears_of_Steel",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Cropped to 1200x630 with the site name and a section title on flat colour",
+    "modifications": "Recadrage en 1200 × 630 avec le nom du site et un titre de rubrique sur un aplat de couleur",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   }

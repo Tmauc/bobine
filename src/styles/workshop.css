@@ -156,7 +156,9 @@
   min-height: var(--hit);
   cursor: pointer;
 }
+/* Light boxes: the dark ones read as already ticked on the flat colour. */
 .workshop-criteria input {
+  color-scheme: light;
   width: 1.2rem;
   height: 1.2rem;
   margin-top: 0.2em;

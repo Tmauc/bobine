@@ -67,7 +67,7 @@
     {
       "title": "Convertir en Rec.709",
       "actions": [
-        "Ajoute un nœud série : Option + S (Alt + S). Nomme-le `CST`.",
+        "Ajoute un nœud série : Option + S (Alt + S). Nomme-le *CST*.",
         "Dépose dessus l’effet *Color Space Transform* (*Resolve FX Color*).",
         "En entrée, choisis les entrées ARRI et Log C3. En sortie, *Rec.709* et *Gamma 2.4*. *Tone Mapping* sur *DaVinci*.",
         "Vérifie que la gestion de couleur du projet n’est pas déjà activée."
@@ -79,7 +79,7 @@
     {
       "title": "Régler l’exposition avant la conversion",
       "actions": [
-        "Sélectionne le premier nœud, avant `CST`.",
+        "Sélectionne le premier nœud, avant *CST*.",
         "Avec la roue principale de *Gain* ou *Offset*, place les zones claires sous le haut de la forme d’onde."
       ],
       "see": "Les fenêtres sont très claires mais gardent du détail, et le sol n’est pas laiteux.",
@@ -100,7 +100,7 @@
     {
       "title": "Poser contraste et saturation",
       "actions": [
-        "Ajoute un nœud après `CST`.",
+        "Ajoute un nœud après *CST*.",
         "Règle *Contrast* et *Pivot* par petites touches, puis la saturation.",
         "Active et désactive le nœud avec Cmd + D (Ctrl + D) pour juger."
       ],
@@ -141,7 +141,7 @@
   "criteria": [
     "Le mur blanc donne trois traces au même niveau dans la parade.",
     "Aucune grande zone blanche sans détail hors du vitrage.",
-    "Les noirs du moteur gardent du détail.",
+    "Les ombres autour du moteur de l’avion gardent du détail.",
     "Les losanges de couleur sur l’aile restent distincts.",
     "À côté du rendu de la caméra, ton image ne paraît ni voilée ni criarde."
   ],

@@ -22,19 +22,18 @@ const external = (href: string) => href.startsWith("https:");
   <section class="workshop-block" aria-labelledby="files-title">
     <h2 id="files-title">Les fichiers</h2>
     <p>
-      Tu les télécharges chez leur éditeur. La lecture par Resolve gratuit sur Mac et Windows est
-      vérifiée dans la{" "}
+      Chaque fichier vient de la source indiquée. D’après la{" "}
       <a href="https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf">
         liste des codecs de Blackmagic
       </a>
-      .
+      , Resolve gratuit lit ces formats vidéo et audio sur Mac et Windows.
     </p>
     <ul class="workshop-files">
       {downloads.map((item) => (
         <li>
           <h3>{typeset(item.name)}</h3>
           <p>
-            <b>{typeset(item.use)}.</b> {item.author}, {item.license}
+            <b>{typeset(item.use)}.</b> {item.author}. {item.license}.
           </p>
           <p>
             {typeset(item.format)}. {typeset(item.size)}.
@@ -45,7 +44,8 @@ const external = (href: string) => href.startsWith("https:");
               Télécharger <span class="sr-only">: {item.name}</span>
             </a>
             <a href={item.page}>
-              Page de l’éditeur <span class="sr-only">de {item.name}</span>
+              {external(item.page) ? "Page de l’éditeur" : "Ouvrir le labo"}{" "}
+              <span class="sr-only">: {item.name}</span>
             </a>
             <span>Vérifié le {date(item.checked)}</span>
           </p>

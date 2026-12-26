@@ -20,12 +20,12 @@ export async function listWorkshops() {
         ...step,
         chapter: step.chapter ? chapter(step.chapter) : undefined,
       }));
-      const lead = steps.find((step) => step.chapter)?.chapter;
       return {
         ...data,
         steps,
         href: "/ateliers/" + data.slug,
-        still: lead ? chapterStill(lead.guide, lead.order) : chapterStill("editing", data.order),
+        // One reel for all eight, so that no two workshops share a picture.
+        still: chapterStill("editing", data.order),
         chapters: [...new Set(steps.flatMap((step) => step.chapter?.href ?? []))],
       };
     })

@@ -1,39 +1,34 @@
 ---
-import { getCollection } from "astro:content";
+import Track from "../../components/guide/Track.astro";
+import PageBand from "../../components/site/PageBand.astro";
+import { guides } from "../../config/navigation";
 import Layout from "../../layouts/Layout.astro";
-import { chapterSection, guides } from "../../config/navigation";
+import { listChapters } from "../../lib/content/guides";
+import "../../styles/guide.css";
 export const prerender = true;
 export function getStaticPaths() {
   return Object.entries(guides).map(([guide, title]) => ({ params: { guide }, props: { title } }));
 }
 const { guide } = Astro.params;
 const { title } = Astro.props;
-const chapters = (await getCollection("chapters"))
-  .filter((item) => chapterSection(item.data.guide) === guide)
-  .sort((a, b) => a.data.order - b.data.order);
-const tracks = Map.groupBy(chapters, (item) => item.data.track);
+const chapters = (await listChapters()).filter(({ section }) => section === guide);
+const tracks = Map.groupBy(chapters, ({ track }) => track);
+const hours = Math.round(chapters.reduce((sum, item) => sum + item.minutes, 0) / 60);
 const description =
   guide === "montage"
     ? "Prépare ton tournage, construis une histoire et affine le rythme du montage."
     : "Apprends à lire une image, à la corriger et à créer un rendu cohérent entre les plans.";
 ---
 
-<Layout {title} {description}>
-  <h1>{title}</h1>
-  <p class="lead">{description}</p>
-  {Array.from(tracks, ([track, entries]) => (
-    <section>
-      <h2>{track}</h2>
-      <ol class="directory">
-        {entries.map(({ data }) => (
-          <li>
-            <a href={`/${guide}/${data.slug}`}>
-              <span>{String(data.order).padStart(2, "0")}</span> {data.title}
-            </a>
-            <p>{data.description}</p>
-          </li>
-        ))}
-      </ol>
-    </section>
-  ))}
+<Layout title={title} description={description}>
+  <PageBand title={title} text={description}>
+    <p>
+      {chapters.length} chapitres, environ {hours} h de lecture
+    </p>
+  </PageBand>
+  <div class="guide">
+    {Array.from(tracks, ([track, entries]) => (
+      <Track title={track} chapters={entries} />
+    ))}
+  </div>
 </Layout>

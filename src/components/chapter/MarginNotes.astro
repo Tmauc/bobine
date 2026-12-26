@@ -1,0 +1,33 @@
+---
+import type { ChapterPart } from "../../lib/content/chapter";
+import { displayTitle, timecode } from "../../lib/content/sources";
+interface Props {
+  notes: ChapterPart["notes"];
+}
+const { notes } = Astro.props;
+const entries = notes.map(([source, items]) => ({
+  source,
+  title: displayTitle(source),
+  times: Array.from(new Set(items.flatMap(({ start }) => start ?? []))).sort((a, b) => a - b),
+}));
+---
+
+{entries.length > 0 && (
+  <aside class="notes" aria-label="Sources de cette partie">
+    <ul>
+      {entries.map(({ source, title, times }) => (
+        <li>
+          <b>{source.author}</b>
+          <a href={source.url}>{title}</a>
+          {times.length > 0 && (
+            <span>
+              {times.map((time) => (
+                <a href={`${source.url}?t=${time}`}>{timecode(time)}</a>
+              ))}
+            </span>
+          )}
+        </li>
+      ))}
+    </ul>
+  </aside>
+)}

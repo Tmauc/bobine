@@ -1,0 +1,31 @@
+---
+import type { Chapter } from "../../lib/content/guides";
+import Still from "../site/Still.astro";
+import "../../styles/chapter-band.css";
+interface Props {
+  chapter: Chapter;
+}
+const { chapter } = Astro.props;
+const levels = ["Pour débuter", "Niveau intermédiaire", "Niveau avancé"];
+const longest = Math.max(...chapter.title.split(/[\s-]/).map((word) => word.length));
+const updated = new Date(chapter.updated).toLocaleDateString("fr-FR", { dateStyle: "long" });
+---
+
+<header class="chapter-band" style={`--chars:${longest}`}>
+  <div>
+    <h1>{chapter.title}</h1>
+    <ul>
+      <li>
+        <a href={"/" + chapter.section}>
+          Chapitre {chapter.order}, {chapter.track}
+        </a>
+      </li>
+      <li>{chapter.minutes} min de lecture</li>
+      <li>{levels[chapter.level - 1]}</li>
+      <li>
+        Mis à jour le <time datetime={chapter.updated}>{updated}</time>
+      </li>
+    </ul>
+  </div>
+  <Still id={chapter.still} eager sizes="(max-width: 60rem) 100vw, 50vw" />
+</header>

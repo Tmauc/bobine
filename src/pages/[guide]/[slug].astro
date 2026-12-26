@@ -1,49 +1,61 @@
 ---
-import { getCollection, type CollectionEntry } from "astro:content";
-import Layout from "../../layouts/Layout.astro";
-import { chapterSection, guides } from "../../config/navigation";
-import { renderChapter } from "../../lib/content/chapter";
+import { getCollection } from "astro:content";
+import ChapterBand from "../../components/chapter/ChapterBand.astro";
+import MarginNotes from "../../components/chapter/MarginNotes.astro";
+import NextChapter from "../../components/chapter/NextChapter.astro";
+import Timeline from "../../components/chapter/Timeline.astro";
 import SourceList from "../../components/SourceList.astro";
+import { guides } from "../../config/navigation";
+import Layout from "../../layouts/Layout.astro";
+import { renderChapter } from "../../lib/content/chapter";
+import { listChapters, type Chapter } from "../../lib/content/guides";
+import "../../styles/reading.css";
 export const prerender = true;
 interface Props {
-  entry: CollectionEntry<"chapters">;
-  next?: CollectionEntry<"chapters">;
+  chapter: Chapter;
+  body: string;
+  next?: Chapter;
 }
 export async function getStaticPaths() {
-  const chapters = (await getCollection("chapters")).sort((a, b) => a.data.order - b.data.order);
-  return chapters.map((entry) => ({
-    params: { guide: chapterSection(entry.data.guide), slug: entry.data.slug },
-    props: {
-      entry,
-      next: chapters.find(
-        (item) => item.data.guide === entry.data.guide && item.data.order > entry.data.order,
-      ),
-    },
-  }));
+  const chapters = await listChapters();
+  const bodies = new Map(
+    (await getCollection("chapters")).map(({ data, body }) => [data.slug + data.guide, body ?? ""]),
+  );
+  return chapters.map((chapter, index) => {
+    const following = chapters[index + 1];
+    return {
+      params: { guide: chapter.section, slug: chapter.slug },
+      props: {
+        chapter,
+        body: bodies.get(chapter.slug + chapter.guide) ?? "",
+        next: following?.guide === chapter.guide ? following : undefined,
+      },
+    };
+  });
 }
-const {
-  entry: { data, body },
-  next,
-} = Astro.props;
-const guide = chapterSection(data.guide);
-const { html, references } = await renderChapter(body ?? "");
+const { chapter, body, next } = Astro.props;
+const { parts, references } = await renderChapter(body);
 ---
 
-<Layout title={data.title} description={data.description}>
-  <a href={"/" + guide}>{guides[guide]}</a>
-  <article class="prose">
-    <h1>{data.title}</h1>
-    <Fragment set:html={html} />
-    {next && (
-      <p>
-        Chapitre suivant <a href={`/${guide}/${next.data.slug}`}>{next.data.title}</a>
-      </p>
-    )}
-    {references.length > 0 && (
-      <section>
-        <h2>Sources du chapitre</h2>
-        <SourceList items={references} />
+<Layout title={`${chapter.title}, ${guides[chapter.section]}`} description={chapter.description}>
+  <ChapterBand chapter={chapter} />
+  <article class="reading prose">
+    {parts.map(({ id, title, html, notes }, index) => (
+      <section id={id} class:list={["part", index === 0 && "part-intro"]}>
+        <div class="part-text">
+          {index > 0 && <h2>{title}</h2>}
+          <Fragment set:html={html} />
+        </div>
+        <MarginNotes notes={notes} />
       </section>
-    )}
+    ))}
   </article>
+  {next && <NextChapter chapter={next} />}
+  {references.length > 0 && (
+    <section class="chapter-sources pad">
+      <h2>Sources du chapitre</h2>
+      <SourceList items={references} />
+    </section>
+  )}
+  <Timeline parts={parts} />
 </Layout>

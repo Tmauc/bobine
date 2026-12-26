@@ -1,61 +1,57 @@
-import { Marked, Renderer } from "marked";
+import { Marked, type Token } from "marked";
+import { createChapterParser } from "./markdown";
 import { getSources, type Reference } from "./sources";
-const diagrams = import.meta.glob<string>("../../diagrams/*.svg", {
-  eager: true,
-  query: "?raw",
-  import: "default",
-});
-function escapeHtml(text: string) {
-  return text
-    .replaceAll("&", "&amp;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;");
+import { typeset } from "./typeset";
+
+interface Part {
+  id: string;
+  title: string;
+  tokens: Token[];
+}
+
+function anchor(title: string) {
+  return title
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+/** Cut the chapter at each second-level heading. What comes first is the introduction. */
+function split(tokens: Token[]): Part[] {
+  const parts: Part[] = [{ id: "introduction", title: "Introduction", tokens: [] }];
+  for (const token of tokens) {
+    if (token.type === "heading" && token.depth === 2) {
+      const title = String(token.text).replace(/[`*]/g, "");
+      parts.push({ id: anchor(title), title, tokens: [] });
+    } else parts.at(-1)?.tokens.push(token);
+  }
+  return parts.filter(({ tokens: content }) => content.some(({ type }) => type !== "space"));
 }
 
 export async function renderChapter(body: string) {
   const lookup = await getSources();
   const references = new Map<string, Reference>();
-  const renderer = new Renderer();
-  const table = renderer.table.bind(renderer);
-  renderer.table = (token) =>
-    '<div class="scroll" role="region" aria-label="Tableau" tabindex="0">' +
-    table(token) +
-    "</div>";
-  renderer.html = ({ text }) => escapeHtml(text);
-  renderer.link = ({ href, text }) => {
-    if (/^\/(?!\/)|^#/.test(href))
-      return '<a href="' + escapeHtml(href) + '">' + escapeHtml(text) + "</a>";
-    const ref = lookup(href);
-    if (!references.has(ref.source.url)) references.set(ref.source.url, ref);
-    return '<a class="citation" href="' + escapeHtml(href) + '">' + escapeHtml(text) + "</a>";
-  };
-  renderer.image = ({ href, text }) => {
-    const name = /^diagram:([\w-]+)$/.exec(href)?.[1];
-    const svg = diagrams["../../diagrams/" + String(name) + ".svg"];
-    if (!svg) throw Error("Unknown diagram: " + href);
-    return (
-      '<span class="diagram" tabindex="0" role="region" aria-label="Schéma">' +
-      svg +
-      "<span>" +
-      escapeHtml(text) +
-      "</span></span>"
-    );
-  };
-  const paragraph = renderer.paragraph.bind(renderer);
-  renderer.paragraph = (token) => {
-    const lab = /^::lab\{id="([a-z0-9-]+)"\}$/.exec(token.text)?.[1];
-    if (lab) return '<a href="/labo/' + lab + '">Ouvrir le module interactif</a>';
-    return paragraph(token);
-  };
-  const listItem = renderer.listitem.bind(renderer);
-  renderer.listitem = (token) =>
-    token.task
-      ? listItem(token)
-          .replace("<li>", "<li><label>")
-          .replace(/ disabled(="")?/, "")
-          .replace("</li>", "</label></li>")
-      : listItem(token);
-  const html = new Marked().parse(body, { async: false, renderer });
-  return { html, references: Array.from(references.values()) };
+  let cited: Reference[] = [];
+  const parse = createChapterParser((href) => {
+    const reference = lookup(href);
+    cited.push(reference);
+    if (!references.has(reference.source.url)) references.set(reference.source.url, reference);
+    return reference;
+  });
+  const parts = split(new Marked().lexer(typeset(body))).map(({ id, title, tokens }) => {
+    cited = [];
+    const html = parse(tokens);
+    const length = tokens.reduce((sum, { raw }) => sum + raw.length, 0);
+    return {
+      id,
+      title,
+      html,
+      length,
+      notes: Array.from(Map.groupBy(cited, (item) => item.source)),
+    };
+  });
+  return { parts, references: Array.from(references.values()) };
 }
+export type ChapterPart = Awaited<ReturnType<typeof renderChapter>>["parts"][number];

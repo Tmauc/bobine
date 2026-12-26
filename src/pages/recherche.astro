@@ -1,0 +1,34 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../styles/search.css";
+export const prerender = true;
+---
+
+<Layout
+  title="Recherche"
+  description="Cherche un terme, un effet ou un chapitre dans tout le site, en français ou en anglais."
+>
+  <div class="search-page pad">
+    <h1>
+      <label for="search-input">Chercher</label>
+    </h1>
+    <input id="search-input" type="search" name="q" autocomplete="off" spellcheck="false" />
+    <p id="search-status" role="status">
+      Un terme en français ou en anglais, un effet, un chapitre.
+    </p>
+    <ul id="search-results"></ul>
+    <template id="search-row">
+      <li>
+        <a class="search-hit" href="/">
+          <small></small>
+          <b></b>
+          <p></p>
+        </a>
+      </li>
+    </template>
+  </div>
+</Layout>
+<script>
+  import { mountSearch } from "../lib/search/mount";
+  mountSearch();
+</script>

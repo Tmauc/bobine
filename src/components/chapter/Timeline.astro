@@ -1,0 +1,26 @@
+---
+import type { ChapterPart } from "../../lib/content/chapter";
+import "../../styles/timeline.css";
+interface Props {
+  parts: ChapterPart[];
+}
+const { parts } = Astro.props;
+---
+
+<nav class="timeline" id="timeline" aria-label="Parties du chapitre">
+  <p class="timeline-now" aria-hidden="true">
+    {parts[0]?.title}
+  </p>
+  <div class="timeline-clips">
+    {parts.map(({ id, title, length }) => (
+      <a href={"#" + id} style={`--length:${length}`} title={title}>
+        <span>{title}</span>
+      </a>
+    ))}
+    <i class="timeline-head" aria-hidden="true"></i>
+  </div>
+</nav>
+<script>
+  import { mountTimeline } from "../../lib/chapter/timeline";
+  mountTimeline();
+</script>

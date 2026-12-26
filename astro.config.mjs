@@ -11,6 +11,7 @@ export default defineConfig({
   build: { format: "file" },
   adapter: cloudflare({
     imageService: "compile",
+    remoteBindings: false,
   }),
   // The template never uses Astro.session. Without this, @astrojs/cloudflare enables a
   // Cloudflare KV session driver and a SESSION KV namespace gets provisioned at deploy.

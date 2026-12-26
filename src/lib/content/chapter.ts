@@ -56,6 +56,6 @@ export async function renderChapter(body: string) {
           .replace(/ disabled(="")?/, "")
           .replace("</li>", "</label></li>")
       : listItem(token);
-  const html = new Marked({ renderer }).parse(body, { async: false });
+  const html = new Marked().parse(body, { async: false, renderer });
   return { html, references: Array.from(references.values()) };
 }

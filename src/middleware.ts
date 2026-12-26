@@ -65,6 +65,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
     const response = await next();
     return finalizeResponse(response, flags);
   } catch (err) {
+    if (context.isPrerendered) throw err;
     console.error("Unhandled request error", err);
     const fallback = flags.isApi
       ? Response.json({ error: "Internal server error" }, { status: 500 })

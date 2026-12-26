@@ -16,7 +16,10 @@ const { effect } = Astro.props;
   data-essential={effect.mustHave}
 >
   <a href={"/effets/" + effect.slug}>
-    <EffectFrame effect={effect} sizes="(max-width: 45rem) 100vw, 34vw" />
+    <EffectFrame
+      effect={effect}
+      sizes={`(max-width: 45rem) ${effect.mustHave === 3 ? 100 : 50}vw, 34vw`}
+    />
     <span class="effect-name">
       {effect.name}
       {effect.recipeStatus === "verified" && <small>Essayée dans Resolve</small>}

@@ -67,7 +67,21 @@ for (const match of read("sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/g)) {
 const pageFile = (path) => (path === "/" ? "/index.html" : path + ".html");
 const effects = read(pageFile("/effets"));
 assert(!/<canvas\b[^>]*\bdata-demo\b/.test(effects), "Wall preview canvases must mount on demand");
-assert(Buffer.byteLength(effects) < 225_000, "Effect wall HTML exceeds 225 kB");
+assert(Buffer.byteLength(effects) < 145_000, "Effect wall HTML exceeds 145 kB");
+for (const name of files) {
+  if (!name.startsWith("/media/images/") || !name.endsWith("-1280.avif")) continue;
+  for (const [width, budget] of [
+    [480, 20_000],
+    [800, 45_000],
+  ]) {
+    const variant = name.replace("-1280.avif", `-${width}.avif`);
+    assert(files.has(variant), "Missing responsive image: " + variant);
+    assert(
+      statSync(join(root, variant)).size < budget,
+      "Responsive image exceeds budget: " + variant,
+    );
+  }
+}
 assert(routes.has("/") && read("robots.txt").includes(origin + "/sitemap.xml"));
 // Two indexable pages must never compete with the same search result text.
 const seen = {

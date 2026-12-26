@@ -10,15 +10,18 @@ interface Props {
 }
 const { id, sizes = "100vw", described = false, eager = false, class: name } = Astro.props;
 const { src, avif, jpg, height, alt, focus } = still(id);
+const base = src.replace(/-1280\.jpg$/, "");
+const candidates = `${base}-480.avif 480w, ${base}-800.avif 800w, ${avif}`;
+const displaySizes = eager ? sizes : `auto, ${sizes}`;
 ---
 
 <span class:list={["still", name]} style={`--focus:${focus}`}>
   <picture>
-    <source type="image/avif" srcset={avif} sizes={sizes} />
+    <source type="image/avif" srcset={candidates} sizes={displaySizes} />
     <img
       src={src}
       srcset={jpg}
-      sizes={sizes}
+      sizes={displaySizes}
       width="1280"
       height={height}
       alt={described ? alt : ""}

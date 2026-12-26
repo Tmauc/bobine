@@ -63,7 +63,7 @@ Convertis, expose, équilibre et raccorde : [correction primaire](/etalonnage/la
 
 ### 2. Resserrer la palette
 
-Regarde le vectorscope. Une teinte isolée qui n'a pas de rôle se calme avec les courbes, le *Color Warper* ou *ColorSlice*. La bonne question de Maxime : quelle couleur retirer. [Pile et Face 20:26](https://youtu.be/JA1Jm4Mi_J4?t=1226) Voir [harmonies](/etalonnage/harmonies-de-couleurs).
+Regarde le vectorscope. Une teinte isolée qui n'a pas de rôle se calme avec les courbes, le *Color Warper* ou *ColorSlice*. La bonne question de Maxime : quelle couleur retirer. [Pile et Face 20:20](https://youtu.be/JA1Jm4Mi_J4?t=1220) Voir [harmonies](/etalonnage/harmonies-de-couleurs).
 
 ### 3. Le tirage
 
@@ -85,7 +85,7 @@ Un grain léger, parfois un halo : les deux chemins sont dans [halation et grain
 
 **Le filtre avant le fond.** Grain, bandes noires et teinte orangée ne rachètent pas un mur blanc éclairé au plafonnier.
 
-**Trop sombre.** L'image sera vue sur un téléphone, parfois en plein jour. Garde le visage lisible. Maxime compte les petits écrans lumineux parmi les causes d'images fades. [Pile et Face 16:00](https://youtu.be/xOAUB4YlgPQ?t=960)
+**Trop sombre.** L'image sera vue sur un téléphone, parfois en plein jour. Garde le visage lisible. Maxime compte les petits écrans lumineux parmi les causes d'images fades. [Pile et Face 17:40](https://youtu.be/xOAUB4YlgPQ?t=1060)
 
 **La référence recopiée.** Une référence sert à nommer une intention : direction de la lumière, profondeur des noirs, nombre de couleurs. Ton décor n'est pas le sien.
 

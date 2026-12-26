@@ -12,7 +12,7 @@
     "Crée un nœud Background noir placé derrière ton média via un Merge.",
     "Relie un masque Ellipse centré à l'entrée masque du MediaIn pour ne garder que le disque."
   ],
-  "avoid": "Maintenir ce format sur tout un film ou couper le sujet sur le bord rond.",
+  "avoid": "Placer un visage près du bord du rond : la courbure l'étire.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

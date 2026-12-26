@@ -12,7 +12,7 @@
     "Sélectionne V2, ouvre Inspector > Video > Composite.",
     "Passe Composite Mode sur Screen, Lighten ou Overlay et règle Opacity entre 45 et 70 %."
   ],
-  "avoid": "Empiler deux plans très chargés et trop lumineux qui deviennent illisibles. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
+  "avoid": "Superposer deux images claires et chargées : aucune ne se lit. Il en faut une sombre et simple. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

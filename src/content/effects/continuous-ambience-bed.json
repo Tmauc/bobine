@@ -12,7 +12,7 @@
     "Baisse Inspector > Audio > Volume jusqu'à ce qu'elle reste discrète. Essaie vers -20 dB et ajuste à l'oreille.",
     "Ajoute des fondus doux aux bords et superpose une seconde ambiance si l'espace change."
   ],
-  "avoid": "Mettre l'ambiance trop fort au point de couvrir l'action ou la voix.",
+  "avoid": "Boucler dix secondes où l'on entend une portière ou un oiseau : le même son qui revient trahit la boucle.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

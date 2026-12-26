@@ -12,7 +12,7 @@
     "Appuie sur M pour poser un marqueur exact sur ce temps fort.",
     "Coupe le premier plan avec Blade (B) sur le marqueur et arrête son audio naturel à la coupe."
   ],
-  "avoid": "Laisser le son ambiant baver sur la musique ou couper hors tempo.",
+  "avoid": "Laisser courir le son d'ambiance sous la première mesure : il affaiblit l'entrée de la musique.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

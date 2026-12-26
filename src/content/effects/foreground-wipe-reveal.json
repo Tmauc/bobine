@@ -13,7 +13,7 @@
     "Anime la bordure du masque image par image (keyframes) pour suivre le bord de l'objet qui passe, avec Soft Edge léger (0,01 à 0,03).",
     "Si le mouvement est régulier, tu peux aussi aider le suivi avec Planar Tracker dans Fusion."
   ],
-  "avoid": "Laisser un masque imprécis ou des bords nets autour du mouvement rapide.",
+  "avoid": "Couper quand l'obstacle couvre encore la moitié du cadre : on voit les deux décors à la fois.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

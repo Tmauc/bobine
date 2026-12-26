@@ -13,7 +13,7 @@
     "Coche Motion Blur dans l'onglet Settings du Transform et règle Edges sur Mirror pour éviter les coins noirs.",
     "Lisse les courbes dans le Spline Editor pour que le pic de vitesse tombe sur la coupe."
   ],
-  "avoid": "Laisser apparaître des triangles noirs dans les coins pendant la rotation.",
+  "avoid": "Tourner sans agrandir l'image : des triangles noirs apparaissent dans les coins.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

@@ -13,7 +13,7 @@
     "Ajuste chaque coupe sur la forme d'onde de la voix sans ajouter de fondu.",
     "Si la vidéo est tournée de côté dans un format vertical, règle Rotation Angle du texte à l'identique."
   ],
-  "avoid": "Afficher trop de mots par ligne ou décaler les coupes de la parole.",
+  "avoid": "Couper les groupes au nombre de mots plutôt qu'au sens : « je n'ai / pas » se lit à l'envers pendant une fraction de seconde.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

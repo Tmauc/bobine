@@ -13,7 +13,7 @@
     "Creuse légèrement les fréquences de la voix dans l'EQ de la musique pour dégager la clarté.",
     "Page Edit, aligne les changements de plans sur les respirations et pauses de la voix."
   ],
-  "avoid": "Laisser la musique trop présente dans les médiums où se situe la voix.",
+  "avoid": "Baisser toute la musique jusqu'à ne plus l'entendre. Creuse plutôt ses médiums, là où se trouve la voix.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

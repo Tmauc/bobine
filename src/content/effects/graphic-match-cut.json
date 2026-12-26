@@ -13,7 +13,7 @@
     "Remets Opacity à 100 %, place les deux clips bout à bout et coupe franc.",
     "Pour une série rapide, active un guide de centrage et réduis chaque plan à 4 à 7 images."
   ],
-  "avoid": "Croper tellement fort pour aligner l'objet que l'image perd sa définition.",
+  "avoid": "Grossir un plan 1080p pour aligner les formes : la perte de netteté signale la coupe que tu voulais cacher.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Si tu n'as qu'un plan large 4K, duplique le clip et recadre-le dans Inspector > Video > Transform (Zoom/Position).",
     "Garde le plan large pour poser l'espace et rapproche-toi au fil de l'émotion."
   ],
-  "avoid": "Couper trop souvent ou recadrer trop fort au risque de pixeliser l'image.",
+  "avoid": "Changer d'angle à chaque phrase : coupe quand l'attention passe d'une personne à l'autre.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

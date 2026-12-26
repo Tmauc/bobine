@@ -12,7 +12,7 @@
     "Ouvre la page Color sur cet Adjustment Clip et va dans la palette Blur, mode Sharpen.",
     "Descends un peu Radius sous 0,50 pour unifier le rendu. Le Resolve FX Sharpen, lui, est réservé à Studio."
   ],
-  "avoid": "Empiler trop d'effets lourds dessus et oublier quels plans sont affectés.",
+  "avoid": "Monter la netteté pour toute la timeline sur un seul plan : le ciel et la peau des autres plans se mettent à grouiller.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

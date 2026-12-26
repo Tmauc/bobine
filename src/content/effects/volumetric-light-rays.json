@@ -12,7 +12,7 @@
     "Ajuste Source Threshold, Length et Brightness par petites touches.",
     "Pour des colonnes verticales ciblées, limite la zone avec une Power Window ou un masque Polygon."
   ],
-  "avoid": "Pousser Brightness au maximum et noyer le sujet dans un voile blanc.",
+  "avoid": "Faire partir les rayons d'un endroit sans lumière : ils doivent sortir d'une fenêtre, d'une lampe ou du soleil.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

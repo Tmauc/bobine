@@ -12,7 +12,7 @@
     "Entre deux clips adjacents sur la même piste, sélectionne le point de coupe et appuie sur Shift+T (Cross Fade).",
     "Pour éviter juste un clic sur une coupe franche, limite le fondu croisé à 2 à 4 images."
   ],
-  "avoid": "Oublier les micro-fondus et laisser passer des clics audibles aux coupes.",
+  "avoid": "Couper au milieu d'une onde : sans quelques images de fondu, chaque coupe claque dans le casque.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

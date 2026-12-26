@@ -12,7 +12,7 @@
     "Dans Primaries > Color Wheels, descends Saturation de 50 à 0.",
     "Monte un peu Contrast, vers 1,15 pour commencer, et ajuste Lift et Gain pour garder de bons noirs."
   ],
-  "avoid": "Faire durer l'effet trop longtemps ou oublier d'ajouter du contraste.",
+  "avoid": "Désaturer sans retoucher le contraste : deux couleurs très différentes deviennent le même gris.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

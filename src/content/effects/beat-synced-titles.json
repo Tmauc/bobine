@@ -12,7 +12,7 @@
     "Prolonge ou coupe les clips Text+ sur le marqueur de sortie du titre.",
     "Aligne le premier plan vidéo suivant pile sur le marqueur du drop."
   ],
-  "avoid": "Mettre trop de mots sur un rythme très rapide qui empêche la lecture.",
+  "avoid": "Donner un mot long à un temps très court. Garde les mots courts pour les frappes rapides.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

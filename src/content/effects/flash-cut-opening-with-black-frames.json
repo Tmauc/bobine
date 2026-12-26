@@ -12,7 +12,7 @@
     "Pose si besoin un titre Text+ fixe sur la piste V2 au-dessus de la rafale.",
     "Termine par un court noir (2 à 3 images) puis coupe sec sur le premier plan principal."
   ],
-  "avoid": "Laisser des noirs trop longs ou clignoter trop longtemps dès le début. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
+  "avoid": "Mettre des noirs aussi longs que les plans : l'œil ne retient que le clignotement. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

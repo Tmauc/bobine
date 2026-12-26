@@ -13,7 +13,7 @@
     "Ajoute éventuellement une légère bosse dans les médiums (vers 1 kHz) pour accentuer le timbre étroit.",
     "Ajuste le volume sous ou au-dessus de la musique selon l'effet recherché."
   ],
-  "avoid": "Couper trop serré autour des médiums jusqu'à rendre les mots incompréhensibles.",
+  "avoid": "Filtrer la voix sans baisser l'ambiance autour : elle paraît sourde, pas lointaine.",
   "difficulty": 1,
   "mustHave": 1,
   "studioOnly": false,

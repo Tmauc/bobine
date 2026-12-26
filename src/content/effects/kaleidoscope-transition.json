@@ -12,7 +12,7 @@
     "Anime Angle ou Center Size avec des keyframes, avec un pic sur la coupe.",
     "Reviens à l'image normale (Global Blend à 0) dès l'entrée dans le second plan."
   ],
-  "avoid": "Répéter cet effet voyant plusieurs fois dans la même vidéo.",
+  "avoid": "L'utiliser entre deux scènes calmes : les miroirs annoncent un rêve ou une fête, pas un simple changement de lieu.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

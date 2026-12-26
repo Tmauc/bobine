@@ -12,7 +12,7 @@
     "Place un Tracker sur le visage et relie la position du cadre au suivi (ou utilise des keyframes).",
     "Limite la durée à environ 0,3 s et ajoute un bip ou clic d'obturateur sur l'audio."
   ],
-  "avoid": "Laisser le cadre affiché trop longtemps ou oublier le bruitage de validation.",
+  "avoid": "Un cadre qui suit parfaitement le visage : un vrai autofocus hésite, accroche, puis disparaît.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

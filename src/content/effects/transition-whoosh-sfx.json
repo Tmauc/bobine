@@ -12,7 +12,7 @@
     "Si besoin, superpose un second whoosh ou un léger impact grave sur A3.",
     "Baisse le niveau entre -18 et -8 dB et tire les poignées de fondu pour lisser l'entrée et la sortie."
   ],
-  "avoid": "Utiliser le même whoosh fort sur toutes les coupes d'une vidéo.",
+  "avoid": "Coller le même souffle à toutes les coupes : au troisième, on entend la banque de sons.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

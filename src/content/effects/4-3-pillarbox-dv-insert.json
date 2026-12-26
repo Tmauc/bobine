@@ -12,7 +12,7 @@
     "Ajoute du grain avec un nœud Film Grain dans la page Fusion, ou une vidéo de grain en overlay. Le Resolve FX Film Grain, lui, demande Studio.",
     "Réduis légèrement Saturation et relève un peu les hautes lumières."
   ],
-  "avoid": "Pousser le grain à l'excès ou garder l'effet sur des plans informatifs.",
+  "avoid": "Y mettre un plan à lire, une carte ou un écran : le grain et le cadre réduit mangent les détails.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

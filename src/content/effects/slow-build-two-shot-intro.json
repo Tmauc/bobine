@@ -12,7 +12,7 @@
     "Laisse vivre l'ambiance réelle sur A1 pendant ces deux plans.",
     "Sur le premier temps fort musical, coupe sec vers une série de plans plus courts."
   ],
-  "avoid": "Étirer l'attente trop longtemps avant la première bascule musicale.",
+  "avoid": "Choisir deux plans qui disent la même chose : le second doit ajouter une information, sinon on attend pour rien.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Ajoute une Power Window circulaire inversée avec un fort Softness pour garder le centre net.",
     "Ajuste l'intensité jusqu'à voir de fines franges seulement vers les bords."
   ],
-  "avoid": "Décaler le centre du cadre, surtout sur les visages et textes.",
+  "avoid": "Décaler aussi le centre : un visage bordé de rouge paraît mal imprimé.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

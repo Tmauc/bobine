@@ -12,7 +12,7 @@
     "Ouvre dans Fusion pour ajouter un léger Dent ou Displace sphérique sur le point d'impact.",
     "Termine par un Transform incliné et un nœud Camera Shake sur 10 à 15 images."
   ],
-  "avoid": "Garder une secousse continue trop longue qui fatigue et casse la lisibilité.",
+  "avoid": "Faire durer la secousse plus que le bruit : l'œil comprend que l'image tremble sans raison.",
   "difficulty": 3,
   "mustHave": 1,
   "studioOnly": false,

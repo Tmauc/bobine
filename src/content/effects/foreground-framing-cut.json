@@ -11,7 +11,7 @@
     "Coupe en franche entre les angles en gardant le sujet dans une zone proche du cadre.",
     "Ajuste légèrement Position X/Y dans Transform si un saut paraît trop fort."
   ],
-  "avoid": "Couvrir complètement le sujet ou perdre la lisibilité de l'action.",
+  "avoid": "Changer d'obstacle flou entre deux angles : c'est lui qui relie les plans.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

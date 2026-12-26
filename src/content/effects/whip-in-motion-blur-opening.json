@@ -13,7 +13,7 @@
     "Ajoute un léger décalage horizontal sur Transform Center.X qui revient à 0,5 sur la même durée.",
     "Dans l'éditeur Spline de Fusion, lisse l'arrivée en Ease Out pour que le plan se fige nettement."
   ],
-  "avoid": "Laisser le flou trop longtemps, au risque de fatiguer ou masquer l'ouverture.",
+  "avoid": "Garder le filé au-delà d'une seconde : sur la première image d'une vidéo, un flou qui dure passe pour un plan raté.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Prolonge le clip Text+ au-dessus du trou noir pour qu'il reste lisible.",
     "Cale la reprise vidéo sur le temps fort de la musique."
   ],
-  "avoid": "Faire un trou noir trop long qui donne l'impression d'un bug.",
+  "avoid": "Laisser le noir assez long pour qu'on le remarque : sur une vidéo en ligne, on croit que la lecture s'est arrêtée.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

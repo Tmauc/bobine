@@ -13,7 +13,7 @@
     "Laisse Composite Type sur Screen, le réglage par défaut.",
     "Teinte en orange chaud avec Color Filter et dose le mélange avec Global Blend, vers 0,2 pour commencer."
   ],
-  "avoid": "Baisser trop le seuil : les visages et toute l'image deviennent laiteux.",
+  "avoid": "Baisser le seuil jusqu'aux visages : la peau devient laiteuse. Seules les lampes doivent déborder.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

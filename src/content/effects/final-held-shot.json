@@ -12,7 +12,7 @@
     "Allonge ce dernier clip de 2 à 3 fois la durée moyenne des plans précédents.",
     "Tire la poignée de fondu audio (Fade Out) à la fin de la musique sur A1."
   ],
-  "avoid": "Couper brutalement la dernière image alors que la musique résonne encore.",
+  "avoid": "Prolonger un plan dont le geste est terminé : choisis-en un où quelque chose continue, une vague, un départ, un regard.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

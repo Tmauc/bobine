@@ -12,7 +12,7 @@
     "Laisse un bref trou noir (4 à 10 images) sur V1 calé sur le blanc musical.",
     "Repars immédiatement sur des coupes franches plus courtes dès le premier temps du refrain."
   ],
-  "avoid": "Laisser l'écran noir trop longtemps, au risque de couper l'élan.",
+  "avoid": "Laisser une queue de réverbe sous le noir : sans vrai silence, le refrain ne retombe pas.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

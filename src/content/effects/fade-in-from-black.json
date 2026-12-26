@@ -12,7 +12,7 @@
     "Règle la durée du fondu autour de 0,3 à 0,8 seconde selon l'ambiance voulue.",
     "Tu peux faire la même chose en animant Inspector > Video > Composite > Opacity de 0 à 100."
   ],
-  "avoid": "Étirer le fondu au-delà d'une seconde sur une vidéo courte.",
+  "avoid": "Fondre sur le premier mot d'une voix : il est entendu avant qu'on sache qui parle. Attends la fin du fondu.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

@@ -13,7 +13,7 @@
     "Active le magnétisme avec la touche N (Snapping).",
     "Coupe avec B (Blade) ou Ctrl/Cmd+B et aligne chaque bord de clip vidéo sur un marqueur."
   ],
-  "avoid": "Couper mécaniquement sur chaque temps sans jamais laisser respirer un plan.",
+  "avoid": "Couper sur chaque temps du début à la fin : au bout de vingt secondes, on devine toutes les coupes.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

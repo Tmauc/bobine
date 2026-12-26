@@ -12,7 +12,7 @@
     "Connecte le plan principal et cette carte dans un nœud Displace.",
     "Ajoute un léger Prism Blur au moment du passage pour créer une fine frange colorée."
   ],
-  "avoid": "Une déformation trop forte ou trop longue qui floute tout le décor.",
+  "avoid": "Déformer sans impact visible au centre : l'onde semble sortir de nulle part.",
   "difficulty": 3,
   "mustHave": 1,
   "studioOnly": false,

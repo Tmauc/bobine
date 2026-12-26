@@ -12,7 +12,7 @@
     "Laisse une coupe franche sans transition avant et coupe net à la fin.",
     "Si besoin, coupe aussi la musique à cet instant pour souligner la chute."
   ],
-  "avoid": "Laisser la blague traîner plusieurs secondes ou expliquer la chute par un texte.",
+  "avoid": "Ajouter un texte qui explique la chute, ou couper après le rire : le plan doit partir le premier.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

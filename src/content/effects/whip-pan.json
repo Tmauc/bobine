@@ -13,7 +13,7 @@
     "Anime Blur Strength avec des keyframes : 0 au bord, fort sur la coupe (vers 0,5 pour commencer), 0 à la sortie.",
     "Lisse les keyframes en Ease In/Out et ajoute un son Whoosh sous la coupe."
   ],
-  "avoid": "Enchaîner trop de filés d'affilée jusqu'à donner le tournis au spectateur.",
+  "avoid": "Enchaîner un filé vers la droite et un plan qui part vers la gauche : le mouvement se casse sur la coupe.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

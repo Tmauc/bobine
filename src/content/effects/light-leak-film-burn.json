@@ -12,7 +12,7 @@
     "Dans Inspector > Composite, passe Composite Mode sur Screen ou Add.",
     "Ajuste Opacity et durée (6 à 12 images) pour que le pic masque la coupe."
   ],
-  "avoid": "Laisser l'overlay trop long ou utiliser la même brûlure à chaque coupe.",
+  "avoid": "Poser la même brûlure à deux coupes voisines : la forme se reconnaît tout de suite.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

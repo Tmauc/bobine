@@ -13,7 +13,7 @@
     "Avance à 1,5 s et remets Lift et Gain à leurs valeurs normales (0,00 et 1,00).",
     "Reviens en Edit pour faire apparaître le titre quand l'image devient lisible."
   ],
-  "avoid": "Déboucher des noirs trop sombres et faire apparaître du bruit numérique.",
+  "avoid": "Éclaircir un plan sous-exposé : le bruit apparaît en même temps que l'image. Assombris plutôt un plan bien exposé.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

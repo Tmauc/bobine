@@ -13,7 +13,7 @@
     "Ouvre la courbe des keyframes sur le clip et lisse les points en Ease In/Out.",
     "Si le rapprochement est rapide, ajoute un léger flou avec Directional Blur dans la page Fusion."
   ],
-  "avoid": "Zoomer au-delà de 1,35 sur un plan HD ou bouger aussi le titre.",
+  "avoid": "Zoomer aussi le titre posé dessus : il doit rester fixe pendant que l'image avance.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

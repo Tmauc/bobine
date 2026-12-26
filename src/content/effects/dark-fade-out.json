@@ -12,7 +12,7 @@
     "Si besoin, baisse l'exposition de fin avec des keyframes ou un clip noir à la suite.",
     "Tire la poignée de Fade Out sur la piste audio A1 pour accompagner le noir."
   ],
-  "avoid": "Couper la musique sèchement avant la fin du fondu au noir.",
+  "avoid": "Couper la musique avant l'image : le noir arrive dans un silence qui ressemble à une panne.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

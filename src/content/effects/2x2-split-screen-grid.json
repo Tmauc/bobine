@@ -12,7 +12,7 @@
     "Déplace Position X et Y pour placer chaque clip dans son coin sans trou.",
     "Optionnel : décale les points d'entrée et de sortie d'environ 0,3 s sur le rythme."
   ],
-  "avoid": "Placer des plans chargés où le regard ne sait plus quoi suivre.",
+  "avoid": "Quatre plans qui bougent en même temps : l'œil saute de l'un à l'autre et n'en voit aucun. Garde un seul mouvement à la fois.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Sur la première image du clip, monte fortement Gain avec la molette principale.",
     "Avance de 6 à 12 images et ramène Gain à 1,00."
   ],
-  "avoid": "Prolonger la surexposition trop longtemps au point de masquer le sujet.",
+  "avoid": "Descendre doucement depuis le blanc : l'accroc entre les deux plans se voit. L'exposition doit retomber en quelques images.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

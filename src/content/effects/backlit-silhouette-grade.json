@@ -12,7 +12,7 @@
     "Pousse Gain vers l'orange ou l'ambre chaud pour colorer le fond.",
     "Si le ciel manque de densité, utilise Curves > Hue vs Sat pour renforcer l'orange."
   ],
-  "avoid": "Écraser les ombres sur une prise éclairée de face.",
+  "avoid": "Assombrir quelqu'un éclairé de face : il devient gris et sale, pas noir. Il faut une vraie lumière derrière lui.",
   "difficulty": 1,
   "mustHave": 1,
   "studioOnly": false,

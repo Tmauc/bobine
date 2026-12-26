@@ -12,7 +12,7 @@
     "Règle la couleur et l'épaisseur du trait dans Stroke Controls.",
     "Pose des keyframes sur Write On de 0 à 1 pour caler le tracé sur la voix ou la musique."
   ],
-  "avoid": "Tracer trop lentement ou surcharger l'image de traits simultanés.",
+  "avoid": "Tracer plus lentement que la voix : le spectateur a entendu l'idée et attend le dessin.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

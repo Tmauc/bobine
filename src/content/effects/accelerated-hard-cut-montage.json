@@ -12,7 +12,7 @@
     "Réduis la section du milieu à environ 1,5 s par clip avec Blade (B).",
     "Termine par des plans serrés ou contrastés de 0,75 à 1 s jusqu'à la coupe finale."
   ],
-  "avoid": "Accélérer d'un coup sans palier intermédiaire si la musique monte doucement.",
+  "avoid": "Passer de trois secondes à une demi-seconde sans palier : on croit à une erreur, pas à une montée.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Dans Inspector > Transform, réduis Zoom pour dégager des marges noires tout autour.",
     "Ajoute le logo et un Text+ d'environ deux secondes. Pour un contour, active l'élément 2 dans l'onglet Shading."
   ],
-  "avoid": "Figer une image floue ou surcharger l'écran de texte trop petit.",
+  "avoid": "Figer pendant un clignement ou un flou de geste : cette image restera plusieurs secondes à l'écran.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

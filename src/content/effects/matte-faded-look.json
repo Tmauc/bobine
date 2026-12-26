@@ -13,7 +13,7 @@
     "Pousse légèrement Gamma ou Gain vers le jaune-ambre ou le jaune-vert selon l'ambiance voulue.",
     "Si les verts paraissent vifs, calme-les avec Curves > Hue vs Sat."
   ],
-  "avoid": "Relever trop les noirs jusqu'à obtenir une image grise sans relief.",
+  "avoid": "Relever les noirs sans rien garder de sombre : l'image paraît couverte de brume. Laisse au moins un point presque noir.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

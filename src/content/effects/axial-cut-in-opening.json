@@ -13,7 +13,7 @@
     "Ajuste Position et Zoom dans Inspector > Transform pour garder le repère aligné.",
     "Coupe avec Blade (B) sur un geste précis ou sur le premier mot de la voix off."
   ],
-  "avoid": "Décaler le sujet entre les deux plans et créer un saut gênant.",
+  "avoid": "Resserrer à peine : si le sujet grossit de moins d'un tiers environ, la coupe ressemble à un défaut.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

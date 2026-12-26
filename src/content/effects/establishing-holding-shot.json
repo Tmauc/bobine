@@ -12,7 +12,7 @@
     "Si le cadre bouge, ouvre Inspector > Stabilization, choisis Translation ou Perspective, puis clique sur Stabilize.",
     "Pose un titre Text+ discret sur V2 dans la zone libre si nécessaire, puis coupe sec sur la suite."
   ],
-  "avoid": "Choisir un plan totalement figé sans espace libre ni vie à l'image.",
+  "avoid": "Tenir un plan où rien ne bouge : on croit à une photo. Il faut de l'eau, une foule ou un nuage.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

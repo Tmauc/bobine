@@ -12,7 +12,7 @@
     "Ouvre l'éditeur de courbes du clip pour adoucir l'arrivée de la seconde keyframe.",
     "Coupe le titre sec à la sortie du plan sans fondu retour."
   ],
-  "avoid": "Faire un fondu trop lent qui retarde la lecture du premier plan.",
+  "avoid": "Commencer le fondu quand la voix lit déjà le titre : on entend le mot avant de pouvoir le lire.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Ajuste la taille des mots importants pour créer du relief visuel.",
     "Cale l'entrée de chaque bloc en coupe sèche sur la forme d'onde vocale ou sur les coupes d'un écran divisé."
   ],
-  "avoid": "Disperser les mots trop loin du centre et gêner la lecture.",
+  "avoid": "Envoyer deux mots de suite aux coins opposés : l'œil n'a pas le temps de traverser l'écran.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

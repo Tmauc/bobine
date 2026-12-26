@@ -12,7 +12,7 @@
     "Tire le bord gauche du clip audio vers la gauche, de 12 à 48 images pour commencer. Il faut de la matière avant son point d'entrée.",
     "Tire la poignée de fondu d'entrée (Fade Handle) pour adoucir le démarrage."
   ],
-  "avoid": "Faire démarrer le son trop tôt quand il ne correspond pas au contexte visuel.",
+  "avoid": "Lancer le son du plan suivant pendant une réplique importante : on perd la fin de la phrase et l'annonce.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

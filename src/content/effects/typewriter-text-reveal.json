@@ -12,7 +12,7 @@
     "Pour le curseur, ajoute un petit rectangle blanc dans Fusion ou un second caractère barre verticale.",
     "Anime Opacity du curseur entre 0 et 100 % toutes les 8 à 12 images pour le faire clignoter."
   ],
-  "avoid": "Révéler une phrase longue trop lentement au risque de fatiguer la lecture.",
+  "avoid": "Taper une phrase longue à vitesse réelle : le spectateur l'a devinée bien avant la fin.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

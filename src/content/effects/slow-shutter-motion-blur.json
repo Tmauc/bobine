@@ -12,7 +12,7 @@
     "Garde Blur Strength bas à moyen pour ne pas rendre le plan illisible.",
     "Sinon, dans Inspector > Retime and Scaling, essaie Frame Blend sur un ralenti."
   ],
-  "avoid": "Appliquer un flou uniforme sur un plan où rien ne bouge.",
+  "avoid": "L'ajouter à un plan fixe : sans mouvement, le flou ressemble à une mise au point ratée.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

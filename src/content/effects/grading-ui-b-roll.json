@@ -12,7 +12,7 @@
     "Page Edit, place deux ou trois segments courts (0,5 à 1,5 s) en fin de séquence ou en insert.",
     "Pour une capture plate inclinée, incline légèrement le clip dans Fusion avec un nœud Transform ou DVE."
   ],
-  "avoid": "Laisser l'interface trop loin ou bouger la souris de façon nerveuse.",
+  "avoid": "Filmer tout l'écran de loin : à la taille d'un téléphone, on ne voit ni la courbe ni le geste.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Ajuste uniquement Position Y pour placer le texte dans le ciel, au centre ou au tiers bas selon l'espace libre.",
     "Laisse Position X identique pour garder un alignement horizontal cohérent."
   ],
-  "avoid": "Faire sauter la hauteur à chaque seconde et fatiguer le regard.",
+  "avoid": "Changer la hauteur pendant une phrase. Fais-le sur la coupe, jamais entre deux mots.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

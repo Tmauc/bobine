@@ -11,7 +11,7 @@
     "Glisse un clip abstrait ou très contrasté de 3 à 6 images à cheval sur la coupe.",
     "En l'absence de rush, crée un Solid Color vif masqué en bande fine avec Glow."
   ],
-  "avoid": "Multiplier les micro-inserts jusqu'à fatiguer l'œil.",
+  "avoid": "Placer l'insert entre deux temps : il ressemble à une image oubliée au montage.",
   "difficulty": 1,
   "mustHave": 1,
   "studioOnly": false,

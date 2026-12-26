@@ -13,7 +13,7 @@
     "Règle une réverbe courte à moyenne et vérifie qu'elle déborde proprement après la coupe.",
     "Garde le piano calme ou l'impact sur une autre piste, pour qu'ils ne passent pas dans la réverbe."
   ],
-  "avoid": "Laisser la queue de réverbe trop longue et brouiller le plan suivant.",
+  "avoid": "Garder l'écho sous la première phrase du plan suivant : il brouille les consonnes.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

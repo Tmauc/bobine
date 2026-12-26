@@ -13,7 +13,7 @@
     "Ajoute ponctuellement whooshes, risers et impacts graves sur les coupes majeures.",
     "Équilibre l'ensemble dans le Mixer et ajoute un léger Limiter sur le Bus 1 pour éviter la saturation."
   ],
-  "avoid": "Empiler trop de sons forts en même temps et rendre le mix confus.",
+  "avoid": "Empiler trois bruitages dans les graves : ils s'additionnent en un seul bourdonnement. Un grave, un médium, un aigu.",
   "difficulty": 3,
   "mustHave": 2,
   "studioOnly": false,

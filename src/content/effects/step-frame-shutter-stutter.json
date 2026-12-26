@@ -12,7 +12,7 @@
     "Règle Frame Repeat entre 3 et 5 pour commencer : chaque image tenue reste à l'écran ce nombre d'images.",
     "Ajoute une série de bruits de rafale photo calés sur chaque changement d'image."
   ],
-  "avoid": "Conserver un rythme irrégulier ou abuser de l'effet sur des plans parlés.",
+  "avoid": "Saccader quelqu'un qui parle : ses lèvres ne suivent plus la voix.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

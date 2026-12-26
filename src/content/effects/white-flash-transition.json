@@ -12,7 +12,7 @@
     "Dans Inspector > Composite, choisis Screen ou Add comme Composite Mode.",
     "Anime Opacity par keyframes : 0 % au début, 100 % sur la coupe, 0 % à la fin."
   ],
-  "avoid": "Abuser des flashs répétés, pénibles à regarder dans le noir. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
+  "avoid": "Mettre un blanc plein écran entre deux plans de nuit : l'écart fait mal aux yeux. Baisse l'opacité du flash. Reste à trois flashs par seconde au plus : au-delà, l'image peut déclencher une crise d'épilepsie chez une personne photosensible.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

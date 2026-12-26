@@ -12,7 +12,7 @@
     "Applique aussi un fondu de sortie équivalent sur la piste audio ou musique.",
     "Vérifie que l'image atteint le noir complet avant la fin de la timeline."
   ],
-  "avoid": "Étirer le fondu trop longtemps ou oublier de baisser l'audio en parallèle.",
+  "avoid": "Oublier le son : une musique encore pleine sur un écran noir fait croire à un bug.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Si besoin, accélère-le avec Retime Controls (Cmd/Ctrl+R) pour renforcer le filé.",
     "Garde le son d'ambiance ou ajoute un léger Whoosh pour lier les trois plans."
   ],
-  "avoid": "Utiliser un plan pont trop long ou allant dans le sens opposé des autres plans.",
+  "avoid": "Choisir un pont qui file à l'opposé des deux autres plans : le mouvement repart en arrière.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

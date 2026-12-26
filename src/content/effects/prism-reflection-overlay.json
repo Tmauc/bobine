@@ -12,7 +12,7 @@
     "Ajoute un masque Rectangle horizontal et applique un Gaussian Blur doux.",
     "Relie le résultat via Merge au-dessus du plan principal avec Blend entre 0,3 et 0,5."
   ],
-  "avoid": "Recouvrir le visage du sujet ou mettre une opacité trop forte.",
+  "avoid": "Faire passer la bande sur les yeux : c'est la première chose qu'on regarde. Garde-la sur un bord.",
   "difficulty": 1,
   "mustHave": 1,
   "studioOnly": false,

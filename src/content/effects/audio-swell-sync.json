@@ -13,7 +13,7 @@
     "Si besoin, anime Inspector > Audio > Volume avec deux keyframes (départ bas puis montée vers 0 dB).",
     "Dans Fairlight, vérifie le niveau global pour éviter toute saturation sur le pic."
   ],
-  "avoid": "Laisser la musique saturer au sommet ou couper juste avant l'apogée.",
+  "avoid": "Couper une demi-seconde avant le sommet : l'oreille attend la note, l'image est déjà partie.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

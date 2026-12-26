@@ -13,7 +13,7 @@
     "Ouvre Retime Curve sur le clip et lisse les courbes de vitesse.",
     "Si l'accélération paraît saccadée, ajoute un Directional Blur. Retime Process sur Optical Flow n'aide que les portions ralenties."
   ],
-  "avoid": "Accélérer un plan déjà saccadé ou laisser des changements de vitesse anguleux.",
+  "avoid": "Passer d'une vitesse à l'autre sans courbe : le changement claque. Adoucis les points dans Retime Curve.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

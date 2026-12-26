@@ -12,7 +12,7 @@
     "Termine l'ambiance par une coupe sèche ou un court fondu croisé sur le cut.",
     "Si tu veux une entrée progressive, ajoute un Fade Handle ou un filtre EQ High Cut automatisé relâché sur la coupe."
   ],
-  "avoid": "Laisser une intro sonore confuse ou trop longue sans accroche claire.",
+  "avoid": "Choisir une ambiance sans repère : si rien ne dit où l'on est, les secondes sans musique paraissent vides.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

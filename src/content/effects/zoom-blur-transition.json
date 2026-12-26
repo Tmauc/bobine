@@ -12,7 +12,7 @@
     "Anime Zoom Amount par keyframes : 0 au début, pic élevé sur la coupe, 0 à la fin.",
     "Ajoute un léger zoom animé dans Inspector > Transform pour accentuer la poussée."
   ],
-  "avoid": "Garder le flou activé trop longtemps autour de la coupe.",
+  "avoid": "Laisser le flou actif après la coupe : le nouveau plan arrive sans jamais devenir net. Quelques images suffisent.",
   "difficulty": 2,
   "mustHave": 3,
   "studioOnly": false,

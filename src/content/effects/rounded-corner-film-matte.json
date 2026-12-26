@@ -12,7 +12,7 @@
     "Coche Invert sur le Rectangle, puis pars de Width et Height vers 0,95 et Corner Radius vers 0,05.",
     "Reviens en Edit et étire la composition sur les plans voulus."
   ],
-  "avoid": "Un arrondi trop large qui mange les bords utiles et les sous-titres.",
+  "avoid": "Oublier que l'arrondi mange les coins : vérifie les sous-titres et le logo après l'avoir posé.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

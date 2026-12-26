@@ -13,7 +13,7 @@
     "Si le mouvement paraît sec, refais le zoom dans la page Fusion avec un nœud Transform, keyframes sur Size, puis Settings > Motion Blur. Un zoom fait dans l'Inspector Edit ne crée pas ce flou.",
     "Synchronise un son d'impact grave sur A2 au départ, suivi d'un riser montant."
   ],
-  "avoid": "Pousser le zoom trop loin et dégrader la netteté de l'image.",
+  "avoid": "Zoomer dans une image qui a tout juste la taille de la timeline : les pixels se voient au moment de l'impact.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

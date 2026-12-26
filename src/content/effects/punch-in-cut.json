@@ -12,7 +12,7 @@
     "Monte Zoom entre 1,3 et 1,8 pour un rush 4K en timeline 1080p.",
     "Ajuste Position X et Y pour garder le sujet ou les yeux bien placés."
   ],
-  "avoid": "Zoomer trop fort sur du 1080p et dégrader la netteté de l'image.",
+  "avoid": "Recadrer un plan 1080p de moitié dans une timeline 1080p : il devient mou à côté du plan large.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

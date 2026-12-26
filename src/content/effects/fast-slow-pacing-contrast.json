@@ -12,7 +12,7 @@
     "Intercale un plan fixe ou lent de 1,5 à 3 s pour laisser le regard se reposer.",
     "Relance ensuite une nouvelle rafale courte pour créer un effet d'accordéon rythmique."
   ],
-  "avoid": "Couper les plans au même tempo du début à la fin sans respiration.",
+  "avoid": "Faire suivre une rafale par un plan calme mais sans sujet : la pause doit donner quelque chose à regarder.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

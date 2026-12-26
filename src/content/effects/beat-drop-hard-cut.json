@@ -12,7 +12,7 @@
     "Active Snapping (N) et coupe le plan d'intro ou le titre exactement sur ce marqueur.",
     "Si un dialogue précède, coupe sa piste audio juste avant le marqueur et ajoute un impact court sur A2."
   ],
-  "avoid": "Décaler la coupe de deux ou trois images avant ou après l'impact.",
+  "avoid": "Caler sur le bord du clip de musique au lieu de l'attaque visible dans la forme d'onde : la coupe tombe à côté.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Vérifie dans le Mixer qu'il ne gêne pas les sons du plan qui arrive.",
     "Ajoute un fondu de sortie avec la poignée blanche pour conclure en douceur."
   ],
-  "avoid": "Laisser traîner un bruit parasite qui entre en conflit avec le plan suivant.",
+  "avoid": "Prolonger une voix sur un visage qui parle aussi : le spectateur cherche qui dit quoi.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

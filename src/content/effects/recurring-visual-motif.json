@@ -12,7 +12,7 @@
     "Intercale tes autres plans ou inserts entre chaque apparition du plan-repère.",
     "Insère 2 à 3 retours du même axe (ou de la progression d'état) à intervalles réguliers."
   ],
-  "avoid": "Répéter le même extrait trop souvent au risque de lasser le spectateur.",
+  "avoid": "Rejouer le même extrait sans rien changer : à chaque retour, la lumière, la durée ou le contexte doit avoir bougé.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

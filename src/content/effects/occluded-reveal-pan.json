@@ -11,7 +11,7 @@
     "Si le début semble trop lent, ouvre Retime Controls (Ctrl/Cmd+R) et accélère légèrement les 10 premières images.",
     "Au besoin, ouvre le plan dans Fusion et ajoute un nœud Directional Blur léger décroissant sur les premières images."
   ],
-  "avoid": "Faire un mouvement trop lent qui laisse l'écran bloqué longtemps.",
+  "avoid": "Partir d'une surface claire : on voit un mur. Elle doit être presque noire pour ressembler à un début.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

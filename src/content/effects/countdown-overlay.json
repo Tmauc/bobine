@@ -12,7 +12,7 @@
     "Découpe ce second bloc avec Blade en quatre segments de 12 à 18 images.",
     "Change les chiffres de 4 à 1 et active un léger Drop Shadow pour la lisibilité."
   ],
-  "avoid": "Prolonger le décompte et retarder le vrai contenu de la vidéo.",
+  "avoid": "Compter sans rien promettre : si le titre ne dit pas ce qui arrive à zéro, le décompte retarde seulement la vidéo.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

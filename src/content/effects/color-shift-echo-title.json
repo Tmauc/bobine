@@ -12,7 +12,7 @@
     "Donne une couleur contrastée à la copie puis coupe-la net dès le retour au centre.",
     "Pose deux keyframes de couleur sur le Text+ principal pour basculer franchement du blanc au rouge."
   ],
-  "avoid": "Répéter le dédoublement sur plusieurs titres de suite et fatiguer le regard.",
+  "avoid": "Placer l'écho sur les lettres au lieu d'à côté : le mot devient flou au moment où on le lit.",
   "difficulty": 2,
   "mustHave": 1,
   "studioOnly": false,

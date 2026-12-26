@@ -13,7 +13,7 @@
     "Coupe net la fin du Riser sur la coupe et ajoute une keyframe de volume montante sur sa durée.",
     "Équilibre les niveaux dans le Mixer pour que l'impact reste propre sans saturer."
   ],
-  "avoid": "Mettre un riser sur chaque transition ou le laisser trop fort sous la musique.",
+  "avoid": "Une montée sans impact au bout, ou un impact après la coupe : l'oreille reste en l'air.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

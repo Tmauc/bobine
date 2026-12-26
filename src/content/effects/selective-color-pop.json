@@ -13,7 +13,7 @@
     "Monte le point central vers le haut pour saturer cette teinte, et baisse légèrement les autres teintes.",
     "Si la zone déborde sur la peau, isole l'objet avec une Power Window ou le Color Warper."
   ],
-  "avoid": "Saturer la zone jusqu'à créer des aplats artificiels ou des halos.",
+  "avoid": "Monter une teinte que la peau contient aussi : avec le rouge ou l'orange, les visages s'allument en même temps que l'objet.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Augmente fortement Softness pour éviter tout bord visible.",
     "Baisse légèrement Gain ou Gamma (de 0,05 à 0,15 selon le plan)."
   ],
-  "avoid": "Créer des coins noirs trop marqués qui forment un cercle visible.",
+  "avoid": "Assombrir jusqu'à voir un cercle : si tu remarques la vignette, elle est trop forte ou trop nette.",
   "difficulty": 1,
   "mustHave": 3,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Place des marqueurs (M) sur chaque temps fort à partir du changement musical.",
     "Enchaîne ensuite des coupes franches de 0,7 à 2 s alignées sur ces marqueurs."
   ],
-  "avoid": "Choisir un plan d'ouverture vide ou trop long qui fait décrocher.",
+  "avoid": "Ouvrir sur un plan vide : pendant cinq secondes, il faut au moins une question ou un mouvement à suivre.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

@@ -12,7 +12,7 @@
     "Ajoute un second Rectangle horizontal, branche le premier dans son entrée et laisse Paint Mode sur Merge.",
     "Anime Width et Height par keyframes sur 3 à 6 images, puis coupe plein écran."
   ],
-  "avoid": "Faire durer l'animation plus de 10 images ou la répéter à chaque coupe.",
+  "avoid": "Laisser une branche de la croix finir avant l'autre : la figure se lit comme deux volets séparés.",
   "difficulty": 2,
   "mustHave": 2,
   "studioOnly": false,

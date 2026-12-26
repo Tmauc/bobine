@@ -11,7 +11,7 @@
     "Coupe et insère ce segment en coupe franche entre deux plans plus larges.",
     "Ajoute un léger son d'ambiance proche pour renforcer la sensation de proximité."
   ],
-  "avoid": "Laisser un plan flou ou trop long qui casse le rythme.",
+  "avoid": "Insérer un détail que rien n'annonce ni ne reprend : on cherche à quoi il appartient pendant le plan suivant.",
   "difficulty": 1,
   "mustHave": 2,
   "studioOnly": false,

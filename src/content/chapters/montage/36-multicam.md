@@ -58,7 +58,7 @@ Profites-en pour supprimer une piste inutile, ou pour changer l'ordre des angles
 ## 4. Couper pendant la lecture
 
 1. Crée une timeline et poses-y le clip multicaméra.
-2. Dans le menu de mode du viewer de gauche, choisis *Multicam*. Les angles s'affichent en mosaïque.
+2. Dans le menu de mode du viewer de gauche, choisis *Multicam*. Les angles s'affichent en mosaïque. Depuis la 21.1, Blackmagic range ce mode dans les réglages du viewer de timeline : s'il manque à gauche, cherche sur le viewer de droite. [Notes 21.1](https://www.blackmagicdesign.com/support/content/readme/59dd4eef1f4941c29fb8dc48b33f5c87)
 3. Active **Video Only** : les coupes changent l'image et le son de l'enregistreur reste entier.
 4. Lance la lecture. Clique sur un angle, ou tape son numéro : Resolve coupe et bascule.
 

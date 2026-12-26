@@ -10,14 +10,14 @@ level: 3
 updated: "2026-12-26"
 ---
 
-Des gestes courts, à ouvrir quand tu en as besoin : titres, sons, effets d'image. Ils viennent de vidéos faites sur Resolve 18.6 et 19, alors que Blackmagic en est à la [version 21](https://www.blackmagicdesign.com/products/davinciresolve). Un nom de menu peut avoir changé : cherche alors le nom anglais dans le panneau Effects.
+Des gestes courts, à ouvrir quand tu en as besoin : titres, sons, effets d'image. Ils viennent de vidéos faites sur Resolve 18.6 et 19, alors que Blackmagic en est à la [version 21](https://www.blackmagicdesign.com/products/davinciresolve). Un nom de menu peut avoir changé : cherche alors le nom anglais dans le panneau Effects. Pour le reste, lis [ce que change Resolve 21](/montage/resolve-21-ce-qui-change).
 
 ## Les pages
 
 | Page | Pour |
 |---|---|
 | Media | Importer, synchroniser, vérifier les métadonnées |
-| Photo | Retoucher des photos (arrivée avec Resolve 21) |
+| Photo | [Trier et étalonner des photos](/etalonnage/la-page-photo) (arrivée avec Resolve 21) |
 | Cut | [Assemblage rapide](/montage/la-page-cut-pour-aller-vite) |
 | Edit | [Montage principal](/montage/la-page-edit-en-profondeur) |
 | Fusion | [Effets et animations par nœuds](/montage/fusion-sans-peur) |

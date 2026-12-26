@@ -67,9 +67,11 @@ Dans les tableaux, « Studio » veut dire que Blackmagic réserve la fonction à
 | *Slate ID* | Lire les claps et remplir scène et prise | Studio | Seulement si tu tournes avec un clap |
 | *UltraSharpen*, *Motion DeBlur* | Rattraper un plan mou ou filé | Studio | Dépannage, pas un réflexe de tournage |
 | Retouches de visage | Âge, forme, imperfections | Studio | Selon ton métier, avec l'accord de la personne filmée |
-| Assistants IA (21.1) | Un serveur MCP permet à un assistant de piloter Resolve | Voir note | Pour les curieux, sur une copie |
+| Assistants IA (21.1) | Un [assistant piloté par MCP](/montage/monter-avec-un-assistant-ia) agit dans Resolve | Studio | Pour les tâches longues, sur une copie |
 
-Note : depuis la 21.1, le scripting avancé demande Studio. Les notes ne disent pas ce qui reste possible avec un assistant en version gratuite. [Notes 21.1](https://www.blackmagicdesign.com/support/content/readme/baf7c071c0524fbf8ccc961925c9f443) [Manuel Resolve 21, p. 409, 426, 471, 3677, 3684, 3694 et 3727](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+**Tu utilises des scripts en version gratuite ?** Depuis la 21.1, le scripting en Python est passé dans Studio. Vérifie tes outils avant de mettre à jour. [Notes 21.1, version gratuite](https://www.blackmagicdesign.com/support/content/readme/59dd4eef1f4941c29fb8dc48b33f5c87)
+
+[Notes 21.1, Studio](https://www.blackmagicdesign.com/support/content/readme/baf7c071c0524fbf8ccc961925c9f443) [Manuel Resolve 21, p. 409, 426, 471, 3677, 3684, 3694 et 3727](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Organiser
 

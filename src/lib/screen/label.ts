@@ -4,8 +4,8 @@ const LINE = 26;
 const PAD = 14;
 const EDGE = 8;
 const BESIDE = 52;
-const EN = 12.2;
-const FR = 9.6;
+const EN = 12;
+const FR = 10.4;
 
 function wrap(text: string, room: number): string[] | undefined {
   const lines: string[] = [];

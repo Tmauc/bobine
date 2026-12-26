@@ -934,7 +934,7 @@
       {
         "id": "mask",
         "en": "Magic Mask",
-        "fr": "Masque automatique",
+        "fr": "Masque auto",
         "use": "Détoure une personne ou un objet. Réservé à Studio.",
         "box": [0.0, 32, 16.67, 16],
         "page": 3108,

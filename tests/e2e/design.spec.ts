@@ -116,3 +116,17 @@ test("keeps route progress only once ticked, and clears it", async ({ page }) =>
   await expect(first).not.toBeChecked();
   expect(await stored()).toBe("");
 });
+
+test("keeps keyboard focus below the sticky filters of the Studio table", async ({ page }) => {
+  await page.goto("/gratuit-ou-studio");
+  await page.locator("#features tbody a").nth(60).focus();
+  for (let step = 0; step < 25; step++) {
+    await page.keyboard.press("Shift+Tab");
+    const obscured = await page.evaluate(() => {
+      const focus = document.activeElement?.getBoundingClientRect();
+      const bar = document.querySelector("#feature-filters")?.getBoundingClientRect();
+      return !focus || !bar || focus.top < bar.bottom - 1;
+    });
+    expect(obscured, `step ${step}`).toBe(false);
+  }
+});

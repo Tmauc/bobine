@@ -163,3 +163,8 @@
     display: none;
   }
 }
+
+/* The filters stick to the top: focus must land below them. */
+html:has(#feature-filters) {
+  scroll-padding-top: 13rem;
+}

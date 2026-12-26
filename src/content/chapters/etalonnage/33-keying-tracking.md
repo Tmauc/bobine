@@ -32,7 +32,7 @@ Corrige d'abord exposition et balance : un masque se tire sur une image saine. N
 
 1. Place la tête de lecture là où le sujet se voit le mieux.
 2. Palette **Window**, pose un cercle sur le visage, adoucis le bord.
-3. Lance le suivi vers l'avant avec **Cmd+T** sur Mac, puis vers l'arrière avec **Option+T**. Les mêmes commandes sont dans *Color > Tracker*.
+3. Lance le suivi vers l'avant avec **Cmd+T** / **Ctrl+T**, puis vers l'arrière avec **Option+T** / **Alt+T**. Les mêmes commandes sont dans *Color > Tracker*.
 4. Relis le plan en entier.
 
 La fenêtre suit la position, la taille et la rotation de ce qu'elle entoure. [Manuel Resolve 21, p. 3367 et 3368](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)

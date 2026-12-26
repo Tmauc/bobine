@@ -1,5 +1,6 @@
 ---
 title: "Étalonner un vlog en vingt minutes"
+seoTitle: "Étalonner un vlog en vingt minutes"
 description: "Un arbre court, un réglage par scène, un look gardé d'une vidéo à l'autre : la couleur d'un vlog sans y passer la soirée."
 slug: "etalonner-un-vlog"
 guide: "grading"

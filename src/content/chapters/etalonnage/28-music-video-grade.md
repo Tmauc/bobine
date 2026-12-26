@@ -1,5 +1,6 @@
 ---
 title: "Étalonner un clip"
+seoTitle: "Étalonner un clip musical dans DaVinci Resolve"
 description: "Construis une base propre, donne une ambiance à chaque partie de la chanson, ose sans abîmer les visages ni les fichiers 8 bits."
 slug: "etalonner-un-clip"
 guide: "grading"

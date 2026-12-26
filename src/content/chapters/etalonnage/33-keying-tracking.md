@@ -1,5 +1,6 @@
 ---
 title: "Suivre, isoler, incruster"
+seoTitle: "Tracking et fond vert dans la page Color"
 description: "Fais suivre une fenêtre à un visage, isole une couleur ou une personne, et remplace un fond vert dans la page Color."
 slug: "suivre-isoler-incruster"
 guide: "grading"

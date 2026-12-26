@@ -1,5 +1,6 @@
 ---
 title: "Ce qui fait vraiment un look de film"
+seoTitle: "Look de film : du tournage à l'étalonnage"
 description: "La lumière, le décor et les costumes d'abord, l'étalonnage ensuite : comment préparer une scène qui a du caractère et la finir sans la maquiller."
 slug: "ce-qui-fait-un-look-de-film"
 guide: "grading"

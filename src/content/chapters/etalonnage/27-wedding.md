@@ -1,5 +1,6 @@
 ---
 title: "Étalonner un mariage"
+seoTitle: "Étalonner une vidéo de mariage, plan par plan"
 description: "Trie par scène, étalonne un plan de référence, propage, puis finis à la main : un ordre de travail pour des centaines de plans, une robe blanche et des lumières qui changent."
 slug: "etalonner-un-mariage"
 guide: "grading"

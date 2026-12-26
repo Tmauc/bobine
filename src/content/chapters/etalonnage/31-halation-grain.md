@@ -1,5 +1,6 @@
 ---
 title: "Halation et grain, avec et sans Studio"
+seoTitle: "Halation et grain, avec ou sans Resolve Studio"
 description: "Pose un liseré de pellicule et un grain discret, avec les effets de Studio ou avec les outils de la version gratuite, sans salir l'image."
 slug: "halation-et-grain"
 guide: "grading"

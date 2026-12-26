@@ -1,5 +1,6 @@
 ---
 title: "Étalonner une interview"
+seoTitle: "Étalonner une interview, visage et raccords"
 description: "Règle un visage une fois, reporte-le sur tous les morceaux de la prise, raccorde la seconde caméra et gère la lumière qui bouge."
 slug: "etalonner-une-interview"
 guide: "grading"

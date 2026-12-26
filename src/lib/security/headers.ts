@@ -15,6 +15,9 @@ const PUBLIC_CSP = [
   "upgrade-insecure-requests",
 ].join("; ");
 
+/** Search and answering are welcome, model training is not. Mirrored in public/_headers. */
+export const CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=no";
+
 const API_CSP = "default-src 'none'; frame-ancestors 'none'";
 
 export const PERMISSIONS_POLICY =
@@ -27,6 +30,7 @@ export function applySecurityHeaders(
   options: { readonly isApi: boolean; readonly isAdmin: boolean; readonly isHttps: boolean },
 ): void {
   headers.set("X-Content-Type-Options", "nosniff");
+  headers.set("Content-Signal", CONTENT_SIGNAL);
   headers.set("X-Frame-Options", "DENY");
   headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
   headers.set("Cross-Origin-Opener-Policy", "same-origin");

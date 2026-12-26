@@ -20,6 +20,7 @@ import {
 import {
   applySecurityHeaders,
   PERMISSIONS_POLICY,
+  CONTENT_SIGNAL,
   PUBLIC_SECURITY_CSP,
 } from "../../src/lib/security/headers";
 import {
@@ -93,6 +94,7 @@ describe("Security primitives", () => {
     const staticHeaders = fs.readFileSync(path.resolve("public/_headers"), "utf8");
     expect(staticHeaders).toContain(`Content-Security-Policy: ${PUBLIC_SECURITY_CSP}`);
     expect(staticHeaders).toContain(`Permissions-Policy: ${PERMISSIONS_POLICY}`);
+    expect(staticHeaders).toContain(`Content-Signal: ${CONTENT_SIGNAL}`);
 
     const pubHeaders = new Headers();
     applySecurityHeaders(pubHeaders, { isApi: false, isAdmin: false, isHttps: true });

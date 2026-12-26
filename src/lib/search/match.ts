@@ -1,4 +1,4 @@
-import { quality, queryWords, words } from "./words";
+import { fold, quality, queryWords, words } from "./words";
 
 export { fold } from "./words";
 
@@ -53,6 +53,16 @@ function weigh(word: string, { fields, vocabulary }: Index): number[] {
   return best.map((value) => value * rarity);
 }
 
+const HOW_TO = /^comment\s+((je|on)\s+)?[a-z]+(er|ir|re)\b/;
+const COMPLAINT = /^(pourquoi|ma|mon|mes|je n'|je ne)\b/;
+
+/** A "how do I" wants the guide of the gesture first, a complaint wants the troubleshooting. */
+function lean(query: string): number {
+  const asked = fold(query).trim();
+  if (HOW_TO.test(asked)) return 0.4;
+  return COMPLAINT.test(asked) ? 2 : 1;
+}
+
 /**
  * Best answers first. One or two words must all be found. A longer question may carry one word in
  * three that the site never uses. When nothing passes, the closest partial answers are shown.
@@ -62,13 +72,15 @@ export function search(entries: readonly SearchEntry[], query: string): SearchEn
   if (asked.length === 0) return [];
   const index = indexOf(entries);
   const weights = asked.map((word) => weigh(word, index));
+  const troubles = lean(query);
   const needed = asked.length <= 2 ? asked.length : Math.ceil(asked.length * 0.6);
   const ranked = entries
     .map((entry, at) => {
       const values = weights.map((list) => list[at] ?? 0);
       const found = values.filter((value) => value > 0).length;
       const total = values.reduce((sum, value) => sum + value, 0);
-      const rank = total * (found / asked.length) ** 2 * (entry.boost ?? 1);
+      const boost = (entry.boost ?? 1) * (entry.section === "depannage" ? troubles : 1);
+      const rank = total * (found / asked.length) ** 2 * boost;
       return { entry, found, rank: rank + 1 / (100 + entry.title.length) };
     })
     .filter(({ found }) => found > 0)

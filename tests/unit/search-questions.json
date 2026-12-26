@@ -24,7 +24,10 @@
     "export flou youtube",
     ["/montage/finitions-export-et-erreurs", "/etalonnage/livrer-web-client-festival"]
   ],
-  ["ma vidéo saccade", ["/montage/un-montage-fluide-sur-une-machine-modeste"]],
+  [
+    "ma vidéo saccade",
+    ["/depannage#timeline-saccade", "/montage/un-montage-fluide-sur-une-machine-modeste"]
+  ],
   [
     "mon ordinateur rame",
     ["/montage/un-montage-fluide-sur-une-machine-modeste", "/montage/choisir-son-materiel"]
@@ -96,5 +99,13 @@
   ["c'est quoi un j cut", ["/effets/coupe-en-j", "/glossaire/coupe-en-j", "/labo/son-et-coupe"]],
   ["lire les scopes", ["/etalonnage/lire-les-scopes"]],
   ["etaloner un mariage", ["/etalonnage/etalonner-un-mariage"]],
-  ["faire un titre animé", ["/montage/fusion-sans-peur", "/montage/textes-et-habillage"]]
+  ["faire un titre animé", ["/montage/fusion-sans-peur", "/montage/textes-et-habillage"]],
+  ["comment couper une vidéo ?", ["/montage/installer-resolve-et-sortir-sa-premiere-video"]],
+  ["comment enlever le bruit de fond ?", ["/montage/nettoyer-une-voix-dans-fairlight"]],
+  [
+    "comment exporter pour YouTube ?",
+    ["/montage/finitions-export-et-erreurs", "/etalonnage/exporter-sans-mauvaise-surprise"]
+  ],
+  ["comment faire un ralenti ?", ["/montage/ralentis-et-rampes-propres"]],
+  ["mes clips sont rouges", ["/depannage#media-offline"]]
 ]

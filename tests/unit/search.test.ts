@@ -16,6 +16,17 @@ describe("beginner questions", () => {
     ).toBe(true);
   });
 
+  it.each([
+    ["comment exporter pour YouTube ?", false],
+    ["comment faire un ralenti ?", false],
+    ["comment enlever le bruit de fond ?", false],
+    ["ma vidéo saccade", true],
+    ["je n'entends rien", true],
+    ["mes clips sont rouges", true],
+  ])("opens %s on the troubleshooting only for a complaint", (query, complaint) => {
+    expect(top(query)[0]?.section === "depannage").toBe(complaint);
+  });
+
   it("only expects pages that exist", () => {
     const known = new Set(index.map(({ href }) => href));
     for (const [, accepted] of questions as [string, string[]][])

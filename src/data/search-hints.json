@@ -34,5 +34,7 @@
   "/montage/les-raccourcis-qui-changent-tout": "raccourcis clavier, touches, aller plus vite",
   "/montage/recettes-davinci-resolve": "supprimer les silences, enlever les blancs, nouveau projet, créer un projet",
   "/montage/la-page-edit-en-profondeur": "couper un clip, raccourcir, supprimer un morceau, lame, déplacer un plan",
-  "/etalonnage/les-corrections-locales": "changer la couleur d’un vêtement, tshirt, ciel plus bleu, éclaircir un visage"
+  "/etalonnage/les-corrections-locales": "changer la couleur d’un vêtement, tshirt, ciel plus bleu, éclaircir un visage",
+  "/depannage#timeline-saccade": "ma vidéo saccade",
+  "/depannage#aucun-son": "je n'entends rien"
 }

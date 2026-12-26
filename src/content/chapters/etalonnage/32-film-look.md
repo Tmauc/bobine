@@ -10,13 +10,13 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu sauras quoi préparer avant de filmer pour que l'étalonnage n'ait plus qu'à confirmer, et dans quel ordre le finir.
+Un look de film se prépare avant de filmer : la lumière, le décor, les couleurs. Tu vas voir quoi décider au tournage, puis dans quel ordre finir l'image dans Resolve.
 
-L'exemple est inventé : une scène de deux minutes, une personne qui attend un appel dans sa cuisine, la nuit.
+Prenons une scène de deux minutes : une personne qui attend un appel dans sa cuisine, la nuit.
 
 ## La part que Resolve ne fera pas
 
-Un visage éclairé de face sur le plateau reste plat ensuite. Maxime, de la chaîne Pile et Face, sépare nettement les deux métiers : la lumière se fait au tournage. [Pile et Face 15:28](https://youtu.be/xOAUB4YlgPQ?t=928)
+Un visage éclairé de face sur le plateau reste plat ensuite. Maxime, de Pile et Face, sépare nettement les deux métiers : la lumière se fait au tournage. [Pile et Face 15:28](https://youtu.be/xOAUB4YlgPQ?t=928)
 
 ![Du plateau à la timeline : ce qui construit le look, dans l'ordre](diagram:film-look-chain)
 
@@ -46,9 +46,7 @@ De l'air ou de l'étouffement, une focale, une profondeur de champ : ces choix p
 
 ## L'ordre et le temps
 
-Ordres de grandeur pour notre scène.
-
-| Étape | Temps |
+| Étape | Temps, à peu près |
 |---|---|
 | Intention, couleurs et lumière, avant le tournage | une demi-journée |
 | Base et raccords | 45 min |
@@ -64,7 +62,7 @@ Convertis, expose, équilibre et raccorde : [correction primaire](/etalonnage/la
 
 ### 2. Resserrer la palette
 
-Regarde le vectorscope. Une teinte isolée qui n'a pas de rôle se calme avec les courbes, le *Color Warper* ou *ColorSlice*. La bonne question de Maxime : quelle couleur retirer. [Pile et Face 20:20](https://youtu.be/JA1Jm4Mi_J4?t=1220) Voir [harmonies](/etalonnage/harmonies-de-couleurs).
+Regarde le vecteurscope. Une teinte isolée qui n'a pas de rôle se calme avec les courbes, le *Color Warper* ou *ColorSlice*. La bonne question de Maxime : quelle couleur retirer. [Pile et Face 20:20](https://youtu.be/JA1Jm4Mi_J4?t=1220) Voir [harmonies](/etalonnage/harmonies-de-couleurs).
 
 ### 3. Le tirage
 
@@ -106,7 +104,7 @@ Exporte en suivant [livrer](/etalonnage/livrer-web-client-festival). Regarde la 
 | Image grise et molle | LUT baissée sans sa conversion | Nœud composé |
 | Couleurs qui crient | Trop de teintes dans le décor | Calme les accents inutiles |
 
-## Avant de dire que c'est fini
+## Contrôle
 
 - [ ] La zone la plus claire est celle qu'on doit regarder
 - [ ] La scène tient en deux ou trois couleurs

@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, la personne aura le même visage de la première à la dernière phrase, sur les deux caméras, et personne ne remarquera la couleur.
+Dans une interview, on regarde un visage pendant des minutes. Tu vas le garder identique de la première à la dernière phrase, sur les deux caméras, sans que personne remarque la couleur.
 
-L'exemple est inventé : l'entretien d'une luthière dans son atelier, douze minutes montées, soixante morceaux, une caméra de face et une de trois quarts, une fenêtre à gauche.
+Prenons l'entretien d'une luthière dans son atelier, douze minutes montées, soixante morceaux, une caméra de face et une de trois quarts, une fenêtre à gauche.
 
 ## Ce que tu reçois
 
@@ -25,9 +25,7 @@ C'est le projet où l'organisation rapporte le plus : un bon réglage sert soixa
 
 ## L'ordre de travail
 
-Des ordres de grandeur, pour cet exemple.
-
-| Étape | Temps |
+| Étape | Temps, à peu près |
 |---|---|
 | Groupes et versions liées | 15 min |
 | La caméra de face | 30 min |
@@ -42,7 +40,7 @@ Environ trois heures, dont une bonne part sur l'illustration.
 
 ## 1. Lier les morceaux d'une même prise
 
-Les **versions distantes** (*remote versions*) relient tous les plans issus d'un même fichier : tu règles un morceau, les autres suivent. Sélectionne les vignettes, clic droit, *Use Remote Grades*. Le manuel prévoit ce cas précis, des gros plans d'une même interview. [Manuel Resolve 21, p. 3412 et 3417](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Les **versions distantes** (*remote versions*) relient tous les plans issus d'un même fichier : tu règles un morceau, les autres suivent. Sélectionne les vignettes, clic droit, *Use Remote Grades*. [Manuel Resolve 21, p. 3412 et 3417](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Vérifie avant de commencer : le menu de filtrage à droite du bouton *Clips* propose *Common Media Pool Source*, qui montre les plans du même fichier. [Manuel Resolve 21, p. 3169](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Si un morceau doit différer, bascule-le sur une version locale.
 
@@ -54,9 +52,9 @@ Prends un morceau où la personne regarde droit, bouche fermée de préférence.
 
 1. **Exposition** à la forme d'onde, en lisant le visage et pas la fenêtre. Les repères par carnation sont dans [la peau](/etalonnage/la-peau) : ce sont des points de départ, pas des cibles.
 2. **Balance des blancs** sur un blanc ou un gris du décor. En documentaire et en entreprise, on corrige. En publicité à gros budget, Chloé respecte l'intention du chef opérateur. [Chloé 23:40](https://youtu.be/oANK-EZ4FaM?t=1420)
-3. **Peau** au vectorscope, avec la ligne de peau. Si elle dérive, déplace sa teinte au *Color Warper* plutôt que de la découper au *Qualifier*. [Chloé 1:00](https://youtu.be/VCj_XEcEQWQ?t=60)
+3. **Peau** au vecteurscope, avec la ligne de peau. Si elle dérive, déplace sa teinte au *Color Warper* plutôt que de la découper au *Qualifier*. [Chloé 1:00](https://youtu.be/VCj_XEcEQWQ?t=60)
 
-Dans le labo, monte la température puis la teinte et observe le nuage du vectorscope tourner :
+Dans le labo, monte la température puis la teinte et observe le nuage du vecteurscope tourner :
 
 ::lab{id="grade"}
 
@@ -66,7 +64,7 @@ Dans le labo, monte la température puis la teinte et observe le nuage du vector
 
 ## 3. Raccorder la seconde caméra
 
-Affiche les deux angles côte à côte (*Split Screen > Selected Clips*), sur la même phrase si possible. Raccorde dans cet ordre : exposition, noirs et blancs à la parade, saturation, puis la joue. La méthode complète, avec ou sans charte, est dans [raccorder les plans](/etalonnage/raccorder-les-plans).
+Affiche les deux angles côte à côte (*Split Screen > Selected Clips*), sur la même phrase si possible. Raccorde dans cet ordre : exposition, noirs et blancs à la parade, saturation, puis la joue. La méthode complète, avec ou sans charte, est dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras).
 
 Le plan de trois quarts voit le côté ombré du visage : il peut rester un peu plus sombre. Ne les force pas à être identiques.
 
@@ -75,7 +73,7 @@ Le plan de trois quarts voit le côté ombré du visage : il peut rester un peu 
 Un nuage passe au milieu d'une réponse. Tous les morceaux sont liés : une correction globale en abîme la moitié.
 
 - **Entre deux morceaux** : crée une seconde version distante pour la période sombre. Les plans passés sur cette version restent liés entre eux. [Manuel Resolve 21, p. 3416](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-- **Au milieu d'un plan** : anime un nœud avec deux **images clés**, avant et après le nuage. Dans l'éditeur d'images clés, *Mark > Add Keyframe* (**Cmd+[** sur Mac) en pose une. [Manuel Resolve 21, p. 3524 et 3525](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+- **Au milieu d'un plan** : anime un nœud avec deux **images clés**, avant et après le nuage. Dans l'éditeur d'images clés, *Mark > Add Keyframe* (**Cmd + [** sur Mac) en pose une. [Manuel Resolve 21, p. 3524 et 3525](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Souvent, un plan d'illustration posé sur le passage règle tout. Demande au montage avant d'animer.
 
@@ -99,10 +97,10 @@ Si l'image a été éclairée à plat ou de façon incohérente, dis-le : l'éta
 | Visage gris devant la fenêtre | Exposition faite sur l'image entière | Règle sur le visage |
 | Halo autour de la tête | Fenêtre trop serrée, fond trop baissé | Adoucis et remonte le fond |
 
-## Avant d'exporter
+## Contrôle
 
 - [ ] Les morceaux d'une même prise sont liés
-- [ ] La peau a été vérifiée au vectorscope sur chaque caméra
+- [ ] La peau a été vérifiée au vecteurscope sur chaque caméra
 - [ ] Les deux angles se suivent sans saut
 - [ ] Les variations de lumière sont traitées ou couvertes
 - [ ] Aucun masque ne se voit en lecture

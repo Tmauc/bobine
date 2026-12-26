@@ -10,9 +10,9 @@ level: 3
 updated: "2026-12-26"
 ---
 
-À la fin, les lampes de ton plan auront un liseré chaud, l'image une matière fine, et personne ne pourra dire où commence l'effet.
+Un liseré chaud autour des lampes, une matière fine sur toute l'image : tu vas les ajouter avec Studio ou en version gratuite, assez discrètement pour qu'on ne voie pas l'effet.
 
-L'exemple est inventé : le soir, un personnage près d'une fenêtre, une ampoule nue dans le champ.
+Prenons une scène du soir : un personnage près d'une fenêtre, une ampoule nue dans le champ.
 
 ## Deux choses différentes
 
@@ -28,13 +28,13 @@ Termine exposition, balance et [look](/etalonnage/construire-un-look). Pose ensu
 
 ## Avec Studio
 
-Les effets *Halation*, *Film Grain* et *Film Look Creator* sont réservés à Studio. [Tableau Studio, Resolve 19](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf)
+Les effets *Halation*, *Film Grain* et *Film Look Creator* sont réservés à Studio. [Blackmagic, fonctions Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf)
 
 ### La halation
 
 Dans la page Color, glisse l'effet **Halation** sur un nœud.
 
-1. Coche **View Isolated Regions** : tu vois les zones qui vont rayonner. Monte **Threshold** jusqu'à ne garder que l'ampoule et le bord de la fenêtre. Maxime, de la chaîne Pile et Face, part autour de 0,2. [Pile et Face 8:40](https://youtu.be/e1zZT1IX1EA?t=520)
+1. Coche **View Isolated Regions** : tu vois les zones qui vont rayonner. Monte **Threshold** jusqu'à ne garder que l'ampoule et le bord de la fenêtre. Maxime, de Pile et Face, part autour de 0,2. [Pile et Face 8:40](https://youtu.be/e1zZT1IX1EA?t=520)
 2. Décoche, puis coche **View Glow Alone** pour voir le halo seul.
 3. Règle **Spread** (l'étendue) et **Strength** (la force). Baisse **Saturation** : Maxime la trouve trop colorée par défaut. [Pile et Face 9:00](https://youtu.be/e1zZT1IX1EA?t=540)
 4. Si le centre de l'ampoule s'emballe, monte **Reduce Highlights** : l'effet reste sur les bords.
@@ -66,7 +66,7 @@ Maxime la montre pour qui n'a pas Studio, en prévenant que le rendu est moins p
 
 ### Variante : l'effet Glow
 
-L'effet **Glow** ne figure pas dans la liste des fonctions Studio. Monte **Shine Threshold** pour ne retenir que les sources, règle **Spread**, choisis un orange rouge dans **Color Filter**, puis baisse **Opacity**. Le mode de fusion par défaut est *Screen*. [Manuel Resolve 21, p. 3660 et 3661](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) C'est notre proposition : le halo est plus large qu'une vraie halation, mais le seuil se contrôle.
+L'effet **Glow** est dans la version gratuite. Monte **Shine Threshold** pour ne retenir que les sources, règle **Spread**, choisis un orange rouge dans **Color Filter**, puis baisse **Opacity**. Le mode de fusion par défaut est *Screen*. [Manuel Resolve 21, p. 3660 et 3661](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Le halo est plus large qu'une vraie halation, mais le seuil se contrôle.
 
 ### Le grain sans effet
 
@@ -82,7 +82,7 @@ Pour l'exemple, la fenêtre et l'ampoule reçoivent le halo, le mur reste net, e
 
 ## Contrôler
 
-Juge à 100 %, en lecture, puis active et désactive le nœud avec **Cmd+D** / **Ctrl+D**. [Manuel Resolve 21, p. 3454](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Fais un export d'essai : la compression des plateformes efface une partie du grain ou le transforme en bouillie. Maxime le signale pour sa propre vidéo. [Pile et Face 13:00](https://youtu.be/e1zZT1IX1EA?t=780)
+Juge à 100 %, en lecture, puis active et désactive le nœud avec **Cmd + D** / **Ctrl + D**. [Manuel Resolve 21, p. 3454](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Fais un export d'essai : la compression des plateformes efface une partie du grain ou le transforme en bouillie. Maxime le signale pour sa propre vidéo. [Pile et Face 13:00](https://youtu.be/e1zZT1IX1EA?t=780)
 
 Pour un film d'entreprise, Maxime n'ajoute pas tous ces effets. [Pile et Face 14:40](https://youtu.be/e1zZT1IX1EA?t=880) La bonne dose dépend du projet.
 
@@ -96,10 +96,10 @@ Pour un film d'entreprise, Maxime n'ajoute pas tous ces effets. [Pile et Face 14
 | Grain figé comme une saleté | Image fixe posée à la place d'une vidéo | Utilise un scan animé |
 | Pâtés à l'export | Grain trop fort pour le débit | Réduis-le, refais un essai |
 
-## Avant de livrer
+## Contrôle
 
 - [ ] Le halo ne touche que les vraies sources
 - [ ] Les visages n'ont pas de contour coloré
 - [ ] Le grain se sent en lecture et disparaît presque à l'arrêt de loin
 - [ ] Halo et grain sont chacun sur leur nœud ou leur piste
-- [ ] J'ai regardé un export, pas seulement le viseur
+- [ ] J'ai regardé un export, pas seulement le viewer

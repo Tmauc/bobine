@@ -10,9 +10,9 @@ level: 1
 updated: "2026-12-26"
 ---
 
-À la fin, ton vlog aura des couleurs propres et régulières, et la prochaine vidéo ira plus vite.
+Des couleurs propres et régulières, sans y passer la soirée : tu vas régler un plan par scène, reporter, puis corriger seulement ce qui se voit.
 
-L'exemple est inventé : huit minutes à Lisbonne, une centaine de plans, un hybride en Log, quelques plans au téléphone. Vingt minutes est un objectif pour ce volume, une fois l'arbre prêt. La première fois, compte plutôt une heure.
+Prenons huit minutes à Lisbonne, une centaine de plans, un hybride en Log, quelques plans au téléphone. Vingt minutes est un objectif pour ce volume, une fois l'arbre prêt. La première fois, compte plutôt une heure.
 
 ## Ce que tu reçois
 
@@ -30,7 +30,7 @@ Donc : un réglage **par scène**, pas un travail par plan.
 | Les plans qui sautent aux yeux | 3 min |
 | Relecture et export lancé | 3 min |
 
-C'est un ordre de grandeur. La relecture de la vidéo en entier déborde si le montage est long.
+La relecture en entier déborde si le montage est long.
 
 ![Quatre étages : conversion, correction, look, sortie](diagram:vlog-grade-nodes)
 
@@ -44,16 +44,16 @@ Le look, la douceur et la sortie vont au niveau **Timeline** : ils touchent tous
 
 Fabrique-le une fois, tranquillement, hors des vingt minutes : voir [construire un look](/etalonnage/construire-un-look). Puis sauvegarde-le dans un album **PowerGrade** de la Gallery : contrairement aux images fixes ordinaires, il reste disponible dans les autres projets de la même bibliothèque. [Manuel Resolve 21, p. 3402](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La version gratuite suffit pour les roues, les courbes et les LUT.
 
-Maxime, de la chaîne Pile et Face, distribue le sien sur ce principe : une conversion d'entrée, un nœud de correction, ses effets, la sortie et le look. Sur une autre caméra, seule la conversion d'entrée change. [Pile et Face 3:40](https://youtu.be/LYoiSfDycUA?t=220) [Pile et Face 4:00](https://youtu.be/LYoiSfDycUA?t=240) Sur un plan de téléphone déjà en Rec.709, Maxime supprime les deux conversions. [Pile et Face 4:40](https://youtu.be/LYoiSfDycUA?t=280)
+Maxime, de Pile et Face, distribue le sien sur ce principe : une conversion d'entrée, un nœud de correction, ses effets, la sortie et le look. Sur une autre caméra, seule la conversion d'entrée change. [Pile et Face 3:40](https://youtu.be/LYoiSfDycUA?t=220) [Pile et Face 4:00](https://youtu.be/LYoiSfDycUA?t=240) Sur un plan de téléphone déjà en Rec.709, Maxime supprime les deux conversions. [Pile et Face 4:40](https://youtu.be/LYoiSfDycUA?t=280)
 
-Pour adoucir une image trop nette, un **Midtone Detail** négatif suffit souvent : le manuel dit qu'il adoucit les zones peu détaillées et laisse les arêtes. [Manuel Resolve 21, p. 3193](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime est à -30 sur son plan. [Pile et Face 7:48](https://youtu.be/LYoiSfDycUA?t=468)
+Pour adoucir une image trop nette, un **Midtone Detail** négatif suffit souvent : voir [calmer la netteté](/etalonnage/filmer-et-etalonner-au-telephone).
 
 ## 3. Un plan par scène
 
 Dans chaque lieu, prends le plan où ton visage est le mieux visible. Deux gestes, dans cet ordre :
 
 1. **Exposition**, à la forme d'onde. Protège les hautes lumières.
-2. **Balance des blancs**, sur un mur ou un vêtement blanc. La pipette de balance des blancs donne un départ rapide, à vérifier à l'œil. [Manuel Resolve 21, p. 3181](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+2. **Balance des blancs**, sur un mur ou un vêtement blanc. Règle `Temp`, puis `Tint`, comme dans [la correction primaire](/etalonnage/la-correction-primaire).
 
 Les trois roues, la température et la teinte se manipulent dans le labo, avec la parade à côté :
 
@@ -71,7 +71,7 @@ Puis parcours la bande de vignettes et arrête-toi **seulement** sur ce qui saut
 
 **La lumière qui change en marchant.** Tu passes d'une rue à un café dans le même plan. Ne passe pas dix minutes à l'animer. Règle sur la partie où tu parles, ou coupe le plan au montage et règle chaque morceau.
 
-**La nuit remontée.** Un plan sous-exposé fort devient gris et grouillant. La réduction de bruit est réservée à **Studio**. [Tableau Studio, Resolve 19](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) En gratuit, laisse la nuit sombre.
+**La nuit remontée.** Un plan sous-exposé fort devient gris et grouillant. La réduction de bruit est réservée à **Studio**. [Blackmagic, fonctions Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) En gratuit, laisse la nuit sombre.
 
 **La scène que tu aimes trop.** Un coucher de soleil mérite un réglage, pas une demi-heure.
 
@@ -93,7 +93,7 @@ Pour la prochaine vidéo, note ce qui t'a coûté du temps. C'est presque toujou
 | Look gris sur un seul plan | Sous-exposition | Corrige avant le look |
 | Deux heures au lieu de vingt minutes | Réglage plan par plan | Un réglage par scène |
 
-## Avant d'exporter
+## Contrôle
 
 - [ ] Chaque appareil a sa conversion
 - [ ] Une référence réglée par scène, puis reportée

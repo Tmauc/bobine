@@ -51,7 +51,9 @@ Les vingt premiers à apprendre sont dans [les raccourcis qui changent tout](/mo
 ## Montage
 
 ### Enlever les silences
-Media Pool, clic droit, *Audio Transcription*, puis suppression des silences dans la fenêtre de transcription. **Studio.** [Manuel Resolve 21, p. 723 et 1018](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7416333052772617478)
+Page Edit, *Clip > Audio Operations > Ripple Delete Silence*, puis *Remove*. [Manuel Resolve 21, p. 1155](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+**Avec Studio**, *Audio Transcription* le fait aussi, depuis le Media Pool. [Manuel Resolve 21, p. 723 et 1018](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7416333052772617478)
 - **À éviter** sur une scène d'émotion : les silences y jouent un rôle.
 
 ### Recadrer en vertical
@@ -85,6 +87,9 @@ Fusion, *Surface Tracker*, suivi avant puis arrière, mode *Softlight*. **Studio
 
 ### Texte en négatif
 Titre au-dessus du clip, mode de fusion *Difference*. [TikTok @resolvedtools](https://www.tiktok.com/@resolvedtools/video/7432351554885225771)
+
+### Calques Photoshop
+Clic droit sur le `.psd` dans la timeline, *Split PSD Layers in Place* : une piste par calque. [Manuel Resolve 21, p. 979](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Pile et Face 4:27](https://youtu.be/V-nDbOg83iM?t=267)
 
 ## Son
 

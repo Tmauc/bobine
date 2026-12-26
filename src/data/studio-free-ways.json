@@ -73,8 +73,8 @@
     "href": "/etalonnage/les-corrections-locales"
   },
   "remove-silence": {
-    "text": "Couper à la main sur la page Edit",
-    "href": "/montage/la-page-edit-en-profondeur"
+    "text": "Ripple Delete Silence, page Edit",
+    "href": "/montage/recettes-davinci-resolve"
   },
   "sharpen": { "text": "La palette Blur / Sharpen", "href": "/etalonnage/texture" },
   "sharpen-edges": { "text": "La palette Blur / Sharpen", "href": "/etalonnage/texture" },

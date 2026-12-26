@@ -3,7 +3,7 @@
   "nameEn": "Remove Silence",
   "category": "fairlight",
   "availability": "studio",
-  "note": "Mention « Studio Version Only » dans le manuel 21.",
+  "note": "Mention « Studio Version Only » dans le manuel 21. Sur les pages Cut et Edit, la commande Ripple Delete Silence (p. 1155) n’a pas cette mention.",
   "sources": [
     {
       "title": "DaVinci Resolve 21, manuel de référence",

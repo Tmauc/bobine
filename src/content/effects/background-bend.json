@@ -8,7 +8,7 @@
   "shooting": "",
   "steps": [
     "Page Edit : duplique le plan sur la piste du dessus.",
-    "Ouvre la copie du haut sur la page Fusion et détoure le sujet : un masque Polygon animé sur l'entrée masque de MediaIn1. En Studio, Magic Mask va plus vite.",
+    "Ouvre la copie du haut sur la page Fusion et détoure le sujet : ajoute un nœud Polygon sans le brancher, affiche MediaIn1, trace et ferme le contour, puis relie-le à l'entrée masque de MediaIn1 et anime-le (branché vide, il efface l'image). En Studio, Magic Mask va plus vite.",
     "Ouvre le plan du bas sur la page Fusion et ajoute un nœud Lens Distort en mode Distort. Le créateur utilise l'effet Lens Distortion d'Open FX, réservé à Studio.",
     "Anime la force de la déformation : forte au début, nulle au milieu du plan (exemple sur son plan avec Lens Distortion : de -0,400 à 0).",
     "Règle le traitement des bords (Edges, ou un léger zoom) pour ne pas laisser de noir."

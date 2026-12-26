@@ -8,7 +8,7 @@
   "shooting": "Détache bien le sujet d'un fond simple ou contrasté pour faciliter le détourage.",
   "steps": [
     "Sur la page Edit, place le clip sur V1, le titre Text+ sur V2 et une copie du clip sur V3.",
-    "En version gratuite, ouvre le clip V3 dans la page Fusion, branche un nœud Polygon sur l'entrée masque de MediaIn1 et anime-le autour du sujet.",
+    "En version gratuite, ouvre le clip V3 dans la page Fusion, ajoute un nœud Polygon sans le brancher, affiche MediaIn1, trace et ferme le contour du sujet, puis seulement relie-le à l'entrée masque de MediaIn1 et anime-le (branché vide, il efface toute l'image, manuel Resolve 21, p. 1382).",
     "En Studio, tu peux plutôt isoler le sujet avec Magic Mask sur la page Color. Fais alors un clic droit dans le Node Editor, Add Alpha Output, et relie la sortie clé du nœud à cette sortie.",
     "Reviens sur la page Edit, place le texte derrière le sujet et adoucis le bord du masque."
   ],

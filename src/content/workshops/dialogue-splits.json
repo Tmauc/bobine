@@ -127,6 +127,10 @@
     {
       "problem": "Les deux voix n’ont pas le même volume",
       "fix": "Sélectionne les clips d’une voix et règle leur volume dans l’Inspector, ou normalise-les."
+    },
+    {
+      "problem": "La réponse arrive trop tôt ou trop tard",
+      "fix": "Champ et contrechamp viennent de deux prises : le débit n’est jamais le même. Règle d’abord les silences entre les voix, puis seulement le décalage de l’image."
     }
   ],
   "criteria": [

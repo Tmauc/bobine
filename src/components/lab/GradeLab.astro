@@ -39,9 +39,14 @@ const presets = { neutral: "Neutre", warm: "Chaud", cool: "Froid", monochrome: "
         {label}
       </button>
     ))}
+    <select name="encoding" aria-label="Format de la LUT">
+      <option value="rec709">Rec.709 gamma 2,4</option>
+      <option value="srgb">sRGB</option>
+    </select>
     <button type="button" class="btn btn-main" data-action="cube">
       Télécharger la LUT
     </button>
+    <p class="lab-lut-note">À poser après la conversion de sortie.</p>
   </GradeDesk>
   {plates.length > 1 && (
     <fieldset class="lab-plates">

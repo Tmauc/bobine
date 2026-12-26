@@ -3,6 +3,7 @@ import {
   createGradeRenderer,
   createScopePainter,
   exportCube,
+  INPUT_PROFILES,
   LOOK_PRESETS,
   readLook,
   type Look,
@@ -14,10 +15,15 @@ function isPreset(name: string | undefined): name is keyof typeof LOOK_PRESETS {
   return name !== undefined && name in LOOK_PRESETS;
 }
 
-function download(look: Look): void {
+/** The LUT reads and writes the same display encoding, so it goes after the output conversion. */
+function download(look: Look, encoding: string | undefined): void {
+  const srgb = encoding === "srgb";
+  const cube = srgb
+    ? exportCube(look)
+    : exportCube(look, { input: INPUT_PROFILES.rec709, output: "rec709-gamma24" });
   const link = document.createElement("a");
-  link.href = URL.createObjectURL(new Blob([exportCube(look)], { type: "text/plain" }));
-  link.download = `${SITE_CONFIG.id}-look.cube`;
+  link.href = URL.createObjectURL(new Blob([cube], { type: "text/plain" }));
+  link.download = `${SITE_CONFIG.id}-look-${srgb ? "srgb" : "rec709-gamma24"}.cube`;
   link.click();
   URL.revokeObjectURL(link.href);
 }
@@ -54,7 +60,8 @@ export function mount(root: HTMLElement): void {
     const button = target instanceof Element ? target.closest("button") : null;
     const preset = button?.dataset.preset;
     if (isPreset(preset)) saveLook(LOOK_PRESETS[preset]);
-    if (button?.dataset.action === "cube") download(readLook());
+    if (button?.dataset.action === "cube")
+      download(readLook(), root.querySelector<HTMLSelectElement>("select[name=encoding]")?.value);
   });
   root.addEventListener("change", ({ target }) => {
     if (target instanceof HTMLInputElement && target.name === "plate") plate.src = target.value;

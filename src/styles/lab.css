@@ -111,9 +111,20 @@
   grid-template-columns: 1fr 1fr;
   gap: var(--sp-2);
 }
-.lab-presets [data-action] {
+.lab-presets > :is([data-action], select, p) {
   grid-column: 1 / -1;
   justify-content: center;
+}
+.lab-presets select {
+  min-height: var(--hit);
+  padding-inline: var(--sp-3);
+  border-radius: var(--radius);
+  background: var(--raised);
+  color: var(--ink);
+}
+.lab-lut-note {
+  color: var(--muted);
+  font-size: var(--fs-small);
 }
 .lab-plates {
   display: flex;

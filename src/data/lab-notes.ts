@@ -97,7 +97,7 @@ export const labNotes: Record<LabToolId, Notes> = {
       "Glisse « Avant et après » pour comparer, puis télécharge ton look en LUT.",
     ],
     limits:
-      "Les calculs sont simplifiés pour apprendre. Resolve n’utilise pas exactement les mêmes formules, donc regarde toujours l’image et les scopes avant de livrer. La LUT attend une image déjà convertie en sRGB.",
+      "Les calculs sont simplifiés pour apprendre. Resolve n’utilise pas exactement les mêmes formules, donc regarde toujours l’image et les scopes avant de livrer. La LUT est à poser après la conversion de sortie, sur une image déjà en Rec.709 gamma 2,4. Le choix sRGB sert à une image convertie en sRGB.",
     chapters: [
       ["/etalonnage/lire-les-scopes", "Lire les scopes"],
       ["/etalonnage/la-correction-primaire", "La correction primaire"],

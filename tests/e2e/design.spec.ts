@@ -127,6 +127,6 @@ test("keeps keyboard focus below the sticky filters of the Studio table", async 
       const bar = document.querySelector("#feature-filters")?.getBoundingClientRect();
       return !focus || !bar || focus.top < bar.bottom - 1;
     });
-    expect(obscured, `step ${step}`).toBe(false);
+    expect(obscured, `step ${String(step)}`).toBe(false);
   }
 });

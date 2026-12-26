@@ -98,7 +98,7 @@ it.skipIf(!enabled)(
             const errors = expected.map((value, i) =>
               Math.abs(Math.round(value * 255) - (after[i] ?? -255)),
             );
-            const brightness = Object.values(canvases).map((canvas) => {
+            const brightness = Object.entries(canvases).map(([name, canvas]) => {
               const pixels = canvas
                 .getContext("2d")
                 ?.getImageData(0, 0, canvas.width, canvas.height).data;
@@ -108,7 +108,7 @@ it.skipIf(!enabled)(
                 if (Math.max(pixels[i] ?? 0, pixels[i + 1] ?? 0, pixels[i + 2] ?? 0) > 160)
                   bright++;
               }
-              return bright / (canvas.width * canvas.height);
+              return { name, ratio: bright / (canvas.width * canvas.height) };
             });
 
             renderer.setSource(source);
@@ -196,7 +196,10 @@ it.skipIf(!enabled)(
         expect(result.before).toEqual([105, 94, 78]);
         expect(result.after).not.toEqual(result.before);
         expect(Math.max(...result.errors)).toBeLessThanOrEqual(1);
-        expect(result.brightness.every((ratio) => ratio > 0 && ratio < 0.2)).toBe(true);
+        for (const { name, ratio } of result.brightness) {
+          expect(ratio, name).toBeGreaterThan(0);
+          expect(ratio, name).toBeLessThan(0.2);
+        }
         expect(result.statuses).toEqual(["lost", "restored"]);
         expect(result.size).toEqual([480, 240]);
         expect(result.framesInReducedMotion).toBe(0);

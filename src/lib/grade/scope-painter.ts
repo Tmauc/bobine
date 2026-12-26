@@ -1,3 +1,4 @@
+import { fitDensity } from "./scope-raster";
 import { VECTORSCOPE_SKIN_LINE, VECTORSCOPE_TARGETS } from "./scopes";
 import type { DensityPlot, ScopeFrame } from "./scopes";
 import type { RGB } from "./vector";
@@ -81,7 +82,7 @@ export function createScopePainter(canvases: ScopeCanvases): (frame: ScopeFrame)
     height: number,
   ) {
     if (!scratch) return;
-    const { width: binsX, height: binsY, counts } = plot;
+    const { width: binsX, height: binsY, counts } = fitDensity(plot, width, height);
     if (image?.width !== binsX || image.height !== binsY) {
       scratch.canvas.width = binsX;
       scratch.canvas.height = binsY;

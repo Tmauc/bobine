@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { fitDensity } from "../../../src/lib/grade/scope-raster";
 import { analyzeScopes, VECTORSCOPE_SKIN_LINE, VECTORSCOPE_TARGETS } from "../../../src/lib/grade";
 
 function index(x: number, y: number, size: number): number {
@@ -48,4 +49,13 @@ describe("scopes on real RGBA samples", () => {
     expect(histogram[3][0]).toBe(2);
     expect(() => analyzeScopes(rgb, 3, 3)).toThrow(RangeError);
   });
+});
+
+it("keeps isolated scope bins when shrinking the plot raster", () => {
+  const counts = new Uint32Array(16);
+  counts[1] = 4;
+  counts[5] = 8;
+  counts[10] = 2;
+  const smaller = fitDensity({ width: 4, height: 4, counts }, 2, 2);
+  expect([...smaller.counts]).toEqual([12, 0, 0, 2]);
 });

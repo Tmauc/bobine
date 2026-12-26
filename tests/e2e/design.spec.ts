@@ -56,17 +56,25 @@ test("lets the keyboard interrupt the opening roll", async ({ page }) => {
   await expect(cut).toHaveAttribute("aria-valuenow", max);
 });
 
-test("keeps a look across pages and removes it on request", async ({ page }) => {
+test("wears a look only on request, never on grading lessons, and removes it", async ({ page }) => {
   await page.goto("/labo/etalonneur");
   await page.getByRole("button", { name: "Noir et blanc" }).click();
   await expect(page.locator('input[name="saturation"]')).toHaveValue("0");
+  const remove = page.getByRole("button", { name: "Retirer mon look" });
+  await expect(remove).toBeHidden();
+  await page.getByRole("checkbox", { name: /Appliquer mon look/ }).check();
+  await expect(remove).toBeVisible();
   await page.goto("/");
   await expect(page.locator("#hero")).toHaveAttribute("data-live", "");
-  await page.goto("/etalonnage/lire-les-scopes");
+  await page.goto("/etalonnage/comprendre-l-image-enregistree");
+  await expect(remove).toBeVisible();
+  await expect(page.locator("img[data-gradable]").first()).toBeVisible();
+  await page.waitForTimeout(1500);
+  await expect(page.locator("canvas.graded")).toHaveCount(0);
+  await page.goto("/montage/cadre-et-composition");
   await expect(page.locator(".chapter-band canvas.graded")).toBeVisible();
-  const menu = page.getByRole("button", { name: "Menu", exact: true });
-  if (await menu.isVisible()) await menu.click();
-  await page.getByRole("button", { name: "Retirer mon look" }).click();
+  await remove.click();
+  await expect(remove).toBeHidden();
   await expect(page.locator("canvas.graded")).toHaveCount(0);
 });
 

@@ -111,7 +111,7 @@
   grid-template-columns: 1fr 1fr;
   gap: var(--sp-2);
 }
-.lab-presets > :is([data-action], select, p) {
+.lab-presets > :is([data-action], select, p, label) {
   grid-column: 1 / -1;
   justify-content: center;
 }
@@ -121,6 +121,22 @@
   border-radius: var(--radius);
   background: var(--raised);
   color: var(--ink);
+}
+.lab-share {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  max-width: 20rem;
+  min-height: var(--hit);
+  font-size: var(--fs-small);
+  line-height: 1.35;
+  cursor: pointer;
+}
+.lab-share input {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--section);
 }
 .lab-lut-note {
   color: var(--muted);

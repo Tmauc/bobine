@@ -23,9 +23,6 @@ const { section } = Astro.props;
       </a>
     ))}
   </nav>
-  <button type="button" class="btn look-reset" hidden>
-    Retirer mon look
-  </button>
   <form class="site-search" action="/recherche" role="search">
     <input type="search" name="q" aria-label="Chercher un terme" placeholder="Chercher" />
   </form>
@@ -33,4 +30,10 @@ const { section } = Astro.props;
     Menu
   </button>
 </header>
+<div class="look-bar" hidden>
+  <p>Ton look est appliqué aux images du site, sauf en étalonnage.</p>
+  <button type="button" class="btn">
+    Retirer mon look
+  </button>
+</div>
 <SiteMenu section={section} />

@@ -1,5 +1,5 @@
 import { analyzeScopes, createScopePainter, type Look } from "../grade";
-import { composeLook, isNeutral, onLook } from "../look/state";
+import { composeLook, isNeutral, onSiteLook } from "../look/state";
 import { PLATE_LOOK } from "./plate";
 import { gradePixels, paintWave, samplePicture } from "./wave";
 
@@ -65,16 +65,18 @@ export async function mountScopes(root: HTMLElement): Promise<(cut: number) => v
     scope();
   }
 
+  let worn = false;
   async function follow(look: Look): Promise<void> {
     clearTimeout(pending);
-    if (isNeutral(look)) {
+    worn = !isNeutral(look);
+    if (!worn) {
       delete root.dataset.live;
       Object.assign(graded, finished);
       redraw();
       return;
     }
     const next = composeLook(PLATE_LOOK, look);
-    live ??= (await import("./hero-live")).mountLive(root, before);
+    live ??= (await import("./hero-live")).mountLive(root, before, () => worn);
     live.setLook(next);
     live.setSplit(split);
     pending = window.setTimeout(() => {
@@ -85,7 +87,7 @@ export async function mountScopes(root: HTMLElement): Promise<(cut: number) => v
   }
 
   paintWave(logWave, log);
-  onLook((look) => {
+  onSiteLook((look) => {
     void follow(look);
   });
   return (cut) => {

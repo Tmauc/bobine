@@ -1,6 +1,9 @@
 import { LOOK_PRESETS, type Look } from "../grade";
-import { isNeutral, onLook, saveLook } from "./state";
+import { isNeutral, onSiteLook, shareLook } from "./state";
 import type { Darkroom } from "./darkroom";
+
+/** Lessons on colour keep their pictures as they are, whatever the visitor chose. */
+const GRADABLE = 'body:not([data-section="etalonnage"]) img[data-gradable]';
 
 /** Apply the visitor's look to every still, one at a time, only when it comes on screen. */
 export function followLook(): void {
@@ -26,20 +29,20 @@ export function followLook(): void {
     },
     { rootMargin: "50%" },
   );
-  document.querySelectorAll("img[data-gradable]").forEach((image) => {
+  document.querySelectorAll(GRADABLE).forEach((image) => {
     observer.observe(image);
   });
 
-  const buttons = document.querySelectorAll<HTMLButtonElement>(".look-reset");
-  for (const button of buttons)
-    button.addEventListener("click", () => {
-      saveLook(LOOK_PRESETS.neutral);
-    });
+  const bar = document.querySelector<HTMLElement>(".look-bar");
+  bar?.querySelector("button")?.addEventListener("click", () => {
+    shareLook(false);
+    document.querySelector<HTMLElement>(".logo")?.focus();
+  });
 
-  onLook((next) => {
+  onSiteLook((next) => {
     look = next;
     const off = isNeutral(look);
-    for (const button of buttons) button.hidden = off;
+    if (bar) bar.hidden = off;
     if (off)
       document.querySelectorAll(".still canvas.graded").forEach((copy) => {
         copy.remove();

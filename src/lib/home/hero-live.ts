@@ -1,9 +1,8 @@
-import { createGradeRenderer, readLook } from "../grade";
-import { isNeutral } from "../look/state";
+import { createGradeRenderer } from "../grade";
 import { PLATE_INPUT, PLATE_LOOK } from "./plate";
 
 /** The visitor's own look, graded live from the log plate over the finished picture. */
-export function mountLive(root: HTMLElement, before: HTMLImageElement) {
+export function mountLive(root: HTMLElement, before: HTMLImageElement, worn: () => boolean) {
   const canvas = root.querySelector<HTMLCanvasElement>(".hero-live");
   if (!canvas) throw new Error("Missing hero canvas");
   // Same file as the visible picture, but a plain image reports its real pixel size.
@@ -13,7 +12,7 @@ export function mountLive(root: HTMLElement, before: HTMLImageElement) {
     ...PLATE_INPUT,
     look: PLATE_LOOK,
     onScopes() {
-      if (plate.complete && !isNeutral(readLook())) root.dataset.live = "";
+      if (plate.complete && worn()) root.dataset.live = "";
     },
     onContextChange(status) {
       if (status === "lost") delete root.dataset.live;

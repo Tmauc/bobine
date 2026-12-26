@@ -25,8 +25,5 @@ const { section } = Astro.props;
     {Object.entries(references).map(([key, label]) => (
       <a href={"/" + key}>{label}</a>
     ))}
-    <button type="button" class="btn look-reset" hidden>
-      Retirer mon look
-    </button>
   </nav>
 </div>

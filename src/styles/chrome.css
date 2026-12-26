@@ -55,6 +55,20 @@
 .menu-button {
   display: none;
 }
+.look-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-5);
+  padding: var(--sp-2) var(--gut);
+  background: var(--lab);
+  color: var(--on-flat);
+  font-weight: 600;
+}
+.look-bar[hidden] {
+  display: none;
+}
 
 .site-footer {
   display: grid;
@@ -94,8 +108,7 @@
   .site-search {
     flex: 0 1 9.5rem;
   }
-  .rubrics,
-  .site-header .look-reset {
+  .rubrics {
     display: none;
   }
   .menu-button {

@@ -8,7 +8,7 @@ import {
   readLook,
   type Look,
 } from "../grade";
-import { onLook, saveLook } from "../look/state";
+import { onLook, saveLook, shareLook } from "../look/state";
 import { mountPanel } from "./panel";
 
 function isPreset(name: string | undefined): name is keyof typeof LOOK_PRESETS {
@@ -46,8 +46,10 @@ export function mount(root: HTMLElement): void {
   renderer.setSource(plate);
 
   const panel = mountPanel(root, saveLook);
-  onLook((look) => {
+  const share = root.querySelector<HTMLInputElement>("input[name=share]");
+  onLook((look, shared) => {
     panel.show(look);
+    if (share) share.checked = shared;
     renderer.setLook(look);
   });
 
@@ -64,6 +66,8 @@ export function mount(root: HTMLElement): void {
       download(readLook(), root.querySelector<HTMLSelectElement>("select[name=encoding]")?.value);
   });
   root.addEventListener("change", ({ target }) => {
-    if (target instanceof HTMLInputElement && target.name === "plate") plate.src = target.value;
+    if (!(target instanceof HTMLInputElement)) return;
+    if (target.name === "plate") plate.src = target.value;
+    if (target === share) shareLook(target.checked);
   });
 }

@@ -1,6 +1,7 @@
 import { LOOK_PRESETS, readLook, writeLook, type Look } from "../grade";
 
 const CHANGE = "bobine:look";
+const SHARED = "bobine.look.site.v1";
 const neutral = JSON.stringify(LOOK_PRESETS.neutral);
 
 export function isNeutral(look: Look): boolean {
@@ -12,14 +13,40 @@ export function saveLook(look: Look): void {
   document.dispatchEvent(new CustomEvent(CHANGE));
 }
 
-/** Report the stored look now, then after each change in this tab or another one. */
-export function onLook(listener: (look: Look) => void): void {
+function isShared(): boolean {
+  try {
+    return localStorage.getItem(SHARED) === "1";
+  } catch {
+    return false;
+  }
+}
+
+/** The visitor's explicit choice to grade the pictures of the whole site. */
+export function shareLook(on: boolean): void {
+  try {
+    if (on) localStorage.setItem(SHARED, "1");
+    else localStorage.removeItem(SHARED);
+  } catch {
+    // Storage can be blocked: the look then stays in the lab.
+  }
+  document.dispatchEvent(new CustomEvent(CHANGE));
+}
+
+/** Report the lab look now, then after each change in this tab or another one. */
+export function onLook(listener: (look: Look, shared: boolean) => void): void {
   const report = () => {
-    listener(readLook());
+    listener(readLook(), isShared());
   };
   document.addEventListener(CHANGE, report);
   window.addEventListener("storage", report);
   report();
+}
+
+/** The look the site pictures wear: neutral until the visitor asks for theirs. */
+export function onSiteLook(listener: (look: Look) => void): void {
+  onLook((look, shared) => {
+    listener(shared ? look : LOOK_PRESETS.neutral);
+  });
 }
 
 /** Stack the visitor's look on top of a technical grade. */

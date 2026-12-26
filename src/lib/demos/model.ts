@@ -148,4 +148,3 @@ export function createDemo(definition: Definition, reel: Reel, settings: Setting
   const media = sources.map((name) => shots[name]);
   return { description, poster, duration, sounds, draw, media };
 }
-export type Demo = ReturnType<typeof createDemo>;

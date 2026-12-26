@@ -1,16 +1,25 @@
 import { findDemo } from "./catalog";
 import { playerControls, previewControls } from "./controls";
 import { loadFonts } from "./lettering";
-import { loadFilm } from "./media";
-import { createDemo, type Demo, type Settings } from "./model";
+import { loadFilm, releaseFilm } from "./media";
+import { createDemo, type Settings } from "./model";
 import { createPlayback } from "./playback";
 
-export type { Demo };
+export type Demo = ReturnType<typeof createDemo>;
 
-export async function loadDemo(id: string, settings: Settings = {}): Promise<Demo> {
+/** Aborting the signal gives back the clips, loaded or not: the demo must not paint anymore. */
+export async function loadDemo(
+  id: string,
+  settings: Settings = {},
+  signal?: AbortSignal,
+): Promise<Demo> {
   const definition = await findDemo(id);
   if (!definition) throw new RangeError(`Unknown demo: ${id}`);
+  signal?.throwIfAborted();
   const films = definition.sources.map(async (name) => [name, await loadFilm(name)] as const);
+  signal?.addEventListener("abort", () => {
+    definition.sources.forEach(releaseFilm);
+  });
   const [reel] = await Promise.all([Promise.all(films), loadFonts()]);
   return createDemo(definition, new Map(reel), settings);
 }
@@ -30,7 +39,8 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
   const { signal } = abort;
   const target = options.target ?? canvas;
   let demo: Demo | undefined;
-  let loading = false;
+  /** Aborted when the canvas leaves the screen. */
+  let stay: AbortController | undefined;
   let visible = false;
   let resting = true;
 
@@ -47,10 +57,10 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
     clock.seek(demo?.poster ?? 0);
   }
   async function prepare() {
-    loading = true;
+    const own = (stay = new AbortController());
     try {
-      const loaded = await loadDemo(id, options);
-      if (signal.aborted || !visible) return;
+      const loaded = await loadDemo(id, options, own.signal);
+      if (own.signal.aborted) return;
       const density = Math.min(2, window.devicePixelRatio || 1);
       const width = Math.min(1280, Math.max(320, Math.round(canvas.clientWidth * density)));
       canvas.width = width;
@@ -63,20 +73,29 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
       refresh();
       options.onReady?.(loaded);
     } catch (error) {
-      demo = undefined;
-      if (!signal.aborted) options.onError?.(error);
-    } finally {
-      loading = false;
+      if (own.signal.aborted) return;
+      release();
+      options.onError?.(error);
     }
   }
 
-  /** Off screen, the demo lets go of its pictures. They come back from the cache. */
-  const observer = new IntersectionObserver((entries) => {
-    visible = entries.at(-1)?.isIntersecting ?? false;
-    refresh();
-    if (!visible) demo = undefined;
-    else if (!demo && !loading) void prepare();
-  });
+  function release() {
+    stay?.abort();
+    stay = undefined;
+    demo = undefined;
+    canvas.width = 0;
+  }
+
+  /** Away from the screen, the demo gives back its memory, its own picture included. */
+  const observer = new IntersectionObserver(
+    (entries) => {
+      visible = entries.at(-1)?.isIntersecting ?? false;
+      refresh();
+      if (!visible) release();
+      else if (!stay) void prepare();
+    },
+    { rootMargin: "200px" },
+  );
   observer.observe(canvas);
   document.addEventListener("visibilitychange", refresh, { signal });
   if (target === canvas && !canvas.hasAttribute("tabindex")) canvas.tabIndex = 0;
@@ -114,7 +133,7 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
       observer.disconnect();
       clock.pause();
       clock.show(false);
-      demo = undefined;
+      release();
     },
   });
 }

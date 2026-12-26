@@ -48,10 +48,15 @@ export const shots = {
 } as const satisfies Record<string, string | Clip>;
 export type ShotName = keyof typeof shots;
 
+interface Kept {
+  readonly film: Promise<Film>;
+  /** Demos on screen that show it. */
+  users: number;
+}
 const stills = new Map<string, Promise<Film>>();
-const films = new Map<string, Promise<Film>>();
-/** Decoded clips weigh about 50 MB each: keep the last few, mounted demos hold their own. */
-const keptFilms = 3;
+const clips = new Map<string, Kept>();
+/** Decoded clips weigh about 50 MB each: only the last one waits for a demo to come back. */
+const keptClips = 1;
 
 async function loadStill(path: string): Promise<Film> {
   const image = new Image();
@@ -61,28 +66,46 @@ async function loadStill(path: string): Promise<Film> {
   return { frames: [image], width: image.naturalWidth, height: image.naturalHeight, fps: 1 };
 }
 
-function remember(store: Map<string, Promise<Film>>, key: string, load: () => Promise<Film>) {
-  const known = store.get(key);
-  if (known) {
-    store.delete(key);
-    store.set(key, known);
-    return known;
-  }
-  const film = load();
-  store.set(key, film);
-  film.catch(() => store.delete(key));
-  return film;
+function keepClip(source: Clip): Kept {
+  const kept: Kept = { users: 0, film: loadClip(source, () => kept.users > 0) };
+  kept.film.catch(() => {
+    if (clips.get(source.file) === kept) clips.delete(source.file);
+  });
+  return kept;
 }
 
-export async function loadFilm(name: ShotName): Promise<Film> {
+export function loadFilm(name: ShotName): Promise<Film> {
   const source: string | Clip = shots[name];
-  if (typeof source === "string") return remember(stills, source, () => loadStill(source));
-  const film = remember(films, source.file, () => loadClip(source));
-  for (const key of films.keys()) {
-    if (films.size <= keptFilms) break;
-    films.delete(key);
+  if (typeof source === "string") {
+    const film = stills.get(source) ?? loadStill(source);
+    stills.set(source, film);
+    film.catch(() => stills.delete(source));
+    return film;
   }
-  return film;
+  const kept = clips.get(source.file) ?? keepClip(source);
+  kept.users++;
+  // Last in the map: the last one to be erased.
+  clips.delete(source.file);
+  clips.set(source.file, kept);
+  return kept.film;
+}
+
+/** To call once per loaded film: the pictures of a clip nobody shows are erased. */
+export function releaseFilm(name: ShotName) {
+  const source: string | Clip = shots[name];
+  const released = typeof source === "string" ? undefined : clips.get(source.file);
+  if (released) released.users--;
+  const unused = Array.from(clips).filter(([, { users }]) => users === 0);
+  for (const [file, { film }] of unused.slice(0, -keptClips)) {
+    clips.delete(file);
+    film.then(
+      ({ frames }) => {
+        // Emptying a canvas frees its memory now, the garbage collector may wait for minutes.
+        for (const frame of frames) if (frame instanceof HTMLCanvasElement) frame.width = 0;
+      },
+      () => undefined,
+    );
+  }
 }
 
 /** Nearest decoded picture at a clip time. Stills ignore the time. */

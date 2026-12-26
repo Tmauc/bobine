@@ -104,8 +104,11 @@ async function decode(clip: Clip): Promise<Film> {
 }
 
 /** Clips decode one after the other, so a page full of demos never starts ten videos at once. */
-export function loadClip(clip: Clip): Promise<Film> {
-  const film = queue.then(() => decode(clip));
+export function loadClip(clip: Clip, isWanted: () => boolean): Promise<Film> {
+  const film = queue.then(() => {
+    if (!isWanted()) throw new Error(`Nobody waits for ${clip.file} anymore`);
+    return decode(clip);
+  });
   queue = film.catch(() => undefined);
   return film;
 }

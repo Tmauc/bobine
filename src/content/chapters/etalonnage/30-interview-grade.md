@@ -40,9 +40,15 @@ Environ trois heures, dont une bonne part sur l'illustration.
 
 ## 1. Lier les morceaux d'une même prise
 
-Les **versions distantes** (*remote versions*) relient tous les plans issus d'un même fichier : tu règles un morceau, les autres suivent. Sélectionne les vignettes, clic droit, *Use Remote Grades*. [Manuel Resolve 21, p. 3412 et 3417](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Les **versions distantes** (*remote versions*) relient tous les plans issus d'un même fichier : tu règles un morceau, les autres suivent. Clic droit sur une vignette, *Use Remote Grades* : **toute la timeline** passe en versions distantes, plans d'illustration compris. Tes réglages locaux ne sont pas effacés, ils sont mis de côté. [Manuel Resolve 21, p. 3412 et 3417](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Vérifie avant de commencer : le menu de filtrage à droite du bouton *Clips* propose *Common Media Pool Source*, qui montre les plans du même fichier. [Manuel Resolve 21, p. 3169](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Si un morceau doit différer, bascule-le sur une version locale.
+Pour garder les plans d'illustration en local, juste après :
+
+1. Sélectionne leurs vignettes.
+2. Clic droit, sous *Local Versions*, ta version (*Version 1* par défaut), puis *Load*. Leur réglage local revient tel quel. [Manuel Resolve 21, p. 3411 et 3418](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+3. N'utilise ni *Copy Remote Grades To Local* ni *Copy to Local* pour ça : ils recopient la version distante en local et peuvent écraser un réglage déjà fait. [Manuel Resolve 21, p. 3417](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+Vérifie avant de commencer : le menu de filtrage à droite du bouton *Clips* propose *Common Media Pool Source*, qui montre les plans du même fichier. [Manuel Resolve 21, p. 3169](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Si un morceau doit différer, clic droit, *Remote Versions > Create New Version*. [Manuel Resolve 21, p. 3415](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Ajoute **un groupe par caméra** pour les conversions, comme dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras). **En RCM**, les groupes ne portent aucune conversion.
 
@@ -79,7 +85,7 @@ Souvent, un plan d'illustration posé sur le passage règle tout. Demande au mon
 
 ## Les plans d'illustration
 
-Ils gardent des versions locales et se règlent à part, scène par scène. Leur repère est l'interview : même température générale, noirs au même niveau. Un atelier filmé à midi et un entretien à 17 h n'ont pas à être jumeaux, mais la coupe ne doit pas claquer.
+Ils restent en versions locales (voir l'étape 1) et se règlent à part, scène par scène. Leur repère est l'interview : même température générale, noirs au même niveau. Un atelier filmé à midi et un entretien à 17 h n'ont pas à être jumeaux, mais la coupe ne doit pas claquer.
 
 ## Livraison
 
@@ -91,7 +97,7 @@ Si l'image a été éclairée à plat ou de façon incohérente, dis-le : l'éta
 
 | Ce que tu vois | Cause | Remède |
 |---|---|---|
-| Un morceau sur trois n'a pas le réglage | Il est resté en version locale | *Use Remote Grades* |
+| Un morceau sur trois n'a pas le réglage | Il est resté en version locale | Clic droit, sous *Remote Versions*, *Load* |
 | Toute l'interview a changé après une retouche isolée | Versions liées | Nouvelle version pour ce passage |
 | La couleur saute à chaque changement d'angle | Raccord sur le décor | Termine par la joue |
 | Visage gris devant la fenêtre | Exposition faite sur l'image entière | Règle sur le visage |

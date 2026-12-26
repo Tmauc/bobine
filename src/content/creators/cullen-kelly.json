@@ -1,0 +1,9 @@
+{
+  "slug": "cullen-kelly",
+  "name": "Cullen Kelly",
+  "role": "Étalonneur",
+  "platforms": ["https://www.youtube.com/@CullenKelly"],
+  "bio": "Cullen Kelly explique, en anglais, la méthode derrière ses réglages d'exposition, de contraste et de courbes.",
+  "teaches": ["Exposition", "Contraste", "Courbes"],
+  "sourcesNote": "Les liens renvoient au passage étudié. Une valeur vue à l'écran vaut pour son plan."
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "darren-mostyn",
+  "name": "Darren Mostyn",
+  "role": "Étalonneur",
+  "platforms": ["https://www.youtube.com/@DarrenMostyn"],
+  "bio": "Darren Mostyn montre, en anglais, comment organiser ses nœuds et lire ses scopes dans DaVinci Resolve.",
+  "teaches": ["Nœuds", "Scopes", "Étalonnage"],
+  "sourcesNote": "Les liens renvoient au passage étudié. Une valeur vue à l'écran vaut pour son plan."
+}

@@ -29,6 +29,8 @@ L'ordre des nœuds change aussi le résultat en cascade. Si tu refroidis forteme
 | **Partagé** (*shared*) | Relie un même réglage à plusieurs plans | Clic droit > *Save as Shared Node* [Manuel Resolve 21, p. 3436](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | **Composé** (*compound*) | Replie un sous-arbre en un seul bloc | Clic droit > *Create Compound Node* |
 
+**Garder un élément à part** : mets-le sur la branche du bas d'un Layer Mixer. Darren Mostyn fait ainsi ressortir une pierre bleue saturée au-dessus d'un look désaturé [Darren Mostyn 2:56](https://youtu.be/tRUrX_-GbzA?t=176). La même pile sert à comparer deux looks : tu coupes et remets le nœud du bas [Darren Mostyn 9:48](https://youtu.be/tRUrX_-GbzA?t=588).
+
 **Un piège** : ne crée pas de nœud parallèle ou calque quand la conversion d'entrée (`IN`) est sélectionnée, il se brancherait à côté d'elle. Ajoute d'abord un nœud en série après `IN` [Chloé 3:40](https://youtu.be/_NHOm_4Zgtc?t=220). Pour tester ou réorganiser : `Cmd + D` / `Ctrl + D` désactive le nœud actif, `Maj + D` court-circuite tout l'étalonnage [Chloé 5:20](https://youtu.be/_NHOm_4Zgtc?t=320), et `Cmd` / `Ctrl` + glisser échange deux nœuds [Chloé 7:50](https://youtu.be/_NHOm_4Zgtc?t=470).
 
 ## Les quatre niveaux : groupes et timeline

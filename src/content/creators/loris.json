@@ -1,0 +1,9 @@
+{
+  "slug": "loris",
+  "name": "Loris",
+  "role": "Créateur de tutoriels DaVinci Resolve",
+  "platforms": ["https://www.youtube.com/@LorisColor"],
+  "bio": "Loris montre en français ses réglages de look et sa façon de préparer un projet pour des vidéos courtes.",
+  "teaches": ["Étalonnage", "Couleur", "Organisation"],
+  "sourcesNote": "Les liens renvoient au passage étudié. Une valeur vue à l'écran vaut pour son plan."
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "courbe-avec-point-d-ancrage",
+  "type": "couleur",
+  "name": "Courbe ancrée pour adoucir les extrêmes",
+  "nameEn": "Anchored tone curve",
+  "summary": "Un point posé sur la courbe verrouille les tons moyens pendant que tu travailles les ombres ou les lumières.",
+  "when": "Ton exposition et ton contraste sont calés, mais les noirs sont trop durs ou les blancs trop vifs.",
+  "shooting": "",
+  "steps": [
+    "Page Color : crée un nœud et ouvre la palette Curves en mode Custom.",
+    "Dans le menu d'options de la palette, choisis Editable Splines pour afficher les poignées des points.",
+    "Maintiens Maj et clique vers le premier tiers de la diagonale : le point se pose sans déformer la courbe.",
+    "Déplace le point du bas pour les ombres ou celui du haut pour les lumières, puis arrondis avec les poignées.",
+    "Coupe le nœud avec Cmd+D (Ctrl+D) et vérifie que la luminosité du visage n'a pas bougé."
+  ],
+  "avoid": "Plier la courbe trop sèchement ou serrer les points : des cassures apparaissent dans les dégradés.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "Cullen Kelly",
+      "url": "https://youtu.be/a3Z0KLbmTaM?t=392",
+      "start": 392,
+      "end": 516,
+      "observed": "Il ancre la courbe vers le premier tiers puis façonne le pied et l'épaule avec les poignées.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

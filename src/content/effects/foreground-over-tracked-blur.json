@@ -1,0 +1,33 @@
+{
+  "slug": "passant-net-devant-un-flou",
+  "type": "effet",
+  "name": "Passant net devant une zone floutée",
+  "nameEn": "Foreground over a tracked blur",
+  "summary": "Une branche prioritaire remet la personne au premier plan par-dessus un flou suivi.",
+  "when": "Tu floutes une plaque, une affiche ou une fenêtre et quelqu'un passe devant.",
+  "shooting": "",
+  "steps": [
+    "Page Color : sur un premier nœud, dessine une Power Window sur la zone à cacher, suis-la dans la palette Tracker puis ajoute du flou dans la palette Blur.",
+    "Ce nœud sélectionné, fais Option+L (Alt+L sous Windows) : un Layer Mixer apparaît avec une nouvelle branche en bas, qui passe devant l'autre.",
+    "Sur cette branche, isole la personne qui passe : en version gratuite, une Power Window à la forme de sa silhouette, suivie et corrigée image par image. En Studio, Magic Mask fait ce détourage plus vite.",
+    "Ne règle rien d'autre sur cette branche : elle sert seulement à remettre la personne nette devant le flou.",
+    "Lis tout le passage et corrige les images où le masque mord. Pour un second passant, ajoute une branche."
+  ],
+  "avoid": "Oublier de vérifier que la zone reste floutée sur toutes les images, surtout avant et après le passage.",
+  "difficulty": 3,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "Darren Mostyn",
+      "url": "https://youtu.be/tRUrX_-GbzA?t=287",
+      "start": 287,
+      "end": 398,
+      "observed": "Deux personnes passent devant une fenêtre floutée et restent nettes grâce à des nœuds de calque avec Magic Mask.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

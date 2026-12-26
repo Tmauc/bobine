@@ -1,0 +1,33 @@
+{
+  "slug": "rendu-pellicule-delavee",
+  "type": "couleur",
+  "name": "Rendu pellicule délavée",
+  "nameEn": "Bleach bypass look",
+  "summary": "Une copie désaturée et contrastée, fusionnée par-dessus l'image, donne un rendu dur et peu coloré.",
+  "when": "Pour une scène tendue, métallique ou nostalgique.",
+  "shooting": "",
+  "steps": [
+    "Page Color : sélectionne ton nœud et fais Option+L (Alt+L sous Windows) pour ajouter une branche de calque (Layer Mixer).",
+    "Sur le nœud du bas, baisse fortement Saturation et ajoute un peu de Contrast.",
+    "Fais un clic droit sur le Layer Mixer > Composite Mode > Overlay. Soft Light donne un rendu plus doux.",
+    "Sur le nœud désaturé, ouvre la palette Key et baisse Key Output Gain (1,00 par défaut) pour doser l'effet.",
+    "Coupe et remets le nœud avec Cmd+D (Ctrl+D) pour juger l'écart sur la peau."
+  ],
+  "avoid": "Laisser Key Output Gain à 1,00 sans regarder les ombres : elles se bouchent vite.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "Darren Mostyn",
+      "url": "https://youtu.be/tRUrX_-GbzA?t=433",
+      "start": 433,
+      "end": 538,
+      "observed": "Il passe un Layer Mixer en Overlay puis en Soft Light avec une branche désaturée, et dose Key Output.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

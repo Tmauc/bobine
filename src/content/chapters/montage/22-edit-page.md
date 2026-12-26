@@ -89,7 +89,7 @@ Trois plans se suivent : les mains (A), le bol qui monte (B), le visage (C).
 3. **,** et **.** déplacent d'une image vers la gauche ou la droite, avec Maj de cinq.
 4. **/** relit autour de la coupe. [Manuel Resolve 21, p. 1095 et 1096](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Deux autres gestes, qui raccourcissent jusqu'à la tête de lecture et referment le trou : **Cmd + Maj + [** (Ctrl + Maj + [) pour le début du clip, **Cmd + Maj + ]** pour la fin. [Manuel Resolve 21, p. 1097](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur un clavier français, ces crochets sont mal placés : réassigne-les dans *Keyboard Customization*.
+Deux autres gestes, qui raccourcissent jusqu'à la tête de lecture et referment le trou : **Cmd + Maj + [** (Ctrl + Maj + [) pour le début du clip, **Cmd + Maj + ]** pour la fin. [Manuel Resolve 21, p. 1097](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur un clavier français, ces crochets sont mal placés : réassigne-les dans *Keyboard Customization*, voir [les raccourcis](/montage/les-raccourcis-qui-changent-tout).
 
 ## 5. Le piège du ripple
 

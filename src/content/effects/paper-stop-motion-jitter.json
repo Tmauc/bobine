@@ -1,0 +1,40 @@
+{
+  "slug": "stop-motion-de-variations-papier",
+  "type": "effet",
+  "name": "Stop-motion de variations papier",
+  "nameEn": "Paper stop-motion jitter",
+  "summary": "Un même mot manuscrit reste figé au centre tandis que plusieurs variantes de papier et de traits alternent en rafale.",
+  "when": "Mettre en avant un mot-clé avec un style artisanal et vif.",
+  "shooting": "Trace ou entoure le même mot sur plusieurs feuilles ou en plusieurs prises bien éclairées.",
+  "steps": [
+    "Page Edit : importe tes 3 à 5 prises ou photos du mot sur V1.",
+    "Coupe chaque variante entre 3 et 6 images.",
+    "Utilise Inspector > Transform (Position et Zoom) pour superposer le mot au même point exact.",
+    "Ajoute un léger bruit de papier ou de feutre sur la piste audio."
+  ],
+  "avoid": "Laisser le mot sauter de trop loin d'une image à l'autre.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "georgebaker430",
+      "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
+      "start": 2,
+      "end": 2.75,
+      "observed": "Le mot manuscrit ARTISTS sur papier déchiré reste centré tandis que quatre fonds annotés différents alternent en rafale (environ 3 images par variante).",
+      "confident": true
+    },
+    {
+      "author": "jps.visuals",
+      "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
+      "start": 2.2,
+      "end": 2.9,
+      "observed": "Le mot manuscrit CREATING reste centré tandis que plusieurs prises rapides (soulignement, cercle, lumière variable) s'enchaînent en style stop-motion.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "bascule-de-mise-au-point",
+  "type": "mouvement",
+  "name": "Bascule de mise au point",
+  "nameEn": "Rack focus",
+  "summary": "La netteté passe progressivement d'un plan à un autre, ou d'une image floue vers un sujet net, sans coupe.",
+  "when": "Guider le regard d'un sujet vers le décor ou ouvrir une scène.",
+  "shooting": "Privilégie une grande ouverture et une mise au point manuelle en filmant, plus crédible qu'en post-production.",
+  "steps": [
+    "Ouvre le clip dans la page Fusion pour simuler le flou en post-production.",
+    "Ajoute un nœud Defocus entre MediaIn et MediaOut.",
+    "Anime son paramètre de flou par keyframes, d'une forte valeur vers 0, sur une demi-seconde.",
+    "Pour basculer entre deux zones, relie un masque Polygon au Defocus et anime son flou.",
+    "Lisse la transition dans le panneau Spline en Ease Out."
+  ],
+  "avoid": "Simuler une bascule sur un plan complexe aux contours fins, le masque se voit.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
+      "start": 1,
+      "end": 1.7,
+      "observed": "La netteté bascule progressivement du visage au premier plan vers le bâtiment à l'arrière-plan, qui devient net en environ 0,7 seconde sans coupe.",
+      "confident": true
+    },
+    {
+      "author": "efimmmmmm",
+      "url": "https://www.tiktok.com/@efimmmmmm/video/7451329296133524758",
+      "start": 7.3,
+      "end": 9.2,
+      "observed": "Le plan démarre très flou avec des taches lumineuses circulaires, puis devient progressivement net au fil du défilement latéral du véhicule.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

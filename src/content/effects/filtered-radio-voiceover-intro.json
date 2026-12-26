@@ -1,0 +1,50 @@
+{
+  "slug": "voix-filtree-radio-en-ouverture",
+  "type": "ouverture",
+  "name": "Voix filtrée radio en ouverture",
+  "nameEn": "Filtered radio voiceover intro",
+  "summary": "Une voix traitée façon radio ou haut-parleur accompagne les premiers plans, souvent avec un bruit de réglage, avant la musique nette.",
+  "when": "Poser rapidement un contexte narratif et immerger l'oreille dans la scène.",
+  "shooting": "Capte la voix séparément ou prévois un geste déclencheur (bouton radio, interphone).",
+  "steps": [
+    "Page Fairlight : place la voix sur une piste dédiée (A2) pour ne pas affecter la musique.",
+    "Ouvre l'Equalizer (double-clic sur la courbe EQ dans le Mixer).",
+    "Active la bande 1 (High Pass / coupe-bas) vers 350 à 400 Hz et la bande 6 (Low Pass / coupe-haut) vers 3 à 3,5 kHz.",
+    "Ajoute si besoin un léger bruit de réglage radio ou une petite réverbération.",
+    "Reviens en Edit et coupe la voix filtrée juste avant l'entrée du morceau principal."
+  ],
+  "avoid": "Couper trop de médiums et rendre les mots incompréhensibles.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "adamwienckowski_",
+      "url": "https://www.tiktok.com/@adamwienckowski_/video/7420909820779171102",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "dehancer",
+      "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
+      "start": 0,
+      "end": 5.3,
+      "observed": "Main actionnant le bouton d'une radio pendant un bruit de réglage, l'écran affiche un texte puis la voix passe en son radio.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
+      "start": 0,
+      "end": 2.7,
+      "observed": "Ouverture de 2,7 s montrant la cabine puis le hublot, accompagnée d'une annonce d'avion filtrée façon haut-parleur juste avant le démarrage du rythme musical.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

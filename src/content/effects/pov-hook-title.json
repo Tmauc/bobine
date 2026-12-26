@@ -1,0 +1,48 @@
+{
+  "slug": "accroche-texte-fixe-d-ouverture",
+  "type": "texte",
+  "name": "Accroche texte fixe d'ouverture",
+  "nameEn": "POV Hook Title",
+  "summary": "Une courte phrase d'accroche reste figée en haut ou au centre pendant l'introduction, ou dans une bande noire supérieure.",
+  "when": "Poser le concept d'une vidéo courte dès la première seconde.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, place un Text+ sur une piste supérieure depuis 0 s jusqu'à la fin de l'introduction.",
+    "Choisis une police simple bien lisible et centre le texte dans le tiers supérieur ou dans la bande noire.",
+    "Active un Drop Shadow discret si le texte repose sur l'image.",
+    "Coupe le bloc net sur le raccord de la séquence suivante."
+  ],
+  "avoid": "Écrire plus de deux lignes ou masquer le texte sous les icônes.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
+      "start": 0,
+      "end": 7.4,
+      "observed": "Une accroche texte blanche de deux lignes reste figée dans le tiers supérieur pendant toute l'intro, puis disparaît d'un coup à la bascule.",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
+      "start": 0,
+      "end": 3.2,
+      "observed": "Deux lignes de texte blanc centrées énoncent le concept (pov: ...) pendant toute la séquence coulisses et disparaissent sèchement à la coupe sur le montage (3,2 s).",
+      "confident": true
+    },
+    {
+      "author": "julescathalapro",
+      "url": "https://www.tiktok.com/@julescathalapro/video/7435315023209057568",
+      "start": 0,
+      "end": 18.4,
+      "observed": "Phrase blanche d'accroche fixe dans la bande noire supérieure, présente sans animation de la première à la dernière image.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

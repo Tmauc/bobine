@@ -1,0 +1,32 @@
+{
+  "slug": "frise-panoramique-defilante",
+  "type": "cadre",
+  "name": "Frise panoramique défilante",
+  "nameEn": "Seamless horizontal scroll",
+  "summary": "Plusieurs plans verticaux placés côte à côte défilent latéralement en continu sur une même ligne de sol.",
+  "when": "Relier plusieurs actions ou lieux en un flux continu sans coupe.",
+  "shooting": "Filme des plans fixes larges à la même hauteur de caméra et même distance.",
+  "steps": [
+    "Page Edit : regroupe tes plans dans un Compound Clip ou importe-les dans Fusion.",
+    "Dans Fusion, découpe chaque plan avec un masque Rectangle étroit de même hauteur.",
+    "Aligne les bandes côte à côte sur un Background avec des nœuds Merge et Transform.",
+    "Anime Center X sur un Transform global avec des keyframes pour un défilement régulier."
+  ],
+  "avoid": "Un défilement trop rapide qui donne le tournis ou des horizons décalés.",
+  "difficulty": 3,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
+      "start": 0,
+      "end": 9,
+      "observed": "Plusieurs plans verticaux côte à côte défilent latéralement sans coupure visible. Chaque bande montre un sujet distinct sur une ligne de sol continue.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

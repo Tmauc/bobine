@@ -1,0 +1,32 @@
+{
+  "slug": "match-cut-sur-mot-cle-centre",
+  "type": "effet",
+  "name": "Match cut sur mot-clé centré",
+  "nameEn": "Keyword match cut",
+  "summary": "Le même mot reste immobile au centre pendant que les polices, documents et fonds changent à chaque coupe rapide.",
+  "when": "Insister sur une idée ou un mot-clé avec un rythme rapide.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : rassemble plusieurs captures ou pages contenant le même mot.",
+    "Coupe chaque image entre 3 et 4 images.",
+    "Aligne précisément le mot au centre avec Inspector > Transform (Position et Zoom).",
+    "Pose un Adjustment Clip au-dessus avec Zoom Blur léger et vignettage pour accentuer la vitesse."
+  ],
+  "avoid": "Laisser un décalage visible d'alignement qui casse l'effet fixe du mot.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jps.visuals",
+      "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
+      "start": 3.6,
+      "end": 4.35,
+      "observed": "Le mot NOW! reste centré tandis que des polices et textes d'écran changent à chaque coupe, entourés de flou radial, vignette et aberration chromatique.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

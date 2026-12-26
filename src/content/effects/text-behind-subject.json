@@ -1,0 +1,105 @@
+{
+  "slug": "texte-derriere-le-sujet",
+  "type": "texte",
+  "name": "Texte derrière le sujet",
+  "nameEn": "Text Behind Subject",
+  "summary": "Le titre passe derrière la tête, les bras ou un objet du premier plan pour s'intégrer dans la scène.",
+  "when": "Créer un effet de profondeur sur un titre d'ouverture avec un sujet visible.",
+  "shooting": "Détache bien le sujet d'un fond simple ou contrasté pour faciliter le détourage.",
+  "steps": [
+    "Sur la page Edit, place le clip vidéo sur V1, le titre Text+ sur V2 et duplique le clip vidéo sur V3.",
+    "Sélectionne le clip sur V3 et ouvre la page Color.",
+    "Isole le sujet avec Magic Mask en version Studio, ou avec un masque Polygon animé sur la page Fusion en version gratuite.",
+    "Reviens sur la page Edit pour ajuster la position du Text+ sur V2 et la douceur du contour autour de 1 à 2 px."
+  ],
+  "avoid": "Détourer un fond chargé ou des cheveux flous aux bords instables.",
+  "difficulty": 3,
+  "mustHave": 3,
+  "studioOnly": true,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7423780928419417386",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7434187927040576810",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
+      "start": 0,
+      "end": 2.1,
+      "observed": "Un grand titre en majuscules blanches traverse le cadre à mi-hauteur en passant derrière la tête et les épaules du sujet détouré, certaines lettres étant masquées par les cheveux.",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
+      "start": 0,
+      "end": 3.1,
+      "observed": "Le texte blanc centré reste fixe mais passe derrière l'homme au premier plan (1,7-3,0 s) et un cycliste (2,9 s), tout en restant devant le taxi rouge.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
+      "start": 0.1,
+      "end": 4.5,
+      "observed": "Le mot SEOUL apparaît blanc centré (0,1 s), passe au rouge en grossissant légèrement (1,1 s), puis glisse visuellement derrière le chapeau du policier (1,4 à 4,5 s). Un chiffre rouge apparaît en bas à droite.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
+      "start": 0.8,
+      "end": 5,
+      "observed": "Trois éléments apparaissent successivement en rythme sur le plan d'ouverture : « Daily Life » en haut derrière les bras levés du sujet, « in » à droite, puis « SEOUL » en rouge au premier plan.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
+      "start": 0.2,
+      "end": 2.2,
+      "observed": "Un titre bicolore apparaît mot par mot, à 1,8 s, l'objet en chute passe brièvement devant plusieurs lettres en les masquant partiellement avant la coupe au noir.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
+      "start": 0.67,
+      "end": 6,
+      "observed": "Sur plusieurs plans (coureur, ventilateur, motard à casque à 5 s, piéton à 5,67 s), le compteur central disparaît proprement derrière le sujet au premier plan.",
+      "confident": true
+    },
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
+      "start": 3.25,
+      "end": 4.45,
+      "observed": "Le taxi rouge traversant de gauche à droite passe nettement devant les lettres jaunes du sous-titre, qui disparaissent progressivement derrière son capot et son toit.",
+      "confident": true
+    },
+    {
+      "author": "dangleberrries",
+      "url": "https://www.tiktok.com/@dangleberrries/video/7447149671790677256",
+      "start": 0,
+      "end": 1.4,
+      "observed": "Enorme titre manuscrit jaune « I'M OUT » occupant presque tout l'écran derrière un homme en capuche centré face caméra, qui se détache devant les lettres.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

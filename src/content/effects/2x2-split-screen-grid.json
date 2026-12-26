@@ -1,0 +1,48 @@
+{
+  "slug": "grille-22",
+  "type": "cadre",
+  "name": "Grille 2×2",
+  "nameEn": "2x2 split-screen grid",
+  "summary": "Quatre clips occupent chacun un quart de l'écran, affichés ensemble ou révélés l'un après l'autre.",
+  "when": "Montrer quatre actions en parallèle ou condenser une séquence.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : empile quatre clips sur les pistes V1 à V4.",
+    "Dans Inspector > Transform, règle Zoom à 0,50 sur chaque clip.",
+    "Déplace Position X et Y pour placer chaque clip dans son coin sans trou.",
+    "Optionnel : décale les points d'entrée et de sortie d'environ 0,3 s sur le rythme."
+  ],
+  "avoid": "Placer des plans chargés où le regard ne sait plus quoi suivre.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
+      "start": 0,
+      "end": 4.7,
+      "observed": "Une grille 2×2 se construit case par case sur fond noir (0,0 s, 1,0 s, 2,0 s, 2,33 s), joue quatre scènes en parallèle, puis se vide case par case (4,25-4,6 s).",
+      "confident": true
+    },
+    {
+      "author": "scoobafiles",
+      "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
+      "start": 7.66,
+      "end": 9,
+      "observed": "Quatre clips vidéo apparaissent l'un après l'autre dans chaque quart de l'écran (haut gauche, haut droit, bas gauche, bas droit) en recouvrant progressivement le plan précédent jusqu'au split-screen complet.",
+      "confident": true
+    },
+    {
+      "author": "theanimemen",
+      "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
+      "start": 46.5,
+      "end": 48,
+      "observed": "Quatre plans distincts affichés simultanément en grille symétrique de quatre rectangles identiques séparés par de fines lignes.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

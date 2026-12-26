@@ -1,0 +1,40 @@
+{
+  "slug": "revelation-par-glissement-hors-cache",
+  "type": "ouverture",
+  "name": "Révélation par glissement hors cache",
+  "nameEn": "Occluded reveal pan",
+  "summary": "Le plan s'ouvre collé contre une surface opaque, puis un glissement latéral découvre progressivement le sujet ou le décor.",
+  "when": "Démarrer une séquence en mouvement doux sans coupe brusque.",
+  "shooting": "Colle l'objectif près d'un mur ou d'un poteau puis glisse latéralement vers la scène.",
+  "steps": [
+    "Page Edit : coupe le début figé contre le mur pour démarrer dès que le glissement commence.",
+    "Si le début semble trop lent, active Inspector > Retime and Scaling ou Retime Controls pour accélérer légèrement les 10 premières images.",
+    "Au besoin, ouvre le plan dans Fusion et ajoute un nœud Directional Blur léger décroissant sur les premières images."
+  ],
+  "avoid": "Faire un mouvement trop lent qui laisse l'écran bloqué longtemps.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "big3sg",
+      "url": "https://www.tiktok.com/@big3sg/video/7543930636415913272",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "efimmmmmm",
+      "url": "https://www.tiktok.com/@efimmmmmm/video/7451329296133524758",
+      "start": 0,
+      "end": 0.8,
+      "observed": "Le premier plan démarre sur une surface grise uniforme obstruant le cadre, puis un déplacement latéral dévoile progressivement le sujet dans le miroir.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

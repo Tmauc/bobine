@@ -1,0 +1,40 @@
+{
+  "slug": "noir-et-blanc-ponctuel",
+  "type": "couleur",
+  "name": "Noir et blanc ponctuel",
+  "nameEn": "Selective B&W Punch",
+  "summary": "L'image bascule d'un coup en noir et blanc contrasté pendant une courte phrase ou un titre, puis revient en couleur.",
+  "when": "Souligner un propos fort ou rendre un titre plus lisible.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : découpe la durée exacte avec Blade (B), ou pose un Adjustment Clip juste sous le texte.",
+    "Sélectionne ce segment et passe dans la page Color.",
+    "Dans Primaries > Color Wheels, descends Saturation de 50 à 0.",
+    "Monte légèrement Contrast vers 1.15 et ajuste Lift/Gain pour garder de bons noirs."
+  ],
+  "avoid": "Faire durer l'effet trop longtemps ou oublier d'ajouter du contraste.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "karl_shakur",
+      "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
+      "start": 12.7,
+      "end": 14.3,
+      "observed": "Passage net de la couleur au noir et blanc contrasté sur le gros plan en plongée, puis retour instantané à la couleur sur le plan large.",
+      "confident": true
+    },
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7431937808132082976",
+      "start": 3,
+      "end": 3.7,
+      "observed": "Le plan de village enneigé au lever du soleil bascule sèchement en noir et blanc à 3,0 s pendant l'affichage du texte jaune, puis retrouve sa couleur vive à 3,75 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

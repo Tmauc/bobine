@@ -1,0 +1,65 @@
+{
+  "slug": "etalonnage-chaud-contraste",
+  "type": "couleur",
+  "name": "Étalonnage chaud contrasté",
+  "nameEn": "Warm Contrast Grade",
+  "summary": "Les ombres restent profondes et neutres tandis que les lumières et tons moyens prennent une chaleur ambrée marquée.",
+  "when": "Créer une ambiance intime ou chaleureuse en intérieur comme de nuit.",
+  "shooting": "Une lumière rasante ou des lampes chaudes en basse lumière aident beaucoup.",
+  "steps": [
+    "Page Color : crée un nœud et abaisse légèrement Lift pour densifier les noirs sans écraser les détails.",
+    "Monte Contrast vers 1.10 à 1.20 et ajuste Pivot pour garder un bon équilibre.",
+    "Dans Primaries > Color Wheels, pousse Temp ou Gain vers l'ambre doré.",
+    "Dans Curves > Hue vs Sat, renforce légèrement les rouges, ocres ou jaunes.",
+    "Ajoute si besoin une Power Window elliptique inversée et baisse son Gain pour un vignettage discret."
+  ],
+  "avoid": "Brûler les hautes lumières ou jaunir les zones censées rester blanches.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
+      "start": 0,
+      "end": 24.5,
+      "observed": "Palette homogène sur tout le montage : noirs denses et neutres, hautes lumières légèrement chaudes, rouges et ocres riches et naturels.",
+      "confident": true
+    },
+    {
+      "author": "matthias.dangl",
+      "url": "https://www.tiktok.com/@matthias.dangl/video/7437574395972914465",
+      "start": 0,
+      "end": 17.8,
+      "observed": "Palette homogène à tons chauds dorés dans les hautes lumières, verts et bleus soutenus, noirs marqués sur tous les plans.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
+      "start": 0,
+      "end": 37.5,
+      "observed": "L'image associe des ombres profondes légèrement désaturées à des sources chaudes dorées qui détachent le sujet sur le fond sombre.",
+      "confident": false
+    },
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
+      "start": 0,
+      "end": 17.5,
+      "observed": "Les ciels et hautes lumières affichent une teinte ambre-orangée prononcée avec rouges et verts intenses, contrastant avec des ombres plus profondes légèrement verdâtres dans le train.",
+      "confident": true
+    },
+    {
+      "author": "zidanzul",
+      "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
+      "start": 0,
+      "end": 27.5,
+      "observed": "Sur tous les plans, les tons moyens et hautes lumières virent au jaune-olive, les noirs sont profonds et légèrement teintés, tandis que les rouges restent saturés.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

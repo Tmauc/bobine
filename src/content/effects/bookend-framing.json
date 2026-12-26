@@ -1,0 +1,112 @@
+{
+  "slug": "boucle-visuelle-ouverture-fin",
+  "type": "structure",
+  "name": "Boucle visuelle ouverture-fin",
+  "nameEn": "Bookend Framing",
+  "summary": "La vidéo s'ouvre et se referme sur le même cadrage ou le même sujet, encadrant le reste du montage.",
+  "when": "Donner une conclusion nette ou encourager la relecture sur format court.",
+  "shooting": "Filme deux actions ou deux moments du même point fixe sur trépied, même cadrage.",
+  "steps": [
+    "Page Edit, importe les deux prises du même axe dans le Media Pool.",
+    "Place la première prise en tout début de timeline sur V1 (2 à 4 s).",
+    "Monte la séquence centrale entre ces deux bornes par coupes franches.",
+    "Pose la seconde prise (ou une reprise de la première) en tout dernier plan pour refermer la boucle."
+  ],
+  "avoid": "Réutiliser un cadrage trop décalé, qui casse l'effet de miroir.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "meenmeen_0",
+      "url": "https://www.tiktok.com/@meenmeen_0/video/7576251058603707666",
+      "start": 0,
+      "end": 14.8,
+      "observed": "Le montage s'ouvre et se referme sur le même plan fixe encadré (0 à 2,2 s puis 8,5 à 14,8 s), entourant deux plans intérieurs différents (2,2 à 8,5 s) avec rythme posé.",
+      "confident": true
+    },
+    {
+      "author": "garrettholtz",
+      "url": "https://www.tiktok.com/@garrettholtz/video/7428022414279216427",
+      "start": 0,
+      "end": 22.7,
+      "observed": "Le plan d'ouverture (0,0 à 3,5 s, sujet assis de dos face au relief) réapparaît avec exactement le même cadrage en clôture (21,3 à 22,7 s) après cinq plans intercalaires.",
+      "confident": true
+    },
+    {
+      "author": "nnghija",
+      "url": "https://www.tiktok.com/@nnghija/video/7437091512577461512",
+      "start": 13.5,
+      "end": 15,
+      "observed": "Le dernier plan revient au cadrage et à la tenue exacts de l'ouverture, mais conclut le geste en sortant complètement le sujet du cadre.",
+      "confident": true
+    },
+    {
+      "author": "alone_travell",
+      "url": "https://www.tiktok.com/@alone_travell/video/7455997819980123410",
+      "start": 0,
+      "end": 19,
+      "observed": "Le plan 1 (0 à 3 s) montre le sujet immobile à côté du panneau, le plan 8 (17 à 19 s) reprend exactement le même cadrage quand le sujet sort du champ.",
+      "confident": true
+    },
+    {
+      "author": "dehancer",
+      "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
+      "start": 0,
+      "end": 27.5,
+      "observed": "Le dernier plan reprend exactement le cadrage et le geste radio de l'ouverture, la main se retirant pour boucler l'action.",
+      "confident": true
+    },
+    {
+      "author": "_______mikii",
+      "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
+      "start": 9.7,
+      "end": 13.3,
+      "observed": "La fin réemploie deux motifs visuels du début (silhouette au garde-corps courbé puis plongée sur immeubles) pour refermer la séquence.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
+      "start": 0.5,
+      "end": 24.5,
+      "observed": "Le profil du sujet devant le drapeau apparaît brièvement à 0,5 s dans l'intro flash puis revient en plan final prolongé avec bascule de point (23,2 à 24,5 s).",
+      "confident": true
+    },
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
+      "start": 0,
+      "end": 13.9,
+      "observed": "Le montage s'ouvre et se referme sur le même plan fixe nocturne d'une route à double ligne jaune où deux personnes courent se croiser, bouclant la vidéo.",
+      "confident": true
+    },
+    {
+      "author": "dangleberrries",
+      "url": "https://www.tiktok.com/@dangleberrries/video/7447149671790677256",
+      "start": 0,
+      "end": 13.5,
+      "observed": "Le même sujet face caméra dans la foule nocturne sous la pluie ouvre la vidéo (0 à 1,4 s) et la referme (10,25 à 13,5 s) en cadrage plus serré et flou avant-plan.",
+      "confident": true
+    },
+    {
+      "author": "bygiuliapaie",
+      "url": "https://www.tiktok.com/@bygiuliapaie/video/7436150834271997240",
+      "start": 0.3,
+      "end": 5.5,
+      "observed": "Même plan d'œil en début (qui s'ouvre depuis le noir) et en fin (qui se referme vers le noir), encadrant la séquence rapide centrale.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
+      "start": 0,
+      "end": 40.5,
+      "observed": "La vidéo s'ouvre sur l'homme de dos à son bureau face à la ville le matin et se referme exactement sur le même axe fixe à la nuit tombée, baigné de lumière orange.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

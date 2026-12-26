@@ -1,0 +1,66 @@
+{
+  "slug": "rampe-de-vitesse",
+  "type": "mouvement",
+  "name": "Rampe de vitesse",
+  "nameEn": "Speed ramp",
+  "summary": "Un mouvement de caméra accélère d'un coup entre deux instants, puis ralentit pour se poser sur le cadrage suivant.",
+  "when": "Relier deux cadrages ou révéler une échelle sans faire de coupe.",
+  "shooting": "Filme un mouvement continu et stable (orbite, bascule, recul ou avancée) à 50 ou 60 images par seconde.",
+  "steps": [
+    "Ouvre la page Edit, fais un clic droit sur le clip et active Retime Controls.",
+    "Ajoute deux points de vitesse (Speed Point) autour de la portion à accélérer.",
+    "Monte la vitesse du segment central entre 400 % et 800 %.",
+    "Ouvre Retime Curve sur le clip et lisse les courbes de vitesse.",
+    "Si le mouvement paraît sec, règle Retime Process sur Optical Flow ou ajoute Directional Blur en Fusion."
+  ],
+  "avoid": "Accélérer un plan déjà saccadé ou laisser des changements de vitesse anguleux.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7449721005968248085",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "falcopunch",
+      "url": "https://www.tiktok.com/@falcopunch/video/7451244446286482710",
+      "start": 11.7,
+      "end": 12.3,
+      "observed": "La caméra effectue une orbite autour du sujet qui s'accélère brutalement sur une demi-seconde avec un fort flou directionnel, puis ralentit net sur le nouvel angle.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
+      "start": 1.4,
+      "end": 3.2,
+      "observed": "La caméra bascule rapidement du sommet des façades vers la rue avec un flou directionnel marqué, puis ralentit doucement en se posant sur le trafic.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
+      "start": 16.3,
+      "end": 16.9,
+      "observed": "Un plan zénithal serré sur une femme allongée sur des tapis s'élargit brutalement en une fraction de seconde pour dévoiler toute l'étendue des tapis autour d'elle.",
+      "confident": false
+    },
+    {
+      "author": "tarantinho_",
+      "url": "https://www.tiktok.com/@tarantinho_/video/7449482432492899606",
+      "start": 0.25,
+      "end": 0.45,
+      "observed": "Avancée rapide à travers un encadrement de fenêtre vers une ville entière avec flou de mouvement vers les bords.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

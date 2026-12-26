@@ -1,0 +1,40 @@
+{
+  "slug": "rafale-de-plans-macro-et-details",
+  "type": "structure",
+  "name": "Rafale de plans macro et détails",
+  "nameEn": "Rapid Detail Montage",
+  "summary": "Trois à cinq très gros plans d'objets ou de gestes techniques se succèdent en une demi-seconde chacun.",
+  "when": "Montrer la fabrication d'un objet ou un savoir-faire sans voix off.",
+  "shooting": "Filme en macro ou distance minimale avec une lumière rasante sur les textures.",
+  "steps": [
+    "Page Edit, isole le moment le plus lisible de chaque geste ou détail.",
+    "Coupe chaque extrait entre 12 et 24 images avec Blade (B).",
+    "Aligne la rafale de détails bout à bout sur V1, sur les temps musicaux.",
+    "Fais suivre la rafale par un plan plus large ou plus long (1,5 à 2 s) pour relâcher le regard."
+  ],
+  "avoid": "Monter des gros plans flous ou mal éclairés, illisibles en une demi-seconde.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "frames.ap",
+      "url": "https://www.tiktok.com/@frames.ap/video/7433921308812954902",
+      "start": 3,
+      "end": 6.5,
+      "observed": "Enchaînement très rapide (0,5 à 1 s) de très gros plans de gestes techniques : bague d'objectif, crayon qui esquisse, molette mécanique et diaphragme d'objectif ancien.",
+      "confident": true
+    },
+    {
+      "author": "kylenutt117",
+      "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
+      "start": 9.1,
+      "end": 11.8,
+      "observed": "Quatre plans fixes de détails architecturaux d'environ 0,5 s chacun se succèdent rapidement en coupes sèches (9.17 s, 9.67 s, 10.17 s, 10.67 s) avant un plan plus posé.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

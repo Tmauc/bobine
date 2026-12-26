@@ -1,0 +1,32 @@
+{
+  "slug": "cadre-autofocus-suivi-sur-sujet",
+  "type": "effet",
+  "name": "Cadre autofocus suivi sur sujet",
+  "nameEn": "Camera AF box overlay",
+  "summary": "Un petit carré vert de mise au point s'affiche un court instant sur un visage avec un bip d'appareil photo.",
+  "when": "Attirer l'œil sur un visage ou imiter le viseur d'une caméra.",
+  "shooting": "",
+  "steps": [
+    "Page Fusion : crée un Rectangle vert (désactive Solid, règle Border Width autour de 0,005).",
+    "Ajoute une croix fine ou importe un PNG transparent d'interface autofocus.",
+    "Place un Tracker sur le visage et relie la position du cadre au suivi (ou utilise des keyframes).",
+    "Limite la durée à environ 0,3 s et ajoute un bip ou clic d'obturateur sur l'audio."
+  ],
+  "avoid": "Laisser le cadre affiché trop longtemps ou oublier le bruitage de validation.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
+      "start": 3.1,
+      "end": 3.5,
+      "observed": "Un cadre carré vert avec une croix blanche en coin apparaît sur le visage du sujet pendant 0,3 s, avec bruitage focus.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

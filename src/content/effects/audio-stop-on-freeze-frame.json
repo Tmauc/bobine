@@ -1,0 +1,32 @@
+{
+  "slug": "coupure-musicale-sur-arret-sur-image",
+  "type": "son",
+  "name": "Coupure musicale sur arrêt sur image",
+  "nameEn": "Audio Stop on Freeze Frame",
+  "summary": "La musique s'arrête net à chaque arrêt sur image pour laisser la voix seule, puis reprend exactement quand la vidéo repart.",
+  "when": "Commenter une scène à la volée ou souligner un détail figé à l'écran.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, découpe la piste musicale avec Blade (B) aux mêmes points que les coupes d'arrêt sur image.",
+    "Supprime ou mets en sourdine les segments de musique placés sous l'image figée.",
+    "Ajoute un micro-fondu de 2 images (Fade Handles) aux bords des clips restants pour éviter les clics.",
+    "Vérifie que la voix reste au premier plan pendant la pause."
+  ],
+  "avoid": "Oublier les micro-fondus, ce qui crée des craquements à chaque arrêt.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
+      "start": 9,
+      "end": 64,
+      "observed": "La musique rythmée de la vidéo source s'arrête net à chaque arrêt sur image pour laisser la voix seule, puis reprend quand la lecture repart.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

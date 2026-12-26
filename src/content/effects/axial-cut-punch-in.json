@@ -1,0 +1,32 @@
+{
+  "slug": "raccord-serre-dans-l-axe",
+  "type": "mouvement",
+  "name": "Raccord serré dans l'axe",
+  "nameEn": "Axial cut / Punch-in",
+  "summary": "Le montage coupe vers un cadre plus serré dans le même axe pendant un geste, puis revient parfois au plan large.",
+  "when": "Rythmer un plan fixe et souligner une action ou un détail précis.",
+  "shooting": "Filme en 4K pour recadrer proprement, ou tourne un second plan serré sur le geste.",
+  "steps": [
+    "Ouvre la page Edit et découpe le clip avec Blade au milieu du geste.",
+    "Sélectionne le segment à resserrer dans la timeline.",
+    "Dans Inspector > Transform, augmente Zoom (par exemple 1,30 à 1,60) et ajuste Position.",
+    "Garde la même ligne de regard pour que la coupe reste lisible."
+  ],
+  "avoid": "Couper juste avant ou après le geste, ce qui rend le saut visible.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "dehancer",
+      "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
+      "start": 3.2,
+      "end": 4.5,
+      "observed": "Coupe franche vers un cadrage très serré sur la molette puis retour au plan moyen, avec changement lumineux.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

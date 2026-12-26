@@ -1,0 +1,31 @@
+{
+  "slug": "coupe-de-contraste-lumiere",
+  "type": "transition",
+  "name": "Coupe de contraste lumière",
+  "nameEn": "Contrast cut",
+  "summary": "Une coupe franche passe brusquement d'une ambiance sombre ou nocturne à une scène de jour très lumineuse.",
+  "when": "Marquer un virage d'ambiance, un réveil ou le début d'une nouvelle partie.",
+  "shooting": "Filme deux séquences aux lumières franchement opposées (nuit et plein jour).",
+  "steps": [
+    "Page Edit : coupe le plan sombre juste après la dernière syllabe ou fin de son.",
+    "Colle directement le plan lumineux en coupe franche sans fondu.",
+    "Cale cette coupe sur un temps fort ou changement de section musicale."
+  ],
+  "avoid": "Adoucir la coupe avec un fondu qui annule l'effet de contraste.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
+      "start": 8.8,
+      "end": 9,
+      "observed": "Juste après la dernière réplique nocturne, une coupe sèche bascule brutalement vers des plans diurnes très lumineux et dynamiques, sans fondu.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "musique-continue-sans-son-direct",
+  "type": "son",
+  "name": "Musique continue sans son direct",
+  "nameEn": "Music-Only Bed",
+  "summary": "Seule une musique continue ou une nappe sonore accompagne toutes les images, sans aucun bruit ambiant de tournage.",
+  "when": "Installer une unité calme ou onirique et masquer un mauvais son caméra.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, coupe le son caméra en cliquant sur M (Mute) de la piste A1 ou supprime l'audio lié (Alt+clic puis Suppr).",
+    "Pose la piste musicale ou la nappe sonore sur une piste libre et cale son début.",
+    "Coupe la fin de la musique sur la durée du dernier plan.",
+    "Tire la poignée de fondu de sortie (Fade Handle) pour une fin progressive."
+  ],
+  "avoid": "Couper la musique en plein milieu d'une note sans fondu ni chute nette.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "kamilsabathy",
+      "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
+      "start": 0,
+      "end": 19.8,
+      "observed": "La piste musicale vocale lente couvre la totalité du montage sans aucun bruit d’ambiance, les coupes visuelles tombant calmement autour des fins de phrases chantées.",
+      "confident": true
+    },
+    {
+      "author": "alone_travell",
+      "url": "https://www.tiktok.com/@alone_travell/video/7455997819980123410",
+      "start": 0,
+      "end": 24.5,
+      "observed": "Malgré le vent visible dans les herbes et feuillages, aucun bruit direct n'est présent : seule une musique instrumentale continue porte toute la vidéo.",
+      "confident": true
+    },
+    {
+      "author": "cinematicmemories",
+      "url": "https://www.tiktok.com/@cinematicmemories/video/7421550360755571998",
+      "start": 0,
+      "end": 6.5,
+      "observed": "Une nappe synthétique grave, lente et réverbérée couvre toute la durée sans bruitages synchronisés, accompagnant les trois plans jusqu'à la coupure noire finale.",
+      "confident": true
+    },
+    {
+      "author": "garrettholtz",
+      "url": "https://www.tiktok.com/@garrettholtz/video/7428022414279216427",
+      "start": 0,
+      "end": 22.7,
+      "observed": "Une guitare acoustique douce joue régulièrement du début à la fin sans bruitage ni voix off, portant le rythme calme des coupes franches.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

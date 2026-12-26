@@ -1,0 +1,31 @@
+{
+  "slug": "insert-macro-en-coupe-franche",
+  "type": "transition",
+  "name": "Insert macro en coupe franche",
+  "nameEn": "Macro insert cut",
+  "summary": "Un très gros plan bref d'un détail s'intercale en coupe franche entre deux scènes distinctes.",
+  "when": "Réveiller l'attention ou ponctuer une transition entre deux ambiances.",
+  "shooting": "Filme un détail très serré (œil, goutte, texture) avec une courte distance de mise au point.",
+  "steps": [
+    "Page Edit : isole 0,5 à 0,7 seconde sur le moment le plus net ou actif du détail.",
+    "Coupe et insère ce segment en coupe franche entre deux plans plus larges.",
+    "Ajoute un léger son d'ambiance proche pour renforcer la sensation de proximité."
+  ],
+  "avoid": "Laisser un plan flou ou trop long qui casse le rythme.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "alexcisse_",
+      "url": "https://www.tiktok.com/@alexcisse_/video/7421456108402773281",
+      "start": 1.4,
+      "end": 2.1,
+      "observed": "Coupe franche vers un très gros plan macro d'une paupière qui s'ouvre brusquement, intercalé entre un plan de flamme et un plan embarqué sombre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

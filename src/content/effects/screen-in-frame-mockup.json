@@ -1,0 +1,32 @@
+{
+  "slug": "mise-en-abyme-sur-ecran",
+  "type": "cadre",
+  "name": "Mise en abyme sur écran",
+  "nameEn": "Screen-in-frame mockup",
+  "summary": "Une vidéo verticale montre un écran posé lisant le montage horizontal, entouré de deux bandes noires titrées.",
+  "when": "Présenter un extrait de vlog ou teaser un montage sur les réseaux.",
+  "shooting": "Filme l'écran stable, dans une pièce peu éclairée pour éviter les reflets.",
+  "steps": [
+    "Page Edit : crée une timeline verticale 1080×1920 sur fond noir.",
+    "Place la vidéo de l'écran filmé sur V1 et ajuste Zoom et Position Y pour le centrer.",
+    "Ajoute deux calques Text+ sur V2 et V3 dans les marges noires haute et basse.",
+    "Garde une police simple et un bon contraste blanc sur noir pour la lecture mobile."
+  ],
+  "avoid": "Des reflets sur la dalle ou un texte trop long dans les bandes noires.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "simplyme_t",
+      "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
+      "start": 0,
+      "end": 37.8,
+      "observed": "La vidéo verticale montre une tablette posée sur un lit lisant un vlog horizontal, encadrée de deux bandes noires portant chacune une phrase blanche d'accroche fixe.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

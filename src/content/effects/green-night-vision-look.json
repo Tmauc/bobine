@@ -1,0 +1,32 @@
+{
+  "slug": "simulation-vision-nocturne-verte",
+  "type": "couleur",
+  "name": "Simulation vision nocturne verte",
+  "nameEn": "Green Night-Vision Look",
+  "summary": "Le plan bascule en monochrome vert lumineux à fort contraste, en rupture nette avec les autres scènes.",
+  "when": "Créer une ambiance caméra de surveillance, horreur ou gag nocturne.",
+  "shooting": "Tourne en basse lumière ou de nuit pour renforcer la crédibilité du rendu.",
+  "steps": [
+    "Page Color : crée un nœud, ouvre RGB Mixer et coche Monochrome.",
+    "Dans Primaries > Color Wheels, pousse Gamma et Gain nettement vers le vert.",
+    "Monte Contrast vers 1.25 à 1.40 et remonte légèrement Lift pour garder un fond verdâtre visible.",
+    "Ajoute si tu veux une vidéo de grain en overlay sur V2 en mode Overlay dans l'Inspector (Edit)."
+  ],
+  "avoid": "Garder des blancs neutres au lieu de teinter toute l'image.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "theanimemen",
+      "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
+      "start": 72,
+      "end": 73.5,
+      "observed": "Séquence nocturne en extérieur fortement teintée en vert monochrome lumineux avec fort contraste, rompant brutalement avec la colorimétrie naturelle des autres plans.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

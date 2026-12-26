@@ -1,0 +1,40 @@
+{
+  "slug": "texte-pont-a-cheval-sur-les-coupes",
+  "type": "structure",
+  "name": "Texte pont à cheval sur les coupes",
+  "nameEn": "Text Bridge Across Cuts",
+  "summary": "Une même phrase reste affichée sans interruption alors que plusieurs plans vidéo changent derrière elle.",
+  "when": "Relier fluidement des plans différents grâce au fil d'une phrase.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, aligne tous tes plans vidéo bout à bout sur V1 en coupes franches.",
+    "Ajoute tes phrases avec Effects > Titles > Text+ sur la piste V2.",
+    "Décale les bords des clips Text+ pour qu'ils chevauchent les coupes de V1.",
+    "Cale l'apparition et la sortie de chaque phrase sur la cadence de lecture ou la voix."
+  ],
+  "avoid": "Changer le texte exactement à chaque coupe vidéo, ce qui hache la lecture.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
+      "start": 12,
+      "end": 29.5,
+      "observed": "Plusieurs phrases (« relationships between people. », « if two strangers even walk », « accidentally brush, », « between them. ») restent affichées sans interruption lors des changements de plans vidéo.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
+      "start": 1.7,
+      "end": 22.8,
+      "observed": "Enchaînement de plans variés (1,2 à 2,5 s) en coupes franches sans transition graphique, reliés par des phrases maintenues par-dessus les cuts, puis un plan final plus long (4,6 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

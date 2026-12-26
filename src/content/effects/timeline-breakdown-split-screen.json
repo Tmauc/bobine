@@ -1,0 +1,48 @@
+{
+  "slug": "ecran-scinde-video-et-timeline",
+  "type": "cadre",
+  "name": "Écran scindé vidéo et timeline",
+  "nameEn": "Timeline breakdown split-screen",
+  "summary": "La vidéo verticale montre le montage fini en haut et la timeline DaVinci Resolve synchronisée en bas.",
+  "when": "Montrer les coulisses de ton montage en format vertical.",
+  "shooting": "",
+  "steps": [
+    "Enregistre ton écran de la page Edit pendant la lecture de la séquence.",
+    "Dans une timeline 1080×1920, place la capture de timeline sur V1 et le rendu final sur V2.",
+    "Dans Inspector > Transform et Cropping, place le rendu en haut et la capture en bas.",
+    "Aligne les deux clips au frame près pour synchroniser la tête de lecture sur l'image."
+  ],
+  "avoid": "Une capture trop petite où pistes et coupes deviennent illisibles sur téléphone.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
+      "start": 0,
+      "end": 9.1,
+      "observed": "La moitié supérieure affiche la vidéo montée, la moitié inférieure montre la timeline DaVinci Resolve synchronisée avec tête de lecture mobile, pistes V1-V3 et A1-A9.",
+      "confident": true
+    },
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
+      "start": 0,
+      "end": 10.3,
+      "observed": "Écran vertical divisé en deux : vidéo montée en haut, enregistrement synchronisé de la timeline multipistes en bas.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
+      "start": 0,
+      "end": 37.5,
+      "observed": "Le format vertical affiche le film final en haut et la timeline DaVinci Resolve synchronisée en bas avec la tête de lecture qui défile en direct.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

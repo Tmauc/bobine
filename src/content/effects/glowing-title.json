@@ -1,0 +1,40 @@
+{
+  "slug": "titre-lumineux-a-halo",
+  "type": "texte",
+  "name": "Titre lumineux à halo",
+  "nameEn": "Glowing Title",
+  "summary": "Un titre posé sur un plan sombre diffuse une lueur douce autour des lettres, façon enseigne nocturne.",
+  "when": "Marquer un début de film ou un titre d'ambiance sur des images nocturnes.",
+  "shooting": "Privilégie un plan sombre ou de nuit pour faire ressortir le halo.",
+  "steps": [
+    "Sur la page Edit, place le Text+ sur V2 au-dessus d'un plan sombre.",
+    "Ouvre le clip dans la page Fusion et ajoute un nœud Soft Glow ou Glow après Text+.",
+    "Règle Glow Size autour de 10 à 20 pour obtenir un halo progressif.",
+    "Baisse Blend ou Gain pour éviter de brûler les lettres et garder des contours lisibles."
+  ],
+  "avoid": "Pousser le halo trop fort au point de rendre les lettres illisibles.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "lildadong_",
+      "url": "https://www.tiktok.com/@lildadong_/video/7442457202956307730",
+      "start": 5.2,
+      "end": 7,
+      "observed": "Sur un plan large nocturne sombre, le titre bicolore « Film by Survibes » et « TAIWAN » apparaît centré avec un fort halo rouge-orangé diffus autour des grandes lettres.",
+      "confident": true
+    },
+    {
+      "author": "lildadong_",
+      "url": "https://www.tiktok.com/@lildadong_/video/7442457202956307730",
+      "start": 0,
+      "end": 4.6,
+      "observed": "Après une ouverture immédiate depuis le noir, le titre blanc « i fuckin' hate / Portrait » apparaît d'un coup dans le tiers gauche vide, équilibrant le sujet placé dans le tiers droit.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "etiquette-de-chapitre-mise-a-jour-au-cut",
+  "type": "texte",
+  "name": "Étiquette de chapitre mise à jour au cut",
+  "nameEn": "Chapter Lower-Third",
+  "summary": "Un mot ou un nom de lieu reste fixe à la même place et change sèchement au début de chaque chapitre.",
+  "when": "Structurer un vlog multi-destinations ou une compilation en chapitres clairs.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, crée un modèle Text+ centré ou aligné en bas à gauche avec un léger Drop Shadow.",
+    "Si un préfixe comme un label reste constant, place-le sur une piste séparée en continu.",
+    "Duplique le bloc variable avec Option/Alt + glisser au début de chaque chapitre.",
+    "Modifie uniquement le texte sans toucher à Position X et Y."
+  ],
+  "avoid": "Déplacer le texte entre deux chapitres et casser l'alignement.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
+      "start": 2.1,
+      "end": 17.7,
+      "observed": "Un seul mot blanc centré en bas de l'image indique le chapitre en cours, persiste à travers plusieurs plans rapides puis change instantanément en cut au chapitre suivant.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
+      "start": 3.2,
+      "end": 27.3,
+      "observed": "Le nom de chaque mois s'affiche fixe au centre exact du cadre et change sèchement en même temps que chaque coupe vidéo.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
+      "start": 26,
+      "end": 29.3,
+      "observed": "En bas à gauche s'affiche « location : » en blanc suivi du nom de ville en rouge, actualisé à chaque coupe (Hong Kong, Bangkok, Seoul).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,105 @@
+---
+title: "Le rythme"
+description: "Le rythme n'est pas la vitesse. C'est l'alternance entre tension et repos. Jack conseille d'écouter la timeline sans la regarder : on entend tout de suite où elle s'essouffle."
+slug: "le-rythme"
+guide: "editing"
+track: "Raconter"
+order: 9
+level: 2
+updated: "2026-12-26"
+---
+
+Le rythme n'est pas la vitesse. C'est l'alternance entre tension et repos. Jack conseille d'**écouter** la timeline sans la regarder : on entend tout de suite où elle s'essouffle. [Jack 7:00](https://youtu.be/YDOmFWMfZ4E?t=420)
+
+## Combien de temps garder un plan ?
+
+Le temps de lire l'information, plus une respiration si l'émotion compte. Un plan large demande plus de temps qu'un gros plan, parce qu'il contient plus à lire.
+
+| Durée | Effet | Usage |
+|---|---|---|
+| 0,1 à 0,3 s | Flash, impression | Rafale, souvenir |
+| 0,5 à 1 s | Énergie | Montage musical |
+| 1,5 à 3 s | Lecture confortable | B-roll, action |
+| 3 à 6 s | Respiration | Carte postale, émotion |
+| Plus de 6 s | Contemplation ou malaise | Plan très fort, silence |
+
+Ces fourchettes sont des repères issus des vidéos analysées, à ajuster à l'oreille.
+
+## Les deux rythmes de la sélection
+
+![Deux rythmes : quelques plans longs, ou beaucoup de plans courts](diagram:two-rhythms)
+
+### La carte postale
+Plans fixes de 3 à 6 secondes, son réel, peu ou pas de musique, coupes franches. La vie se passe **dans** le cadre.
+- **Quand** : poser un lieu, faire redescendre, laisser ressentir.
+- **Conditions** : composition solide, son propre, quelque chose qui bouge.
+- **Exemples** : Tokyo, plans d'environ 5 s [TikTok @a.colacios](https://www.tiktok.com/@a.colacios/video/7454172285612723488), Bangkok, jusqu'à 18 s [TikTok @amryraw](https://www.tiktok.com/@amryraw/video/7436818179562704160).
+
+### La rafale
+Plans de 0,2 à 1 seconde calés sur la musique, mouvement continu, contrastes de couleur et d'échelle.
+- **Quand** : résumer, lancer, célébrer.
+- **Conditions** : une idée par plan, sujet toujours au même endroit du cadre, une fin posée.
+- **Exemples** : road-trip [TikTok @iykezachariah](https://www.tiktok.com/@iykezachariah/video/7456237750350531858), aventure, environ 0,3 s par plan [TikTok @georgethedop](https://www.tiktok.com/@georgethedop/video/7431937808132082976).
+
+**La bonne vidéo utilise souvent les deux.** Une rafale de dix secondes, puis un plan de six secondes : le second paraît immense.
+
+## Les coupes
+
+### Coupe franche (cut)
+La coupe par défaut. Si tu hésites sur une transition, prends celle-ci.
+
+### Jump cut
+Coupe dans une même prise, qui fait sauter le sujet. Pour un face caméra, Jack laisse une à cinq images de marge. [Jack 14:00](https://youtu.be/qiBQVITBY-c?t=840)
+- **Adoucir** : B-roll par-dessus, ou changement de cadre d'environ 10 à 20 %.
+
+### Coupes en J et en L
+
+![Coupe en J et coupe en L : image et son ne se coupent pas au même instant](diagram:jcut-lcut)
+
+- **Coupe en J** (J-cut) : on entend la suite avant de la voir.
+- **Coupe en L** (L-cut) : on continue d'entendre la scène précédente sur la nouvelle image.
+- **Technique de Jack** : fais démarrer la phrase suivante sur la dernière syllabe de la précédente et décale la coupe visuelle. [Jack 0:00](https://youtu.be/5hmVNKWRHEs?t=0)
+- **Resolve** : page Edit, délie image et son, puis tire un seul des deux bords. Sur la page Cut ou en mode Trim, l'outil adapte les clips voisins.
+- **Erreur fréquente** : tout couper image et son au même instant, ce qui donne une suite de blocs.
+
+### Raccorder sur une respiration
+Un rire ou une respiration en fin de phrase laisse un trou. Garde ce son, baisse-le de quelques décibels et fais commencer la phrase suivante par-dessus, avec ou sans son image. Répété, ce geste rend la parole continue. [Jack 8:20](https://youtu.be/K6sjbTjd83I?t=500)
+- **À éviter** quand le silence porte l'émotion.
+
+### Montage parallèle (cross-cutting)
+Alterner deux actions simultanées pour faire monter la tension.
+
+### Images orphelines
+Un bout de plan de quelques images entre deux B-rolls fait saccader. Jack cite un reste de 8 images et prolonge le B-roll jusqu'à la coupe suivante. [Jack 17:40](https://youtu.be/wfuzaWH3D8Q?t=1060)
+
+## Trois opérations à maîtriser
+
+- **Suppression avec décalage** (ripple delete) : enlève et referme le trou.
+- **Déplacement du point de coupe** (roll) : avance ou recule la coupe sans changer la durée totale.
+- **Glissement interne** (slip) : change le moment montré sans bouger le clip.
+
+## Varier sans agiter
+
+- Alterne parole, action, silence et musique.
+- Change la **valeur** de plan avant de changer la vitesse.
+- Ralentis avant un moment important.
+- Pour adapter une image à une phrase, une variation légère passe inaperçue : Jack utilise 104 % [Jack 14:00](https://youtu.be/5-OV-f82AQ0?t=840), ou 118 % et 91 % pour caler des gestes [Jack 23:40](https://youtu.be/5-OV-f82AQ0?t=1420).
+- Sur un face caméra, il ajoute un élément visuel environ toutes les 7 secondes. [Jack 4:00](https://youtu.be/2hgc2-rulco?t=240) C'est utile en tutoriel, trop agité pour un récit calme.
+
+## Diagnostiquer un ventre mou
+
+| Symptôme | Cause probable | Remède |
+|---|---|---|
+| Je décroche au milieu | Plus de question ouverte | Relancer ou déplacer une information |
+| C'est fatigant | Aucun repos | Un plan long, un silence |
+| C'est lent | Début de plan trop long | Couper plus près de l'action |
+| C'est confus | Trop d'idées à la fois | Une idée par séquence |
+| C'est monotone | Mêmes durées, mêmes valeurs | Casser une série sur trois |
+
+## Passe de rythme
+
+- [ ] J'ai écouté sans regarder
+- [ ] J'ai regardé sans le son
+- [ ] J'ai noté chaque instant d'ennui sans m'arrêter
+- [ ] Chaque séquence a un moment de repos
+- [ ] Il n'y a aucune image orpheline

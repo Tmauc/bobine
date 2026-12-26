@@ -1,0 +1,64 @@
+{
+  "slug": "mots-cinetiques-disperses",
+  "type": "texte",
+  "name": "Mots cinétiques dispersés",
+  "nameEn": "Scattered Kinetic Text",
+  "summary": "Les mots parlés apparaissent un par un à des endroits différents du cadre, parfois dans les bandes noires ou en colonnes.",
+  "when": "Rythmer une phrase courte en voix off ou habiller un écran divisé.",
+  "shooting": "Compose des plans avec de l'espace libre autour des sujets.",
+  "steps": [
+    "Sur la page Edit, crée un clip Text+ par mot ou groupe sur des pistes empilées.",
+    "Place chaque bloc dans une zone choisie avec Inspector > Video > Transform > Position X et Y.",
+    "Ajuste la taille des mots importants pour créer du relief visuel.",
+    "Cale l'entrée de chaque bloc en coupe sèche sur la forme d'onde vocale ou sur les coupes d'un écran divisé."
+  ],
+  "avoid": "Disperser les mots trop loin du centre et gêner la lecture.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iam_arthur7",
+      "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
+      "start": 0,
+      "end": 4,
+      "observed": "Des mots sans-serif jaunes en minuscules apparaissent un à un à des positions dispersées, synchronisés avec la voix off, puis le procédé revient sur fond flouté entre 20,5 et 24,5 s.",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
+      "start": 0,
+      "end": 4.8,
+      "observed": "Les mots parlés apparaissent un par un à l'écran autour du visage puis au centre lors du panoramique. Une ligne de contexte fixe reste centrée en bas.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
+      "start": 16,
+      "end": 25.5,
+      "observed": "Certains mots sont éclatés à gauche, à droite et au centre bas pour épouser la composition du plan (sujets opposés, horizon, deux silhouettes assises).",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
+      "start": 5.1,
+      "end": 8.4,
+      "observed": "Les mots s'empilent verticalement dans la bande noire gauche puis dans la bande droite, synchronisés à la voix, et restent brièvement visibles sur écran noir complet.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
+      "start": 1,
+      "end": 5,
+      "observed": "Les mots apparaissent successivement dans chaque quadrant (« Life », « is », « this : »), passent à « I like... » sur noir (4,25-4,67 s), puis « This : » en plein écran (4,75 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

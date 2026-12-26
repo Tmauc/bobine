@@ -1,0 +1,41 @@
+{
+  "slug": "accroche-par-zoom-satellite",
+  "type": "ouverture",
+  "name": "Accroche par zoom satellite",
+  "nameEn": "Satellite map zoom hook",
+  "summary": "Une vue satellite zoome rapidement du globe jusqu'à un repère précis sur la carte avant le premier plan filmé.",
+  "when": "Situer immédiatement une destination géographique en créant de l'attente.",
+  "shooting": "",
+  "steps": [
+    "Hors Resolve, prépare un enregistrement de zoom carte fluide (Google Earth Studio ou application de carte).",
+    "Page Edit : importe le fichier vidéo dans le Media Pool et place-le en tête de V1.",
+    "Dans Inspector > Transform, ajuste Zoom et Position pour remplir tout le format (16:9 ou 9:16).",
+    "Coupe le début immobile avec Blade (B) pour démarrer directement dans le mouvement et coupe sec sur le lieu filmé."
+  ],
+  "avoid": "Conserver le début lent de la capture ou un recadrage flou.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "nomadatoast",
+      "url": "https://www.tiktok.com/@nomadatoast/video/7453784495603469590",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
+      "start": 0,
+      "end": 5.7,
+      "observed": "Capture d'écran d'un globe terrestre qui zoome jusqu'au Japon puis sur un repère rouge annoté Kamo Shrine, avec légère inclinaison finale de la caméra.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

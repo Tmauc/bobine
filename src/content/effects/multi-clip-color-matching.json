@@ -1,0 +1,49 @@
+{
+  "slug": "harmonisation-multi-plans",
+  "type": "couleur",
+  "name": "Harmonisation multi-plans",
+  "nameEn": "Multi-Clip Color Matching",
+  "summary": "Plusieurs prises tournées séparément affichent la même exposition, le même contraste et des teintes cohérentes.",
+  "when": "Rendre une suite de plans issue d'une même scène visuelle.",
+  "shooting": "Garde la balance des blancs manuelle d'une prise à l'autre quand c'est possible.",
+  "steps": [
+    "Page Color : choisis un plan de référence bien exposé et ouvre Workspace > Video Scopes (Parade et Waveform).",
+    "Sélectionne les autres plans, fais clic droit sur le plan de référence et clique Shot Match to This Clip.",
+    "Affine ensuite chaque plan avec Offset, Temp et Contrast en comparant les hauteurs dans Waveform et Parade.",
+    "Copie un nœud de look commun avec la Gallery (Grab Still) ou un clic molette, ou place-le en mode Timeline Node."
+  ],
+  "avoid": "Se fier à l'œil seul sans vérifier les Scopes.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7432495851974462725",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "2sunburn",
+      "url": "https://www.tiktok.com/@2sunburn/video/7437831071128997152",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "kirtcollin",
+      "url": "https://www.tiktok.com/@kirtcollin/video/7457314575596260615",
+      "start": 0,
+      "end": 11,
+      "observed": "Les 10 bandes affichent une exposition et des teintes bleu-gris du ciel et de l'eau très homogènes d'une ligne à l'autre.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

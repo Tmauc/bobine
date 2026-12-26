@@ -1,0 +1,32 @@
+{
+  "slug": "fondu-masque-circulaire",
+  "type": "transition",
+  "name": "Fondu masqué circulaire",
+  "nameEn": "Concentric circle dissolve",
+  "summary": "Des objets ronds alignés au centre se fondent les uns dans les autres à travers un masque circulaire doux.",
+  "when": "Relier visuellement plusieurs outils ou objets autour d'une même forme ronde.",
+  "shooting": "Filme plusieurs objets circulaires de face avec une taille proche dans le cadre.",
+  "steps": [
+    "Page Edit : empile les clips ronds successifs sur V1 et V2 avec un chevauchement de 6 à 10 images.",
+    "Aligne le diamètre et le centre de chaque objet avec Inspector > Transform.",
+    "En page Fusion, ajoute un masque Ellipse avec Soft Edge élevé sur chaque clip entrant.",
+    "Anime Opacity (Blend) et un léger Scale pour enchaîner les cercles en douceur."
+  ],
+  "avoid": "Mélanger des cercles trop décalés, ce qui rend le fondu confus.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jps.visuals",
+      "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
+      "start": 4.4,
+      "end": 6.65,
+      "observed": "Enchaînement aligné sur le même cercle central : monture de boîtier photo, objectif caméscope, lentille réfléchissante puis grille de microphone dorée en fondu masqué.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

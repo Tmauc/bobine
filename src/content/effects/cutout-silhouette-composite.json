@@ -1,0 +1,33 @@
+{
+  "slug": "silhouette-detouree-sur-fond-floute",
+  "type": "couleur",
+  "name": "Silhouette détourée sur fond flouté",
+  "nameEn": "Cutout Silhouette Composite",
+  "summary": "Le sujet sombre et détouré avance devant un fond coloré, chaud et flouté qui remplace le décor d'origine.",
+  "when": "Isoler un sujet pour un plan final graphique ou dramatique.",
+  "shooting": "Filme le sujet de profil devant un fond uni ou bien contrasté pour faciliter le détourage.",
+  "steps": [
+    "Page Edit : place le clip de fond coloré (flammes, ciel chaud) sur V1 et le plan du sujet sur V2.",
+    "Sélectionne V1, ouvre Effects > OpenFX > Blur > Gaussian Blur et monte Strength vers 0.40 à 0.60.",
+    "Sélectionne V2 dans la page Color, ouvre Magic Mask, trace un trait sur le sujet et clique Track Forward and Backward.",
+    "Relie la sortie alpha (triangle bleu) de Magic Mask à une Alpha Output ajoutée par clic droit dans le graphe.",
+    "Sur un second nœud de V2, baisse Lift et Gamma pour assombrir le sujet en silhouette."
+  ],
+  "avoid": "Négliger le bord du masque qui trahit aussitôt le détourage.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": true,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "falcopunch",
+      "url": "https://www.tiktok.com/@falcopunch/video/7451244446286482710",
+      "start": 16,
+      "end": 18.3,
+      "observed": "Le sujet marche de profil en ombre sombre presque noire devant un fond entièrement saturé jaune-orange flamboyant, traversé de braises et de débris flous au premier plan.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

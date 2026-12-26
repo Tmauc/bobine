@@ -1,0 +1,32 @@
+{
+  "slug": "action-multi-pistes-sur-le-temps",
+  "type": "son",
+  "name": "Action multi-pistes sur le temps",
+  "nameEn": "Beat-Synced Multi-Layer Reveal",
+  "summary": "Plusieurs vidéos empilées ou en bandes déclenchent leur mouvement en même temps sur la relance musicale.",
+  "when": "Créer une surprise collective dans un split-screen ou un collage.",
+  "shooting": "Déclenche l'action au top ou avec un geste franc pour la repérer vite.",
+  "steps": [
+    "Page Edit, repère le temps fort musical sur A1 et pose un marqueur (M).",
+    "Empile tes plans sur des pistes vidéo distinctes (V1, V2, V3...) et recadre-les avec Transform ou Cropping.",
+    "Dans chaque plan, repère l'image exacte où le mouvement commence.",
+    "Active Snapping (N) et glisse chaque clip pour caler le départ du mouvement sur le même marqueur."
+  ],
+  "avoid": "Oublier de décaler un clip, ce qui casse l'effet de simultanéité.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "kirtcollin",
+      "url": "https://www.tiktok.com/@kirtcollin/video/7457314575596260615",
+      "start": 4.5,
+      "end": 6.5,
+      "observed": "Entre 4,75 et 5,5 s, sur la relance vocale et rythmique de la chanson, des personnes courent depuis les deux bords dans les 10 bandes simultanément.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

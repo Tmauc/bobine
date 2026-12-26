@@ -1,0 +1,32 @@
+{
+  "slug": "boucle-de-routine-en-acceleration",
+  "type": "structure",
+  "name": "Boucle de routine en accélération",
+  "nameEn": "Accelerating Loop Montage",
+  "summary": "La même suite de gestes revient trois fois d'affilée, avec des plans de plus en plus courts.",
+  "when": "Faire sentir une routine répétitive qui devient pesante ou urgente.",
+  "shooting": "Filme la même suite de gestes deux ou trois fois avec des attitudes ou angles variés.",
+  "steps": [
+    "Page Edit, range les gestes filmés dans un même Bin du Media Pool.",
+    "Monte la première boucle en coupes posées (2 à 4 s par plan).",
+    "Duplique l'ordre des gestes en utilisant d'autres prises ou angles, puis raccourcis chaque clip d'environ moitié.",
+    "Monte une troisième boucle avec Blade (B) en descendant vers 6 à 8 images par plan."
+  ],
+  "avoid": "Réutiliser exactement les mêmes images sans varier les prises ou la durée.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "focusvideaste",
+      "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
+      "start": 4,
+      "end": 68.7,
+      "observed": "La même suite de gestes quotidiens revient trois fois : rythme posé (4 à 24 s), variantes plus tendues (25 à 48 s), puis répétition accélérée jusqu'à environ 0,25 s par plan (48 à 68,7 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

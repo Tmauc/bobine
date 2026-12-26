@@ -1,0 +1,58 @@
+{
+  "slug": "voix-off-mixee-sur-musique",
+  "type": "son",
+  "name": "Voix off mixée sur musique",
+  "nameEn": "Voiceover & Music Bed",
+  "summary": "Une voix off nette et régulière porte le récit par-dessus une musique douce et discrète, sans que l'une gêne l'autre.",
+  "when": "Raconter une histoire ou expliquer un sujet sur des images d'illustration.",
+  "shooting": "Enregistre la voix proche d'un micro dédié dans une pièce calme.",
+  "steps": [
+    "Page Fairlight, place la voix off en mono centré sur A1 et la musique sur A2.",
+    "Sur A1, active EQ (Low Cut ~80 Hz) et Dynamics > Compressor pour stabiliser le niveau de la voix.",
+    "Baisse la musique A2 de -12 à -26 dB sous la voix (manuellement par keyframes ou avec le sidechain).",
+    "Creuse légèrement les fréquences de la voix dans l'EQ de la musique pour dégager la clarté.",
+    "Page Edit, aligne les changements de plans sur les respirations et pauses de la voix."
+  ],
+  "avoid": "Laisser la musique trop présente dans les médiums où se situe la voix.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "florentinangoston",
+      "url": "https://www.tiktok.com/@florentinangoston/video/7437190301845900577",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
+      "start": 0,
+      "end": 31.5,
+      "observed": "Une voix off féminine continue porte l'ensemble du récit sur une nappe musicale douce (piano et cordes discrètes), dictant la durée des plans et l'apparition des textes.",
+      "confident": true
+    },
+    {
+      "author": "georgebaker430",
+      "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
+      "start": 0,
+      "end": 19.3,
+      "observed": "Voix off masculine grave posée au premier plan sur une nappe musicale piano et ambient continue et discrète.",
+      "confident": true
+    },
+    {
+      "author": "michael.abroad",
+      "url": "https://www.tiktok.com/@michael.abroad/video/7449761930706685206",
+      "start": 0,
+      "end": 8.5,
+      "observed": "Voix off grave et chuchotée en deux temps, posée sur une nappe orchestrale qui enfle jusqu'à la coupe vague puis redescend doucement.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

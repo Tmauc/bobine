@@ -1,0 +1,48 @@
+{
+  "slug": "plan-final-prolonge",
+  "type": "structure",
+  "name": "Plan final prolongé",
+  "nameEn": "Final Held Shot",
+  "summary": "Après une cadence régulière ou rapide, le dernier plan dure deux à trois fois plus longtemps avant la fin.",
+  "when": "Offrir une respiration émotionnelle et une vraie sensation de fin.",
+  "shooting": "Laisse tourner ton dernier plan quelques secondes de plus que prévu.",
+  "steps": [
+    "Page Edit, monte le corps de la séquence à une cadence homogène.",
+    "Choisis un plan fort et stable pour la clôture sur V1.",
+    "Allonge ce dernier clip de 2 à 3 fois la durée moyenne des plans précédents.",
+    "Tire la poignée de fondu audio (Fade Out) à la fin de la musique sur A1."
+  ],
+  "avoid": "Couper brutalement la dernière image alors que la musique résonne encore.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "maxbotox",
+      "url": "https://www.tiktok.com/@maxbotox/video/7455765936826502422",
+      "start": 0,
+      "end": 25.5,
+      "observed": "Six plans fixes sur trépied s'enchaînent en coupe franche toutes les 3 secondes environ (0 à 18,5 s), suivis d'un dernier plan maintenu près de 7 secondes.",
+      "confident": true
+    },
+    {
+      "author": "cam_snaps",
+      "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
+      "start": 0,
+      "end": 15.5,
+      "observed": "Plans lisibles d'environ 1 à 1,5 seconde chacun, plus lents au centre, concluant sur un dernier plan large de 2,5 secondes pendant l'arrivée de la voix.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
+      "start": 12.5,
+      "end": 13.2,
+      "observed": "Après près de 8 secondes de coupes à 0,25 s, le montage s'arrête nettement et tient environ 0,7 s sur un feu d'artifice en train d'éclore dans la nuit.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

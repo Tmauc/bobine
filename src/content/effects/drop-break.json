@@ -1,0 +1,32 @@
+{
+  "slug": "rupture-avant-le-refrain",
+  "type": "structure",
+  "name": "Rupture avant le refrain",
+  "nameEn": "Drop Break",
+  "summary": "Juste avant le refrain, le rythme s'arrête sur un plan sombre et un écran noir éclair, puis accélère.",
+  "when": "Amplifier l'impact d'un drop musical ou d'un changement de partie.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, repère le silence ou la respiration juste avant le refrain sur A1 et pose un marqueur (M).",
+    "Place un plan fixe sombre et plus lent juste avant cette pause.",
+    "Laisse un bref trou noir (4 à 10 images) sur V1 calé sur le blanc musical.",
+    "Repars immédiatement sur des coupes franches plus courtes dès le premier temps du refrain."
+  ],
+  "avoid": "Laisser l'écran noir trop longtemps, au risque de couper l'élan.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "nick.letrong",
+      "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
+      "start": 13.8,
+      "end": 14.2,
+      "observed": "Le rythme rapide du couplet est interrompu par un plan fixe sombre au sol suivi du carton noir éclair avant une accélération visuelle sur le refrain.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

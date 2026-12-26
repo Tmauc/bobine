@@ -1,0 +1,32 @@
+{
+  "slug": "effet-saccade-rafale-photo",
+  "type": "effet",
+  "name": "Effet saccadé rafale photo",
+  "nameEn": "Step-frame shutter stutter",
+  "summary": "Un mouvement ordinaire avance par à-coups réguliers, accompagné d'une salve de clics d'obturateur.",
+  "when": "Donner un rythme de rafale photo à une action simple.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : repère le segment d'action à saccader sur V1.",
+    "Découpe le clip en tranches régulières de 2 à 3 images.",
+    "Supprime une tranche sur deux (ou étire chaque tranche gardée à 3 à 5 images).",
+    "Ajoute une série de bruits de rafale photo calés sur chaque changement d'image."
+  ],
+  "avoid": "Conserver un rythme irrégulier ou abuser de l'effet sur des plans parlés.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
+      "start": 4.4,
+      "end": 5.1,
+      "observed": "Le déplacement du sujet s'affiche par à-coups nets et discontinus, synchronisé avec une salve de clics d'obturateur.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

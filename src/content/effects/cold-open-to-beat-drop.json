@@ -1,0 +1,40 @@
+{
+  "slug": "accroche-brute-avant-entree-musicale",
+  "type": "ouverture",
+  "name": "Accroche brute avant entrée musicale",
+  "nameEn": "Cold open to beat drop",
+  "summary": "Un plan brut avec son naturel ou courte mise en place précède une coupe franche calée sur le premier temps fort musical.",
+  "when": "Créer un contraste entre réel spontané et montage rythmé par la musique.",
+  "shooting": "Enregistre quelques secondes naturelles et sonores avant le démarrage de l'action principale.",
+  "steps": [
+    "Page Edit : garde 1,5 à 5 secondes d'ambiance naturelle ou de mise en place en tête sur V1 et A1.",
+    "Pose la musique sur A2 et zoome sur la forme d'onde pour repérer le premier temps fort.",
+    "Appuie sur M pour poser un marqueur exact sur ce temps fort.",
+    "Coupe le premier plan avec Blade (B) sur le marqueur et arrête son audio naturel à la coupe."
+  ],
+  "avoid": "Laisser le son ambiant baver sur la musique ou couper hors tempo.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "mikula.thome",
+      "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
+      "start": 0,
+      "end": 1.4,
+      "observed": "Un plan caméra portée avec voix et rire ambiants précède une coupe franche à 1,4 s synchronisée avec l'entrée soudaine du rythme musical.",
+      "confident": true
+    },
+    {
+      "author": "nnghija",
+      "url": "https://www.tiktok.com/@nnghija/video/7437091512577461512",
+      "start": 0,
+      "end": 4.6,
+      "observed": "Le plan s'ouvre sur le sujet face caméra qui recule, est abordé puis se replace au centre avant que la série de coupes ne démarre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

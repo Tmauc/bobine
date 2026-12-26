@@ -1,0 +1,33 @@
+{
+  "slug": "comparaison-avant-apres-au-volet",
+  "type": "couleur",
+  "name": "Comparaison avant-après au volet",
+  "nameEn": "Before/After Wipe & Fade",
+  "summary": "Un volet vertical fixe sépare l'image brute et l'image étalonnée, ou un fondu passe progressivement de l'une à l'autre.",
+  "when": "Présenter clairement un avant-après dans un tutoriel ou un portfolio.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place le clip étalonné sur V1 et duplique-le exactement au-dessus sur V2 (Alt+glisser).",
+    "Page Color : sélectionne V2 et désactive ses nœuds (Shift+D) pour garder la version plate.",
+    "De retour en Edit, sélectionne V2 et ouvre Inspector > Cropping.",
+    "Monte Crop Left ou Crop Right vers 50% (en pixels, la moitié de la largeur) pour le volet fixe.",
+    "Pour une révélation progressive, anime Crop Right avec deux keyframes ou pose un Cross Dissolve sur V2."
+  ],
+  "avoid": "Décaler les deux plans d'une image, ce qui casse l'alignement.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "dehancer",
+      "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
+      "start": 22,
+      "end": 25.6,
+      "observed": "Passage de l'image Log grise à l'image étalonnée : fondu progressif sur deux plans et volet vertical fixe séparant avant et après sur un plan rapproché.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

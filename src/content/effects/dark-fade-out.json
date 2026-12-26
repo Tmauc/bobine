@@ -1,0 +1,32 @@
+{
+  "slug": "fermeture-par-plan-sombre-et-fondu-au-noir",
+  "type": "structure",
+  "name": "Fermeture par plan sombre et fondu au noir",
+  "nameEn": "Dark Fade Out",
+  "summary": "Un plan très sombre conclut la séquence et glisse doucement vers le noir pendant que le son s'efface.",
+  "when": "Conclure un récit de voyage de façon posée et naturelle.",
+  "shooting": "Filme une entrée de tunnel, une ombre portée ou une extinction de lumière.",
+  "steps": [
+    "Page Edit, termine V1 par un plan naturellement sous-exposé ou une zone sombre.",
+    "Ouvre Effects > Video Transitions > Cross Dissolve et place-la sur le bord droit du dernier clip (0,5 à 1 s).",
+    "Si besoin, baisse l'exposition de fin avec des keyframes ou un clip noir à la suite.",
+    "Tire la poignée de Fade Out sur la piste audio A1 pour accompagner le noir."
+  ],
+  "avoid": "Couper la musique sèchement avant la fin du fondu au noir.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
+      "start": 16.25,
+      "end": 20.25,
+      "observed": "Le plan lumineux dans le train passe brusquement dans un tunnel sombre, coupe sur le reflet sombre du passager traversé de reflets verts, puis fond au noir.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

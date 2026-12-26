@@ -1,0 +1,32 @@
+{
+  "slug": "progression-lumineuse-crepuscule-nuit",
+  "type": "structure",
+  "name": "Progression lumineuse crépuscule-nuit",
+  "nameEn": "Dusk-to-Night Sequence",
+  "summary": "Les plans fixes s'enchaînent du plus clair au plus sombre, du crépuscule jusqu'à la nuit noire.",
+  "when": "Construire une évolution d'ambiance naturelle sans voix off.",
+  "shooting": "Filme du coucher de soleil jusqu'à la nuit tombée.",
+  "steps": [
+    "Page Color ou Media, observe la luminosité globale de chaque plan (ou via le scope Waveform).",
+    "Classe les clips dans le Media Pool du plus lumineux au plus sombre.",
+    "Assemble-les dans cet ordre sur V1 en coupes franches de 1,5 à 4 s.",
+    "Laisse les teintes glisser naturellement de l'ambre vers le bleu puis le noir sans transition."
+  ],
+  "avoid": "Glisser un plan de plein midi au milieu de la descente vers la nuit.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "kamilsabathy",
+      "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
+      "start": 0,
+      "end": 19.8,
+      "observed": "Huit plans fixes (1,6 à 3,7 s) en coupes franches progressant de la lumière crépusculaire (plans 1-2) vers le reflet bleu (plan 3) puis la nuit noire (plans 4-8).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "bandes-noires-cinema",
+  "type": "cadre",
+  "name": "Bandes noires cinéma",
+  "nameEn": "Letterbox and pillarbox framing",
+  "summary": "Des bandes noires en haut et en bas, ou sur les côtés, encadrent le plan en format fixe ou sur une coupe.",
+  "when": "Marquer un changement d'ambiance ou intégrer un plan de ratio différent.",
+  "shooting": "Garde de l'espace libre en haut et en bas si tu prévois du letterbox.",
+  "steps": [
+    "Page Edit : ajuste Inspector > Transform > Zoom pour adapter un plan horizontal en 9:16 ou vertical en 16:9.",
+    "Pour des bandes fixes, active Timeline > Output Blanking ou pose deux Solid Color noirs sur V2.",
+    "Pour une bascule sur la musique, coupe ou anime Crop Top et Crop Bottom dans Inspector > Cropping.",
+    "Vérifie que chaque visage reste entier entre les deux bandes."
+  ],
+  "avoid": "Rogner les têtes ou laisser des bandes sans raison sur toute la vidéo.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
+      "start": 7.4,
+      "end": 21.7,
+      "observed": "Au drop musical, l'image verticale plein écran 9:16 passe instantanément en format horizontal entouré d'épaisses bandes noires en haut et en bas.",
+      "confident": true
+    },
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
+      "start": 0,
+      "end": 11,
+      "observed": "Image paysage (environ 4:3) centrée verticalement avec deux larges bandes noires en haut et en bas pendant toute la durée de la vidéo verticale.",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
+      "start": 5,
+      "end": 8.4,
+      "observed": "Un extrait vidéo vertical est centré entre deux larges bandes noires latérales, à 8,0 secondes l'image centrale disparaît et laisse les colonnes de texte seules sur fond noir.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

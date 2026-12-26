@@ -1,0 +1,57 @@
+{
+  "slug": "match-cut-de-cadrage",
+  "type": "structure",
+  "name": "Match-cut de cadrage",
+  "nameEn": "Match Cut",
+  "summary": "Des sujets ou lieux différents s'enchaînent avec exactement la même forme, taille et position dans le cadre.",
+  "when": "Relier plusieurs lieux ou objets par un même motif visuel.",
+  "shooting": "Place les sujets au même endroit du cadre et à distance comparable.",
+  "steps": [
+    "Page Edit, superpose les deux clips sur V1 et V2 à l'endroit du raccord.",
+    "Baisse temporairement Opacity du clip V2 dans Inspector > Video > Composite (environ 50 %).",
+    "Ajuste Zoom et Position dans Transform pour aligner les contours ou le centre du sujet.",
+    "Remets Opacity à 100 %, replace les clips bout à bout sur V1 et taille-les entre 10 et 30 images."
+  ],
+  "avoid": "Aligner approximativement, ce qui fait perdre tout l'effet optique.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "mydirectorsjourney",
+      "url": "https://www.tiktok.com/@mydirectorsjourney/video/7423260372926319905",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7420024183100362005",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "kylenutt117",
+      "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
+      "start": 4,
+      "end": 5.2,
+      "observed": "Trois portes de couleurs vives différentes (rouge, verte, bleue) cadrées exactement au centre du cadre s'enchaînent en coupes franches très rapides de 0,3 à 0,5 s chacune.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
+      "start": 26,
+      "end": 29.5,
+      "observed": "Trois plans successifs d'environ 1 s montrent le même motif visuel (personnes jouant autour d'une table) dans trois villes différentes, avec cadrages et distances similaires.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

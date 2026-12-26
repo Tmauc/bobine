@@ -1,0 +1,32 @@
+{
+  "slug": "texte-sur-bandeau-translucide",
+  "type": "texte",
+  "name": "Texte sur bandeau translucide",
+  "nameEn": "Translucent Box Title",
+  "summary": "Un texte clair repose sur un rectangle coloré semi-transparent qui améliore sa lecture sans cacher entièrement l'image.",
+  "when": "Rendre une accroche ou une traduction lisible sur un arrière-plan chargé.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, sélectionne ton clip Text+ et ouvre l'onglet Shading.",
+    "Choisis l'élément 4, coche Enabled et règle Appearance sur Border Fill.",
+    "Définis la couleur du bandeau et baisse Opacity autour de 50 %.",
+    "Ajuste Extend Horizontal et Extend Vertical pour donner une marge régulière autour du texte."
+  ],
+  "avoid": "Laisser des marges trop serrées ou un fond opaque qui étouffe le plan.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
+      "start": 0,
+      "end": 5.7,
+      "observed": "Question anglaise blanche dans un bandeau bleu translucide, suivie d'une traduction japonaise blanche en dessous, fixes pendant le zoom, le bandeau disparaît juste avant la coupe.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

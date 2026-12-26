@@ -1,0 +1,32 @@
+{
+  "slug": "lit-d-ambiance-continu",
+  "type": "son",
+  "name": "Lit d'ambiance continu",
+  "nameEn": "Continuous Ambience Bed",
+  "summary": "Une nappe de bruit d'ambiance réelle court sous toute la séquence pour effacer les trous de silence entre les coupes.",
+  "when": "Unifier plusieurs coupes visuelles et éviter les blancs artificiels.",
+  "shooting": "Enregistre 15 à 30 secondes d'ambiance seule sur le lieu de tournage.",
+  "steps": [
+    "Page Edit ou Fairlight, crée une piste audio nommée Ambience en dessous de tes pistes principales.",
+    "Glisse un fichier d'ambiance neutre ou naturel et étire-le sur toute la durée de la scène.",
+    "Baisse son volume dans Inspector > Audio > Volume (souvent entre -24 et -16 dB) pour qu'il reste discret.",
+    "Ajoute des fondus doux aux bords et superpose une seconde ambiance si l'espace change."
+  ],
+  "avoid": "Mettre l'ambiance trop fort au point de couvrir l'action ou la voix.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
+      "start": 0,
+      "end": 35,
+      "observed": "Une piste audio continue (Evening ambience 5.wav sur A4) court sous presque toute la séquence, renforcée ponctuellement par une seconde piste d'ambiance (A5).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

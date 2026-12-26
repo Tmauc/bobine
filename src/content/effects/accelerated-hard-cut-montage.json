@@ -1,0 +1,32 @@
+{
+  "slug": "acceleration-progressive-des-coupes",
+  "type": "structure",
+  "name": "Accélération progressive des coupes",
+  "nameEn": "Accelerated Hard-Cut Montage",
+  "summary": "La durée des plans diminue par paliers, passant d'environ trois secondes à moins d'une seconde.",
+  "when": "Faire monter la tension ou l'énergie sans effet visuel ajouté.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, pose ta musique sur A1 et repère les paliers de montée avec des marqueurs (M).",
+    "Commence par des plans larges de 2,5 à 3 s.",
+    "Réduis la section du milieu à environ 1,5 s par clip avec Blade (B).",
+    "Termine par des plans serrés ou contrastés de 0,75 à 1 s jusqu'à la coupe finale."
+  ],
+  "avoid": "Accélérer d'un coup sans palier intermédiaire si la musique monte doucement.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7447120167823346945",
+      "start": 0,
+      "end": 11.5,
+      "observed": "Coupes franches sans transition sur musique continue : plan d'ouverture de 3 s, plans intermédiaires d'environ 1,5 s, puis accélération finale (0,75 à 1 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

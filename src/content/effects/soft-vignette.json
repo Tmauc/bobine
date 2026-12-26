@@ -1,0 +1,32 @@
+{
+  "slug": "vignettage-doux-peripherique",
+  "type": "effet",
+  "name": "Vignettage doux périphérique",
+  "nameEn": "Soft vignette",
+  "summary": "Les quatre bords et coins du cadre s'assombrissent doucement pour ramener le regard vers le centre.",
+  "when": "Recentrer l'attention sur le sujet sans que l'effet se remarque.",
+  "shooting": "",
+  "steps": [
+    "Page Color : ajoute un dernier nœud en bout d'arbre nodal.",
+    "Ajoute une Power Window circulaire, agrandis-la et clique sur l'icône pour l'inverser.",
+    "Augmente fortement Softness pour éviter tout bord visible.",
+    "Baisse légèrement Gain ou Gamma (de 0,05 à 0,15 selon le plan)."
+  ],
+  "avoid": "Créer des coins noirs trop marqués qui forment un cercle visible.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "tarantinho_",
+      "url": "https://www.tiktok.com/@tarantinho_/video/7449482432492899606",
+      "start": 0,
+      "end": 6.9,
+      "observed": "Assombrissement progressif et discret des quatre coins et bords du cadre, concentrant naturellement le regard vers le centre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

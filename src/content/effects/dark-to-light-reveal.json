@@ -1,0 +1,33 @@
+{
+  "slug": "ouverture-par-montee-de-luminosite",
+  "type": "ouverture",
+  "name": "Ouverture par montée de luminosité",
+  "nameEn": "Dark-to-light reveal",
+  "summary": "Le premier plan part très sombre puis s'éclaire progressivement sur une seconde et demie jusqu'à une exposition normale.",
+  "when": "Installer une atmosphère calme avant de dévoiler le titre ou le lieu.",
+  "shooting": "L'effet est plus propre si tu filmes une vraie sortie d'ombre vers la lumière.",
+  "steps": [
+    "Page Edit : pose un Adjustment Clip (Effects > Effects) sur V2 au-dessus de la première 1,5 seconde.",
+    "Passe en page Color et sélectionne l'Adjustment Clip.",
+    "Dans le panneau Color Wheels, pose une keyframe sur Lift et Gain vers le bas à l'image 0 (image presque noire).",
+    "Avance à 1,5 s et remets Lift et Gain à leurs valeurs normales (0,00 et 1,00).",
+    "Reviens en Edit pour faire apparaître le titre quand l'image devient lisible."
+  ],
+  "avoid": "Déboucher des noirs trop sombres et faire apparaître du bruit numérique.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
+      "start": 0,
+      "end": 1.5,
+      "observed": "Le premier plan démarre très sombre puis s'éclaire progressivement pendant 1,5 seconde jusqu'à l'apparition nette du titre.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "acceleration-constante",
+  "type": "mouvement",
+  "name": "Accélération constante",
+  "nameEn": "Speed-up / Timelapse",
+  "summary": "Toute la scène défile plus vite que le temps réel, ce qui contracte les déplacements et change le rythme.",
+  "when": "Montrer le passage du temps ou contraster avec des plans en temps réel.",
+  "shooting": "Filme sur trépied ou en plan fixe, ou utilise le mode timelapse de la caméra.",
+  "steps": [
+    "Ouvre la page Edit et fais un clic droit sur le clip à accélérer.",
+    "Choisis Change Clip Speed (ou ouvre Retime Controls avec Ctrl/Cmd+R).",
+    "Fixe une vitesse constante entre 200 % et 800 % selon le rythme voulu.",
+    "Ajuste Retime Process dans Inspector sur Frame Blend ou Optical Flow si l'image saccade."
+  ],
+  "avoid": "Accélérer un plan instable à main levée sans le stabiliser au préalable.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
+      "start": 20,
+      "end": 25,
+      "observed": "Le cinquième plan en plongée verticale montre une foule traversant rapidement un carrefour, clairement accélérée par rapport au rythme temps réel des autres plans.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

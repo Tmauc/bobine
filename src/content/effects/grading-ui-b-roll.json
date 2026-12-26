@@ -1,0 +1,32 @@
+{
+  "slug": "plans-d-interface-d-etalonnage",
+  "type": "structure",
+  "name": "Plans d'interface d'étalonnage",
+  "nameEn": "Grading UI B-Roll",
+  "summary": "Deux ou trois plans montrent directement l'écran du logiciel pendant la retouche des courbes ou des scopes.",
+  "when": "Montrer les coulisses de fabrication d'une image ou d'un étalonnage.",
+  "shooting": "Filme l'écran en léger angle avec un objectif serré, ou capture la session.",
+  "steps": [
+    "Page Color, affiche le scope Waveform, Custom Curves ou Color Warper.",
+    "Enregistre l'écran pendant que tu ajustes lentement un paramètre (ou filme ton écran de biais).",
+    "Page Edit, place deux ou trois segments courts (0,5 à 1,5 s) en fin de séquence ou en insert.",
+    "Pour une capture plate inclinée, incline légèrement le clip dans Fusion avec un nœud Transform ou DVE."
+  ],
+  "avoid": "Laisser l'interface trop loin ou bouger la souris de façon nerveuse.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "frames.ap",
+      "url": "https://www.tiktok.com/@frames.ap/video/7433921308812954902",
+      "start": 6.5,
+      "end": 9.5,
+      "observed": "Après le diaphragme, trois plans montrent directement l'écran du logiciel : scope Waveform, courbe Custom Curves puis toile Color Warper manipulée au curseur.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

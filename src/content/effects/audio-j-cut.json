@@ -1,0 +1,48 @@
+{
+  "slug": "coupe-en-j",
+  "type": "son",
+  "name": "Coupe en J",
+  "nameEn": "Audio J-Cut",
+  "summary": "Le son ou la musique du plan suivant démarre juste avant la coupe visuelle pour annoncer le changement de scène.",
+  "when": "Lier deux lieux différents ou lancer la musique avant le changement d'image.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, désactive le lien audio/vidéo du plan suivant (Ctrl/Cmd+Shift+L ou Alt+clic sur l'audio).",
+    "Tire le bord gauche du clip audio vers la gauche de 10 à 48 images (0,5 à 2 s) sous le plan précédent.",
+    "Si besoin, place le clip audio sur une piste libre en dessous pour ne pas écraser le son précédent.",
+    "Tire la poignée de fondu d'entrée (Fade Handle) pour adoucir le démarrage."
+  ],
+  "avoid": "Faire démarrer le son trop tôt quand il ne correspond pas au contexte visuel.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
+      "start": 12,
+      "end": 15,
+      "observed": "Sur la timeline, le clip de crépitement (Fire crackle sur A3) démarre sous le plan précédent avant la coupe franche vers l'image du feu.",
+      "confident": true
+    },
+    {
+      "author": "jondrafilms",
+      "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
+      "start": 3.5,
+      "end": 4.2,
+      "observed": "La piste musicale rythmée démarre environ 0,5 s avant la coupe visuelle (vers 3.5 s, juste après la dernière réplique) et explose exactement à l'entrée du plan suivant à 4.0 s.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7416833248078105863",
+      "start": 0,
+      "end": 4.7,
+      "observed": "Whoosh et montée sonore sur l'ouverture rapide, cri d'oiseau calé sur le plan animalier, puis sonnerie de réveil démarrant sur l'extérieur avant de couper vers la chambre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

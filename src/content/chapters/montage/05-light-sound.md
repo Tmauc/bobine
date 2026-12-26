@@ -1,0 +1,77 @@
+---
+title: "Lumière et prise de son"
+description: "## Lire la lumière"
+slug: "lumiere-et-prise-de-son"
+guide: "editing"
+track: "Tourner"
+order: 5
+level: 1
+updated: "2026-12-26"
+---
+
+## Lire la lumière
+
+Quatre questions avant d'allumer quoi que ce soit : d'où vient-elle, est-elle dure ou douce, quelle est sa couleur, combien y en a-t-il ? Ce chapitre est du savoir général, sauf sources indiquées.
+
+- **Lumière dure** (hard light) : source petite ou lointaine, ombres nettes. Soleil de midi, ampoule nue.
+- **Lumière douce** (soft light) : source grande et proche, ombres progressives. Fenêtre, ciel couvert, boîte à lumière.
+- **Température** : chaude (orangée) ou froide (bleue). Mélanger les deux peut être beau, à condition de le choisir.
+- **Heure dorée** (golden hour) : juste après le lever et avant le coucher du soleil, lumière basse et chaude.
+- **Heure bleue** (blue hour) : juste avant le lever et après le coucher, idéale pour les enseignes.
+
+## Éclairage trois points (three-point lighting)
+
+![Éclairage trois points vu de dessus](diagram:three-point)
+
+- **Principale** (key light) : à environ 45° sur le côté et un peu au-dessus. Elle modèle le visage.
+- **Débouchage** (fill light) : de l'autre côté, plus faible. Un mur blanc ou un carton suffit.
+- **Contre** (back / rim light) : derrière, il détache la personne du fond. Jack le garde à faible intensité. [Jack 8:00](https://youtu.be/qiBQVITBY-c?t=480) Démonstration avec un tube LED puis le soleil : [TikTok @justdodani](https://www.tiktok.com/@justdodani/video/7449076526307364118)
+
+**Avec une seule source** : place la personne à 45° d'une fenêtre, éteins le plafonnier, pose un carton blanc du côté sombre.
+
+- **Rapport de contraste** (key-to-fill ratio) : plus le côté sombre est sombre, plus l'image est dramatique.
+- **Lumière motivée** (motivated light) : la lumière ajoutée semble venir d'une source visible, une lampe ou une fenêtre.
+- **Erreur fréquente** : le plafonnier seul, qui creuse les yeux.
+
+### Plein soleil
+Mets le soleil dans le dos ou sur le côté, expose pour le visage si le ciel n'est pas important, ou cherche une ombre claire.
+
+### La nuit
+Rapproche-toi des vitrines et des enseignes. Mieux vaut un visage éclairé par une vitrine dans un cadre sombre qu'une image entière éclaircie et bruitée.
+
+## Prise de son
+
+Le spectateur pardonne une image imparfaite, rarement une voix incompréhensible.
+
+| Micro | Anglais | Fort | Faible |
+|---|---|---|---|
+| Cravate | Lavalier | Voix constante, mains libres | Frottements, vent |
+| Directionnel | Shotgun | Naturel, hors champ | Doit être proche et bien orienté |
+| Enregistreur | Field recorder | Ambiances, secours | À synchroniser |
+| Micro intégré | On-board | Référence, ambiance | Loin de la voix |
+
+- **Distance** : c'est le réglage le plus important. Un micro ordinaire à 20 cm bat un bon micro à 2 m.
+- **Niveau** : vise des pointes autour de −12 dBFS. Au-dessus de 0, le son **sature** (clipping) et ne se répare pas bien.
+- **Vent** : bonnette à poils dehors, toujours.
+- **Contrôle** : écoute au casque avant la prise.
+- **Vêtements** : fixe le micro-cravate sur un tissu qui ne frotte pas.
+
+### Son seul du lieu (room tone, wild track)
+Trente secondes de silence du lieu, sans parler ni bouger. Ce son comble les trous entre deux phrases et rend les coupes invisibles.
+
+### Sons à ramener
+Pas, porte, moteur, annonce, vaisselle, eau, foule, déclic. Enregistre-les de près, séparément : ils serviront de bruitages. Principe des trois couches : [TikTok @ckstudiio](https://www.tiktok.com/@ckstudiio/video/7438672799604100398)
+
+### Double système
+Son enregistré à part. Fais un **clap**, même avec les mains, pour synchroniser. Resolve peut aussi aligner par la forme d'onde.
+
+## Parler à la caméra
+
+- Prépare des **points**, pas un texte à réciter. [Jack 11:20](https://youtu.be/qiBQVITBY-c?t=680)
+- Si tu bafouilles, laisse tourner et reprends la phrase avec **le même ton et la même posture** : la coupe passera. [Jack 12:00](https://youtu.be/qiBQVITBY-c?t=720)
+- Tenir un objet dans l'accroche retient mieux l'attention, environ 25 % de plus d'après Jack. C'est son observation, pas une étude. [Jack 14:00](https://youtu.be/wfuzaWH3D8Q?t=840)
+- Regarde l'objectif, pas l'écran.
+
+## Sauvegarde le soir même
+
+Règle **3-2-1** : trois copies, sur deux supports, dont une ailleurs. Ne formate une carte qu'après avoir ouvert plusieurs fichiers copiés.

@@ -1,0 +1,32 @@
+{
+  "slug": "remplacement-de-ciel-par-paliers",
+  "type": "effet",
+  "name": "Remplacement de ciel par paliers",
+  "nameEn": "Multi-state sky replacement",
+  "summary": "Sur un même plan fixe, le ciel change brutalement plusieurs fois de couleur et de nuages sur le rythme.",
+  "when": "Changer l'ambiance lumineuse d'un paysage pour rythmer la séquence.",
+  "shooting": "Privilégie un plan fixe avec un horizon net et dégagé.",
+  "steps": [
+    "Page Edit : place ton plan principal sur V2 et les ciels de remplacement sur V1.",
+    "Coupe les clips de V1 en coupes franches calées sur la musique.",
+    "Ouvre V2 dans Color et isole le ciel avec Qualifier en mode Luma ou HSL.",
+    "Inverse la sélection pour rendre le ciel transparent et ajuste Softness sur l'horizon."
+  ],
+  "avoid": "Un liseré dur sur l'horizon ou des ciels à l'exposition trop différente.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "scoobafiles",
+      "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
+      "start": 12.83,
+      "end": 14,
+      "observed": "Sur un même plan de montagne fixe, le ciel change brutalement trois fois de teinte et de nuages (pêche, couvert gris-bleu via rectangle central, puis coucher de soleil rouge-bleu).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

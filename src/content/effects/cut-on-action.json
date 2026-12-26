@@ -1,0 +1,98 @@
+{
+  "slug": "raccord-dans-l-action",
+  "type": "transition",
+  "name": "Raccord dans l'action",
+  "nameEn": "Cut on action",
+  "summary": "Un même geste ou mouvement de tête traverse la coupe et se prolonge dans le plan suivant.",
+  "when": "Changer d'angle ou de lieu sans casser la fluidité du mouvement.",
+  "shooting": "Répète le même geste dans le même sens sous deux angles, deux échelles ou deux lieux.",
+  "steps": [
+    "Page Edit : place les deux clips bout à bout dans la même direction de geste.",
+    "Repère l'image où la vitesse du mouvement est maximale sur chaque clip.",
+    "Coupe les deux clips au milieu du geste avec Blade (B).",
+    "Ajuste à l'image près en mode Trim (T) pour que la vitesse s'enchaîne.",
+    "Ajoute un bref son de mouvement sur une piste audio si besoin."
+  ],
+  "avoid": "Laisser le geste se répéter deux fois ou s'inverser après la coupe.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7420024183100362005",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
+      "start": 14,
+      "end": 18.5,
+      "observed": "L'homme ouvre une fenêtre coulissante filmé de dos en silhouette, puis le montage coupe au milieu du geste vers un second angle latéral où il continue de faire coulisser la vitre.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
+      "start": 2.75,
+      "end": 4,
+      "observed": "Un même geste (bras levé) passe d’un plan rapproché (2,75-3,0 s) à un plan plus large (3,75-4,0 s), relié par un bref flou vertical.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
+      "start": 23,
+      "end": 24.2,
+      "observed": "Un plan large suivant un cycliste vers la droite coupe brusquement en gros plan sur ses jambes et son pédalier, conservant exactement la même direction.",
+      "confident": true
+    },
+    {
+      "author": "scoobafiles",
+      "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
+      "start": 4.6,
+      "end": 5,
+      "observed": "Le geste brusque du bras au premier plan traverse le cut : la direction, la vitesse et le flou de mouvement se prolongent exactement dans le nouveau plan.",
+      "confident": true
+    },
+    {
+      "author": "focusvideaste",
+      "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
+      "start": 94.5,
+      "end": 95.8,
+      "observed": "La jeune femme recule et sort du point face à la mer, puis coupe en plein mouvement sur sa tête qui retombe sur l'oreiller du lit avec un bruit sourd.",
+      "confident": true
+    },
+    {
+      "author": "nnghija",
+      "url": "https://www.tiktok.com/@nnghija/video/7437091512577461512",
+      "start": 4.6,
+      "end": 15,
+      "observed": "Sept plans successifs montrent le même cadrage centré où une seconde personne traverse de gauche à droite, saisit la main du sujet et l'entraîne hors champ à chaque coupe.",
+      "confident": true
+    },
+    {
+      "author": "efimmmmmm",
+      "url": "https://www.tiktok.com/@efimmmmmm/video/7451329296133524758",
+      "start": 17.6,
+      "end": 18.2,
+      "observed": "Un plan descendant sur le pas franchissant le seuil coupe directement vers une contre-plongée montant sur un escalier mécanique, prolongeant la dynamique de marche.",
+      "confident": true
+    },
+    {
+      "author": "sarasantiagoa",
+      "url": "https://www.tiktok.com/@sarasantiagoa/video/7541008217623497989",
+      "start": 9,
+      "end": 13,
+      "observed": "Sur les plans rapprochés, la personne regarde ou tourne la tête dans la même direction d'un plan à l'autre malgré le changement de lieu.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

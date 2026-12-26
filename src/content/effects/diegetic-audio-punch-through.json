@@ -1,0 +1,48 @@
+{
+  "slug": "percees-de-son-direct-sur-musique",
+  "type": "son",
+  "name": "Percées de son direct sur musique",
+  "nameEn": "Diegetic Audio Punch-Through",
+  "summary": "De brèves réactions réelles (rires, cris de joie, acclamations) percent ponctuellement par-dessus la musique sans l'interrompre.",
+  "when": "Donner de la vie humaine à un montage musical ou à son final.",
+  "shooting": "Garde le micro caméra actif pour capter les rires et réactions spontanées.",
+  "steps": [
+    "Page Edit, repère et isole uniquement les moments vocaux utiles sur l'audio caméra (A1).",
+    "Coupe tout le reste des bruits parasites autour et ajoute de courts fondus d'entrée/sortie sur ces extraits.",
+    "Sur Fairlight, applique un filtre High Pass / Low Cut sur A1 pour nettoyer le vent.",
+    "Ajoute des keyframes de Volume sur la musique (A2) pour la baisser de 2 à 6 dB sous chaque réaction."
+  ],
+  "avoid": "Oublier de couper le vent ou le bruit de fond autour de l'exclamation.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "lough",
+      "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
+      "start": 2.8,
+      "end": 17.5,
+      "observed": "Des réactions vocales et bruits pris sur le vif (« Hey! Yeah! », cris, rires) percent ponctuellement par-dessus la guitare continue sans couper la musique.",
+      "confident": true
+    },
+    {
+      "author": "jondrafilms",
+      "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
+      "start": 5.4,
+      "end": 8.5,
+      "observed": "Des cris de joie réels captés sur le terrain percent brièvement au-dessus de la musique entraînante (vers 5.5 s et 8.0 s) sans interruption du morceau.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
+      "start": 16.2,
+      "end": 17.8,
+      "observed": "Les acclamations réelles du dernier plan (16.2-17.7 s) se superposent à la fin de la musique avant une coupure sèche au noir à 17.75 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

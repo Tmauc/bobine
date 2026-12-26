@@ -1,0 +1,32 @@
+{
+  "slug": "ouverture-par-fondu-depuis-le-noir",
+  "type": "ouverture",
+  "name": "Ouverture par fondu depuis le noir",
+  "nameEn": "Fade-in from black",
+  "summary": "La vidéo quitte doucement le noir vers un premier plan calme, souvent un gros plan qui s'ouvre à l'image.",
+  "when": "Commencer un récit posé sans brusquer le regard.",
+  "shooting": "Un plan stable ou un gros plan calme (œil qui s'ouvre, détail fixe) fonctionne bien.",
+  "steps": [
+    "Page Edit : place le premier plan calme dès 00:00:00 sur la piste V1.",
+    "Tire la poignée de fondu en haut à gauche du clip (ou pose un Cross Dissolve depuis Effects > Video Transitions).",
+    "Règle la durée du fondu autour de 0,3 à 0,8 seconde selon l'ambiance voulue.",
+    "Tu peux faire la même chose en animant Inspector > Video > Composite > Opacity de 0 à 100."
+  ],
+  "avoid": "Étirer le fondu au-delà d'une seconde sur une vidéo courte.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "bygiuliapaie",
+      "url": "https://www.tiktok.com/@bygiuliapaie/video/7436150834271997240",
+      "start": 0,
+      "end": 1,
+      "observed": "Écran noir suivi d'un fondu vers une paupière fermée en très gros plan qui s'ouvre vers 0,9 s sur le motif central.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

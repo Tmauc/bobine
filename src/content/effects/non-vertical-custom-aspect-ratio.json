@@ -1,0 +1,48 @@
+{
+  "slug": "format-global-4-3-5-4-ou-carre",
+  "type": "cadre",
+  "name": "Format global 4:3, 5:4 ou carré",
+  "nameEn": "Non-vertical custom aspect ratio",
+  "summary": "Toute la vidéo adopte un format compact proche du 4:3, du 5:4 ou du carré 1:1.",
+  "when": "Donner un rendu photo éditorial ou documentaire à toute une vidéo.",
+  "shooting": "Laisse de la marge autour du sujet pour éviter de le couper au recadrage.",
+  "steps": [
+    "Ouvre Project Settings > Master Settings > Timeline resolution.",
+    "Saisis une résolution personnalisée : 1440×1080 (4:3), 1080×864 (5:4) ou 1080×1080 (carré).",
+    "Sinon, garde ta timeline standard et ajoute Timeline > Output Blanking ou Crop Top/Bottom.",
+    "Vérifie le cadrage de chaque plan avec Inspector > Transform > Position et Zoom."
+  ],
+  "avoid": "Mélanger des ratios sans intention claire ou couper le haut des têtes.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "_______mikii",
+      "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
+      "start": 0,
+      "end": 14.5,
+      "observed": "La vidéo entière est cadrée en ratio horizontal compact proche du 4:3 plutôt qu'en 9:16 vertical ou 16:9 large.",
+      "confident": true
+    },
+    {
+      "author": "alone_travell",
+      "url": "https://www.tiktok.com/@alone_travell/video/7455997819980123410",
+      "start": 0,
+      "end": 24.5,
+      "observed": "La vidéo entière adopte un ratio quasi carré légèrement horizontal (proche de 5:4 ou 4:3) plutôt que le 9:16 habituel.",
+      "confident": true
+    },
+    {
+      "author": "andrewiwanicki",
+      "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
+      "start": 0,
+      "end": 12.6,
+      "observed": "L'ensemble de la vidéo est encadré en ratio carré 1:1 au lieu du format vertical 9:16 habituel.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

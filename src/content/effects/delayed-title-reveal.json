@@ -1,0 +1,48 @@
+{
+  "slug": "titre-differe-sur-plan-d-ouverture",
+  "type": "ouverture",
+  "name": "Titre différé sur plan d'ouverture",
+  "nameEn": "Delayed title reveal",
+  "summary": "La vidéo s'ouvre directement sur un plan vivant sans texte, puis un titre apparaît brièvement après un court instant de respiration.",
+  "when": "Laisser le spectateur voir l'image avant d'annoncer le sujet.",
+  "shooting": "Garde un cadrage lisible avec une zone calme pour accueillir le texte.",
+  "steps": [
+    "Page Edit : pose le premier plan vivant dès 00:00:00 sur V1 avec son son naturel sur A1.",
+    "Laisse passer 0,2 à 2 secondes selon le rythme avant de poser un clip Text+ sur V2.",
+    "Si un mot-clé doit surgir plus tard, ajoute un second Text+ décalé sur V3 au moment fort.",
+    "Ajoute un court fondu d'opacité (0,3 à 0,5 s) via les poignées du clip ou Inspector > Opacity."
+  ],
+  "avoid": "Charger l'écran de texte dès la première image ou cacher l'action principale.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
+      "start": 0,
+      "end": 5,
+      "observed": "Un premier plan fixe s’ouvre sans titre pendant 1,75 s sur le son ambiant seul, une enseigne s’allume vers 0,75 s avant l’apparition du titre.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
+      "start": 0,
+      "end": 5.5,
+      "observed": "Plan large fixe d'un couple au bord de l'eau sans texte pendant 0,5 s, puis apparition progressive de la phrase d'accroche et du mot-clé rouge à 4 s.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7436818179562704160",
+      "start": 0,
+      "end": 5,
+      "observed": "La vidéo démarre directement sur un plan vivant (un passant traverse le cadre) sans écran noir ni logo, avec titre incrusté dès 0,2 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

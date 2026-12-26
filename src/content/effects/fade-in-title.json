@@ -1,0 +1,40 @@
+{
+  "slug": "titre-en-fondu-d-opacite",
+  "type": "texte",
+  "name": "Titre en fondu d'opacité",
+  "nameEn": "Fade-In Title",
+  "summary": "Un titre passe progressivement de transparent ou semi-transparent à opaque sur le son, puis reste fixe ou coupe net.",
+  "when": "Faire entrer un titre en douceur sur une voix chantée ou un plan calme.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, place le Text+ sur V2 calé sur l'attaque vocale ou musicale.",
+    "Dans Inspector > Video > Opacity, pose une keyframe à 0 % ou 35 % au début puis une à 100 % après 8 à 12 images.",
+    "Ouvre l'éditeur de courbes du clip pour adoucir l'arrivée de la seconde keyframe.",
+    "Coupe le titre sec à la sortie du plan sans fondu retour."
+  ],
+  "avoid": "Faire un fondu trop lent qui retarde la lecture du premier plan.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455929958720933128",
+      "start": 0,
+      "end": 2,
+      "observed": "Trois lignes blanches empilées annoncent la caméra et l'objectif sur la partie sombre du coteau, apparues en fondu puis coupées au changement de plan.",
+      "confident": true
+    },
+    {
+      "author": "dangleberrries",
+      "url": "https://www.tiktok.com/@dangleberrries/video/7447149671790677256",
+      "start": 0,
+      "end": 1.4,
+      "observed": "Le texte manuscrit jaune « I'M OUT » passe d'une opacité semi-transparente (~35 %) à 0 s à un jaune plein et lumineux à 0,5 s, calé sur la voix chantée.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

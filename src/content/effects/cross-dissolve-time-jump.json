@@ -1,0 +1,32 @@
+{
+  "slug": "fondu-enchaine-sur-plan-fixe",
+  "type": "transition",
+  "name": "Fondu enchaîné sur plan fixe",
+  "nameEn": "Cross dissolve time jump",
+  "summary": "Sur un cadrage fixe, le sujet s'efface en double exposition pour réapparaître plus loin dans l'action.",
+  "when": "Résumer une tâche longue en laissant voir le temps qui passe en douceur.",
+  "shooting": "Filme les étapes sur trépied fixe en verrouillant l'exposition et la mise au point.",
+  "steps": [
+    "Page Edit : coupe les temps morts entre deux moments du même plan fixe.",
+    "Place la transition Cross Dissolve (Effects > Video Transitions) sur la coupe.",
+    "Règle sa durée entre 10 et 18 images selon le rythme souhaité.",
+    "Vérifie l'alignement du décor avec Transform si le trépied a légèrement bougé."
+  ],
+  "avoid": "Appliquer un fondu sur un plan où la caméra bouge, ce qui brouille l'image.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7423060477036547334",
+      "start": 7.3,
+      "end": 7.9,
+      "observed": "Sur un cadrage fixe identique, le sujet en action s'estompe en double exposition pour réapparaître plus loin déjà installé.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

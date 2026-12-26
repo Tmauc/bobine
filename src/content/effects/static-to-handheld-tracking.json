@@ -1,0 +1,32 @@
+{
+  "slug": "rupture-fixe-vers-camera-portee",
+  "type": "mouvement",
+  "name": "Rupture fixe vers caméra portée",
+  "nameEn": "Static to handheld tracking",
+  "summary": "Des plans stables sur trépied précèdent un plan suivi à main levée qui bouge avec le sujet pour changer l'énergie.",
+  "when": "Marquer un changement de rythme ou entrer dans l'action.",
+  "shooting": "Alterne des plans verrouillés sur trépied et un suivi en marchant ou courant derrière le sujet.",
+  "steps": [
+    "Ouvre la page Edit et place des plans fixes bien cadrés avant la rupture.",
+    "Coupe sèchement sur le plan porté en suivant le temps fort de la musique ou du geste.",
+    "Si le plan suivant est trop stable, anime légèrement Position et Rotation dans Inspector > Transform.",
+    "Découpe le plan porté plus court ou garde le mouvement continu selon le rythme voulu."
+  ],
+  "avoid": "Secouer artificiellement tous les plans du montage, l'image devient fatigante.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
+      "start": 4.8,
+      "end": 7.8,
+      "observed": "Après des plans strictement fixes sur trépied (0,0 à 3,0 s), rupture vers une caméra portée qui suit le sujet en courant avec secousses et inclinaisons.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

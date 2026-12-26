@@ -1,0 +1,40 @@
+{
+  "slug": "incrustation-dans-l-iris",
+  "type": "effet",
+  "name": "Incrustation dans l'iris",
+  "nameEn": "Iris object composite",
+  "summary": "Un objet rond ou un diaphragme d'objectif s'incruste et tourne à l'intérieur de la pupille sur un gros plan.",
+  "when": "Créer une accroche visuelle reliant le regard à un objet clé.",
+  "shooting": "Filme un gros plan net de l'œil bien éclairé et l'objet bien de face.",
+  "steps": [
+    "Page Fusion : ajoute un Tracker sur l'œil pour suivre les micro-mouvements du regard.",
+    "Importe ton objet ou clip de diaphragme et relie-le par Merge au plan de l'œil.",
+    "Découpe l'incrustation avec un masque Ellipse adouci (Soft Edge) calé sur l'iris.",
+    "Passe le Merge en Screen ou Overlay, règle Blend et anime Scale/Rotation si besoin."
+  ],
+  "avoid": "Couvrir les cils ou le reflet blanc de l'œil, ce qui casse le réalisme.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "bygiuliapaie",
+      "url": "https://www.tiktok.com/@bygiuliapaie/video/7436150834271997240",
+      "start": 1,
+      "end": 1.9,
+      "observed": "Un bouchon d'objectif rond est incrusté à l'intérieur de l'iris ouvert, cils et point lumineux visibles par-dessus le bord.",
+      "confident": true
+    },
+    {
+      "author": "jps.visuals",
+      "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
+      "start": 0.6,
+      "end": 1.25,
+      "observed": "Les lamelles dorées d'un diaphragme d'objectif apparaissent et se ferment en rotation directement à l'intérieur de la pupille lors du gros plan initial.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

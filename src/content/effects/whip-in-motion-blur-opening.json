@@ -1,0 +1,41 @@
+{
+  "slug": "flou-directionnel-d-entree",
+  "type": "ouverture",
+  "name": "Flou directionnel d'entrée",
+  "nameEn": "Whip-in motion blur opening",
+  "summary": "La vidéo s'ouvre sur un fort filé latéral flou qui se fige en une image nette en moins d'une demi-seconde.",
+  "when": "Lancer une séquence dynamique dès la première fraction de seconde.",
+  "shooting": "Tu peux aussi amorcer un vrai mouvement latéral rapide au tournage puis stabiliser.",
+  "steps": [
+    "Page Edit : place le premier plan sur V1 (court clip de 5 à 15 images) et ouvre-le dans Fusion.",
+    "Ajoute un nœud Directional Blur puis un nœud Transform entre MediaIn1 et MediaOut1.",
+    "Pose des keyframes sur Length de Directional Blur : valeur élevée (0,08 à 0,15) à l'image 0, puis 0 vers 0,3 à 0,4 s.",
+    "Ajoute un léger décalage horizontal sur Transform Center.X qui revient à 0,5 sur la même durée.",
+    "Dans l'éditeur Spline de Fusion, lisse l'arrivée en Ease Out pour que le plan se fige nettement."
+  ],
+  "avoid": "Laisser le flou trop longtemps, au risque de fatiguer ou masquer l'ouverture.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
+      "start": 0,
+      "end": 0.4,
+      "observed": "La vidéo démarre par un fort filé horizontal flou qui se stabilise brutalement en moins d'une demi-seconde sur le plan large fixe.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
+      "start": 0,
+      "end": 0.3,
+      "observed": "Le premier plan dure environ 0,3 seconde avec un fort flou de mouvement latéral qui lance immédiatement la cadence rapide.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

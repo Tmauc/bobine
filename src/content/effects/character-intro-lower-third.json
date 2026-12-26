@@ -1,0 +1,40 @@
+{
+  "slug": "presentation-de-personne-avec-fleche",
+  "type": "texte",
+  "name": "Présentation de personne avec flèche",
+  "nameEn": "Character Intro Lower-Third",
+  "summary": "Le prénom d'une personne apparaît près d'elle, parfois accompagné d'un rôle court ou d'une flèche dessinée qui la pointe.",
+  "when": "Identifier rapidement les participants d'un vlog ou les membres d'un groupe.",
+  "shooting": "Laisse un peu d'air à côté du visage pour placer le nom.",
+  "steps": [
+    "Sur la page Edit, place un ou deux Text+ près du sujet en alternant gauche et droite selon sa position.",
+    "Ajoute un léger Drop Shadow ou un nœud Soft Glow discret en Fusion pour détacher le nom du fond.",
+    "Pour ajouter une flèche, ouvre le plan dans Fusion et ajoute un nœud Paint en mode Polyline Stroke.",
+    "Dessine la courbe pointant la personne et anime Write On de 0 à 1 sur environ 8 images."
+  ],
+  "avoid": "Poser la flèche sur le visage ou changer de style à chaque personne.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "theanimemen",
+      "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
+      "start": 5,
+      "end": 15,
+      "observed": "Prénom de chaque membre en gros caractères blancs texturés près du sujet sur la carte, alternant gauche ou droite selon la position du personnage.",
+      "confident": true
+    },
+    {
+      "author": "simplyme_t",
+      "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
+      "start": 17.2,
+      "end": 20.7,
+      "observed": "Dans l'avion (17,25 s) puis à l'aéroport (19,25 s), le texte STARRING suivi du prénom apparaît à gauche, accompagné sur le second plan d'une flèche blanche courbe pointant la personne.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

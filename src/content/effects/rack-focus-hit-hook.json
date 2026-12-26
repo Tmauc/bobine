@@ -1,0 +1,32 @@
+{
+  "slug": "bascule-de-point-sur-impact-sonore",
+  "type": "ouverture",
+  "name": "Bascule de point sur impact sonore",
+  "nameEn": "Rack focus hit hook",
+  "summary": "L'image passe d'un premier plan flou à un sujet net pendant qu'un impact sonore coupe un bruit ambiant continu.",
+  "when": "Plonger le spectateur dans l'attention d'un personnage dès le départ.",
+  "shooting": "Réalise une bascule de point (rack focus) manuelle d'un objet proche vers le visage ou le sujet.",
+  "steps": [
+    "Page Edit : place le plan avec bascule de point sur V1 et le son continu (alarme, bourdonnement) dès 00:00:00 sur A1.",
+    "Repère l'image exacte où la mise au point devient nette sur le sujet.",
+    "Pose un son d'impact grave (Hit ou Whoosh) sur A2 à cet instant précis.",
+    "Coupe brutalement la piste A1 pile au moment de l'impact sonore."
+  ],
+  "avoid": "Désynchroniser le coup sonore du moment exact où le point devient net.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "focusvideaste",
+      "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
+      "start": 0,
+      "end": 3.3,
+      "observed": "Image floue sur un téléphone qui sonne, la main éteint l'alarme, un impact sonore coupe le bip et le point devient net sur les yeux qui s'ouvrent.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

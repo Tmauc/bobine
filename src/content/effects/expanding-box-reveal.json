@@ -1,0 +1,32 @@
+{
+  "slug": "ouverture-par-masque-rectangle",
+  "type": "transition",
+  "name": "Ouverture par masque rectangle",
+  "nameEn": "Expanding box reveal",
+  "summary": "Le nouveau plan apparaît dans un petit rectangle puis s'agrandit par paliers secs jusqu'au plein écran.",
+  "when": "Introduire un nouveau lieu ou chapitre avec un rendu graphique net.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place le plan entrant sur V2 au-dessus du plan sortant sur V1.",
+    "Ouvre la page Fusion sur le clip V2 et relie un masque Rectangle à l'entrée bleue de MediaIn.",
+    "Réduis Width et Height au départ pour former un petit cadre centré.",
+    "Anime Width puis Height avec des keyframes espacées jusqu'à 1,0 pour couvrir tout l'écran."
+  ],
+  "avoid": "Faire des paliers irréguliers ou non calés sur le rythme de la musique.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "mikula.thome",
+      "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
+      "start": 2,
+      "end": 2.6,
+      "observed": "Le plan entrant apparaît d'abord dans un petit rectangle, s'étire en colonne verticale puis s'élargit par paliers secs jusqu'au plein écran.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

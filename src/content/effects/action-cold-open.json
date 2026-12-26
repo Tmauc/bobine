@@ -1,0 +1,48 @@
+{
+  "slug": "ouverture-en-pleine-action",
+  "type": "ouverture",
+  "name": "Ouverture en pleine action",
+  "nameEn": "Action cold open",
+  "summary": "La vidéo démarre directement au cœur d'un mouvement ou d'un geste fort, sans fondu, sans titre ni temps mort initial.",
+  "when": "Accrocher dès l'image zéro par l'énergie du geste ou du mouvement.",
+  "shooting": "Lance l'enregistrement quelques secondes avant le geste pour choisir le départ au montage.",
+  "steps": [
+    "Page Edit : pose ton plan d'action sur V1 et avance image par image (flèches gauche/droite).",
+    "Repère l'image exacte où le geste ou le mouvement est déjà lancé.",
+    "Coupe le début statique avec Blade (B) puis supprime-le (Ripple Delete) pour démarrer à 00:00:00.",
+    "Ne mets ni fondu ni carton d'ouverture afin de garder l'élan immédiat."
+  ],
+  "avoid": "Garder quelques secondes statiques ou de préparation avant le mouvement.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "meenmeen_0",
+      "url": "https://www.tiktok.com/@meenmeen_0/video/7576251058603707666",
+      "start": 0,
+      "end": 1,
+      "observed": "Dès la première image, le sujet est déjà en l'air en train de sauter dans le cadre avant de se figer complètement au bout d'une seconde.",
+      "confident": true
+    },
+    {
+      "author": "andrewiwanicki",
+      "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
+      "start": 0,
+      "end": 1.8,
+      "observed": "La vidéo démarre directement sur un mouvement clair (bascule en arrière bras écartés) filmé en plan large fixe sans texte ni introduction.",
+      "confident": true
+    },
+    {
+      "author": "mmpluie",
+      "url": "https://www.tiktok.com/@mmpluie/video/7572662554644860181",
+      "start": 0,
+      "end": 2,
+      "observed": "La vidéo démarre directement en mouvement sur le sujet de dos, sans fondu ni texte, le premier plan masquant encore totalement l'arrière-plan.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

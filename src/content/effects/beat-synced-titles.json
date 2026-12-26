@@ -1,0 +1,40 @@
+{
+  "slug": "titres-cales-sur-la-musique",
+  "type": "son",
+  "name": "Titres calés sur la musique",
+  "nameEn": "Beat-Synced Titles",
+  "summary": "Chaque mot ou groupe de mots apparaît à l'écran exactement sur une note ou une frappe musicale, puis cède la place aux plans.",
+  "when": "Accrocher le regard dès le générique d'une vidéo musicale.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, affiche la forme d'onde de la piste audio sur A1 et pose un marqueur (M) sur chaque note ou impact.",
+    "Active Snapping (N) puis place chaque clip Text+ sur V2 en alignant son début sur un marqueur.",
+    "Prolonge ou coupe les clips Text+ sur le marqueur de sortie du titre.",
+    "Aligne le premier plan vidéo suivant pile sur le marqueur du drop."
+  ],
+  "avoid": "Mettre trop de mots sur un rythme très rapide qui empêche la lecture.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
+      "start": 0.13,
+      "end": 10.5,
+      "observed": "Chaque mot entre sur une note de piano isolée en intro, le drop lourd à 10,0 s déclenche aussitôt la bascule vers les coupes rapides.",
+      "confident": true
+    },
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
+      "start": 0,
+      "end": 15.5,
+      "observed": "L'entrée de chaque mot du titre tombe sur les attaques de cuivres, puis la sortie du titre et les transitions suivent la pulsation du morceau.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

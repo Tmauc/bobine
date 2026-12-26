@@ -1,0 +1,40 @@
+{
+  "slug": "alignement-du-sujet-sur-reperes",
+  "type": "cadre",
+  "name": "Alignement du sujet sur repères",
+  "nameEn": "Center-weighted eye-trace",
+  "summary": "D'un plan court à l'autre, ou entre plusieurs bandes, le sujet et l'horizon restent au même repère.",
+  "when": "Garder lisibles des coupes rapides ou aligner une grille multi-écrans.",
+  "shooting": "Garde une hauteur d'horizon et une position de sujet régulières entre les plans.",
+  "steps": [
+    "Page Edit : affiche les repères via View > Safe Area ou une grille de référence.",
+    "Sur chaque clip, ajuste Inspector > Transform > Position X et Y pour aligner yeux ou horizon.",
+    "Augmente légèrement Zoom si un décalage laisse apparaître un bord noir.",
+    "Relis en continu pour vérifier que l'œil ne saute pas d'un coin à l'autre."
+  ],
+  "avoid": "Zoomer au-delà de 1,3 et dégrader la netteté pour rattraper un cadrage.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7456237750350531858",
+      "start": 1.3,
+      "end": 4.1,
+      "observed": "Malgré des coupes très rapides de 0,2-0,3 seconde, chaque silhouette sombre reste exactement au centre du cadre, évitant au regard de chercher le sujet d'un plan à l'autre.",
+      "confident": true
+    },
+    {
+      "author": "kirtcollin",
+      "url": "https://www.tiktok.com/@kirtcollin/video/7457314575596260615",
+      "start": 0,
+      "end": 11,
+      "observed": "Dans chacune des 10 bandes, l'horizon est à la même hauteur relative et le sujet principal est parfaitement centré à échelle proche.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

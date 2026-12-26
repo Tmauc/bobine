@@ -1,0 +1,41 @@
+{
+  "slug": "revelation-camera-acceleree",
+  "type": "ouverture",
+  "name": "Révélation caméra accélérée",
+  "nameEn": "Tilt-up speed-ramp reveal",
+  "summary": "Un mouvement caméra de révélation, redressé depuis le sol ou reculant d'un miroir, est accéléré pour découvrir vivement le décor.",
+  "when": "Ouvrir une scène de rue ou de vlog avec une transition fluide.",
+  "shooting": "Filme en redressant régulièrement depuis le sol ou en reculant face à un miroir avec un geste fluide.",
+  "steps": [
+    "Page Edit : fais un clic droit sur le clip et active Retime Controls.",
+    "Ajoute un point de vitesse (Add Speed Point) juste avant et juste après le redressement ou le recul.",
+    "Monte le segment intermédiaire à 200 % ou 300 % pour accélérer la révélation.",
+    "Coupe à l'endroit où le mouvement ralentit ou atteint son pic d'élan.",
+    "Pour lisser le rendu, active Inspector > Retime and Scaling > Retime Process sur Optical Flow."
+  ],
+  "avoid": "Accélérer un plan déjà instable sans vérifier les saccades.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
+      "start": 0,
+      "end": 1.3,
+      "observed": "La vidéo démarre caméra vers les pieds qui marchent sur un sol sombre, puis se redresse fluidement pour dévoiler une rue illuminée de néons sous un titre centré.",
+      "confident": true
+    },
+    {
+      "author": "alexcisse_",
+      "url": "https://www.tiktok.com/@alexcisse_/video/7421456108402773281",
+      "start": 0,
+      "end": 0.5,
+      "observed": "Ouverture directe sur un gros plan d'objectif reflété dans un miroir, flou puis recul rapide exposant la scène avant la coupe à 0,5 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

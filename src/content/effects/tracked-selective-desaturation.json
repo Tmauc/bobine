@@ -1,0 +1,32 @@
+{
+  "slug": "desaturation-progressive-trackee",
+  "type": "couleur",
+  "name": "Désaturation progressive trackée",
+  "nameEn": "Tracked Selective Desaturation",
+  "summary": "Un seul objet dans le cadre perd progressivement ses couleurs jusqu'au noir et blanc tandis que le décor reste coloré.",
+  "when": "Insister sur un objet précis ou illustrer un souvenir qui s'efface.",
+  "shooting": "Un plan fixe sur trépied rend le suivi du masque plus propre et rapide.",
+  "steps": [
+    "Page Color : ajoute un nœud, ouvre Window et choisis une forme Polygon (courbe) pour entourer l'objet.",
+    "Ouvre Tracker, vérifie que Pan/Tilt/Zoom est coché et clique Track Forward.",
+    "Place la tête de lecture au début de l'effet, clique sur le losange de keyframe sur le nœud dans Keyframes.",
+    "Laisse Saturation à 50 au départ, avance d'une seconde et baisse Saturation à 0."
+  ],
+  "avoid": "Laisser le masque glisser hors de l'objet pendant le mouvement.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
+      "start": 13,
+      "end": 14.8,
+      "observed": "Dans un cadre photo accroché au mur, l'image passe progressivement de teintes chaudes au noir et blanc en une seconde, tandis que l'arrière-plan conserve ses couleurs d'origine.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "texte-incruste-dans-un-reflet",
+  "type": "effet",
+  "name": "Texte incrusté dans un reflet",
+  "nameEn": "Lens reflection composite",
+  "summary": "Un texte ou un motif graphique apparaît en reflet dans un verre de lunettes et suit les mouvements du visage.",
+  "when": "Afficher une idée ou un mot directement dans un reflet.",
+  "shooting": "Filme un gros plan net sur les verres avec assez de contraste pour le suivi.",
+  "steps": [
+    "Page Fusion : ajoute un Planar Tracker sur ton plan pour suivre le verre de lunettes.",
+    "Crée ton Text+ ou ton graphique et relie-le au MediaIn via un nœud Merge.",
+    "Masque le texte avec un nœud Polygon épousant la forme du verre et ajoute un léger Soft Edge.",
+    "Passe le Merge sur Screen ou Multiply, baisse Blend et ajoute un léger flou."
+  ],
+  "avoid": "Un texte trop net et opaque qui fait autocollant posé sur le visage.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "krimium",
+      "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
+      "start": 5.25,
+      "end": 6.6,
+      "observed": "En gros plan sur les lunettes, un quadrillage et les mots « ONE MORE » se reflètent dans le verre et suivent le mouvement du visage, complétés par un texte manuscrit hors verre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

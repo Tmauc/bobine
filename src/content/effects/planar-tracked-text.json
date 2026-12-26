@@ -1,0 +1,33 @@
+{
+  "slug": "texte-suivi-en-perspective",
+  "type": "texte",
+  "name": "Texte suivi en perspective",
+  "nameEn": "Planar Tracked Text",
+  "summary": "Le texte se colle à une surface inclinée, comme une page de carnet, et suit ses mouvements et sa perspective.",
+  "when": "Intégrer une pensée, un titre ou une note dans le décor réel.",
+  "shooting": "Filme une surface plane bien texturée avec des contrastes nets et peu de flou de mouvement.",
+  "steps": [
+    "Ouvre le plan dans la page Fusion et ajoute un nœud Planar Tracker après MediaIn.",
+    "Dessine un contour autour de la surface plane puis lance le suivi avant et arrière.",
+    "Clique sur Create Planar Transform dans l'Inspector du Planar Tracker pour obtenir un nœud de suivi réutilisable.",
+    "Crée un nœud Text+, passe son Merge en mode Multiply et relie-le entre le Planar Transform et MediaIn.",
+    "Si la surface est fixe, remplace le suivi par un nœud Corner Positioner."
+  ],
+  "avoid": "Suivre une surface lisse ou floue qui fait glisser le texte.",
+  "difficulty": 3,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "krimium",
+      "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
+      "start": 1.25,
+      "end": 2.6,
+      "observed": "La phrase manuscrite « I don't think I have it in me. » apparaît mot par mot sur le carnet incliné en épousant exactement sa perspective.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

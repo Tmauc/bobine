@@ -1,0 +1,48 @@
+{
+  "slug": "bandes-horizontales-empilees",
+  "type": "cadre",
+  "name": "Bandes horizontales empilées",
+  "nameEn": "Stacked horizontal split-screen",
+  "summary": "Plusieurs bandes horizontales empilées bord à bord jouent simultanément des plans distincts dans un cadre vertical.",
+  "when": "Afficher plusieurs facettes ou actions simultanées au format vertical.",
+  "shooting": "Filme des plans larges pour garder du sujet après recadrage.",
+  "steps": [
+    "Page Edit : empile tes clips sur les pistes V1 à V3 ou plus selon le nombre.",
+    "Ouvre Inspector > Cropping et rogne Crop Top et Crop Bottom à hauteur égale.",
+    "Ouvre Inspector > Transform et ajuste Position Y pour empiler les bandes bord à bord.",
+    "Ajuste Zoom et Position X pour garder chaque sujet lisible dans sa bande."
+  ],
+  "avoid": "Empiler trop de bandes fines qui rendent les sujets illisibles.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "cinematicmemories",
+      "url": "https://www.tiktok.com/@cinematicmemories/video/7421550360755571998",
+      "start": 0,
+      "end": 6,
+      "observed": "L'écran vertical 9:16 est divisé en trois bandes horizontales empilées bord à bord, diffusant simultanément trois plans urbains nocturnes de mouvement différent sur toute la durée.",
+      "confident": true
+    },
+    {
+      "author": "iam_arthur7",
+      "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
+      "start": 28,
+      "end": 32,
+      "observed": "Trois bandes vidéo horizontales empilées remplissent tout le format vertical 9:16, d'abord sous un grand titre blanc « REAL », puis avec un second trio de plans synchrones.",
+      "confident": true
+    },
+    {
+      "author": "kirtcollin",
+      "url": "https://www.tiktok.com/@kirtcollin/video/7457314575596260615",
+      "start": 0,
+      "end": 11,
+      "observed": "L'image verticale 9:16 est découpée en 10 bandes horizontales empilées bord à bord, jouant simultanément 10 vidéos distinctes.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

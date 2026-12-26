@@ -1,0 +1,40 @@
+{
+  "slug": "double-exposition-en-mode-de-fusion",
+  "type": "effet",
+  "name": "Double exposition en mode de fusion",
+  "nameEn": "Double exposure",
+  "summary": "Un second plan apparaît en transparence par-dessus le premier, ou en série rapide de souvenirs sur un regard.",
+  "when": "Relier deux idées ou évoquer des souvenirs et pensées.",
+  "shooting": "Prévois un bon contraste clair-sombre entre les deux images pour que la fusion reste lisible.",
+  "steps": [
+    "Page Edit : place le plan principal sur V1 et le ou les plans à fondre sur V2.",
+    "Pour une rafale de souvenirs, coupe chaque extrait de V2 entre 2 et 4 images.",
+    "Sélectionne V2, ouvre Inspector > Video > Composite.",
+    "Passe Composite Mode sur Screen, Lighten ou Overlay et règle Opacity entre 45 et 70 %."
+  ],
+  "avoid": "Empiler deux plans très chargés et trop lumineux qui deviennent illisibles.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
+      "start": 6.1,
+      "end": 8.6,
+      "observed": "Deux plans se superposent simultanément : le buste d'un homme de face se fond en transparence par-dessus un hall d'escalier où circulent des passants.",
+      "confident": true
+    },
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7455360727302294806",
+      "start": 5.5,
+      "end": 7,
+      "observed": "Série de plans rapides (0,1 s environ : paysages, silhouettes, mer, étincelles, feu d'artifice) fondus en semi-transparence par-dessus le gros plan fixe des yeux.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

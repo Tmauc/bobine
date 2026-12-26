@@ -1,0 +1,41 @@
+{
+  "slug": "alternance-rapide-papier-et-numerique",
+  "type": "ouverture",
+  "name": "Alternance rapide papier et numérique",
+  "nameEn": "Analog-digital flicker hook",
+  "summary": "Un mot manuscrit sur papier alterne très vite avec sa version tapée à l'écran et un curseur clignotant.",
+  "when": "Annoncer visuellement un sujet mêlant réel, création manuelle et outil numérique.",
+  "shooting": "Écris le mot en grand sur un papier texturé et filme-le bien centré.",
+  "steps": [
+    "Page Edit : place la vidéo ou photo du mot manuscrit sur V1.",
+    "Crée un clip Text+ sur fond noir (Effects > Titles) avec le même mot tapé suivi d'une barre verticale « | ».",
+    "Aligne taille et Position des deux mots via Inspector > Transform.",
+    "Alterne les deux clips toutes les 4 à 6 images en coupes sèches avec Blade (B)."
+  ],
+  "avoid": "Désaligner les deux mots, ce qui casse l'effet de bascule.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7442666794013216055",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "frames.ap",
+      "url": "https://www.tiktok.com/@frames.ap/video/7433921308812954902",
+      "start": 0,
+      "end": 3,
+      "observed": "Clignotement stroboscopique rapide (~0,25 s par plan) entre le mot « CREATE » manuscrit sur papier froissé et « Create| » numérique avec curseur sur fond noir.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

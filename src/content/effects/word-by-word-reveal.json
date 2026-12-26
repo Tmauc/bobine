@@ -1,0 +1,56 @@
+{
+  "slug": "titre-cumulatif-mot-par-mot",
+  "type": "texte",
+  "name": "Titre cumulatif mot par mot",
+  "nameEn": "Word-by-Word Reveal",
+  "summary": "Les mots ou les lignes d'un titre s'ajoutent l'un après l'autre à leur place finale, calés sur la musique.",
+  "when": "Rythmer l'arrivée d'un titre court sur une introduction musicale ou vocale.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, écris d'abord la phrase complète dans Text+ pour figer la position finale de chaque mot.",
+    "Pour éviter tout décalage latéral, duplique le clip dans Fusion et révèle chaque mot avec un masque Rectangle animé en coupe sèche.",
+    "Pour des lignes empilées, place un Text+ par ligne sur V2 à V4 et décale leurs points d'entrée sur les pics audio.",
+    "Ajoute un léger Drop Shadow si le fond est clair."
+  ],
+  "avoid": "Taper les mots un à un en centré, ce qui décale le texte.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
+      "start": 1.5,
+      "end": 10.3,
+      "observed": "THROUGH MY EYES puis SHOT ON apparaissent mot à mot à leur position finale exacte, sans décalage latéral entre chaque mot ajouté.",
+      "confident": true
+    },
+    {
+      "author": "peace_gates",
+      "url": "https://www.tiktok.com/@peace_gates/video/7448594848635997447",
+      "start": 0,
+      "end": 1.1,
+      "observed": "Les mots s'ajoutent en coupe sèche toutes les ~0,4 s (« 7 », puis « 7 Days », puis « 7 Days In ») sans glissement ni fondu, sur le plan du tramway.",
+      "confident": true
+    },
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
+      "start": 0,
+      "end": 4.45,
+      "observed": "Les quatre mots apparaissent un par un à 0 s, 0,5 s, 0,75 s et 1,25 s, calés sur les accords initiaux avant de disparaître ensemble.",
+      "confident": true
+    },
+    {
+      "author": "matthias.dangl",
+      "url": "https://www.tiktok.com/@matthias.dangl/video/7437574395972914465",
+      "start": 0,
+      "end": 2.9,
+      "observed": "La première ligne reste fixe pendant la rafale d'ouverture, puis le mot principal apparaît dessous lors du blocage à 1,2 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "progression-d-echelle-de-plan",
+  "type": "structure",
+  "name": "Progression d'échelle de plan",
+  "nameEn": "Scale Arc Progression",
+  "summary": "Les cadrages s'enchaînent du large vers le très serré, ou suivent un arc serré-large-serré.",
+  "when": "Guider le regard vers un détail ou construire une montée douce sans effet.",
+  "shooting": "Filme chaque scène sous au moins trois valeurs de plan : large, moyen et détail.",
+  "steps": [
+    "Page Media ou Edit, crée trois Bins : Large, Moyen et Rapproché.",
+    "Classe chaque rush selon la taille du sujet dans le cadre.",
+    "Assemble les clips sur V1 en resserrant graduellement (large → moyen → gros plan) ou en élargissant à nouveau.",
+    "Garde des coupes franches de 2 à 4 s pour rendre la progression lisible."
+  ],
+  "avoid": "Sauter entre deux plans de même échelle très proches (jump cut).",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "kvnramirezz",
+      "url": "https://www.tiktok.com/@kvnramirezz/video/7450564048338390278",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "sarasantiagoa",
+      "url": "https://www.tiktok.com/@sarasantiagoa/video/7541008217623497989",
+      "start": 0,
+      "end": 19.5,
+      "observed": "Les cadrages se resserrent progressivement : en pied (0-4,7 s), mi-corps (4,7-8 s), gros plan visage (8-12 s), puis élargissent à nouveau (12-19,5 s).",
+      "confident": true
+    },
+    {
+      "author": "zidanzul",
+      "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
+      "start": 0,
+      "end": 25.25,
+      "observed": "Huit coupes franches resserrent graduellement le cadre : large (0 s), moyens (4-8,5 s), détails et mains (9-21,5 s), très gros plan (22-25 s), sur 2 à 4 secondes par plan.",
+      "confident": true
+    },
+    {
+      "author": "cam_snaps",
+      "url": "https://www.tiktok.com/@cam_snaps/video/7423650508121967892",
+      "start": 0,
+      "end": 24.6,
+      "observed": "Enchaînement structuré en deux temps (scènes humaines rapprochées puis paysages de plus en plus larges), conclu par un plan large tenu 3 secondes.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "volet-par-masque-suivi",
+  "type": "transition",
+  "name": "Volet par masque suivi",
+  "nameEn": "Foreground mask wipe",
+  "summary": "Un passant ou véhicule traverse l'écran et dévoile progressivement la nouvelle scène juste derrière son contour.",
+  "when": "Révéler un nouveau lieu derrière un mouvement réel sans coupe visible.",
+  "shooting": "Filme un passant ou un véhicule traversant tout le cadre assez près de la caméra.",
+  "steps": [
+    "Page Edit : place le plan B sur V1 et le plan A avec le passant sur V2.",
+    "Aligne le début de la traversée de l'obstacle avec le début de la révélation.",
+    "En page Fusion ou Color (Power Window), trace un masque Polygon le long du bord du passant.",
+    "Monte Soft Edge pour flouter le bord du masque et anime sa position image par image."
+  ],
+  "avoid": "Laisser un bord de masque trop dur ou en retard sur le mouvement de l'obstacle.",
+  "difficulty": 3,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
+      "start": 9,
+      "end": 9.8,
+      "observed": "Une silhouette sombre et floue traverse l'image de part en part devant un premier kiosque rouge et découvre, juste derrière son passage, un second kiosque lumineux avec un autre vendeur.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
+      "start": 9.7,
+      "end": 10.7,
+      "observed": "Un véhicule flou passe en travers du cadre avant de découvrir un nouveau plan d'étal, la coupe exacte reste dissimulée dans le flou de mouvement.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

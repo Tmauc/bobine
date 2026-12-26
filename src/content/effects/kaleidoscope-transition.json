@@ -1,0 +1,32 @@
+{
+  "slug": "transition-kaleidoscope",
+  "type": "transition",
+  "name": "Transition kaléidoscope",
+  "nameEn": "Kaleidoscope transition",
+  "summary": "L'image se divise brièvement en facettes miroirs pivotantes avant de revenir au plan suivant.",
+  "when": "Créer une cassure stylisée ponctuelle entre deux séquences très différentes.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place un Adjustment Clip d'environ 12 images à cheval sur la coupe.",
+    "Ouvre Effects > Open FX et glisse Kaleidoscope sur l'Adjustment Clip.",
+    "Anime l'angle ou la taille des facettes par keyframes avec un pic sur la coupe.",
+    "Reviens à l'image normale (Blend 0) dès l'entrée dans le second plan."
+  ],
+  "avoid": "Répéter cet effet voyant plusieurs fois dans la même vidéo.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "simplyme_t",
+      "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
+      "start": 18.7,
+      "end": 19.2,
+      "observed": "Entre le plan de sieste dans l'avion et le tapis à bagages, l'image se dédouble brièvement en triangles miroirs pivotants (18,75 à 19 s) avant de révéler le plan suivant.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

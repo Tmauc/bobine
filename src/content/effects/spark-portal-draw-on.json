@@ -1,0 +1,32 @@
+{
+  "slug": "anneau-de-particules-incandescentes",
+  "type": "effet",
+  "name": "Anneau de particules incandescentes",
+  "nameEn": "Spark portal draw-on",
+  "summary": "Un anneau lumineux se dessine en cercle derrière le sujet en projetant des étincelles tourbillonnantes.",
+  "when": "Annoncer un portail, une transformation ou une montée de tension.",
+  "shooting": "Prévois un fond plutôt sombre ou contrasté pour que les étincelles ressortent.",
+  "steps": [
+    "Page Fusion : crée un masque Ellipse (Border Width fin) et anime son paramètre Length de 0 à 1.",
+    "Utilise ce cercle comme source d'un nœud pEmitter relié à pTurbulence puis pRender.",
+    "Ajoute un SoftGlow jaune-orange sur le rendu de particules.",
+    "Détoure le sujet avec un masque Polygon animé pour le replacer devant l'anneau."
+  ],
+  "avoid": "Multiplier les particules sans flou ni lueur, ce qui donne un rendu dur.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "falcopunch",
+      "url": "https://www.tiktok.com/@falcopunch/video/7451244446286482710",
+      "start": 13,
+      "end": 14.2,
+      "observed": "Un trait lumineux orangé se dessine rapidement en cercle derrière le sujet, s'épaissit en anneau tourbillonnant chargé d'étincelles, puis s'intensifie juste avant l'explosion.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

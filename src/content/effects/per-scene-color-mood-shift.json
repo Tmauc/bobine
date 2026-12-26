@@ -1,0 +1,81 @@
+{
+  "slug": "bascule-de-palette-par-scene",
+  "type": "couleur",
+  "name": "Bascule de palette par scène",
+  "nameEn": "Per-Scene Color Mood Shift",
+  "summary": "D'une séquence à l'autre, la couleur dominante change franchement entre ambiances froides et chaudes au fil du récit.",
+  "when": "Marquer un changement d'époque, de lieu ou d'émotion sans texte.",
+  "shooting": "Si possible, tourne déjà une scène en lumière chaude et l'autre en lumière froide.",
+  "steps": [
+    "Page Edit : repère les changements de séquence ou place un Adjustment Clip au-dessus de chaque bloc.",
+    "Page Color : tu peux aussi classer les plans par ambiance avec clic droit > Add into a New Group.",
+    "Sur le premier bloc ou groupe (Post-Clip), tire Lift et Gamma vers le bleu-cyan et baisse un peu Saturation.",
+    "Sur le second bloc, réchauffe Temp et Gain vers l'ambre doré avec Primaries > Color Wheels.",
+    "Vérifie l'exposition entre les deux blocs pour que seule la couleur change franchement."
+  ],
+  "avoid": "Changer de palette à chaque plan sans logique narrative.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "kylenutt117",
+      "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
+      "start": 20.7,
+      "end": 31,
+      "observed": "Après une première moitié ambre et dorée (0.0-20.7 s), la coupe bascule durablement vers une teinte froide gris-vert fortement désaturée jusqu'à la fin (20.7-31.0 s).",
+      "confident": true
+    },
+    {
+      "author": "yu_xion",
+      "url": "https://www.tiktok.com/@yu_xion/video/7446018800689892626",
+      "start": 0,
+      "end": 20.5,
+      "observed": "Enchaînement de palettes cohérentes et douces : blanc-bleu froid, ambre doré, bleu profond glacé, puis rose pastel et or chaud, avec noirs légèrement relevés.",
+      "confident": true
+    },
+    {
+      "author": "focusvideaste",
+      "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
+      "start": 4,
+      "end": 99,
+      "observed": "Dominante cyan/bleu sombre sur la routine, le métro, la salle de bain et la mer, opposée à une lumière ambre-orange chaude très marquée sur les scènes du canapé le soir.",
+      "confident": true
+    },
+    {
+      "author": "andrewiwanicki",
+      "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
+      "start": 0,
+      "end": 12.6,
+      "observed": "Les plans alternent des dominantes marquées (vert vif, cyan sombre en silhouette, ocre doré, bleu froid) d'une coupe à l'autre.",
+      "confident": false
+    },
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
+      "start": 0,
+      "end": 12.6,
+      "observed": "La séquence nocturne affiche des ombres bleutées et noirs profonds, tandis que la série suivante bascule vers des tons dorés, ambrés et ensoleillés.",
+      "confident": true
+    },
+    {
+      "author": "efimmmmmm",
+      "url": "https://www.tiktok.com/@efimmmmmm/video/7451329296133524758",
+      "start": 0,
+      "end": 24.5,
+      "observed": "Contraste modéré avec noirs légèrement adoucis, les scènes extérieures basculent vers des ombres bleu-vert froides tandis que l'intérieur conserve des teintes chaudes tamisées.",
+      "confident": true
+    },
+    {
+      "author": "jondrafilms",
+      "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
+      "start": 4,
+      "end": 15.6,
+      "observed": "Opposition nette entre une ouverture nocturne froide (bleu profond et éclairage artificiel jaune, 0.0-4.0 s) et une suite diurne chaude (verts et jaunes dorés saturés, 4.0-15.6 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

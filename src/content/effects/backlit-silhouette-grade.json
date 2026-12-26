@@ -1,0 +1,40 @@
+{
+  "slug": "silhouette-en-contre-jour",
+  "type": "couleur",
+  "name": "Silhouette en contre-jour",
+  "nameEn": "Backlit Silhouette Grade",
+  "summary": "Le sujet apparaît en ombre noire presque pure devant un fond ou un ciel chaud et lumineux.",
+  "when": "Détacher graphiquement un sujet sur un ciel ou une source vive.",
+  "shooting": "Place le sujet dos à la source lumineuse et sous-expose légèrement l'image.",
+  "steps": [
+    "Page Color : crée un nœud et baisse Lift et Shadows dans Primaries > Color Wheels pour noircir le sujet.",
+    "Monte Contrast vers 1.20 à 1.35 et règle Pivot pour garder un bord lumineux fin autour de la silhouette.",
+    "Pousse Gain et Highlights vers l'orange ou l'ambre chaud pour colorer le fond.",
+    "Si le ciel manque de densité, utilise Curves > Hue vs Sat pour renforcer l'orange."
+  ],
+  "avoid": "Écraser les ombres sur une prise éclairée de face.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7440618577637526830",
+      "start": 5,
+      "end": 14.5,
+      "observed": "Sujet en silhouette noire pure devant une demi-lune orange très lumineuse avec un léger contour ambré autour des cheveux.",
+      "confident": true
+    },
+    {
+      "author": "mmpluie",
+      "url": "https://www.tiktok.com/@mmpluie/video/7572662554644860181",
+      "start": 0,
+      "end": 7,
+      "observed": "Le sujet et le toit sont écrasés en noir pur, le premier plan reste froid et désaturé, tandis que le second plan et le ciel saturent en orange doré.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

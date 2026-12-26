@@ -1,0 +1,50 @@
+{
+  "slug": "revelation-par-premier-plan-mobile",
+  "type": "ouverture",
+  "name": "Révélation par premier plan mobile",
+  "nameEn": "Foreground wipe reveal",
+  "summary": "Un véhicule ou un passant traverse tout le cadre au premier plan et dévoile la scène ou le plan suivant.",
+  "when": "Ouvrir un vlog ou relier deux lieux avec un mouvement fluide.",
+  "shooting": "Laisse passer un véhicule, un mur ou une silhouette très près devant la caméra.",
+  "steps": [
+    "Page Edit : pour une version simple, coupe avec Blade (B) quand l'objet remplit presque tout le cadre.",
+    "Pour une fusion masquée, place le plan A sur V2 et le plan B sur V1 sous lui.",
+    "Ouvre le plan A dans la page Fusion et ajoute un nœud Polygon relié à l'entrée masque de MediaIn1.",
+    "Anime la bordure du masque image par image (keyframes) pour suivre le bord de l'objet qui passe, avec Soft Edge léger (0,01 à 0,03).",
+    "Si le mouvement est régulier, tu peux aussi aider le suivi avec Planar Tracker dans Fusion."
+  ],
+  "avoid": "Laisser un masque imprécis ou des bords nets autour du mouvement rapide.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "chet.rocket",
+      "url": "https://www.tiktok.com/@chet.rocket/video/7542961886564764959",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "lough",
+      "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
+      "start": 0,
+      "end": 0.6,
+      "observed": "Un tramway rouge traverse l'image de droite à gauche en premier plan, dévoilant la bannière de l'événement juste avant la coupe franche vers le sac.",
+      "confident": true
+    },
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
+      "start": 8.7,
+      "end": 10,
+      "observed": "Un pilier sombre couvre le bord gauche puis défile pour dévoiler l'allée et les statues, un cadrage similaire réapparaît à 14,7 s avec un tronc à droite.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "indicateur-rec-de-viseur",
+  "type": "effet",
+  "name": "Indicateur REC de viseur",
+  "nameEn": "REC viewfinder overlay",
+  "summary": "Un point rouge et la mention blanche REC restent affichés en haut du cadre comme sur un viseur de caméra.",
+  "when": "Donner une allure vlog ou caméra brute qui unifie plusieurs plans.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : ajoute une Fusion Composition au-dessus de toute la séquence sur V2.",
+    "Dans Fusion, crée un nœud Ellipse rouge et un nœud Text+ blanc écrit REC.",
+    "Assemble-les via Merge puis place l'ensemble en haut à gauche avec Transform.",
+    "Option : anime Blend de l'Ellipse par keyframes pour un clignotement régulier."
+  ],
+  "avoid": "Placer l'indicateur trop gros ou trop près du bord où il sera rogné.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "capcut_huutuyen77",
+      "url": "https://www.tiktok.com/@capcut_huutuyen77/video/7421217853325528327",
+      "start": 4.25,
+      "end": 18.25,
+      "observed": "Un point rouge plein suivi de la mention blanche « REC » reste affiché fixement en haut à gauche sur toute la séquence plein écran, imitant un viseur caméra.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

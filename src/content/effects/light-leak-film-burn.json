@@ -1,0 +1,88 @@
+{
+  "slug": "fuite-de-lumiere-et-brulure-de-pellicule",
+  "type": "transition",
+  "name": "Fuite de lumière et brûlure de pellicule",
+  "nameEn": "Light leak / Film burn",
+  "summary": "Un voile lumineux coloré, parfois bordé de perforations de pellicule, recouvre brièvement la coupe avant de disparaître.",
+  "when": "Séparer deux ambiances avec une touche chaude et organique.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : importe un clip overlay Light Leak ou Film Burn sur fond noir.",
+    "Pose-le sur la piste V2 à cheval sur la coupe ou sur les dernières images.",
+    "Dans Inspector > Composite, passe Composite Mode sur Screen ou Add.",
+    "Ajuste Opacity et durée (6 à 12 images) pour que le pic masque la coupe."
+  ],
+  "avoid": "Laisser l'overlay trop long ou utiliser la même brûlure à chaque coupe.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
+      "start": 2.8,
+      "end": 3.8,
+      "observed": "Un voile lumineux jaune-orangé envahit tout le cadre (pic vers 3,25 s) en masquant le titre d'intro pour découvrir le premier mois.",
+      "confident": true
+    },
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7424298540895178015",
+      "start": 1.7,
+      "end": 15,
+      "observed": "Flashs colorés (vert à 1,7 s, cyan/orange à 5,6 s, orange à perforations à 9,3 s et 14,8 s, or/bleu à 12,7 s) masquant les coupes.",
+      "confident": true
+    },
+    {
+      "author": "simplyme_t",
+      "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
+      "start": 29.6,
+      "end": 30.6,
+      "observed": "Après un zoom avant sur le drapeau japonais, un flash orangé vif avec légère stries horizontales (29,8 à 30,4 s) brûle l'image et débouche sur le selfie au café.",
+      "confident": true
+    },
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
+      "start": 0.7,
+      "end": 1,
+      "observed": "Un flash lumineux rayé et surexposé aux teintes cyan-vert, avec perforations de film visibles sur les deux bords, relie le noir au plan d'avion en 0,3 s.",
+      "confident": true
+    },
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
+      "start": 13.1,
+      "end": 13.5,
+      "observed": "Un voile lumineux bleu-beige balaie l'image finale jusqu'au blanc pur avec perforations de film visibles des deux côtés, faisant écho à la transition d'ouverture.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
+      "start": 14.7,
+      "end": 15.7,
+      "observed": "Un flash blanc plein écran coupe net la scène (14,75 s), suivi d'un voile rose-magenta diffus (15,3 s), un flash ambré apparaît aussi à 17,5 s.",
+      "confident": true
+    },
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
+      "start": 7,
+      "end": 7.3,
+      "observed": "Un éclair jaune-orangé surexpose brutalement l'image au changement de plan avant de revenir à l'exposition normale, un autre voile lumineux vertical coupe le cadre vers 11,8 secondes.",
+      "confident": true
+    },
+    {
+      "author": "jps.visuals",
+      "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
+      "start": 0,
+      "end": 0.25,
+      "observed": "Traînée lumineuse dorée texturée recouvrant brièvement l'image à l'ouverture (0,0 à 0,25 s) et à la toute fin (9,9 à 10,3 s) pour fermer en boucle.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

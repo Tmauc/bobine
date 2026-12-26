@@ -1,0 +1,41 @@
+{
+  "slug": "ouverture-par-geste-declencheur",
+  "type": "ouverture",
+  "name": "Ouverture par geste déclencheur",
+  "nameEn": "Play button intro",
+  "summary": "Un doigt appuie sur le bouton Play d'un écran, le clic lance d'un coup le premier plan et la musique.",
+  "when": "Justifier concrètement le démarrage immédiat de la bande-son.",
+  "shooting": "Filme en gros plan la main appuyant sur le bouton Play avec le son réel.",
+  "steps": [
+    "Page Edit : pose le plan de l'écran sur V1 avec son ambiance réelle sur A1.",
+    "Repère l'image exacte où le doigt touche le bouton Play.",
+    "Coupe avec Blade (B) sur cette image précise pour passer au premier plan du montage.",
+    "Aligne le démarrage exact de la musique sur A2 pile sur cette coupe."
+  ],
+  "avoid": "Décaler la coupe de quelques images par rapport au contact du doigt.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7444890944735857936",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
+      "start": 0,
+      "end": 1.7,
+      "observed": "Un doigt appuie sur le bouton Play d'un lecteur musical sur téléphone, puis l'image coupe franchement à la pression vers le premier plan du montage.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "cartons-duree-et-destination",
+  "type": "ouverture",
+  "name": "Cartons durée et destination",
+  "nameEn": "Travel hook cards",
+  "summary": "Deux premiers plans calés sur la musique affichent d'abord la durée puis le lieu avant que le rythme ne s'accélère.",
+  "when": "Cadrer tout de suite le sujet d'un vlog ou d'un film de voyage.",
+  "shooting": "Prévois un plan large d'ambiance et un portrait ou plan moyen du lieu.",
+  "steps": [
+    "Page Edit : pose deux marqueurs (M) sur la piste audio : fin de la première mesure et départ du rythme.",
+    "Place un plan d'ensemble sur V1 jusqu'au premier marqueur (1 à 1,5 s) avec un Text+ indiquant la durée sur V2.",
+    "Place un second plan plus serré jusqu'au deuxième marqueur (1 à 1,5 s) avec un Text+ indiquant la ville ou le lieu.",
+    "Coupe sec sur la séquence rythmée exactement au deuxième marqueur."
+  ],
+  "avoid": "Encombrer chaque carton avec trop d'informations au lieu d'un seul repère.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "peace_gates",
+      "url": "https://www.tiktok.com/@peace_gates/video/7448594848635997447",
+      "start": 0,
+      "end": 2.6,
+      "observed": "Deux plans d'introduction calés sur la guitare acoustique : durée révélée sur le tramway en approche, puis nom de la ville sur un portrait juste avant l'arrivée du rythme.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

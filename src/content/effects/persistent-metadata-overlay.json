@@ -1,0 +1,56 @@
+{
+  "slug": "metadonnees-et-credits-persistants",
+  "type": "texte",
+  "name": "Métadonnées et crédits persistants",
+  "nameEn": "Persistent Metadata Overlay",
+  "summary": "De petits textes discrets restent affichés aux coins ou aux bords sur tout le montage pour indiquer lieu, matériel ou signature.",
+  "when": "Signer une vidéo, créditer le matériel ou situer le contexte en continu.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, place un ou plusieurs Text+ sur des pistes supérieures étirées sur toute la timeline.",
+    "Choisis une petite police fine et ajoute un léger Drop Shadow pour les fonds lumineux.",
+    "Aligne chaque libellé dans les zones sûres des coins ou des quatre bords.",
+    "Utilise Blade uniquement pour masquer un passage précis ou mettre à jour un nom de lieu."
+  ],
+  "avoid": "Écrire trop gros ou trop près des icônes des réseaux sociaux.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "mariseki",
+      "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
+      "start": 0,
+      "end": 31.8,
+      "observed": "« Japan diaries » reste fixe en bas à droite dès 0,0 s, et « Mt. Tateyama 3015m » apparaît en bas à gauche vers 1,0 s, tous deux jusqu'à la fin.",
+      "confident": true
+    },
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
+      "start": 6.3,
+      "end": 29.5,
+      "observed": "Deux petites lignes centrées en bas indiquent le modèle et le codec sur presque tous les plans étalonnés, absentes durant la démo Log.",
+      "confident": true
+    },
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
+      "start": 0,
+      "end": 63,
+      "observed": "Carton blanc centré en bas durant tout le film : « VISUALS BY » très petit au-dessus de « GEORGE HARPER » en capitales grasses condensées, avec minuscule symbole en exposant.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
+      "start": 2.2,
+      "end": 17,
+      "observed": "Quatre textes fixes encadrent l'image façon viseur (haut, bas, gauche, droite), seule l'étiquette de droite change à chaque nouvelle destination tandis que les autres libellés restent constants.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

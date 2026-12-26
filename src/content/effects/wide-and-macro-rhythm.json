@@ -1,0 +1,40 @@
+{
+  "slug": "alternance-d-echelles-et-d-inserts",
+  "type": "structure",
+  "name": "Alternance d'échelles et d'inserts",
+  "nameEn": "Wide and Macro Rhythm",
+  "summary": "Le montage alterne plans larges de situation, très gros plans d'objets et variations de lumière.",
+  "when": "Dynamiser un récit simple et maintenir l'attention sur des plans courts.",
+  "shooting": "Filme chaque action en plan d'ensemble puis en très gros plan (mains, yeux, objet).",
+  "steps": [
+    "Page Edit, pose d'abord les plans larges d'ancrage sur V1 pour poser le décor.",
+    "Couvre les temps morts ou les gestes avec des inserts serrés (0,6 à 1,5 s) placés sur V1 ou V2.",
+    "Évite de placer deux plans de même échelle ou de même luminosité côte à côte.",
+    "Coupe sur les gestes ou les respirations de la voix pour fluidifier la lecture."
+  ],
+  "avoid": "Accumuler les gros plans sans rappeler où se déroule la scène.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "georgebaker430",
+      "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
+      "start": 0,
+      "end": 19.3,
+      "observed": "Montage rapide alternant plans de situation et très gros plans d'actions (œil, touches, stylo, capuchon, cahier), conclu sur un plan large calme.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
+      "start": 0,
+      "end": 5.8,
+      "observed": "La séquence alterne sans cesse plans larges, gros plans d'objets et portraits, ainsi que scènes nocturnes, crépusculaires, intérieures et diurnes.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

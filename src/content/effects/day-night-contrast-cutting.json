@@ -1,0 +1,32 @@
+{
+  "slug": "alternance-jour-et-nuit",
+  "type": "structure",
+  "name": "Alternance jour et nuit",
+  "nameEn": "Day-Night Contrast Cutting",
+  "summary": "Des plans nocturnes sombres et des plans de jour lumineux alternent presque à chaque coupe.",
+  "when": "Créer un contraste lumineux fort et résumer une journée entière.",
+  "shooting": "Filme le même voyage ou les mêmes lieux de jour comme de nuit.",
+  "steps": [
+    "Page Media ou Edit, trie tes rushes en deux Bins : Jour et Nuit.",
+    "Place des marqueurs (M) sur les temps forts de la piste musicale A1.",
+    "Assemble la timeline en piochant alternativement un clip dans Jour puis un clip dans Nuit.",
+    "Ajuste l'exposition dans la page Color si besoin pour accentuer l'écart clair/sombre."
+  ],
+  "avoid": "Enchaîner des plans gris neutres qui effacent la différence jour/nuit.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "nick.letrong",
+      "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
+      "start": 0,
+      "end": 31.3,
+      "observed": "Le montage alterne presque systématiquement des plans nocturnes sombres à dominante ambre et des plans de jour lumineux cyan-doré, créant un fort contraste lumineux à chaque coupe.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

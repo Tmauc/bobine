@@ -1,0 +1,41 @@
+{
+  "slug": "titre-en-contour-puis-plein",
+  "type": "texte",
+  "name": "Titre en contour puis plein",
+  "nameEn": "Outline-to-Fill Title",
+  "summary": "Les lettres d'un grand titre apparaissent d'abord en simple contour tracé, puis se remplissent d'une couleur pleine.",
+  "when": "Ouvrir une vidéo façon générique de série ou annoncer un lieu.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, place ton Text+ sur V2 puis duplique-le à la suite pour obtenir deux segments identiques.",
+    "Sur le premier segment, ouvre l'onglet Shading et décoche Enabled pour l'élément 1.",
+    "Sélectionne l'élément 2, coche Enabled et règle la couleur et l'épaisseur du contour.",
+    "Laisse le contour 6 à 12 images puis coupe sec vers le segment plein."
+  ],
+  "avoid": "Régler un contour trop épais ou trop fin qui brouille la lecture.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7445359891650268421",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "simplyme_t",
+      "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
+      "start": 0,
+      "end": 3.5,
+      "observed": "Sur le plan d'un train en mouvement, JAPAN puis TOKYO apparaissent en rouge massif centré avec un bref effet de contour tracé (1,25 à 1,75 s), accompagnés du sous-titre EPISODE 1.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

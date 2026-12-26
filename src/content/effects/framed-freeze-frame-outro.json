@@ -1,0 +1,32 @@
+{
+  "slug": "arret-sur-image-de-fin-cadre",
+  "type": "cadre",
+  "name": "Arrêt sur image de fin cadré",
+  "nameEn": "Framed freeze-frame outro",
+  "summary": "La dernière action se fige en image réduite sur fond noir, entourée d'un logo et d'informations de fin.",
+  "when": "Conclure sur un temps fort en laissant lire des infos pratiques.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place la tête de lecture sur la dernière image nette et coupe.",
+    "Fais clic droit sur ce morceau > Change Clip Speed > Freeze Frame.",
+    "Dans Inspector > Transform, réduis Zoom pour dégager des marges noires tout autour.",
+    "Ajoute logo et Text+ avec contour (Shading > Outline) sur environ deux secondes."
+  ],
+  "avoid": "Figer une image floue ou surcharger l'écran de texte trop petit.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "theanimemen",
+      "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
+      "start": 89.5,
+      "end": 92,
+      "observed": "Le saut collectif final se fige, cadré sur fond noir uni, entouré d'un logo stylisé en haut à gauche et des dates/horaires en bas à droite.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "atterrissage-surexpose-en-raccord",
+  "type": "transition",
+  "name": "Atterrissage surexposé en raccord",
+  "nameEn": "Exposure flash match cut",
+  "summary": "Un plan aligné sur le même sujet démarre presque blanc puis redescend vite vers son exposition normale.",
+  "when": "Passer d'une archive ou d'un vieux format vers un plan principal.",
+  "shooting": "Cadre la même silhouette ou architecture au centre des deux plans.",
+  "steps": [
+    "Page Edit : aligne le sujet centré entre le plan A et le plan B via Transform.",
+    "Sélectionne le début du plan B et ouvre la page Color (ou Inspector > Exposure).",
+    "Pose une première keyframe de Gain ou Exposure très haute au début du clip.",
+    "Pose une seconde keyframe 6 à 12 images plus loin pour revenir à l'exposition normale."
+  ],
+  "avoid": "Prolonger la surexposition trop longtemps au point de masquer le sujet.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "lildadong_",
+      "url": "https://www.tiktok.com/@lildadong_/video/7442457202956307730",
+      "start": 11.5,
+      "end": 12.2,
+      "observed": "Un plan caméscope 4:3 d'une tour à travers les arbres coupe exactement dans l'axe vers le plan cinéma 16:9 de la même tour, d'abord surexposé presque blanc avant de descendre vers l'exposition sombre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

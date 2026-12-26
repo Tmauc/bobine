@@ -1,0 +1,48 @@
+{
+  "slug": "incrustation-reaction-face-camera",
+  "type": "cadre",
+  "name": "Incrustation réaction face caméra",
+  "nameEn": "Picture-in-picture reaction",
+  "summary": "Une vidéo source occupe l'écran ou le centre tandis qu'une vignette webcam en haut montre la personne qui commente.",
+  "when": "Commenter ou analyser une vidéo tout en la laissant lisible.",
+  "shooting": "Filme la réaction stable, face caméra, avec un bon micro et une lumière simple.",
+  "steps": [
+    "Page Edit : crée une timeline verticale 1080×1920 et place la vidéo commentée sur V1.",
+    "Place la vidéo face caméra sur V2 au-dessus de la vidéo source.",
+    "Dans Inspector > Transform, réduis Zoom vers 0,45 et monte Position Y vers le haut.",
+    "Ajuste Inspector > Cropping sans couper le visage et garde le bas libre pour les sous-titres."
+  ],
+  "avoid": "Masquer l'action principale de la vidéo source avec la vignette webcam.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
+      "start": 0,
+      "end": 85,
+      "observed": "La vidéo verticale source occupe tout le fond 9:16 tandis qu'une fenêtre horizontale rectangulaire montre le commentateur face caméra en haut au centre pendant toute la durée de la vidéo.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
+      "start": 0,
+      "end": 69.5,
+      "observed": "La vidéo analysée occupe tout l'écran vertical en fond, tandis qu'une vignette rectangulaire en haut centre montre la personne qui commente.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
+      "start": 0,
+      "end": 56.5,
+      "observed": "L'écran vertical 9:16 affiche la webcam du présentateur en haut, la vidéo horizontale analysée au centre, et un espace noir inférieur pour les sous-titres.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

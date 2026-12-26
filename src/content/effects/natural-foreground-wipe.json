@@ -1,0 +1,32 @@
+{
+  "slug": "volet-naturel-de-premier-plan",
+  "type": "mouvement",
+  "name": "Volet naturel de premier plan",
+  "nameEn": "Natural foreground wipe",
+  "summary": "Un obstacle sombre passe devant tout l'objectif pendant un déplacement latéral, créant un balayage qui peut cacher une coupe.",
+  "when": "Cacher un raccord entre deux lieux tout en gardant le rythme.",
+  "shooting": "Filme en déplacement latéral avec un pilier, un mur ou un poteau proche pour traverser tout le cadre.",
+  "steps": [
+    "Ouvre la page Edit et repère l'image exacte où l'obstacle couvre le cadre.",
+    "Coupe le clip à cet instant avec Blade et colle le second plan juste après.",
+    "Si l'obstacle traverse en biais, ajoute un masque animé dans Fusion sur le bord qui passe.",
+    "Harmonise la direction et la vitesse des deux plans autour du raccord."
+  ],
+  "avoid": "Couper quand l'obstacle ne couvre pas le cadre entier, le raccord se voit.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
+      "start": 4.5,
+      "end": 6.2,
+      "observed": "Des piliers métalliques sombres passent rapidement devant l'objectif en premier plan pendant le travelling latéral sur le pont, créant un balayage noir rythmique au milieu du cadre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

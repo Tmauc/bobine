@@ -1,0 +1,40 @@
+{
+  "slug": "montage-rapide-groupe-par-chapitres",
+  "type": "structure",
+  "name": "Montage rapide groupé par chapitres",
+  "nameEn": "Chaptered Rapid Montage",
+  "summary": "Des plans courts calés sur le rythme sont regroupés par séries de trois à cinq par lieu ou étape.",
+  "when": "Rester lisible quand tu as beaucoup de lieux à montrer vite.",
+  "shooting": "Filme plusieurs angles courts pour chaque étape ou lieu.",
+  "steps": [
+    "Page Media ou Edit, crée un Bin par lieu ou chapitre dans le Media Pool.",
+    "Pose des marqueurs rythmiques (M) sur la piste audio A1.",
+    "Monte chaque Bin en un bloc de 3 à 5 plans courts (8 à 24 images chacun) en coupe franche.",
+    "Vérifie que chaque chapitre dure environ 3 à 4 s avant de passer au suivant."
+  ],
+  "avoid": "Mélanger tous les lieux au hasard, ce qui perd le spectateur.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
+      "start": 2.2,
+      "end": 17,
+      "observed": "Environ 25 plans courts (0,3 à 1 s) s'enchaînent en rafale sur le beat, regroupés par séries de 3 à 5 plans par destination.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
+      "start": 2.1,
+      "end": 17.5,
+      "observed": "Des plans courts (0,5 à 1 s) sont regroupés en cinq chapitres successifs d'environ 3 à 4 secondes chacun, avec des coupes sèches calées sur la pulsation du morceau.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

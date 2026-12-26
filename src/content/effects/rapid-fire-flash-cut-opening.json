@@ -1,0 +1,113 @@
+{
+  "slug": "ouverture-rafale-en-coupes-seches",
+  "type": "ouverture",
+  "name": "Ouverture rafale en coupes sèches",
+  "nameEn": "Rapid-fire flash-cut opening",
+  "summary": "Plusieurs plans très courts défilent dès la première image en coupes sèches, avant de laisser place au premier plan posé.",
+  "when": "Montrer la variété du film et retenir l'attention dès la première seconde.",
+  "shooting": "Filme des plans variés (larges, serrés, mouvements clairs) pour éviter la répétition.",
+  "steps": [
+    "Page Edit : sélectionne 4 à 10 plans variés dans le Media Pool et place-les dès 00:00:00 sur V1.",
+    "Coupe chaque clip avec l'outil Blade (B) entre 3 et 10 images (à 24 ou 25 ips).",
+    "Alterner plans larges, serrés et mouvements garde chaque coupe lisible sans transition.",
+    "Place des marqueurs (M) sur la piste audio A1 pour caler les coupes sur le rythme.",
+    "Termine par un plan plus long (1 à 2 s) pour marquer la pause après la rafale."
+  ],
+  "avoid": "Enchaîner trop de plans similaires sans varier l'échelle ni le rythme.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7456237750350531858",
+      "start": 0,
+      "end": 1.3,
+      "observed": "Treize plans différents s'enchaînent en 1,3 seconde (environ 0,1 s par plan, 10 coupes/seconde) dès la première image, sans texte, montrant immédiatement la diversité visuelle du film.",
+      "confident": true
+    },
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7431937808132082976",
+      "start": 0,
+      "end": 2.9,
+      "observed": "Dès 0 s, une dizaine de plans très courts (0,15 à 0,35 s) s'enchaînent en cut sec : préparation, marche, flaque, forêt, vues aériennes, avant la pause titre.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
+      "start": 0,
+      "end": 1.5,
+      "observed": "Sept coupes ultra-rapides (0,12 à 0,25 s chacune) enchaînent des plans clés avant que le premier plan principal ne se pose à 1,5 s.",
+      "confident": true
+    },
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
+      "start": 0,
+      "end": 1,
+      "observed": "Six plans très brefs d'environ 0,16 seconde s'enchaînent dès la première image avant de céder la place à un premier plan posé d'une seconde.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
+      "start": 0,
+      "end": 2,
+      "observed": "Dix plans très courts s'enchaînent en deux secondes environ (0,2 s chacun), mêlant vues aériennes, portraits, drapeau et flou de mouvement, avant de couper net sur un plan large plus calme.",
+      "confident": true
+    },
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7424298540895178015",
+      "start": 0,
+      "end": 2,
+      "observed": "Enchaînement nerveux de très courts plans nocturnes (0,15 à 0,35 s) dès la première image, mêlant bokeh encadré, néons, course floue, reflet et traînée lumineuse verte.",
+      "confident": true
+    },
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
+      "start": 0,
+      "end": 2.2,
+      "observed": "Enchaînement frénétique d'environ 8 micro-plans (0,15 à 0,35 s chacun) mêlant détails rapprochés et plans larges avant le premier plan posé à 2,2 s.",
+      "confident": true
+    },
+    {
+      "author": "matthias.dangl",
+      "url": "https://www.tiktok.com/@matthias.dangl/video/7437574395972914465",
+      "start": 0,
+      "end": 1.2,
+      "observed": "Six plans aériens différents s'enchaînent en 1,2 seconde environ (0,2 s chacun) avant de se bloquer sur un plan large.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
+      "start": 0,
+      "end": 1.5,
+      "observed": "Trois plans très brefs (0,25 à 0,5 s) s’enchaînent dès la première image avec impacts, nappes et transitions floues avant le premier plan tenu.",
+      "confident": true
+    },
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
+      "start": 0,
+      "end": 1.6,
+      "observed": "Enchaînement dès la première image de trois plans brefs en coupes sèches (0,35 s, 0,6 s, 0,6 s) : geste complice, course sur route, puis plan large.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7416833248078105863",
+      "start": 0,
+      "end": 3.3,
+      "observed": "Plan large calme, deux plans courts de 0,4 s, un filé, six plans flash de 0,16 s préfigurant la suite, puis pause de 0,8 s sur un plan large.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

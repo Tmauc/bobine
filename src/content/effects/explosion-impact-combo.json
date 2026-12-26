@@ -1,0 +1,32 @@
+{
+  "slug": "impact-d-explosion-avec-secousse",
+  "type": "effet",
+  "name": "Impact d'explosion avec secousse",
+  "nameEn": "Explosion impact combo",
+  "summary": "Un impact enchaîne flash blanc, explosion incrustée, onde de déformation, inclinaison brusque et tremblement de caméra.",
+  "when": "Ponctuer une collision, une déflagration ou un moment de choc.",
+  "shooting": "Prévois un plan large dégagé avec de la marge autour du cadre pour la secousse.",
+  "steps": [
+    "Page Edit : superpose un clip d'explosion sur fond noir en Composite Mode Screen ou Add.",
+    "Ajoute un flash blanc très court (1 à 3 images) avec un Solid Color en fondu rapide.",
+    "Ouvre dans Fusion pour ajouter un léger Dent ou Displace sphérique sur le point d'impact.",
+    "Termine par un Transform incliné et un modificateur Camera Shake sur 10 à 15 images."
+  ],
+  "avoid": "Garder une secousse continue trop longue qui fatigue et casse la lisibilité.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "falcopunch",
+      "url": "https://www.tiktok.com/@falcopunch/video/7451244446286482710",
+      "start": 14.2,
+      "end": 15.8,
+      "observed": "L'anneau explose en un flash blanc-jaune aveuglant, suivi d'une bulle de distorsion sphérique, de fissures au sol, de braises au premier plan, d'un horizon brusquement incliné et de tremblements.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

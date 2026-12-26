@@ -1,0 +1,114 @@
+{
+  "slug": "sous-titres-dynamiques-courts",
+  "type": "texte",
+  "name": "Sous-titres dynamiques courts",
+  "nameEn": "Dynamic Short Captions",
+  "summary": "Des groupes de un à quatre mots s'affichent sans fond et changent en coupe sèche au rythme de la voix.",
+  "when": "Rendre une voix off ou un face caméra compréhensible sans le son.",
+  "shooting": "Enregistre une voix claire et proche du micro pour faciliter la découpe et la transcription.",
+  "steps": [
+    "Sur la page Edit, lance Timeline > Create Subtitles from Audio en Studio, ou place des clips Text+ manuellement.",
+    "Limite chaque bloc à 1 à 4 mots pour une lecture rapide.",
+    "Désactive l'arrière-plan et active un léger Drop Shadow noir dans l'Inspector pour assurer le contraste.",
+    "Ajuste chaque coupe sur la forme d'onde de la voix sans ajouter de fondu.",
+    "Si la vidéo est tournée de côté dans un format vertical, règle Rotation Angle du texte à l'identique."
+  ],
+  "avoid": "Afficher trop de mots par ligne ou décaler les coupes de la parole.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": true,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "johnbucog_",
+      "url": "https://www.tiktok.com/@johnbucog_/video/7454006352344567045",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7436716967823674680",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "karl_shakur",
+      "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
+      "start": 2.2,
+      "end": 81.2,
+      "observed": "Groupes courts de 1 à 3 mots blancs sans empattement, centrés dans le bas de l'image et remplacés à chaque groupe prononcé.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
+      "start": 4.5,
+      "end": 69.5,
+      "observed": "De courts groupes de 2 à 4 mots apparaissent au tiers inférieur en synchronisation avec la voix, sans fond opaque.",
+      "confident": true
+    },
+    {
+      "author": "dehancer",
+      "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
+      "start": 3.2,
+      "end": 26.8,
+      "observed": "Sous-titres très courts de 1 à 3 mots, coupés net en synchronisation avec la voix off, avec passage occasionnel en majuscules pour accentuer un mot.",
+      "confident": true
+    },
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
+      "start": 4.9,
+      "end": 8.9,
+      "observed": "Des phrases courtes s'affichent au rythme exact des voix chuchotées, apparaissant et disparaissant en coupe sèche, sans fond ni animation.",
+      "confident": true
+    },
+    {
+      "author": "jondrafilms",
+      "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
+      "start": 0.5,
+      "end": 3.9,
+      "observed": "Courtes lignes de dialogue centrées apparaissant sans animation en cut sec sur chaque prise de parole (0.5-1.2 s, 1.7-2.4 s, 3.2-3.9 s), sans fond ni contour épais.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
+      "start": 10,
+      "end": 85,
+      "observed": "Deux à quatre mots blancs s'affichent au centre-bas à chaque phrase du commentateur, se distinguant nettement des sous-titres jaunes d'origine placés juste en dessous.",
+      "confident": true
+    },
+    {
+      "author": "georgebaker430",
+      "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
+      "start": 1,
+      "end": 17.6,
+      "observed": "Courtes séquences de 2 à 4 mots apparaissant en coupe franche au centre de l'image, synchronisées à la voix off.",
+      "confident": true
+    },
+    {
+      "author": "jps.visuals",
+      "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
+      "start": 7.1,
+      "end": 9.7,
+      "observed": "Un mot ou duo de mots apparaît à la fois en jaune centré sur le bas du visage, en coupe sèche calée sur chaque syllabe.",
+      "confident": true
+    },
+    {
+      "author": "michael.abroad",
+      "url": "https://www.tiktok.com/@michael.abroad/video/7449761930706685206",
+      "start": 0.3,
+      "end": 4.7,
+      "observed": "Deux courtes phrases espacées d'une pause sans texte, pivotées à 90 degrés dans le bas du cadre horizontal.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

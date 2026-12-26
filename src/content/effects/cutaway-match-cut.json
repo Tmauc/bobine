@@ -1,0 +1,32 @@
+{
+  "slug": "insert-de-coupe-entre-deux-poses",
+  "type": "transition",
+  "name": "Insert de coupe entre deux poses",
+  "nameEn": "Cutaway match cut",
+  "summary": "Un bref gros plan plein cadre s'intercale entre deux plans fixes identiques où le sujet a changé de place.",
+  "when": "Masquer un saut temporel ou un changement de position de façon naturelle.",
+  "shooting": "Filme les deux poses sur trépied fixe et capte un plan serré plein cadre du décor.",
+  "steps": [
+    "Page Edit : place les deux prises fixes sur V1 à la suite.",
+    "Glisse un insert de coupe d'environ 1 à 2 secondes entre les deux prises.",
+    "Utilise Blade (B) pour coller les entrées et sorties en coupes franches.",
+    "Équilibre le son d'ambiance pour éviter une coupure sèche à l'oreille."
+  ],
+  "avoid": "Choisir un insert sans lien visuel ou sonore avec la scène encadrée.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "michael.abroad",
+      "url": "https://www.tiktok.com/@michael.abroad/video/7449761930706685206",
+      "start": 4.7,
+      "end": 6.8,
+      "observed": "Un gros plan de vague remplissant l'écran sert d'insert entre deux plans fixes identiques où le sujet change de position.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "accroche-vocale-vers-drop-musical",
+  "type": "son",
+  "name": "Accroche vocale vers drop musical",
+  "nameEn": "Voiceover Hook to Beat Drop",
+  "summary": "Une courte phrase en voix off joue sur un fond discret ou montant, puis la musique complète démarre juste après sur la coupe.",
+  "when": "Ouvrir une vidéo avec du sens avant de lancer le rythme musical.",
+  "shooting": "Enregistre la phrase d'accroche proprement avec une légère pause finale.",
+  "steps": [
+    "Page Fairlight, place la voix off sur A1 et la musique sur A2 (avec les ambiances éventuelles sur A3).",
+    "Baisse le volume de A2 sous la voix via des keyframes ou un Fade In progressif.",
+    "Pose un marqueur (M) sur l'attaque du refrain ou du premier temps fort musical.",
+    "Aligne la fin de la réplique juste avant le marqueur et cale la coupe visuelle principale pile dessus.",
+    "Remonte le niveau de la musique à 0 dB et coupe les bruitages d'intro sur le drop."
+  ],
+  "avoid": "Laisser la voix chevaucher le début du chant ou du refrain.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
+      "start": 0,
+      "end": 4.8,
+      "observed": "Des sons ambiants (eau, café) accompagnent une voix grave (« Life is this... I like this ») synchronisée sur les cases et mots, puis une basse électronique démarre à 4,75 s.",
+      "confident": true
+    },
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
+      "start": 0,
+      "end": 7.6,
+      "observed": "Une réplique vocale parlée résonne sur un fond électronique qui monte progressivement, jusqu'à une chute rythmique nette au changement de cadre à 7,4 s.",
+      "confident": true
+    },
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
+      "start": 5.5,
+      "end": 6,
+      "observed": "Une voix off japonaise calme accompagne le zoom satellite, puis un léger souffle précède l'entrée franche de la musique et du chant à la coupe vers le temple.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

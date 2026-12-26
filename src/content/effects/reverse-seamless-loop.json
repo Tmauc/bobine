@@ -1,0 +1,32 @@
+{
+  "slug": "boucle-infinie-par-inversion-video",
+  "type": "structure",
+  "name": "Boucle infinie par inversion vidéo",
+  "nameEn": "Reverse Seamless Loop",
+  "summary": "La fin rejoue à l'envers le tout début du montage pour retomber sans saut sur la première image.",
+  "when": "Supprimer la coupure de fin sur une vidéo courte destinée à tourner en boucle.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, duplique le segment d'ouverture (1 à 1,5 s) et place la copie à la fin de V1.",
+    "Fais un clic droit sur la copie puis ouvre Change Clip Speed.",
+    "Coche Reverse Speed pour inverser le sens de lecture.",
+    "Ajuste la dernière image avec Blade (B) afin qu'elle se raccorde à la première image de la timeline."
+  ],
+  "avoid": "Inverser un plan avec des piétons ou voitures trop visibles en arrière-plan.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
+      "start": 9.2,
+      "end": 10.5,
+      "observed": "Les 1,3 dernières secondes réutilisent les traînées de néon du début puis inversent le mouvement de caméra de la rue jusqu'aux pieds pour retrouver exactement la première image.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

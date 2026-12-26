@@ -1,0 +1,48 @@
+{
+  "slug": "carton-texte-sur-fond-noir",
+  "type": "texte",
+  "name": "Carton texte sur fond noir",
+  "nameEn": "Black Title Card",
+  "summary": "Un écran noir uni affiche un mot, une date ou un nom de chapitre centré, souvent moins d'une seconde.",
+  "when": "Marquer une respiration, lancer un chapitre ou conclure sur une date.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, glisse un Solid Color noir depuis Effects > Generators sur V1.",
+    "Règle sa durée entre 10 et 20 images pour une coupe rapide, ou plus longtemps pour une fin.",
+    "Place un ou deux Text+ centrés sur V2 sans contour ni ombre lourde.",
+    "Duplique le couple V1 et V2 avec Option/Alt + glisser pour créer chaque chapitre."
+  ],
+  "avoid": "Abuser des écrans noirs répétés, ce qui hache le rythme.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "reo_film",
+      "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
+      "start": 2.5,
+      "end": 31,
+      "observed": "Cartes noires minimalistes d'environ 0,5 à 0,8 seconde avant chaque groupe de plans, affichant un nom japonais au-dessus de son équivalent romaji en cut sec.",
+      "confident": true
+    },
+    {
+      "author": "nick.letrong",
+      "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
+      "start": 13.8,
+      "end": 14.2,
+      "observed": "Écran noir pur surgissant 0,4 seconde juste avant le refrain avec deux lignes de texte blanc centrées, en coupe sèche à l'entrée comme à la sortie.",
+      "confident": true
+    },
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7455360727302294806",
+      "start": 11,
+      "end": 14.5,
+      "observed": "Chiffre « 2025 » centré et immobile en orange ambré sur fond noir pur, sans aucun autre élément graphique, pendant que le réveil continue de sonner.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

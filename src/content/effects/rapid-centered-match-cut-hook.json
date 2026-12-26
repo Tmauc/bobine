@@ -1,0 +1,50 @@
+{
+  "slug": "rafale-match-cut-sur-motif-centre",
+  "type": "ouverture",
+  "name": "Rafale match-cut sur motif centré",
+  "nameEn": "Rapid centered match-cut hook",
+  "summary": "Plusieurs plans différents d'un même motif aligné au centre se succèdent en une seconde, créant un effet de battement fluide.",
+  "when": "Installer un rythme hypnotique dès la première seconde sur un thème visuel.",
+  "shooting": "Filme 8 à 12 fois le même motif ou mot bien centré dans le cadre.",
+  "steps": [
+    "Page Edit : place 8 à 12 clips du même motif bout à bout sur V1.",
+    "Active les repères d'écran pour viser le même point central sur chaque plan.",
+    "Dans Inspector > Video > Transform, ajuste Position et Zoom pour superposer les motifs.",
+    "Coupe chaque clip à 2 ou 3 images avec Blade (B), en coupes sèches.",
+    "Ajoute si besoin un léger flou directionnel dans Fusion (Directional Blur) pour lier les coupes."
+  ],
+  "avoid": "Décaler le motif d'un plan à l'autre, ce qui casse l'enchaînement.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "mydirectorsjourney",
+      "url": "https://www.tiktok.com/@mydirectorsjourney/video/7423260372926319905",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7420024183100362005",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "rob.focht",
+      "url": "https://www.tiktok.com/@rob.focht/video/7441110599502794015",
+      "start": 0,
+      "end": 1,
+      "observed": "Dix enseignes « OPEN » différentes s'enchaînent en une seconde (~0,1 s / 3 images chacune), toutes centrées au même point avec un fort flou de mouvement.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

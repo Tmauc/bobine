@@ -1,0 +1,32 @@
+{
+  "slug": "placement-vertical-adaptatif-des-sous-titres",
+  "type": "texte",
+  "name": "Placement vertical adaptatif des sous-titres",
+  "nameEn": "Adaptive Caption Placement",
+  "summary": "Les sous-titres changent de hauteur d'un plan à l'autre pour rester dans les zones vides sans masquer le sujet.",
+  "when": "Adapter des sous-titres sur un montage mêlant plans larges et serrés.",
+  "shooting": "Laisse des zones simples ou calmes dans le cadrage pour poser le texte.",
+  "steps": [
+    "Sur la page Edit, duplique ton modèle Text+ pour chaque segment correspondant à un nouveau cadrage.",
+    "Sélectionne un segment et ouvre Inspector > Video > Transform.",
+    "Ajuste uniquement Position Y pour placer le texte dans le ciel, au centre ou au tiers bas selon l'espace libre.",
+    "Laisse Position X identique pour garder un alignement horizontal cohérent."
+  ],
+  "avoid": "Faire sauter la hauteur à chaque seconde et fatiguer le regard.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
+      "start": 0.5,
+      "end": 31.5,
+      "observed": "Les sous-titres changent de hauteur selon la composition : vers le haut (ciel) sur les plans larges, au centre sur les contre-jours, plus bas (~70 %) sur les plans serrés.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "raccord-derriere-premier-plan-flou",
+  "type": "transition",
+  "name": "Raccord derrière premier plan flou",
+  "nameEn": "Foreground framing cut",
+  "summary": "Plusieurs angles d'une même action s'enchaînent en coupe franche derrière un même obstacle flou devant l'objectif.",
+  "when": "Lier plusieurs valeurs de plan d'une même action avec une unité visuelle.",
+  "shooting": "Place un obstacle (grillage, branche, montant) près de l'objectif sur tous les angles de la scène.",
+  "steps": [
+    "Page Edit : range les différents angles derrière le premier plan sur V1.",
+    "Coupe en franche entre les angles en gardant le sujet dans une zone proche du cadre.",
+    "Ajuste légèrement Position X/Y dans Transform si un saut paraît trop fort."
+  ],
+  "avoid": "Couvrir complètement le sujet ou perdre la lisibilité de l'action.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "lough",
+      "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
+      "start": 14.5,
+      "end": 15.7,
+      "observed": "Trois plans rapides d'un même joueur s'enchaînent derrière un grillage flou : plan large, pieds en mouvement puis profil encadré par deux montants sombres.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

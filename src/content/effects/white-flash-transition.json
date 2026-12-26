@@ -1,0 +1,40 @@
+{
+  "slug": "flash-blanc-surexpose",
+  "type": "transition",
+  "name": "Flash blanc surexposé",
+  "nameEn": "White flash transition",
+  "summary": "Un éclair blanc de quelques images efface la fin du plan pour retomber brutalement sur le suivant.",
+  "when": "Marquer un impact franc entre deux décors ou sur un temps fort musical.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : ouvre Effects > Generators et pose un Solid Color blanc sur V2 à cheval sur la coupe.",
+    "Raccourcis-le à 2 à 6 images centrées exactement sur la jonction.",
+    "Dans Inspector > Composite, choisis Screen ou Add comme Composite Mode.",
+    "Anime Opacity par keyframes : 0 % au début, 100 % sur la coupe, 0 % à la fin."
+  ],
+  "avoid": "Abuser des flashs répétés, pénibles à regarder dans le noir.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "rob.focht",
+      "url": "https://www.tiktok.com/@rob.focht/video/7441110599502794015",
+      "start": 1,
+      "end": 1.2,
+      "observed": "Une brève image quasi blanche surexposée coupe la rafale d'enseignes pour atterrir brutalement sur un plan fixe à 1,1 s.",
+      "confident": true
+    },
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
+      "start": 4.2,
+      "end": 4.5,
+      "observed": "L'image s'efface brutalement en un flash blanc bleuté très lumineux pendant 1 à 2 images (répété aussi à 9,2 s) pour masquer la coupe.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

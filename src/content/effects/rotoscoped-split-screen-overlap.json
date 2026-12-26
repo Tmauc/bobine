@@ -1,0 +1,32 @@
+{
+  "slug": "debordement-de-sujet-en-split-screen",
+  "type": "effet",
+  "name": "Débordement de sujet en split-screen",
+  "nameEn": "Rotoscoped split-screen overlap",
+  "summary": "Un bras, un sac ou un accessoire dépasse de sa bande verticale et recouvre brièvement l'image voisine.",
+  "when": "Casser la rigidité d'un split-screen et ajouter du relief.",
+  "shooting": "Filme le sujet assez loin des bords pour éviter de couper le membre à faire dépasser.",
+  "steps": [
+    "Page Fusion : assemble tes bandes de split-screen avec des nœuds Merge et masques Rectangle.",
+    "Duplique le clip du sujet et relie-le dans un Merge au-dessus des autres bandes.",
+    "Détoure la partie qui dépasse avec un masque Polygon animé image par image.",
+    "Lie sa position X à l'animation de sa bande pour garder le même déplacement."
+  ],
+  "avoid": "Un décalage d'une seule image entre la bande et la partie détourée.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
+      "start": 0,
+      "end": 9,
+      "observed": "Des parties du sujet (sac, bras, appareil photo) dépassent de la bordure verticale de leur bande et recouvrent la scène voisine.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

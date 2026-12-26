@@ -1,0 +1,48 @@
+{
+  "slug": "ouverture-coulisses-vers-resultat",
+  "type": "ouverture",
+  "name": "Ouverture coulisses vers résultat",
+  "nameEn": "Behind-the-scenes reveal",
+  "summary": "Quelques plans bruts montrent la caméra, le trépied ou la mise en place avant de couper sec sur l'image finale soignée.",
+  "when": "Attirer l'attention par le contraste avant-après dans un vlog ou un film photo.",
+  "shooting": "Filme la caméra, son écran et la préparation avec un téléphone ou un second boîtier.",
+  "steps": [
+    "Page Edit : place 1 à 3 plans coulisses (boîtier, écran, trépied) en tête de V1 pendant 3 à 5 secondes.",
+    "Laisse ces plans bruts ou très peu traités pour accentuer l'effet naturel.",
+    "Pose le plan final étalonné juste après, calé sur le premier temps fort musical.",
+    "Coupe sec entre les coulisses et le rendu final sans fondu."
+  ],
+  "avoid": "Étalonner les coulisses comme le rendu final, ce qui efface le contraste.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
+      "start": 0,
+      "end": 3.2,
+      "observed": "La vidéo s'ouvre sur un clip brut filmé au smartphone montrant le trépied et l'auteur se préparant la nuit (0 à 3,2 s), avant de basculer d'un coup sur des images très soignées.",
+      "confident": true
+    },
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7440618577637526830",
+      "start": 0,
+      "end": 5,
+      "observed": "On voit la caméra sur trépied pointée vers la lune, puis le sujet qui pose, avant de révéler le plan téléobjectif final.",
+      "confident": true
+    },
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
+      "start": 0,
+      "end": 6.4,
+      "observed": "Trois plans d'appareil photo (face, macro boîtier, écran arrière) précèdent le premier plan large de la scène finale.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

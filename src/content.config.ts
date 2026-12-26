@@ -4,6 +4,7 @@ import { z } from "astro/zod";
 
 function files(name: string, pattern = "**/*.json") {
   return glob({
+    deferRender: true,
     base: "./src/content/" + name,
     pattern,
     generateId: ({ entry }) => entry.replace(/\.(json|md)$/, ""),

@@ -1,0 +1,72 @@
+{
+  "slug": "plan-fixe-d-ouverture-prolonge",
+  "type": "ouverture",
+  "name": "Plan fixe d'ouverture prolongé",
+  "nameEn": "Establishing holding shot",
+  "summary": "Un seul plan large et stable tient quatre à cinq secondes avec du mouvement interne, laissant respirer la scène.",
+  "when": "Poser le lieu, l'ambiance et un rythme calme avant d'accélérer.",
+  "shooting": "Verrouille un plan large fixe (trépied ou appui) 5 à 8 secondes avec du mouvement dans le cadre.",
+  "steps": [
+    "Page Edit : place un plan large stable en tête de la piste V1, sans transition ni zoom.",
+    "Ajuste sa durée entre 3,5 et 5 secondes selon le phrasé musical.",
+    "Si le cadre bouge légèrement, active Inspector > Video > Stabilization (mode Perspective ou Translation).",
+    "Pose un titre Text+ discret sur V2 dans la zone libre si nécessaire, puis coupe sec sur la suite."
+  ],
+  "avoid": "Choisir un plan totalement figé sans espace libre ni vie à l'image.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "zidanzul",
+      "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
+      "start": 0,
+      "end": 4,
+      "observed": "Un plan large fixe de 4 secondes ouvre la vidéo sans coupe ni mouvement rapide, laissant lire la scène et le titre avant les plans rapprochés.",
+      "confident": true
+    },
+    {
+      "author": "yu_xion",
+      "url": "https://www.tiktok.com/@yu_xion/video/7446018800689892626",
+      "start": 0,
+      "end": 4.1,
+      "observed": "Le premier plan est maintenu 4,1 secondes sans coupe ni effet, avec un grand espace négatif permettant la lecture calme du titre avant l'enchaînement.",
+      "confident": true
+    },
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7447120167823346945",
+      "start": 0,
+      "end": 3,
+      "observed": "Plan large parfaitement symétrique affiché dès la première image, sans noir d'intro, tandis que le titre apparaît doucement.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
+      "start": 0,
+      "end": 4.5,
+      "observed": "La vidéo s'ouvre sur un plan fixe de 4,5 secondes avec trafic traversant et un sujet de dos centré, servant de toile de fond à un titre animé avant la série.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
+      "start": 0,
+      "end": 4.6,
+      "observed": "La vidéo s'ouvre sur un unique plan fixe de 4,6 s où le métro traverse le cadre derrière un bâtiment, laissant la musique poser l'ambiance avant toute coupe.",
+      "confident": true
+    },
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
+      "start": 0,
+      "end": 4.5,
+      "observed": "Un unique plan large fixe dure 4,5 secondes au début pendant que piétons et taxi circulent, servant de toile de fond stable au titre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

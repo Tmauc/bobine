@@ -1,0 +1,40 @@
+{
+  "slug": "raccord-par-vitesse-et-direction",
+  "type": "transition",
+  "name": "Raccord par vitesse et direction",
+  "nameEn": "Motion match cut",
+  "summary": "Deux sujets différents se suivent en coupe sèche avec la même direction et une vitesse proche.",
+  "when": "Garder l'énergie lors d'un saut entre deux scènes sans lien direct.",
+  "shooting": "Filme des sujets mobiles traversant le cadre à vitesse et direction comparables.",
+  "steps": [
+    "Page Edit : place côte à côte deux plans allant dans le même sens de déplacement.",
+    "Ouvre Retime Controls (Cmd/Ctrl+R) sur l'un des clips si les vitesses diffèrent.",
+    "Harmonise la cadence de sortie du plan A et d'entrée du plan B.",
+    "Coupe au moment où l'élan et la zone du cadre se correspondent le mieux."
+  ],
+  "avoid": "Forcer une accélération trop forte qui crée des saccades visibles.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
+      "start": 14.5,
+      "end": 15.4,
+      "observed": "Un taxi jaune filmé en mouvement très rapide avec fort flou latéral coupe directement sur un motard en plein filé latéral à vitesse et direction comparables.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
+      "start": 2.8,
+      "end": 14.5,
+      "observed": "Des plans distincts s'enchaînent par des motifs mobiles proches : envol de pigeons puis mouette (3,3 s), tram latéral puis de face (4,3 s), mouette avant contre-plongée (14,0 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

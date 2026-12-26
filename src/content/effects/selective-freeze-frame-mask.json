@@ -1,0 +1,32 @@
+{
+  "slug": "arret-sur-image-selectif",
+  "type": "effet",
+  "name": "Arrêt sur image sélectif",
+  "nameEn": "Selective freeze-frame mask",
+  "summary": "Un passant reste totalement figé en plein mouvement pendant que le reste de la scène continue d'avancer normalement.",
+  "when": "Isoler un instant poétique ou créer un effet surréaliste simple.",
+  "shooting": "Filme sur trépied fixe en évitant que d'autres personnes passent devant la zone figée.",
+  "steps": [
+    "Page Edit : duplique le clip sur V2 exactement au-dessus de V1.",
+    "Sur V2, fais un clic droit > Change Clip Speed > Freeze Frame à l'instant choisi.",
+    "Ouvre V2 dans Fusion et trace un masque Polygon autour de la personne figée.",
+    "Ajoute un léger Soft Edge pour fondre le contour avec le fond animé de V1."
+  ],
+  "avoid": "Une caméra tenue à la main : l'image figée va dériver par rapport au décor.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "lildadong_",
+      "url": "https://www.tiktok.com/@lildadong_/video/7442457202956307730",
+      "start": 7.25,
+      "end": 10.4,
+      "observed": "Alors que le sujet principal marche vers le fond, un passant sur le côté reste totalement figé en plein pas pendant trois secondes. Le même procédé se répète plus loin à 25,0-29,5 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

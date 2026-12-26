@@ -1,0 +1,41 @@
+{
+  "slug": "nappe-de-tension-etouffee",
+  "type": "son",
+  "name": "Nappe de tension étouffée",
+  "nameEn": "Muffled Low-Pass Bed",
+  "summary": "Un battement de cœur sourd et étouffé rythme un moment de silence avant la bascule émotionnelle.",
+  "when": "Installer une attente intime ou une tension discrète sur un plan sombre.",
+  "shooting": "",
+  "steps": [
+    "Page Fairlight ou Edit, coupe le son d'intro puis place un SFX Heartbeat en boucle sur A1.",
+    "Règle le niveau autour de -10 à -6 dB dans le Mixer.",
+    "Ouvre l'EQ de la piste et active le High Cut (coupe-haut) en le descendant pour étouffer les aigus.",
+    "Anime légèrement le Volume (Inspector > Audio) en montée avant la coupure vers la suite."
+  ],
+  "avoid": "Laisser trop d'aigus, ce qui rend le battement sec et artificiel.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "adamwienckowski_",
+      "url": "https://www.tiktok.com/@adamwienckowski_/video/7420909820779171102",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7455360727302294806",
+      "start": 1.1,
+      "end": 5.5,
+      "observed": "Après le silence brutal suivant l'intro, un battement de cœur sourd et régulier accompagne seul le plan sombre de l'homme éveillé puis le gros plan des yeux.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

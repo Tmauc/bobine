@@ -1,0 +1,58 @@
+{
+  "slug": "zoom-avant-progressif",
+  "type": "mouvement",
+  "name": "Zoom avant progressif",
+  "nameEn": "Slow push-in",
+  "summary": "L'image se rapproche doucement du sujet sur tout le plan pour maintenir l'attention, même sous un texte fixe.",
+  "when": "Soutenir la tension, habiller un carton de fin ou animer un plan fixe.",
+  "shooting": "Laisse un peu de marge autour du sujet, ou filme en 4K pour recadrer sans perte.",
+  "steps": [
+    "Ouvre la page Edit et sélectionne le clip vidéo (pas le calque de titre).",
+    "Dans Inspector > Transform, place une keyframe sur Zoom au début du plan à 1,00.",
+    "Place une deuxième keyframe à la fin du plan entre 1,10 et 1,25.",
+    "Ouvre la courbe des keyframes sur le clip et lisse les points en Ease In/Out.",
+    "Si le rapprochement est rapide, ajoute un léger flou avec Directional Blur dans la page Fusion."
+  ],
+  "avoid": "Zoomer au-delà de 1,35 sur un plan HD ou bouger aussi le titre.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7419015912507968774",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "bygiuliapaie",
+      "url": "https://www.tiktok.com/@bygiuliapaie/video/7436150834271997240",
+      "start": 1,
+      "end": 1.9,
+      "observed": "Léger rapprochement continu sur l'œil ouvert entre 1,0 s et 1,9 s, agrandissant progressivement le bouchon centré avant la coupe.",
+      "confident": false
+    },
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
+      "start": 30.5,
+      "end": 35,
+      "observed": "Le plan d'arrière-plan zoome progressivement sur les lumières entre 30,5 et 35 s alors que le titre central et la signature restent parfaitement immobiles.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
+      "start": 5.5,
+      "end": 9.2,
+      "observed": "Sur la réflexion distordue, l'image se rapproche du duo entre 6,0 et 7,5 s avec un léger flou directionnel de mouvement puis ralentit et se stabilise.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,209 @@
+{
+  "slug": "etalonnage-sarcelle-et-ambre",
+  "type": "couleur",
+  "name": "Étalonnage sarcelle et ambre",
+  "nameEn": "Teal and Orange Grade",
+  "summary": "Les ombres et les ciels virent au bleu-vert froid, tandis que les lumières et la peau restent chaudes et dorées.",
+  "when": "Séparer le sujet du décor et unifier une série de plans.",
+  "shooting": "Privilégie l'heure dorée, l'heure bleue ou des lumières chaudes face à un ciel froid.",
+  "steps": [
+    "Page Color : crée un premier nœud (Alt+S) et équilibre l'exposition et le contraste avec Primaries > Color Wheels (Contrast à 1.1, Pivot à 0.435).",
+    "Crée un second nœud et tire doucement Lift vers le bleu-cyan pour refroidir les ombres.",
+    "Dans le même nœud, pousse Gamma et Gain vers l'ambre ou l'orange chaud sans saturer excessivement.",
+    "Ouvre Curves > Hue vs Hue et décale les bleus du ciel vers le cyan si besoin.",
+    "Dans Curves > Hue vs Sat, baisse ou monte légèrement la saturation des oranges et des bleus pour équilibrer la peau."
+  ],
+  "avoid": "Virer la peau à l'orange ou pousser le cyan dans les blancs.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
+      "start": 0,
+      "end": 21.8,
+      "observed": "Les hautes lumières, ciels de lever/coucher et sables sont réchauffés en ambre doré, tandis que les ciels diurnes, la mer et les ombres tirent vers le cyan/bleu-vert désaturé.",
+      "confident": true
+    },
+    {
+      "author": "krimium",
+      "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
+      "start": 0,
+      "end": 12.5,
+      "observed": "Les ombres et zones secondaires tirent vers le vert-bleu froid (sarcelle) tandis que les lampes, la peau et les hautes lumières tirent vers l'orange chaud.",
+      "confident": true
+    },
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
+      "start": 6.3,
+      "end": 15,
+      "observed": "Ciels crépusculaires et ombres tirent vers le cyan/sarcelle tandis que les sources lumineuses et tons chauds ressortent dorés, avec noirs légèrement denses.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7456237750350531858",
+      "start": 0,
+      "end": 12.4,
+      "observed": "Palette bipolaire saturée opposant des bleus turquoise aquatiques froids et des oranges ambrés ardents, avec des silhouettes rendues quasi noir pur sur les ciels crépusculaires.",
+      "confident": true
+    },
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455929958720933128",
+      "start": 0,
+      "end": 12,
+      "observed": "Palette homogène aux hautes lumières et feuillages dorés contrastant avec un ciel bleu-cyan légèrement désaturé et des ombres denses.",
+      "confident": true
+    },
+    {
+      "author": "urboy.tmycinematic",
+      "url": "https://www.tiktok.com/@urboy.tmycinematic/video/7448047706745900306",
+      "start": 0,
+      "end": 15,
+      "observed": "Teintes dorées et orangées chaudes dans les lumières et ciels couchants, opposées à des ciels cyan/sarcelle et des ombres profondes presque noires en silhouette.",
+      "confident": true
+    },
+    {
+      "author": "kamilsabathy",
+      "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
+      "start": 0,
+      "end": 19.8,
+      "observed": "Les ombres restent denses et légèrement ardoise/froides (plans 1 et 3) ou noires profondes (plans 4-8), tandis que les hautes lumières sont poussées vers l’orange rouge saturé.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
+      "start": 0,
+      "end": 24.8,
+      "observed": "Toute la séquence urbaine unifie ses ciels vers un cyan-vert doux, réchauffe les façades et néons en ambre brun, et assombrit les coins par vignettage.",
+      "confident": true
+    },
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
+      "start": 0,
+      "end": 21.7,
+      "observed": "Les zones froides, l'eau, la neige et les ombres tirent nettement vers le cyan/sarcelle, faisant ressortir intensément les vestes, bois et flammes orange.",
+      "confident": true
+    },
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
+      "start": 0,
+      "end": 18.8,
+      "observed": "Les tons moyens et hautes lumières tirent fortement vers l'ambre chaud, tandis que les zones claires de ciel basculent vers un cyan clair légèrement désaturé.",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
+      "start": 8.8,
+      "end": 21.9,
+      "observed": "Les scènes nocturnes opposent des ombres et ciels bleu-sarcelle profonds à des lumières artificielles chaudes orangées et des néons saturés.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
+      "start": 0,
+      "end": 21.8,
+      "observed": "Signature contrastée chaud/froid : plans diurnes dorés aux ciels cyan, crépuscules aux ombres bleu nuit et ciels magenta-violet très saturés.",
+      "confident": true
+    },
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
+      "start": 1.6,
+      "end": 11,
+      "observed": "Sur les plans crépusculaires (hors insert route 4,2 à 4,7 s), ombres tirées vers un bleu cobalt profond et ciel/reflets saturés en rose-orangé, avec contraste marqué et hautes lumières douces.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
+      "start": 2.1,
+      "end": 17.5,
+      "observed": "Les ombres et ciels gris/bleus tirent vers le cyan/sarcelle tandis que les lumières chaudes, briques, néons et tons de peau sont poussés vers l'orange/ambre riche.",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
+      "start": 3.2,
+      "end": 18.3,
+      "observed": "Après l'accroche terne, les plans alternent ciels bleus profonds nocturnes et couchers de soleil orange saturé, avec contrastes appuyés et éclats solaires marqués (étoiles optiques).",
+      "confident": true
+    },
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
+      "start": 0,
+      "end": 13.1,
+      "observed": "Contraste marqué entre des ombres sombres bleu-sarcelle ou vert froid (pluie, tunnel, crépuscule) et des hautes lumières dorées ou cuivrées sur les nuages et contre-jours.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
+      "start": 0,
+      "end": 20.9,
+      "observed": "Les ciels tirent vers le cyan doux ou crépusculaire, les pierres et peaux restent ambrées chaudes, tandis que les rouges (foulard, tramway, drapeaux) ressortent nettement saturés.",
+      "confident": true
+    },
+    {
+      "author": "cinematicmemories",
+      "url": "https://www.tiktok.com/@cinematicmemories/video/7421550360755571998",
+      "start": 0,
+      "end": 6,
+      "observed": "Les trois plans partagent des ombres froides tirées vers le cyan et le bleu nuit, contrastées par des lumières chaudes ambrées et des noirs denses mais détaillés.",
+      "confident": true
+    },
+    {
+      "author": "garrettholtz",
+      "url": "https://www.tiktok.com/@garrettholtz/video/7428022414279216427",
+      "start": 0,
+      "end": 22.7,
+      "observed": "Les hautes lumières et feuillages tirent vers le jaune doré chaud tandis que les ombres lointaines et le ciel restent bleu-gris froid, avec des noirs profonds.",
+      "confident": true
+    },
+    {
+      "author": "cam_snaps",
+      "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
+      "start": 0,
+      "end": 15.5,
+      "observed": "Les ombres, eaux et zones froides tirent vers le bleu-canard tandis que les soleils rasants, roches et reflets conservent une dominante ambre dorée contrastée.",
+      "confident": true
+    },
+    {
+      "author": "cam_snaps",
+      "url": "https://www.tiktok.com/@cam_snaps/video/7423650508121967892",
+      "start": 0,
+      "end": 24.6,
+      "observed": "Palette harmonisée entre ombres olive-froides et ciels cyan face aux teintes ocre, dorées et rouges saturées des vêtements, drapeaux et couchers de soleil.",
+      "confident": true
+    },
+    {
+      "author": "alexcisse_",
+      "url": "https://www.tiktok.com/@alexcisse_/video/7421456108402773281",
+      "start": 0,
+      "end": 12,
+      "observed": "Dominante chaude ambre/orangée dans les tons moyens et lumières artificielles, ombres très denses parfois teintées vert/froid, fort contraste sur les plans de nuit.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7416833248078105863",
+      "start": 0,
+      "end": 24.5,
+      "observed": "Ombres et ciels tirés vers le cyan-ardoise désaturé, verts virant vers l'ocre, tandis que les rouges et tons chair restent présents et contrastés.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

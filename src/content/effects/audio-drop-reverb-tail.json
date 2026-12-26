@@ -1,0 +1,50 @@
+{
+  "slug": "rupture-musicale-avec-reverbe",
+  "type": "son",
+  "name": "Rupture musicale avec réverbe",
+  "nameEn": "Audio Drop & Reverb Tail",
+  "summary": "La musique ou la montée sonore s'arrête brutalement sur la coupe, mais un écho léger continue à s'éteindre sur le plan calme suivant.",
+  "when": "Passer d'une montée tendue à un moment calme sans coupure trop sèche.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, pose un marqueur (M) sur la coupe qui bascule vers le plan calme.",
+    "Coupe la piste musicale ou le riser exactement sur ce marqueur.",
+    "Ajoute un effet Reverb depuis Effects sur la piste ou sur le bout de clip juste avant la coupe.",
+    "Règle une réverbe courte à moyenne et vérifie qu'elle déborde proprement après la coupe.",
+    "Sur une piste séparée, place un impact grave si besoin ou lance le piano calme juste après."
+  ],
+  "avoid": "Laisser la queue de réverbe trop longue et brouiller le plan suivant.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "multiply.sound",
+      "url": "https://www.tiktok.com/@multiply.sound/video/7437918341232102686",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
+      "start": 0,
+      "end": 2.2,
+      "observed": "La séquence démarre sur une montée sonore nerveuse calée sur les coupes rapides puis bascule brusquement vers un piano calme exactement à l'entrée du plan large des chevaux à 2,0 s.",
+      "confident": false
+    },
+    {
+      "author": "focusvideaste",
+      "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
+      "start": 60,
+      "end": 69.5,
+      "observed": "La musique orchestrale/synthé enfle pendant l'accélération des plans, puis s'arrête net sur un impact grave et métallique à l'apparition du gros plan eyes-closed contre la porte bleue.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "rafale-de-captures-sur-mot-cle",
+  "type": "ouverture",
+  "name": "Rafale de captures sur mot-clé",
+  "nameEn": "Keyword flash intro",
+  "summary": "Des captures d'articles défilent rapidement autour d'un même mot-clé placé au centre, accompagnées d'un léger bruit de papier.",
+  "when": "Introduire un thème ou une enquête par accumulation visuelle sans images filmées.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : importe 8 à 12 captures d'écran contenant le même mot-clé visible.",
+    "Aligne chaque capture sur V1 avec une durée de 2 à 3 images.",
+    "Dans Inspector > Video > Transform, ajuste Position et Zoom pour centrer le mot-clé au même endroit sur chaque image.",
+    "Ajoute sur A1 un bref bruitage de papier ou d'obturateur calé sur la série."
+  ],
+  "avoid": "Mélanger des mots illisibles ou laisser les captures à des tailles inégales.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7455360727302294806",
+      "start": 0,
+      "end": 1.1,
+      "observed": "Défilement ultrarapide d'une dizaine de captures d'articles (environ 0,1 s chacune) contenant toutes le même mot-clé (« dream/dreams »), ponctué d'un bruit sec de balayage.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

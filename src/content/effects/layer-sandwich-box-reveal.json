@@ -1,0 +1,40 @@
+{
+  "slug": "revelation-en-sandwich-derriere-sujet",
+  "type": "effet",
+  "name": "Révélation en sandwich derrière sujet",
+  "nameEn": "Layer-sandwich box reveal",
+  "summary": "Un cadre rectangulaire s'ouvre ou change de scène entre l'ancien fond et le sujet détouré avant de passer plein écran.",
+  "when": "Annoncer la scène suivante avec du relief entre deux plans.",
+  "shooting": "Pour le raccord de silhouette, cadre deux plans alignant le sujet au même endroit.",
+  "steps": [
+    "Page Edit : garde l'ancien fond sur V1, place les nouveaux plans sur V2 et duplique le sujet sur V3.",
+    "Sur V2, réduis la zone visible avec Inspector > Cropping ou un masque Rectangle dans Fusion.",
+    "Sur V3, isole le sujet dans Color avec Magic Mask (Studio).",
+    "Coupe V2 sur le rythme ou anime le masque de V2 pour l'ouvrir en plein écran."
+  ],
+  "avoid": "Enchaîner un détourage instable qui clignote autour des cheveux ou épaules.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": true,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "scoobafiles",
+      "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
+      "start": 15.33,
+      "end": 17,
+      "observed": "Un cadre rectangulaire net plus petit que l'écran glisse entre l'ancien décor et le sujet détouré, faisant défiler plusieurs scènes avant d'ouvrir plein écran (repris à 12,16 s et 19,50 s).",
+      "confident": true
+    },
+    {
+      "author": "mikula.thome",
+      "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
+      "start": 4.6,
+      "end": 5.4,
+      "observed": "Un sujet détouré apparaît net à l'emplacement exact d'une silhouette lointaine, puis un cadre vertical s'ouvre derrière lui pour révéler son décor.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

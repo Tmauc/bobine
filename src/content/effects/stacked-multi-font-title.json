@@ -1,0 +1,80 @@
+{
+  "slug": "titre-empile-multi-polices",
+  "type": "texte",
+  "name": "Titre empilé multi-polices",
+  "nameEn": "Stacked Multi-Font Title",
+  "summary": "Deux ou trois lignes de texte superposées jouent sur la taille, la graisse, la couleur et le mélange de polices.",
+  "when": "Donner une identité claire à un titre d'ouverture, un lieu ou un épisode.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, empile un clip Text+ par ligne sur V2 à V4 pour contrôler chaque style.",
+    "Crée un contraste clair entre un petit surtitre ou sous-titre et un grand mot principal.",
+    "Resserre l'ensemble avec Position Y et joue sur deux couleurs ou deux polices complémentaires.",
+    "Si besoin, anime une entrée courte en Scale ou Position sur 3 à 5 images."
+  ],
+  "avoid": "Empiler deux polices trop proches qui manquent de contraste.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
+      "start": 0,
+      "end": 3.2,
+      "observed": "Titre statique centré sur trois lignes dès la première image, hiérarchisant deux lignes d'introduction blanches au-dessus de l'année géante jaune-citron.",
+      "confident": true
+    },
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
+      "start": 1.5,
+      "end": 3.5,
+      "observed": "Titre composé de trois blocs typographiques contrastés (numéro, titre principal mi-droit mi-italique, sous-titre bilingue) apparaissant et disparaissant en coupe franche.",
+      "confident": true
+    },
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
+      "start": 1.75,
+      "end": 3.75,
+      "observed": "Bloc typographique « VOL. 1 / JAPAN STORIES / TOKYO // 東京 » apparaissant d’un bloc entre 1,70 et 1,80 s et coupé net après 3,70 s, pivoté avec l’image.",
+      "confident": true
+    },
+    {
+      "author": "urboy.tmycinematic",
+      "url": "https://www.tiktok.com/@urboy.tmycinematic/video/7448047706745900306",
+      "start": 0,
+      "end": 1.5,
+      "observed": "Titre centré à deux lignes superposées, complètement immobile pendant le défilement rapide des plans en arrière-plan.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
+      "start": 0.33,
+      "end": 7.6,
+      "observed": "Deux lignes centrées : « X seconds in : » en serif blanc casse de phrase, directement au-dessus de « BANGKOK » en serif rouge vif tout en majuscules.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
+      "start": 3.3,
+      "end": 5,
+      "observed": "Deux mots centrés superposés indiquent le lieu dès que la caméra se stabilise : la ville en petit au-dessus de l'État en très grand et gras.",
+      "confident": true
+    },
+    {
+      "author": "yu_xion",
+      "url": "https://www.tiktok.com/@yu_xion/video/7446018800689892626",
+      "start": 0,
+      "end": 4.1,
+      "observed": "Titre japonais blanc au centre avec sa lecture entre crochets juste dessous et une ligne descriptive anglaise fine alignée sur le bord inférieur du cadre horizontal.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

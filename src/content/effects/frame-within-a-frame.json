@@ -1,0 +1,63 @@
+{
+  "slug": "cadre-dans-le-cadre",
+  "type": "cadre",
+  "name": "Cadre dans le cadre",
+  "nameEn": "Frame within a frame",
+  "summary": "Une ouverture sombre réelle comme une porte, une fenêtre ou une vitre encadre le sujet lumineux au centre.",
+  "when": "Isoler le sujet et donner de la profondeur sans ajouter de graphique.",
+  "shooting": "Place la caméra derrière une ouverture sombre face à un sujet bien éclairé.",
+  "steps": [
+    "Page Edit : utilise Inspector > Transform (Zoom, Position, Rotation Angle) pour redresser les bords du cadre.",
+    "Si tu enchaînes plusieurs plans, aligne la position de l'ouverture d'un plan à l'autre.",
+    "Page Color : ajoute si besoin une Power Window rectangulaire avec Invert activé pour assombrir le contour."
+  ],
+  "avoid": "Un contour plus lumineux que le sujet ou trop de vignettage artificiel.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "meenmeen_0",
+      "url": "https://www.tiktok.com/@meenmeen_0/video/7576251058603707666",
+      "start": 0,
+      "end": 2.2,
+      "observed": "La caméra fixe filme à travers une ouverture rectangulaire sombre qui encadre symétriquement le sujet lumineux au centre, ce même cadre revient de 8,5 s à 14,8 s.",
+      "confident": true
+    },
+    {
+      "author": "maxbotox",
+      "url": "https://www.tiktok.com/@maxbotox/video/7455765936826502422",
+      "start": 8.9,
+      "end": 12.4,
+      "observed": "Le sujet debout au loin est encadré par une fenêtre rectangulaire dans un mur sombre au premier plan, accentuant la profondeur et guidant le regard au centre.",
+      "confident": true
+    },
+    {
+      "author": "mvzfxfilms",
+      "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
+      "start": 14.5,
+      "end": 18.2,
+      "observed": "Quatre plans mobiles consécutifs (0,75 à 1 s chacun) filmés depuis l'intérieur d'un véhicule à travers le même encadrement sombre de vitre rectangulaire.",
+      "confident": true
+    },
+    {
+      "author": "aminohara92",
+      "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
+      "start": 4.5,
+      "end": 14.5,
+      "observed": "Plusieurs plans exploitent des ouvertures sombres (fenêtres, bords d'allée) autour du cadre pour isoler le sujet lumineux en arrière-plan.",
+      "confident": true
+    },
+    {
+      "author": "lough",
+      "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
+      "start": 0.7,
+      "end": 3.4,
+      "observed": "Plusieurs plans filment le sujet à travers une ouverture proche et floue : intérieur de réfrigérateur, coffre de voiture puis vitre latérale.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

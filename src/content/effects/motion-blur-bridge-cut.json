@@ -1,0 +1,48 @@
+{
+  "slug": "pont-par-plan-floute",
+  "type": "transition",
+  "name": "Pont par plan flouté",
+  "nameEn": "Motion-blur bridge cut",
+  "summary": "Un très court plan filmé en vitesse et flou sert de passerelle entre deux plans nets.",
+  "when": "Injecter de la vitesse entre deux lieux éloignés sans plugin de transition.",
+  "shooting": "Filme quelques plans en mouvement rapide (route, fenêtre de train) avec une vitesse d'obturation lente.",
+  "steps": [
+    "Page Edit : place le court clip flou entre le plan A et le plan B sur V1.",
+    "Raccourcis ce plan pont entre 4 et 20 images selon le rythme souhaité.",
+    "Si besoin, accélère-le avec Retime Controls (Cmd/Ctrl+R) pour renforcer le filé.",
+    "Garde le son d'ambiance ou ajoute un léger Whoosh pour lier les trois plans."
+  ],
+  "avoid": "Utiliser un plan pont trop long ou allant dans le sens opposé des autres plans.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "cam_snaps",
+      "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
+      "start": 5.3,
+      "end": 6.9,
+      "observed": "Entre un véhicule filmé de l'extérieur au crépuscule et un plan depuis l'habitacle de jour s'intercale 0,5 s de bitume noir filant à grande vitesse.",
+      "confident": true
+    },
+    {
+      "author": "mvzfxfilms",
+      "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
+      "start": 11.7,
+      "end": 12.5,
+      "observed": "Entre les portes fermées fixes (11,5 s) et le train entrant (12,5 s), un bref plan sombre très flouté horizontalement (0,75 s) injecte de la vitesse dans la coupure.",
+      "confident": true
+    },
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
+      "start": 7.7,
+      "end": 8.2,
+      "observed": "Un insert très bref (~0,25 s) filmé à l'horizontale avec fort flou de vitesse relie le plan fixe du ciel au travelling sur la clôture, dans le même sens de déplacement.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

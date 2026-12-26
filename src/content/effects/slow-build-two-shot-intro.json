@@ -1,0 +1,40 @@
+{
+  "slug": "introduction-lente-en-deux-plans-longs",
+  "type": "ouverture",
+  "name": "Introduction lente en deux plans longs",
+  "nameEn": "Slow-build two-shot intro",
+  "summary": "Deux plans larges et calmes durent environ cinq secondes chacun pour installer l'attente, puis coupent sec sur le montage rapide.",
+  "when": "Préparer un contraste franc entre une ouverture calme et une séquence rythmée.",
+  "shooting": "Prévois deux plans larges stables ou en mouvement très lent, avec une symétrie ou un premier plan simple.",
+  "steps": [
+    "Page Edit : place deux plans calmes d'environ 4 à 6 secondes chacun sur V1.",
+    "Garde une coupe franche entre les deux, alignée sur la mesure musicale (marqueur M).",
+    "Laisse vivre l'ambiance réelle sur A1 pendant ces deux plans.",
+    "Sur le premier temps fort musical, coupe sec vers une série de plans plus courts."
+  ],
+  "avoid": "Étirer l'attente trop longtemps avant la première bascule musicale.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
+      "start": 0,
+      "end": 10.3,
+      "observed": "Deux plans larges d'environ 5 s chacun (jour puis crépuscule) installent le décor et les titres avant une coupure franche sur le montage rapide.",
+      "confident": true
+    },
+    {
+      "author": "mvzfxfilms",
+      "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
+      "start": 0,
+      "end": 11.7,
+      "observed": "Deux seuls plans calmes tiennent onze secondes : passagers vus derrière une barre floue (0 à 4,7 s), puis portes symétriques qui se ferment et rame qui part (4,8 à 11,7 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

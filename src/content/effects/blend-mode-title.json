@@ -1,0 +1,48 @@
+{
+  "slug": "titre-en-mode-de-fusion",
+  "type": "texte",
+  "name": "Titre en mode de fusion",
+  "nameEn": "Blend Mode Title",
+  "summary": "Les zones sombres de la vidéo traversent les lettres colorées du titre, qui semble imprimé dans l'image.",
+  "when": "Intégrer un grand titre graphique dans une image lumineuse ou contrastée.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, place un Text+ en couleur vive sur V2.",
+    "Ouvre Inspector > Video > Composite Mode et sélectionne Multiply.",
+    "Ajuste la couleur ou Opacity si le contraste avec le fond devient trop faible, puis coupe sec sur le plan."
+  ],
+  "avoid": "Appliquer Multiply sur un fond noir, ce qui fait disparaître les lettres.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7432351554885225771",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
+      "start": 0.13,
+      "end": 5.3,
+      "observed": "SEOUL apparaît net en rouge condensé au centre, les zones sombres traversent les lettres façon mode Produit. Même effet repris sur SONY à 9,73 s.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
+      "start": 2.2,
+      "end": 17,
+      "observed": "Le texte rouge en bas au centre change automatiquement vers le cyan/vert sur les fonds clairs et redevient rouge vif sur les zones sombres.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

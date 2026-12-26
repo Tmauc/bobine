@@ -1,0 +1,32 @@
+{
+  "slug": "incrustation-derriere-une-fenetre",
+  "type": "cadre",
+  "name": "Incrustation derrière une fenêtre",
+  "nameEn": "Window frame matte",
+  "summary": "Le contour sombre d'un hublot ou d'une fenêtre découpe et encadre un paysage remplacé en arrière-plan.",
+  "when": "Révéler un lieu à travers un cadre naturel ou remplacer une vue.",
+  "shooting": "Filme la fenêtre de face, bien stable, sans reflets gênants.",
+  "steps": [
+    "Page Edit : place le décor d'arrière-plan sur V1 et le plan de fenêtre sur V2.",
+    "Ouvre le plan V2 dans Fusion et trace l'ouverture avec un nœud Polygon.",
+    "Inverse le masque Polygon et règle Soft Edge vers 0,005 pour adoucir la coupe.",
+    "Page Color : accorde la luminosité et la teinte entre la fenêtre et le décor."
+  ],
+  "avoid": "Des bords de masque tremblants ou un écart de lumière trop visible.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
+      "start": 0.8,
+      "end": 2.7,
+      "observed": "Le contour sombre d'un hublot encadre un paysage urbain net et presque fixe en arrière-plan, donnant l'impression de découvrir la ville directement par la vitre.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

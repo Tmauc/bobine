@@ -1,0 +1,41 @@
+{
+  "slug": "ouverture-directe-en-grille",
+  "type": "ouverture",
+  "name": "Ouverture directe en grille",
+  "nameEn": "Full-grid split-screen opening",
+  "summary": "Dès la première image, l'écran affiche plusieurs bandes vidéo côte à côte avec un sujet isolé par case avant l'action.",
+  "when": "Annoncer tout de suite le concept visuel avant le moment fort musical.",
+  "shooting": "Filme plusieurs prises similaires en gardant de la marge pour recadrer chaque bande.",
+  "steps": [
+    "Page Edit : empile tes clips sur des pistes parallèles (V1, V2, V3, etc.) dès 00:00:00.",
+    "Pour chaque clip, ouvre Inspector > Video > Cropping et rogne Left/Right (ou Top/Bottom) pour créer des bandes égales.",
+    "Ajuste Position dans Inspector > Transform pour centrer chaque sujet dans sa case.",
+    "Synchronise l'arrivée des actions ou des autres personnages sur la musique."
+  ],
+  "avoid": "Surcharger l'écran avec des clips trop actifs et désynchronisés dès le départ.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "durrrcreative",
+      "url": "https://www.tiktok.com/@durrrcreative/video/7556703780121693453",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "kirtcollin",
+      "url": "https://www.tiktok.com/@kirtcollin/video/7457314575596260615",
+      "start": 0,
+      "end": 4.5,
+      "observed": "Dès la première image, les 10 bandes sont affichées avec un seul sujet par bande avant l'arrivée collective vers 5 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

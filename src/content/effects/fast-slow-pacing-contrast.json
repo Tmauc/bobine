@@ -1,0 +1,56 @@
+{
+  "slug": "alternance-rafales-et-plans-tenus",
+  "type": "structure",
+  "name": "Alternance rafales et plans tenus",
+  "nameEn": "Fast-Slow Pacing Contrast",
+  "summary": "Des blocs de coupes très courtes alternent avec un plan calme tenu une à trois secondes.",
+  "when": "Éviter la monotonie d'un montage tout rapide ou tout lent.",
+  "shooting": "Prévois quelques plans fixes avec un mouvement traversant (train, passant, véhicule).",
+  "steps": [
+    "Page Edit, repère les temps forts et les respirations musicales avec des marqueurs (M).",
+    "Regroupe 3 à 5 clips rapides (6 à 18 images) sur les mesures chargées.",
+    "Intercale un plan fixe ou lent de 1,5 à 3 s pour laisser le regard se reposer.",
+    "Relance ensuite une nouvelle rafale courte pour créer un effet d'accordéon rythmique."
+  ],
+  "avoid": "Couper les plans au même tempo du début à la fin sans respiration.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7424298540895178015",
+      "start": 0,
+      "end": 16.8,
+      "observed": "Après des rafales très courtes (0,2 à 0,4 s), la séquence intercale des plans tenus d'environ 1 à 1,5 s (feux d'artifice, ciel crépusculaire, gouttes de pluie, route) avant une fin au noir.",
+      "confident": true
+    },
+    {
+      "author": "dangleberrries",
+      "url": "https://www.tiktok.com/@dangleberrries/video/7447149671790677256",
+      "start": 1.5,
+      "end": 10.25,
+      "observed": "Après une rafale de plans brefs (0,25 à 0,75 s), le montage se pose environ 2,5 s sur une ruelle nocturne pendant qu'un train passe en arrière-plan.",
+      "confident": true
+    },
+    {
+      "author": "rob.focht",
+      "url": "https://www.tiktok.com/@rob.focht/video/7441110599502794015",
+      "start": 1.1,
+      "end": 3.7,
+      "observed": "Après une seconde de coupes ultra-rapides, un seul plan complètement fixe dure environ 2,6 secondes (passage d'un passant) avant de relancer le montage rapide.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
+      "start": 4.6,
+      "end": 5.5,
+      "observed": "Après le long plan fixe, trois plans très courts (~0,25 à 0,35 s chacun : bateau, portrait, ville nocturne) s'enchaînent sèchement sur le changement musical avant de ralentir à nouveau.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

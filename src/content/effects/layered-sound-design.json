@@ -1,0 +1,58 @@
+{
+  "slug": "design-sonore-en-couches",
+  "type": "son",
+  "name": "Design sonore en couches",
+  "nameEn": "Layered Sound Design",
+  "summary": "Plusieurs pistes audio séparées superposent ambiances, bruitages d'action, whooshes, risers et impacts pour donner du relief à chaque plan.",
+  "when": "Habiller une séquence courte pour lui donner plus de présence physique.",
+  "shooting": "Un son témoin caméra aide à replacer facilement les bruitages au montage.",
+  "steps": [
+    "Page Fairlight, crée et nomme une piste par rôle (Musique, Ambience, Foley, Whooshes, Impacts/Risers).",
+    "Pose d'abord le lit d'ambiance continu à faible niveau pour unifier la scène.",
+    "Synchronise chaque bruitage d'action (pas, vêtements, objet) sur la piste Foley.",
+    "Ajoute ponctuellement whooshes, risers et impacts graves sur les coupes majeures.",
+    "Équilibre l'ensemble dans le Mixer et ajoute un léger Limiter sur le Bus 1 pour éviter la saturation."
+  ],
+  "avoid": "Empiler trop de sons forts en même temps et rendre le mix confus.",
+  "difficulty": 3,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "ckstudiio",
+      "url": "https://www.tiktok.com/@ckstudiio/video/7438672799604100398",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
+      "start": 0,
+      "end": 10.3,
+      "observed": "Environ 7 à 8 pistes audio superposées mêlent impacts graves, risers métalliques, whooshs, clics photo et nappes inversées à chaque coupe.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
+      "start": 0,
+      "end": 9.1,
+      "observed": "L’écoute et les pistes A2, A3, A7-A9 montrent des bruitages (vêtements), sons environnementaux superposés (vent, oiseaux, eau) et nappes montantes (risers) sous la musique.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
+      "start": 0,
+      "end": 37.5,
+      "observed": "Deux pistes séparées (A2 Folly, A3 Folly 2) superposent des bruitages précis (pas, feu crépitant, douche, souffles) distincts du son caméra isolé sur A1.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

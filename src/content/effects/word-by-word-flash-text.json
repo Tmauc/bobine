@@ -1,0 +1,32 @@
+{
+  "slug": "remplacement-mot-a-mot-au-centre",
+  "type": "texte",
+  "name": "Remplacement mot à mot au centre",
+  "nameEn": "Word-by-Word Flash Text",
+  "summary": "Un seul mot s'affiche au centre et se fait remplacer en coupe sèche par le suivant sur le tempo.",
+  "when": "Imposer un slogan court comme ponctuation rythmique avant un changement musical.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, place un Text+ centré sur la piste V2.",
+    "Découpe le clip avec l'outil Blade toutes les 4 à 6 images en suivant les temps forts audio.",
+    "Sélectionne chaque segment et remplace uniquement le mot dans l'Inspector.",
+    "N'ajoute aucun fondu pour conserver l'impact rythmique."
+  ],
+  "avoid": "Enchaîner trop vite une longue phrase qui devient illisible.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7431937808132082976",
+      "start": 3,
+      "end": 3.8,
+      "observed": "Quatre mots se remplacent au centre en cut sec : « get. » (3,0 s), « out. » (3,25 s), « and. » (3,5 s), « shoot. » (3,6 à 3,8 s), calés sur le drop.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

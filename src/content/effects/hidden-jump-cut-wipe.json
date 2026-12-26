@@ -1,0 +1,41 @@
+{
+  "slug": "coupe-cachee-sur-trepied-par-passage",
+  "type": "transition",
+  "name": "Coupe cachée sur trépied par passage",
+  "nameEn": "Hidden jump cut wipe",
+  "summary": "Un véhicule traverse tout un cadre fixe et révèle à sa sortie un changement soudain dans la scène.",
+  "when": "Faire apparaître une personne ou compresser le temps sur un même lieu.",
+  "shooting": "Bloque impérativement la caméra sur trépied au même endroit pendant que le véhicule traverse.",
+  "steps": [
+    "Page Edit : empile la prise avant sur V1 et la prise après sur V2.",
+    "Vérifie que le décor est aligné, sinon ajuste Position et Rotation dans Transform.",
+    "Coupe V1 et V2 exactement au moment où le véhicule masque tout l'écran.",
+    "Garde le son continu du passage pour renforcer l'illusion d'une seule prise."
+  ],
+  "avoid": "Déplacer la caméra ou laisser changer l'ombre et la lumière entre les deux prises.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "chet.rocket",
+      "url": "https://www.tiktok.com/@chet.rocket/video/7542961886564764959",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
+      "start": 12.8,
+      "end": 13.7,
+      "observed": "Sur un cadrage fixe d'un taxi sans passant, un camion traverse totalement l'image (13,0 à 13,3 s) et révèle à sa sortie un homme au coffre.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

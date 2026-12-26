@@ -1,0 +1,40 @@
+{
+  "slug": "zoom-flou-radial",
+  "type": "transition",
+  "name": "Zoom flou radial",
+  "nameEn": "Zoom blur transition",
+  "summary": "Un flou étiré depuis le centre accompagne un rapide mouvement de zoom sur la coupe.",
+  "when": "Relier des micro-plans rapides avec une impression de vitesse continue.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : pose un Adjustment Clip de 6 à 10 images à cheval sur la coupe.",
+    "Ajoute Effects > Open FX > Zoom Blur sur l'Adjustment Clip.",
+    "Anime Zoom Amount par keyframes : 0 au début, pic élevé sur la coupe, 0 à la fin.",
+    "Ajoute un léger zoom animé dans Inspector > Transform pour accentuer la poussée."
+  ],
+  "avoid": "Garder le flou activé trop longtemps autour de la coupe.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "matthias.dangl",
+      "url": "https://www.tiktok.com/@matthias.dangl/video/7437574395972914465",
+      "start": 0,
+      "end": 1.2,
+      "observed": "Un fort flou radial et un mouvement de zoom avant/arrière accompagnent les micro-plans de l'introduction entre 0,0 et 1,2 s.",
+      "confident": true
+    },
+    {
+      "author": "alexcisse_",
+      "url": "https://www.tiktok.com/@alexcisse_/video/7421456108402773281",
+      "start": 0.5,
+      "end": 5.7,
+      "observed": "Fort flou radial/directionnel étirant la périphérie de l'image autour du centre (très marqué à 0,5 à 0,8 s et 5,2 à 5,7 s) sur des plans mobiles rapides.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

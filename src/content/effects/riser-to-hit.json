@@ -1,0 +1,81 @@
+{
+  "slug": "montee-sonore-vers-impact",
+  "type": "son",
+  "name": "Montée sonore vers impact",
+  "nameEn": "Riser to Hit",
+  "summary": "Un souffle montant accompagne des plans rapides ou une attente, puis se décharge d'un coup sur un impact grave ou un souffle sec.",
+  "when": "Construire la tension avant une révélation, un titre ou un changement de rythme.",
+  "shooting": "",
+  "steps": [
+    "Page Edit ou Fairlight, place un SFX Riser ou Whoosh montant sur une piste dédiée (A2).",
+    "Aligne la fin exacte (le pic) du Riser sur l'image de la coupe, du flash ou du titre.",
+    "Pose un SFX d'impact (Hit, Sub-drop, Braam ou expiration) sur A3 juste à cet instant.",
+    "Coupe net la fin du Riser sur la coupe et ajoute une keyframe de volume montante sur sa durée.",
+    "Équilibre les niveaux dans le Mixer pour que l'impact reste propre sans saturer."
+  ],
+  "avoid": "Mettre un riser sur chaque transition ou le laisser trop fort sous la musique.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
+      "start": 6.2,
+      "end": 8.1,
+      "observed": "Un souffle montant (riser) s'enfle progressivement sur le plan calme des oiseaux puis se décharge sèchement sur un whoosh grave au moment exact du passage flouté à 7,8 s.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7456237750350531858",
+      "start": 0,
+      "end": 12.4,
+      "observed": "Une montée percussive synthétique accompagne les rafales de l'ouverture jusqu'à la rupture rythmique vers 4 secondes, puis chaque coupe tombe sur le kick électronique régulier.",
+      "confident": true
+    },
+    {
+      "author": "urboy.tmycinematic",
+      "url": "https://www.tiktok.com/@urboy.tmycinematic/video/7448047706745900306",
+      "start": 0,
+      "end": 15,
+      "observed": "Courte montée synthétique pulsée pendant le titre d'ouverture (0 à 1,5 s), suivie d'impacts graves de cuivres/basses électroniques espacés qui rythment la suite.",
+      "confident": true
+    },
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7455360727302294806",
+      "start": 5.5,
+      "end": 7,
+      "observed": "Son montant de souffle/whoosh accéléré accompagnant la rafale de flashbacks avant de se résoudre net en une expiration marquée sur la coupure lumineuse.",
+      "confident": true
+    },
+    {
+      "author": "matthias.dangl",
+      "url": "https://www.tiktok.com/@matthias.dangl/video/7437574395972914465",
+      "start": 0,
+      "end": 1.4,
+      "observed": "Un souffle montant accompagne les coupes rapides et débouche sur un impact synchronisé avec le titre et le départ musical.",
+      "confident": true
+    },
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
+      "start": 0,
+      "end": 2.5,
+      "observed": "Bruitages percutants (whoosh, coup de basse grave et montée sonore granuleuse) calés sur les micro-coupures des 2 premières secondes, avant l'entrée douce de la nappe musicale.",
+      "confident": true
+    },
+    {
+      "author": "rob.focht",
+      "url": "https://www.tiktok.com/@rob.focht/video/7441110599502794015",
+      "start": 0,
+      "end": 4,
+      "observed": "Un son montant accompagne la rafale (0-1 s), un impact sec tombe sur le flash (1 s), un grésillement tient la pause (1,1-3,7 s), puis la basse démarre au montage rapide (~3,8 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

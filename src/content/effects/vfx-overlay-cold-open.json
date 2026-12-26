@@ -1,0 +1,32 @@
+{
+  "slug": "superposition-lumineuse-en-ouverture",
+  "type": "ouverture",
+  "name": "Superposition lumineuse en ouverture",
+  "nameEn": "VFX overlay cold open",
+  "summary": "Dès la première image, des effets lumineux comme des éclairs ou des flammes apparaissent sur le sujet en pleine action.",
+  "when": "Donner une énergie visuelle immédiate à une vidéo créative ou un clip.",
+  "shooting": "Filme le geste déclencheur dès le début sur un fond plutôt sombre.",
+  "steps": [
+    "Page Edit : démarre sur V1 directement sur le geste clé sans temps mort.",
+    "Pose un clip d'effet sur fond noir (éclair, flamme ou lumière) sur V2 dès 00:00:00.",
+    "Dans Inspector > Video > Composite > Composite Mode, passe sur Screen ou Add pour masquer le noir.",
+    "Ajuste Opacity (autour de 80 à 100 %) et place un plan serré avant la deuxième seconde."
+  ],
+  "avoid": "Laisser un fond noir visible autour de l'effet ou abuser des incrustations.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "falcopunch",
+      "url": "https://www.tiktok.com/@falcopunch/video/7451244446286482710",
+      "start": 0,
+      "end": 1.8,
+      "observed": "Dès la première image, des éclairs blancs puis des flammes orangées crépitent sur le bras et le torse du sujet, sans plan d'introduction ni texte.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

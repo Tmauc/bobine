@@ -1,0 +1,32 @@
+{
+  "slug": "revelation-par-masque-en-croix",
+  "type": "cadre",
+  "name": "Révélation par masque en croix",
+  "nameEn": "Cross mask reveal",
+  "summary": "Un rectangle vertical puis un bandeau horizontal du nouveau plan forment une croix sur l'ancien avant le plein écran.",
+  "when": "Introduire une nouvelle scène avec une coupe géométrique.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : empile le nouveau plan sur V2 au-dessus de l'ancien plan sur V1.",
+    "Ouvre le plan V2 dans Fusion et ajoute un nœud Rectangle relié en masque au MediaIn1.",
+    "Ajoute un second Rectangle horizontal relié au premier en Paint Mode: Add.",
+    "Anime Width et Height par keyframes sur 3 à 6 images, puis coupe plein écran."
+  ],
+  "avoid": "Faire durer l'animation plus de 10 images ou la répéter à chaque coupe.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "scoobafiles",
+      "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
+      "start": 6.08,
+      "end": 6.75,
+      "observed": "Un rectangle vertical du nouveau plan apparaît au centre, puis un bandeau horizontal s'y ajoute pour former une croix sur l'ancien plan encore visible dans les quatre coins, avant le plein écran.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

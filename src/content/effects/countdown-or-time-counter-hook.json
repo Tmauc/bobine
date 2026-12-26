@@ -1,0 +1,50 @@
+{
+  "slug": "compteur-chiffre-sur-l-ouverture",
+  "type": "ouverture",
+  "name": "Compteur chiffré sur l'ouverture",
+  "nameEn": "Countdown or time-counter hook",
+  "summary": "Un chiffre affiché au centre décompte ou progresse seconde par seconde sur l'image pour annoncer la chute ou le condensé.",
+  "when": "Créer une attente chiffrée avant une action ou résumer un voyage rapide.",
+  "shooting": "Filme un geste créant une attente claire (compte à rebours) ou des plans courts variés (chronomètre).",
+  "steps": [
+    "Page Edit : pose ton plan d'ouverture sur V1 (ou un plan éclair de 8 à 10 images avant le compteur).",
+    "Ajoute un clip Text+ sur V2 pour le premier chiffre (ex. 4 ou 0 seconds in : Lieu).",
+    "Coupe ou règle sa durée à exactement 1 seconde (ou selon chaque temps fort).",
+    "Duplique le Text+ bout à bout (Alt + glisser) et change uniquement le chiffre dans Inspector.",
+    "Termine en coupant sec sur le premier plan principal ou un noir bref à zéro."
+  ],
+  "avoid": "Décaler le changement de chiffre par rapport à la cadence des plans.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7418564737950059781",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "reo_film",
+      "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
+      "start": 0,
+      "end": 2.5,
+      "observed": "Plan fixe d'une personne tirant la corde d'une cloche de temple avec titre et décompte chiffré (4, 3, 2, 1) jusqu'à la coupe au noir.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
+      "start": 0,
+      "end": 1,
+      "observed": "Après un premier plan éclair de 0,33 s sans texte, le compteur « 0 seconds in : BANGKOK » apparaît au centre puis passe à « 1 » une seconde plus tard.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "panoramique-file",
+  "type": "transition",
+  "name": "Panoramique filé",
+  "nameEn": "Whip pan",
+  "summary": "Un flou directionnel rapide balaie l'image entre deux plans pour les relier avec élan.",
+  "when": "Dynamiser un changement de lieu ou d'angle entre deux séquences.",
+  "shooting": "Fouette la caméra vite dans la même direction en fin de plan A et début de plan B.",
+  "steps": [
+    "Page Edit : si le mouvement est filmé, coupe au pic de flou avec Blade (B).",
+    "Sinon, pose un Adjustment Clip de 6 à 12 images à cheval sur la coupe en V2.",
+    "Ajoute Effects > Open FX > Directional Blur et règle Angle (0° horizontal, 90° vertical).",
+    "Anime Blur Strength avec des keyframes : 0 au bord, 0,5 à 0,6 sur la coupe, 0 à la sortie.",
+    "Lisse les keyframes en Ease In/Out et ajoute un son Whoosh sous la coupe."
+  ],
+  "avoid": "Enchaîner trop de filés d'affilée jusqu'à donner le tournis au spectateur.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
+      "start": 0.5,
+      "end": 8,
+      "observed": "Plusieurs coupes (0,5 s, 1,25 s, 3,25 s, 4,75 s, 7,75 s) traversent un flou directionnel marqué reliant deux plans distincts sans fondu visible.",
+      "confident": false
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
+      "start": 3.6,
+      "end": 4.1,
+      "observed": "Un flou de mouvement horizontal rapide relie deux plans distincts entre 3,6 et 4,1 s (même procédé vers 7,7 à 8,1 s et 17,9 à 18,3 s).",
+      "confident": true
+    },
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
+      "start": 16.4,
+      "end": 20.5,
+      "observed": "Plusieurs coupes (16,5 s, 18,0 s, 20,2 s) sont masquées par un balayage horizontal ou diagonal très flou qui relie deux angles brusquement.",
+      "confident": false
+    },
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
+      "start": 5.7,
+      "end": 6,
+      "observed": "Un flou de mouvement directionnel très rapide balaie le cadre entre deux plans fixes consécutifs, un raccord similaire réapparaît brièvement vers 9,5 secondes.",
+      "confident": true
+    },
+    {
+      "author": "benematics",
+      "url": "https://www.tiktok.com/@benematics/video/7436909826640235807",
+      "start": 3.3,
+      "end": 3.9,
+      "observed": "Le plan file latéralement avec un fort flou de mouvement jusqu'à une teinte unie floutée, puis décélère immédiatement sur le plan suivant en continuant.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
+      "start": 15,
+      "end": 15.5,
+      "observed": "Un plan de toits file très vite horizontalement avec un fort flou directionnel et une lueur en bordure avant de couper net sur une silhouette au crépuscule.",
+      "confident": true
+    },
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
+      "start": 7.75,
+      "end": 14.75,
+      "observed": "Des mouvements rapides floutés relient plusieurs plans (angle de rue vers boutique à 8 s, oiseaux vers façade à 9,5 s, table vers chariot à 11,5 s).",
+      "confident": true
+    },
+    {
+      "author": "georgebaker430",
+      "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
+      "start": 1.75,
+      "end": 2,
+      "observed": "Raccords très rapides par balayage flou directionnel entre plans rapprochés (1,8 s, 2,75 s, 9,0 s, 13,5 s), masquant la coupe.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
+      "start": 12.1,
+      "end": 12.6,
+      "observed": "Le plan de drapeaux rouges file brusquement avec un fort flou directionnel qui traverse un mur d'arche en pierre et se stabilise net sur le portrait d'une femme voilée.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7416833248078105863",
+      "start": 1.2,
+      "end": 1.5,
+      "observed": "Flou de mouvement horizontal prononcé d'une à deux images qui masque la coupe sèche entre deux plans sans lien spatial.",
+      "confident": false
+    },
+    {
+      "author": "urboy.tmycinematic",
+      "url": "https://www.tiktok.com/@urboy.tmycinematic/video/7448047706745900306",
+      "start": 1.5,
+      "end": 2.2,
+      "observed": "Fort flou directionnel horizontal balayant l'image à la disparition du titre avant de se figer nettement sur le nageur à contre-jour.",
+      "confident": false
+    },
+    {
+      "author": "theanimemen",
+      "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
+      "start": 69,
+      "end": 71.5,
+      "observed": "Un groupe assis sur un canapé laisse place instantanément à un autre groupe au même endroit via un balayage latéral fortement flouté.",
+      "confident": true
+    },
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
+      "start": 1.4,
+      "end": 2.9,
+      "observed": "Quatre plans de détails très courts (0,4 à 0,6 s) s'enchaînent via de forts flous de mouvement verticaux puis latéraux.",
+      "confident": true
+    },
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
+      "start": 0.5,
+      "end": 1.5,
+      "observed": "Un bref passage flouté sombre relie le plan extérieur au plan intérieur, accompagné d'un souffle audio aligné sur les pistes SFX.",
+      "confident": true
+    },
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7423060477036547334",
+      "start": 1.2,
+      "end": 4.5,
+      "observed": "Flous de mouvement directionnels rapides entre plusieurs plans courts d'action, masquant la transition entre deux axes.",
+      "confident": false
+    },
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7423060477036547334",
+      "start": 15.9,
+      "end": 16.2,
+      "observed": "Sur les dernières images, un filé horizontal brutal et sombre balaie l'image entière jusqu'à la fin de la vidéo.",
+      "confident": true
+    },
+    {
+      "author": "efimmmmmm",
+      "url": "https://www.tiktok.com/@efimmmmmm/video/7451329296133524758",
+      "start": 2.9,
+      "end": 4.4,
+      "observed": "Un coup de caméra rapide vers le bas montre les pieds nus en chaussettes, puis remonte vivement vers le miroir où le sujet porte soudain manteau et sac.",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
+      "start": 6.8,
+      "end": 7.2,
+      "observed": "Le plan skyline fixe se floute soudainement à l'horizontale, traverse une image de métro filant en flou latéral, puis coupe sec sur la vue aérienne nocturne.",
+      "confident": true
+    },
+    {
+      "author": "rob.focht",
+      "url": "https://www.tiktok.com/@rob.focht/video/7441110599502794015",
+      "start": 13.8,
+      "end": 15,
+      "observed": "Un panoramique rapide rotatif floute l'image (14,0-14,4 s), traverse un noir bref (14,5 s), puis révèle le plan final (14,8 s). Flous directionnels courts analogues vers 5,4, 7,4 et 8,8 s.",
+      "confident": false
+    },
+    {
+      "author": "tonyolsenfilm",
+      "url": "https://www.tiktok.com/@tonyolsenfilm/video/7440618577637526830",
+      "start": 2,
+      "end": 4.5,
+      "observed": "Deux mouvements rapides horizontaux avec flou naturel vont de l'écran de la caméra au sujet puis reviennent sur l'écran.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
+      "start": 15.7,
+      "end": 16.4,
+      "observed": "Entrée par panoramique fouetté flouté révélant le cycliste (et redressement rapide de la route à 5,3 s), créant un élan après un plan fixe.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

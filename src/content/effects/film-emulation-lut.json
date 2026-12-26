@@ -1,0 +1,74 @@
+{
+  "slug": "emulation-pellicule-par-lut",
+  "type": "couleur",
+  "name": "Émulation pellicule par LUT",
+  "nameEn": "Film Emulation LUT",
+  "summary": "Une palette homogène évoque la pellicule argentique avec des noirs denses, des lumières chaudes et des couleurs unifiées.",
+  "when": "Donner rapidement une signature film cohérente à des plans variés.",
+  "shooting": "Tourne en profil Log si ta caméra le permet et expose sans brûler le ciel.",
+  "steps": [
+    "Page Color : sur le premier nœud, règle l'exposition et la balance des blancs avec Color Wheels.",
+    "Ajoute un second nœud et applique Effects > Color Space Transform si le plan est en Log.",
+    "Ajoute un dernier nœud, ouvre l'onglet LUTs > Film Looks et applique par exemple Rec709 Kodak 2383 D65.",
+    "Dans Key > Key Output, baisse Gain vers 0.50 à 0.75 si le rendu est trop marqué.",
+    "Reviens ajuster le premier nœud avant la LUT pour affiner chaque plan."
+  ],
+  "avoid": "Poser la LUT sans équilibrer l'exposition et la balance avant.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "arthur.besnehard",
+      "url": "https://www.tiktok.com/@arthur.besnehard/video/7447484578853408022",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "nick.letrong",
+      "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
+      "start": 0,
+      "end": 31.3,
+      "observed": "Rendu cinématographique chaud : ciels cyan-sarcelle, tons chair et lampadaires ambre-orangé saturés, noirs denses aux nuances olive chaudes sur l'ensemble des plans jour et nuit.",
+      "confident": true
+    },
+    {
+      "author": "tarantinho_",
+      "url": "https://www.tiktok.com/@tarantinho_/video/7449482432492899606",
+      "start": 0,
+      "end": 6.9,
+      "observed": "Rendu pellicule contrasté mais doux : ombres légèrement teintées cyan/vert, lumières chaudes et couleurs saturées évoquant le film argentique.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
+      "start": 0,
+      "end": 27.3,
+      "observed": "Rendu homogène sur les douze plans : hautes lumières chaudes, verts légèrement décalés vers le teal, contraste doux et noirs subtilement adoucis.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
+      "start": 0,
+      "end": 5.8,
+      "observed": "Noirs légèrement relevés et teintés froid/bleu-vert, hautes lumières chaudes orangées et contraste adouci sur l'ensemble des plans.",
+      "confident": true
+    },
+    {
+      "author": "juansalafilms",
+      "url": "https://www.tiktok.com/@juansalafilms/video/7438841161789361464",
+      "start": 0,
+      "end": 34,
+      "observed": "Rendu mat sur toute la vidéo : noirs relevés, blancs crémeux légèrement dorés, ciels décalés vers le bleu-sarcelle/cyan, contraste doux et légère chaleur dans les hautes lumières.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

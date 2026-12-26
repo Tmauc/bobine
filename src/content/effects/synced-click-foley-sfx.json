@@ -1,0 +1,97 @@
+{
+  "slug": "clics-et-bruitages-cales-a-l-image",
+  "type": "son",
+  "name": "Clics et bruitages calés à l'image",
+  "nameEn": "Synced Click & Foley SFX",
+  "summary": "De courts bruitages secs (obturateur, clic mécanique, frottement) retentissent exactement à l'apparition d'un titre, d'une bande ou d'un plan macro.",
+  "when": "Rendre tactile une série photo, un titre sec ou un gros plan d'objet.",
+  "shooting": "Enregistre un son témoin propre des gestes mécaniques si tu veux réutiliser les vrais bruits.",
+  "steps": [
+    "Page Edit ou Fairlight, crée une piste SFX dédiée (A2) et importes-y tes sons courts.",
+    "Pose un marqueur (M) sur la première image de chaque coupe, titre Text+ ou élément graphique.",
+    "Zoome au maximum sur la timeline et aligne l'attaque (le pic) de chaque forme d'onde sur le marqueur.",
+    "Ajuste le volume dans le Mixer pour que le clic reste tactile sans agresser l'oreille.",
+    "Ajoute de très courts fondus (2 images) si un clip coupe brusquement."
+  ],
+  "avoid": "Décaler le son de quelques images, ce qui casse l'illusion du contact réel.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
+      "start": 1.7,
+      "end": 1.85,
+      "observed": "Un son de déclic mécanique sec retentit précisément à la frame d’apparition du titre (vers 1,75 s), par-dessus le fond sonore ambiant continu.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
+      "start": 0,
+      "end": 1.1,
+      "observed": "Des clics rapides d'obturateur accompagnent les coupes initiales du montage flash, puis la guitare entre vers 1,1 s.",
+      "confident": true
+    },
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
+      "start": 1.5,
+      "end": 1.8,
+      "observed": "Un clic net d'obturateur d'appareil photo retentit exactement lorsque le titre s'affiche à l'écran à 1,5 seconde.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
+      "start": 5.5,
+      "end": 6.3,
+      "observed": "Bruits mécaniques synchronisés sur le titre, puis déclenchement photo sec exactement au moment où la coupe lance la série.",
+      "confident": true
+    },
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
+      "start": 0,
+      "end": 1.1,
+      "observed": "Une rafale de clics mécaniques type obturateur ou bobine suit exactement les coupes rapides initiales, puis un impact grave/souffle lance la nappe musicale à 1,0 s.",
+      "confident": true
+    },
+    {
+      "author": "iam_arthur7",
+      "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
+      "start": 4,
+      "end": 7,
+      "observed": "Gros plans rapides de préparation caméra (trappe, carte mémoire, bague d'objectif, bouton REC) rythmés par des clics et déclenchements sonores alignés sur chaque coupe.",
+      "confident": true
+    },
+    {
+      "author": "frames.ap",
+      "url": "https://www.tiktok.com/@frames.ap/video/7433921308812954902",
+      "start": 3,
+      "end": 6.5,
+      "observed": "Des sons mécaniques (crantement, frottement de crayon, clic d'obturateur) soulignent chaque coupe macro, précédés d'une montée sonore avant les basculements à 3 s et 6,5 s.",
+      "confident": true
+    },
+    {
+      "author": "jps.visuals",
+      "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
+      "start": 0,
+      "end": 9.8,
+      "observed": "Séries de clics, bruitages courts et montée rythmique calés sur chaque coupe d'objet (0 à 6,8 s), puis rupture nette laissant la voix face-caméra claire.",
+      "confident": true
+    },
+    {
+      "author": "capcut_huutuyen77",
+      "url": "https://www.tiktok.com/@capcut_huutuyen77/video/7421217853325528327",
+      "start": 0.5,
+      "end": 4.2,
+      "observed": "Quatre clics secs et espacés tombent exactement sur l'apparition de chaque bande verticale (0,5 s, 1,5 s, 2,5 s, 3,5 s), avant l'entrée de la musique douce.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

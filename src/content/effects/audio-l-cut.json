@@ -1,0 +1,32 @@
+{
+  "slug": "coupe-en-l",
+  "type": "son",
+  "name": "Coupe en L",
+  "nameEn": "Audio L-Cut",
+  "summary": "Le son d'un plan continue à se faire entendre après la coupe vidéo vers le plan suivant ou vers un écran noir.",
+  "when": "Prolonger une sonnerie, une ambiance ou une réplique au-delà de la coupe.",
+  "shooting": "Laisse tourner le micro quelques secondes de plus sur le son clé si tu peux.",
+  "steps": [
+    "Page Edit, sélectionne uniquement la piste audio du premier plan (Alt+clic ou désactive Linked Selection).",
+    "Tire son bord droit vers la droite pour le prolonger sous le plan suivant ou sous du noir.",
+    "Vérifie dans le Mixer qu'il ne gêne pas les sons du plan qui arrive.",
+    "Ajoute un fondu de sortie avec la poignée blanche pour conclure en douceur."
+  ],
+  "avoid": "Laisser traîner un bruit parasite qui entre en conflit avec le plan suivant.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "massimorosati_",
+      "url": "https://www.tiktok.com/@massimorosati_/video/7455360727302294806",
+      "start": 8,
+      "end": 14.5,
+      "observed": "La sonnerie stridente du réveil passe de 5:59 à 6:00 puis continue sans interruption après la coupure sèche vers l'écran noir final.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "bandeau-incline-depliable",
+  "type": "texte",
+  "name": "Bandeau incliné dépliable",
+  "nameEn": "Slanted Lower-Third Ribbon",
+  "summary": "Un ou deux rubans colorés inclinés s'ouvrent depuis un trait fin pour afficher un pseudo ou un crédit, puis se replient.",
+  "when": "Créditer un créateur ou un intervenant avec un bandeau dynamique et lisible.",
+  "shooting": "",
+  "steps": [
+    "Dans la page Fusion, crée un nœud Background coloré et relie-lui un masque Rectangle incliné via Angle.",
+    "Place un nœud Text+ par-dessus et cale son centrage sur le ruban.",
+    "Anime Height du masque Rectangle de 0 à sa valeur finale sur 6 à 10 images.",
+    "Adoucis les courbes dans le panneau Spline puis inverse les keyframes pour refermer le bandeau."
+  ],
+  "avoid": "Incliner trop fort le bandeau ou utiliser une couleur qui distrait du sujet.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
+      "start": 0,
+      "end": 3.5,
+      "observed": "Un fin trait bleu incliné apparaît au centre-bas, se déplie verticalement en deux rubans obliques affichant les pseudos sociaux, tient environ 1,5 s puis se replie en trait avant de disparaître.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
+      "start": 1,
+      "end": 3,
+      "observed": "Deux bandeaux bleus inclinés portent des identifiants noirs, soulignés d'une petite étiquette jaune centrée en bas de l'image.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

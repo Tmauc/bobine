@@ -1,0 +1,33 @@
+{
+  "slug": "empilement-typographique-rapide",
+  "type": "ouverture",
+  "name": "Empilement typographique rapide",
+  "nameEn": "Stacked text intro",
+  "summary": "Plusieurs lignes identiques de texte remplissent l'écran puis se replient vite en une seule ligne centrale changeant de couleur.",
+  "when": "Poser un slogan ou une obsession visuelle dès la première image.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place un clip Text+ (Effects > Titles) sur V1 puis ouvre-le dans Fusion.",
+    "Saisis ton mot court dans le Text+, puis ajoute un nœud Duplicate relié après lui.",
+    "Règle Copies (par exemple 9) et Center.Y pour empiler les lignes verticalement sur tout l'écran.",
+    "Pose des keyframes sur Copies (de 9 à 1 en 0,5 s) pour tout replier vers le centre.",
+    "Anime aussi la couleur du texte (Shading) pour passer de blanc à noir à la fin, avec un fond clair inverse si besoin."
+  ],
+  "avoid": "Utiliser une phrase longue qui devient illisible une fois répétée.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "krimium",
+      "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
+      "start": 0,
+      "end": 0.5,
+      "observed": "Neuf lignes blanches « TRY AGAIN » empilées couvrent l'écran puis se réduisent en une seule ligne centrale virant au noir en 0,5 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

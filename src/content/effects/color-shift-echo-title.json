@@ -1,0 +1,48 @@
+{
+  "slug": "titre-a-echo-et-bascule-de-couleur",
+  "type": "texte",
+  "name": "Titre à écho et bascule de couleur",
+  "nameEn": "Color-Shift Echo Title",
+  "summary": "Un titre se dédouble brièvement sur le côté ou en hauteur et change brutalement de couleur avant de se stabiliser.",
+  "when": "Donner un accent nerveux à un titre d'ouverture ou un sous-titre fort.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit ou dans Fusion, crée un Text+ principal et duplique-le sur la piste supérieure.",
+    "Décale la copie sur 2 à 5 images via Transform > Position X ou Y pour créer le bref écho.",
+    "Donne une couleur contrastée à la copie puis coupe-la net dès le retour au centre.",
+    "Pose deux keyframes de couleur sur le Text+ principal pour basculer franchement du blanc au rouge."
+  ],
+  "avoid": "Répéter le dédoublement sur plusieurs titres de suite et fatiguer le regard.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
+      "start": 0.17,
+      "end": 6.2,
+      "observed": "Titre centré s'assemblant rapidement : grand mot principal passant du blanc au rouge, sous-titre blanc dédoublé puis stabilisé, dates rouges.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7436818179562704160",
+      "start": 0.2,
+      "end": 5,
+      "observed": "Le titre principal apparaît en cut en blanc, suivi mot par mot du sous-titre, d'un bref écho vertical avec flash rouge, puis le titre bascule brutalement au rouge vif.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
+      "start": 0.25,
+      "end": 1,
+      "observed": "Le sous-titre se révèle en deux mots, se duplique brièvement vers le bas (0,6 s), s'écarte à gauche en rouge et à droite en blanc (0,75 s), puis revient net centré (0,87 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

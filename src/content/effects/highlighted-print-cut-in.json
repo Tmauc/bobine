@@ -1,0 +1,32 @@
+{
+  "slug": "insert-texte-surligne-synchronise",
+  "type": "ouverture",
+  "name": "Insert texte surligné synchronisé",
+  "nameEn": "Highlighted print cut-in",
+  "summary": "Une page imprimée apparaît une demi-seconde avec le mot prononcé en voix off surligné, puis revient au plan principal.",
+  "when": "Appuyer un mot-clé précis et casser la monotonie visuelle d'une narration.",
+  "shooting": "Photographie ou scanne la page bien à plat en surlignant clairement le mot-clé.",
+  "steps": [
+    "Page Edit : importe la photo ou la capture de texte surligné et place-la sur V2 au-dessus de la piste principale.",
+    "Ajuste la durée de l'insert autour de 0,5 seconde (12 à 15 images).",
+    "Cale l'apparition exactement sur le mot prononcé sur la forme d'onde audio.",
+    "Dans Inspector > Video > Transform, augmente Zoom et ajuste Position pour centrer le mot surligné."
+  ],
+  "avoid": "Garder l'image trop dézoomée ou désynchroniser l'insert du mot parlé.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iam_arthur7",
+      "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
+      "start": 1,
+      "end": 2,
+      "observed": "Coupure brève sur deux pages imprimées où le mot clé prononcé en voix off apparaît surligné en jaune vif, avant un retour immédiat au plan principal.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

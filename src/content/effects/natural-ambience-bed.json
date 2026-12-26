@@ -1,0 +1,40 @@
+{
+  "slug": "paysage-sonore-sans-musique",
+  "type": "son",
+  "name": "Paysage sonore sans musique",
+  "nameEn": "Natural Ambience Bed",
+  "summary": "Aucune musique ne joue : seuls les sons réels changent franchement à chaque nouveau plan (rue, train, voix, pas).",
+  "when": "Donner un ancrage documentaire réaliste à une suite de scènes variées.",
+  "shooting": "Soigne la prise de son d'ambiance sur place avec un bon micro ou un enregistreur.",
+  "steps": [
+    "Page Edit, garde l'audio natif lié sur A1 et supprime toute piste musicale.",
+    "Ajoute un Cross Fade de 2 à 4 images (Shift+T) sur chaque coupe pour éviter les clics tout en gardant la rupture.",
+    "Dans Fairlight, égalise les niveaux perçus entre les plans avec Normalize Audio Levels ou un léger Compressor.",
+    "Coupe les basses parasites si le vent domine via l'EQ (Low Cut autour de 80 Hz)."
+  ],
+  "avoid": "Laisser de gros écarts de volume d'un plan à l'autre.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
+      "start": 0,
+      "end": 34.5,
+      "observed": "Aucune musique : seuls les sons réels enregistrés (circulation, voix, trains, métro) accompagnent chaque plan et changent nettement à chaque coupe de 5 s.",
+      "confident": true
+    },
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
+      "start": 0,
+      "end": 30,
+      "observed": "Chaque nouveau plan apporte instantanément sa propre texture sonore (rail, pas, tintement, corne/chant, foule, annonce vocale, cloches) sans musique.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "revelation-log-vers-etalonne",
+  "type": "couleur",
+  "name": "Révélation Log vers étalonné",
+  "nameEn": "Log-to-Graded Reveal",
+  "summary": "Un plan plat et grisâtre coupe sèchement vers une image contrastée aux couleurs naturelles et denses.",
+  "when": "Montrer l'impact d'un étalonnage ou comparer un profil Log brut.",
+  "shooting": "Filme en profil Log (F-Log, S-Log, D-Log) en notant exactement le profil utilisé.",
+  "steps": [
+    "Page Edit : coupe ton clip en deux avec Blade (B) au moment où tu veux révéler l'étalonnage.",
+    "Page Color : laisse la première partie brute, sans effet ni conversion.",
+    "Sur la seconde partie, ajoute Effects > Color Space Transform sur un nœud.",
+    "Renseigne Input Color Space et Input Gamma selon ta caméra, puis Rec.709 et Gamma 2.4 en sortie.",
+    "Ajoute un nœud avant la CST pour régler exposition, balance des blancs et contraste."
+  ],
+  "avoid": "Choisir le mauvais profil d'entrée dans Color Space Transform.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "shotbykrish",
+      "url": "https://www.tiktok.com/@shotbykrish/video/7433499539010587937",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "2sunburn",
+      "url": "https://www.tiktok.com/@2sunburn/video/7438573276714028320",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7445318108472036630",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
+      "start": 15.1,
+      "end": 19,
+      "observed": "Un plan plat et grisâtre étiqueté Flog 2 (15,17 à 18,67 s) coupe sèchement à 18,83 s vers un plan nocturne fortement contrasté et étalonné.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

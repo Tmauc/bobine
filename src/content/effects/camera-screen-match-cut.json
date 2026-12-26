@@ -1,0 +1,32 @@
+{
+  "slug": "raccord-par-ecran-d-appareil",
+  "type": "transition",
+  "name": "Raccord par écran d'appareil",
+  "nameEn": "Camera screen match cut",
+  "summary": "Le plan serré de l'écran de caméra affichant une image coupe sec sur la même image en plein écran.",
+  "when": "Passer des coulisses de tournage au résultat final dans une vidéo.",
+  "shooting": "Filme l'écran LCD de la caméra en train de lire ou capturer exactement le plan suivant.",
+  "steps": [
+    "Page Edit : place le plan filmant l'écran LCD juste avant le vrai plan plein écran.",
+    "Coupe sec au moment où l'image est nette sur l'écran.",
+    "Si besoin, ajoute un Text+ centré par-dessus le court passage noir (ex. STORING).",
+    "Ajuste l'échelle dans Transform pour que les deux cadrages se ressemblent."
+  ],
+  "avoid": "Laisser trop de reflets parasites sur l'écran LCD, qui gênent la lecture du raccord.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
+      "start": 4.3,
+      "end": 6.4,
+      "observed": "L'écran LCD affiche le sujet, devient noir avec le message STORING, réaffiche l'image, puis coupe sec sur le même sujet plein écran.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

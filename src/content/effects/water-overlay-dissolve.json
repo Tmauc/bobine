@@ -1,0 +1,32 @@
+{
+  "slug": "superposition-liquide-en-fondu",
+  "type": "transition",
+  "name": "Superposition liquide en fondu",
+  "nameEn": "Water overlay dissolve",
+  "summary": "Une image d'eau et de bulles recouvre l'écran puis se fond progressivement dans le plan suivant.",
+  "when": "Passer d'une scène aquatique à un paysage aérien en douceur.",
+  "shooting": "Capte un bref plan d'eau agitée ou de bulles en mouvement (ou utilise un clip stock).",
+  "steps": [
+    "Page Edit : superpose le clip d'eau en mouvement sur V2 au-dessus du plan suivant sur V1.",
+    "Dans Inspector > Composite, règle Composite Mode sur Screen ou Soft Light.",
+    "Anime Opacity de V2 par keyframes de 100 % à 0 % sur 15 à 30 images.",
+    "Ajoute un léger flou animé sur V2 si la transition paraît trop chargée."
+  ],
+  "avoid": "Superposer deux images très détaillées trop longtemps, ce qui brouille la lecture.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7416833248078105863",
+      "start": 13.2,
+      "end": 14.9,
+      "observed": "Après un plongeon, une image sous-marine de bulles turquoise balaie tout le cadre puis se fond progressivement sur un plan aérien qui apparaît derrière.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

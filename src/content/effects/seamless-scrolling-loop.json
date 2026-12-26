@@ -1,0 +1,33 @@
+{
+  "slug": "boucle-infinie-en-defilement-continu",
+  "type": "structure",
+  "name": "Boucle infinie en défilement continu",
+  "nameEn": "Seamless Scrolling Loop",
+  "summary": "Un ruban horizontal défile et revient à sa position de départ sans coupure visible lors de la répétition.",
+  "when": "Créer un arrière-plan ou un bandeau de photos qui tourne sans fin.",
+  "shooting": "",
+  "steps": [
+    "Page Fusion, duplique le premier élément du ruban et place-le tout à la fin de la bande.",
+    "Ajoute un nœud Transform et pose une keyframe sur Center X au début et à la fin du mouvement.",
+    "Aligne la valeur finale de Center X sur la position du premier élément dupliqué.",
+    "Ouvre le panneau Spline et passe la courbe en mode linéaire.",
+    "Supprime la dernière image si elle est identique à la première pour éviter un arrêt d'une image."
+  ],
+  "avoid": "Laisser un easing sur les keyframes, qui provoque un ralentissement au raccord.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
+      "start": 0,
+      "end": 7.3,
+      "observed": "Le défilement horizontal revient exactement à la bande et à la position de départ, sans saut visible lors de la répétition.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

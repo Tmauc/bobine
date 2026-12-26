@@ -1,0 +1,48 @@
+{
+  "slug": "carton-de-fin-sur-dernier-plan",
+  "type": "texte",
+  "name": "Carton de fin sur dernier plan",
+  "nameEn": "Outro End Title",
+  "summary": "Une question, un remerciement ou un teaser s'affiche dans une zone calme du dernier plan puis disparaît avec l'image.",
+  "when": "Clore une vidéo avec un appel à l'action ou annoncer la suite.",
+  "shooting": "Termine par un plan simple avec une zone vide ou sombre pour le texte.",
+  "steps": [
+    "Sur la page Edit, place un ou deux Text+ sur V2 alignés dans la zone vide ou sombre du dernier plan.",
+    "Associe éventuellement une ligne en script et une petite ligne en sans-serif espacée.",
+    "Ajoute un léger Drop Shadow si le fond varie en luminosité.",
+    "Sélectionne V1 et V2, crée un Compound Clip et applique un fondu au noir commun."
+  ],
+  "avoid": "Surcharger la fin avec trop de lignes ou de styles différents.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "zidanzul",
+      "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
+      "start": 25.5,
+      "end": 27.5,
+      "observed": "Une coupe franche ouvre sur une zone sombre unie en haut à gauche accueillant trois lignes blanches : remerciement et appel à s'abonner.",
+      "confident": true
+    },
+    {
+      "author": "juansalafilms",
+      "url": "https://www.tiktok.com/@juansalafilms/video/7438841161789361464",
+      "start": 31.2,
+      "end": 34,
+      "observed": "Sur le dernier plan fixe à droite du sujet, apparition en coupe franche de « Where to next? » en script blanc au-dessus de « by : DAVIDJUANSALA » en petites capitales espacées.",
+      "confident": true
+    },
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455929958720933128",
+      "start": 10.7,
+      "end": 12,
+      "observed": "Texte rose pastel en serif (« cnx vlog soon . . . ») apparu brusquement dans le ciel bleu sur le tiers gauche avant de s'assombrir avec la fin.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

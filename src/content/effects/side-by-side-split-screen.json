@@ -1,0 +1,49 @@
+{
+  "slug": "bandes-verticales-cote-a-cote",
+  "type": "cadre",
+  "name": "Bandes verticales côte à côte",
+  "nameEn": "Side-by-side split-screen",
+  "summary": "L'écran se divise en bandes verticales égales juxtaposées, affichées ensemble ou révélées de gauche à droite.",
+  "when": "Comparer deux lieux, deux moments ou introduire plusieurs plans.",
+  "shooting": "Garde le sujet centré pour qu'il tienne dans une tranche étroite.",
+  "steps": [
+    "Page Edit : empile deux à quatre clips sur les pistes V1 à V4.",
+    "Dans Inspector > Cropping, règle Crop Left et Crop Right pour garder une tranche égale par clip.",
+    "Dans Inspector > Transform, ajuste Position X pour aligner chaque bande sans espace vide.",
+    "Optionnel : décale le début de chaque piste pour révéler les bandes une par une."
+  ],
+  "avoid": "Laisser des raccords décalés ou couper un visage en bord de tranche.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "durrrcreative",
+      "url": "https://www.tiktok.com/@durrrcreative/video/7556703780121693453",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "lildadong_",
+      "url": "https://www.tiktok.com/@lildadong_/video/7442457202956307730",
+      "start": 13,
+      "end": 15.5,
+      "observed": "L'écran se divise verticalement en deux moitiés égales sans bordure : une rue urbaine de jour verdâtre à gauche et une avenue de nuit bleue aux taxis jaunes à droite.",
+      "confident": true
+    },
+    {
+      "author": "capcut_huutuyen77",
+      "url": "https://www.tiktok.com/@capcut_huutuyen77/video/7421217853325528327",
+      "start": 0,
+      "end": 4.2,
+      "observed": "Sur fond noir, quatre bandes verticales égales apparaissent successivement de gauche à droite (~0,5 s, 1,5 s, 2,5 s, 3,5 s), formant une mosaïque pleine largeur avant la coupe.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

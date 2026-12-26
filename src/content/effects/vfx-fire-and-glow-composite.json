@@ -1,0 +1,32 @@
+{
+  "slug": "incrustation-vfx-feu-et-eclairs",
+  "type": "effet",
+  "name": "Incrustation VFX feu et éclairs",
+  "nameEn": "VFX fire and glow composite",
+  "summary": "Des flammes, éclairs ou fumées sur fond noir suivent une main avec une lueur chaude projetée sur le bras.",
+  "when": "Attacher une énergie, une flamme ou un éclair à un geste.",
+  "shooting": "Filme dans un éclairage modéré avec un geste lisible et sans fond brûlé.",
+  "steps": [
+    "Page Fusion : importe tes vidéos de feu, éclairs et fumée sur fond noir.",
+    "Relie-les au plan principal via des nœuds Merge passés en mode Screen ou Add.",
+    "Utilise un Tracker sur la main et connecte son suivi au Transform de chaque effet.",
+    "Ajoute un SoftGlow et un Color Corrector chaud masqué autour du bras pour simuler la lumière."
+  ],
+  "avoid": "Oublier le reflet lumineux sur le sujet, ce qui trahit l'incrustation.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "falcopunch",
+      "url": "https://www.tiktok.com/@falcopunch/video/7451244446286482710",
+      "start": 0,
+      "end": 4.7,
+      "observed": "Des arcs électriques blancs puis des flammes, de la fumée et des braises suivent l'avant-bras et la main, avec un halo chaud projeté sur le bras et le décor.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

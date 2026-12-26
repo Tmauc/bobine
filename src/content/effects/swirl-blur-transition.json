@@ -1,0 +1,32 @@
+{
+  "slug": "tourbillon-floute",
+  "type": "transition",
+  "name": "Tourbillon flouté",
+  "nameEn": "Swirl blur transition",
+  "summary": "L'image se tord brièvement en traînées courbes et floutées avant de se stabiliser sur le plan suivant.",
+  "when": "Créer une cassure visuelle marquée sur une transition musicale.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place un Adjustment Clip de 6 à 10 images à cheval sur la coupe.",
+    "Ouvre la page Fusion sur l'Adjustment Clip et ajoute un nœud Vortex entre MediaIn et MediaOut.",
+    "Anime l'angle du Vortex par keyframes : 0 au bord, pic sur la coupe, 0 à la sortie.",
+    "Ajoute un léger flou (Directional Blur ou Radial Blur) calé sur le même pic."
+  ],
+  "avoid": "Laisser la déformation visible trop longtemps après la coupe.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7431937808132082976",
+      "start": 4.3,
+      "end": 4.9,
+      "observed": "Un plan de forêt s'étire en traînées courbes et floutées (4,4 à 4,8 s) formant un effet de rotation rapide avant de couper sur une vue aérienne nette.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

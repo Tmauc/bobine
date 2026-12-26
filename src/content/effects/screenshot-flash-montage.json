@@ -1,0 +1,32 @@
+{
+  "slug": "rafale-de-captures-d-ecran",
+  "type": "structure",
+  "name": "Rafale de captures d'écran",
+  "nameEn": "Screenshot Flash Montage",
+  "summary": "Plusieurs captures d'écran s'enchaînent en une demi-seconde chacune par coupes franches, sans animation ajoutée.",
+  "when": "Apporter plusieurs preuves visuelles rapides à l'appui d'un propos.",
+  "shooting": "",
+  "steps": [
+    "Importe tes captures PNG dans le Media Pool.",
+    "Place-les sur la piste V2 au-dessus de ton plan principal.",
+    "Sélectionne-les toutes puis fais clic droit > Change Clip Duration (10 à 15 images).",
+    "Ajuste taille et centrage dans Inspector > Video > Transform si nécessaire, sans transition."
+  ],
+  "avoid": "Laisser trop peu de temps pour reconnaître la nature de la capture.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iam_arthur7",
+      "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
+      "start": 24.5,
+      "end": 27,
+      "observed": "Cinq captures d'écran d'e-mails de collaboration s'enchaînent en coupes franches d'environ 0,5 s chacune, sans animation ni transition entre les images.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

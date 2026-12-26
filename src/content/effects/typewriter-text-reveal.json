@@ -1,0 +1,40 @@
+{
+  "slug": "effet-machine-a-ecrire-avec-curseur",
+  "type": "texte",
+  "name": "Effet machine à écrire avec curseur",
+  "nameEn": "Typewriter Text Reveal",
+  "summary": "La phrase s'écrit lettre par lettre, accompagnée d'un fin curseur vertical qui avance ou clignote en bout de mot.",
+  "when": "Présenter une accroche discrète, une date ou un sous-titre au ton éditorial.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, ajoute un Text+ depuis Effects > Titles et saisis ton texte.",
+    "Dans l'onglet Title, anime Write On End de 0 à 1 avec deux keyframes linéaires.",
+    "Pour le curseur, ajoute un petit rectangle blanc dans Fusion ou un second caractère barre verticale.",
+    "Anime Opacity du curseur entre 0 et 100 % toutes les 8 à 12 images pour le faire clignoter."
+  ],
+  "avoid": "Révéler une phrase longue trop lentement au risque de fatiguer la lecture.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "mariseki",
+      "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
+      "start": 3.75,
+      "end": 7.5,
+      "observed": "Sous le titre principal, la mention « *the Switzerland of Japan » s'écrit lettre par lettre accompagnée d'un fin curseur vertical blanc avançant en fin de mot.",
+      "confident": true
+    },
+    {
+      "author": "frames.ap",
+      "url": "https://www.tiktok.com/@frames.ap/video/7433921308812954902",
+      "start": 0.25,
+      "end": 2.75,
+      "observed": "Un titre blanc gras centré avec barre de curseur verticale s'affiche en alternance rapide avec le papier manuscrit sur un fond gris anthracite presque noir.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

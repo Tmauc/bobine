@@ -1,0 +1,56 @@
+{
+  "slug": "montage-rafale-ultra-court",
+  "type": "structure",
+  "name": "Montage rafale ultra-court",
+  "nameEn": "Hyper-Cut Flash Montage",
+  "summary": "Une vingtaine de plans très brefs, entre deux et dix images, défilent en rafale sans transition.",
+  "when": "Créer une décharge visuelle brève en intro ou après un drop.",
+  "shooting": "Multiplie les plans très lisibles avec un sujet centré et des couleurs distinctes.",
+  "steps": [
+    "Page Edit, zoome fortement sur la timeline pour lire chaque image distinctement.",
+    "Sélectionne les clips courts et fais clic droit > Change Clip Duration (4 à 10 images à 24/30 fps).",
+    "Place-les bout à bout sur V1 sans transition, avec Snapping (N) actif.",
+    "Pour un rythme irrégulier, alterne 2 à 3 flashs de 2 images avec un plan plus lisible de 6 images."
+  ],
+  "avoid": "Enchaîner des plans sombres ou confus que l'œil n'a pas le temps de lire.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
+      "start": 4.75,
+      "end": 12.5,
+      "observed": "Une trentaine de plans de voyage très variés s'enchaînent à environ 0,25 s par plan (4 plans/seconde) sur la pulsation électronique, juste après le calme de l'introduction.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
+      "start": 0,
+      "end": 5.8,
+      "observed": "Une vingtaine de plans très brefs (0,15 à 0,35 seconde chacun) s'enchaînent uniquement en coupes franches sur moins de 6 secondes.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
+      "start": 0,
+      "end": 7.6,
+      "observed": "Enchaînement continu de 23 plans verticaux d'environ 0,33 s chacun (3 plans par seconde), alternant sujets humains, circulation et détails statiques jusqu'au plan symétrique final.",
+      "confident": true
+    },
+    {
+      "author": "tarantinho_",
+      "url": "https://www.tiktok.com/@tarantinho_/video/7449482432492899606",
+      "start": 0,
+      "end": 6.9,
+      "observed": "Succession ultra-rapide de plans variés alternant des flashs de 2 à 3 images (0,07 s) et des plans d'ancrage plus longs (0,2 à 0,25 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

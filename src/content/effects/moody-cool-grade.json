@@ -1,0 +1,65 @@
+{
+  "slug": "etalonnage-froid-desature",
+  "type": "couleur",
+  "name": "Étalonnage froid désaturé",
+  "nameEn": "Moody Cool Grade",
+  "summary": "Tous les plans partagent une dominante bleu-vert ou ardoise avec moins de saturation et des ombres profondes.",
+  "when": "Installer une atmosphère calme, sombre ou mélancolique sur une séquence.",
+  "shooting": "",
+  "steps": [
+    "Page Color : équilibre chaque plan sur un premier nœud avant de poser le rendu froid.",
+    "Ajoute un nœud global (ou passe en mode Timeline Node) et baisse Temp vers le bleu.",
+    "Dans Primaries > Color Wheels, tire Lift et Gamma vers le bleu-vert ou l'ardoise.",
+    "Descends Saturation entre 35 et 45 et garde Contrast autour de 1.05 à 1.15.",
+    "Dans Curves > Hue vs Sat, remonte un peu les tons chauds pour garder une peau naturelle."
+  ],
+  "avoid": "Tout refroidir sans préserver un peu les tons chair.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7447120167823346945",
+      "start": 0,
+      "end": 11.5,
+      "observed": "Tous les plans partagent une dominante verte et cyan refroidie, des noirs profonds légèrement adoucis et des hautes lumières contenues.",
+      "confident": true
+    },
+    {
+      "author": "reo_film",
+      "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
+      "start": 3.5,
+      "end": 31.5,
+      "observed": "Rendu uniforme sur l'ensemble des extérieurs avec des ombres tirant vers le bleu-vert froid, des verts profonds saturés et des hautes lumières adoucies.",
+      "confident": true
+    },
+    {
+      "author": "michael.abroad",
+      "url": "https://www.tiktok.com/@michael.abroad/video/7449761930706685206",
+      "start": 0,
+      "end": 8.5,
+      "observed": "Image globalement désaturée en nuances gris-bleu froides et sombres, sur lesquelles le texte jaune or se détache nettement par contraste.",
+      "confident": true
+    },
+    {
+      "author": "michael.abroad",
+      "url": "https://www.tiktok.com/@michael.abroad/video/7449045223134465302",
+      "start": 0,
+      "end": 13.8,
+      "observed": "Dominante bleu-gris et cyan constante, ombres denses, saturation globale abaissée tout en conservant les bruns et teintes chair discrets.",
+      "confident": true
+    },
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
+      "start": 6,
+      "end": 16.5,
+      "observed": "Teintes vertes assombries tirant vers le sarcelle froid, saturation modérée et noirs légèrement relevés, homogènes sur les six plans du sanctuaire.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

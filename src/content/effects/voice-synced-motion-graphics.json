@@ -1,0 +1,32 @@
+{
+  "slug": "animation-calee-sur-le-dialogue",
+  "type": "son",
+  "name": "Animation calée sur le dialogue",
+  "nameEn": "Voice-Synced Motion Graphics",
+  "summary": "Chaque mot, bande ou élément graphique apparaît à l'écran exactement sur la syllabe ou la réplique prononcée par la voix.",
+  "when": "Soutenir un dialogue, une voix off ou une explication visuelle.",
+  "shooting": "Parle clairement avec de courtes pauses entre les idées.",
+  "steps": [
+    "Page Edit, agrandis la piste audio du dialogue et affiche sa forme d'onde.",
+    "Écoute image par image et pose un marqueur (M) au début de chaque mot clé.",
+    "Aligne le début de tes clips graphiques ou Text+ directement sur ces marqueurs avec Snapping (N).",
+    "Si tu animes un texte, ouvre Fusion ou Inspector et place tes keyframes Write On aux mêmes repères."
+  ],
+  "avoid": "Faire arriver le mot à l'écran avant qu'il ne soit entendu.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "krimium",
+      "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
+      "start": 0,
+      "end": 12.5,
+      "observed": "Chaque apparition de mot, bande de papier ou transformation typographique tombe exactement sur la syllabe ou la réplique correspondante du dialogue à deux voix.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

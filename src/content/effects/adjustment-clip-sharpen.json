@@ -1,0 +1,32 @@
+{
+  "slug": "piste-d-ajustement-globale",
+  "type": "effet",
+  "name": "Piste d'ajustement globale",
+  "nameEn": "Adjustment clip sharpen",
+  "summary": "Un seul calque recouvre toute la timeline pour appliquer netteté ou effets uniformes sur tous les plans d'un coup.",
+  "when": "Appliquer un réglage commun à toute une séquence sans tout refaire.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : ouvre Effects > Effects et glisse un Adjustment Clip sur la piste V2.",
+    "Étire-le du début à la fin de ta séquence au-dessus des plans V1.",
+    "Ouvre cet Adjustment Clip dans Color ou ajoute un effet OpenFX comme Sharpen.",
+    "Règle l'intensité légèrement pour unifier le rendu sans dupliquer les effets sur chaque clip."
+  ],
+  "avoid": "Empiler trop d'effets lourds dessus et oublier quels plans sont affectés.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
+      "start": 0,
+      "end": 9.1,
+      "observed": "La timeline affiche sur V2 un Adjustment Clip global nommé « Sharpen » couvrant l’ensemble des plans V1, ainsi qu’un Compound Clip sur V3 en tête.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

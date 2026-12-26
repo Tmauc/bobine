@@ -1,0 +1,42 @@
+{
+  "slug": "zoom-avant-d-ouverture-sur-impact",
+  "type": "ouverture",
+  "name": "Zoom avant d'ouverture sur impact",
+  "nameEn": "Push-in opener",
+  "summary": "Le premier plan se resserre vite sur le sujet, porté par un impact grave suivi d'une montée sonore.",
+  "when": "Désigner immédiatement le sujet principal tout en lançant la tension.",
+  "shooting": "Tu peux aussi filmer un vrai petit pas en avant bien stabilisé pour garder toute la netteté.",
+  "steps": [
+    "Page Edit : sélectionne le premier plan sur V1 et ouvre Inspector > Video > Transform.",
+    "Pose une keyframe de Zoom à 1,0 sur l'image 0, puis une seconde à 1,20 ou 1,25 entre 10 et 15 images plus loin.",
+    "Ouvre l'éditeur de courbes (icône courbe sur le clip) et adoucis l'arrivée (Ease Out).",
+    "Si le mouvement paraît sec, ajoute un léger flou de mouvement dans Fusion (Transform > Settings > Motion Blur).",
+    "Synchronise un son d'impact grave sur A2 au départ, suivi d'un riser montant."
+  ],
+  "avoid": "Pousser le zoom trop loin et dégrader la netteté de l'image.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7419015912507968774",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "gakulange",
+      "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
+      "start": 0,
+      "end": 1.4,
+      "observed": "Le premier plan passe rapidement du plan moyen au portrait serré avec un impact grave suivi d'un riser montant.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

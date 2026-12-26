@@ -1,0 +1,32 @@
+{
+  "slug": "revelation-par-interrupteur-anime",
+  "type": "effet",
+  "name": "Révélation par interrupteur animé",
+  "nameEn": "Toggle switch reveal",
+  "summary": "Un bouton interrupteur glisse à l'écran et déclenche au même instant le passage du plan neutre au plan étalonné.",
+  "when": "Montrer un avant-après d'étalonnage ou l'activation d'un effet.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place le plan neutre sur V1 et sa copie étalonnée sur V2.",
+    "Crée une Fusion Composition sur V3 avec un Rectangle arrondi et une Ellipse pour le curseur.",
+    "Anime par keyframes la Position du curseur et la couleur du fond (Fill Color).",
+    "Anime Opacity de V2 de 0 à 100 % au moment du déclic et ajoute un bruitage de clic."
+  ],
+  "avoid": "Désynchroniser le bruitage de clic et le changement de couleur du plan.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "dehancer",
+      "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
+      "start": 19,
+      "end": 20.8,
+      "observed": "Un bouton interrupteur vectoriel à droite glisse du blanc au vert et déclenche instantanément la montée en contraste et couleur du plan.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

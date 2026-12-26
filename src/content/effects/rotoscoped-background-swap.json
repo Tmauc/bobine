@@ -1,0 +1,32 @@
+{
+  "slug": "sujet-detoure-sur-fonds-en-rafale",
+  "type": "effet",
+  "name": "Sujet détouré sur fonds en rafale",
+  "nameEn": "Rotoscoped background swap",
+  "summary": "Le sujet reste au premier plan tandis que plusieurs décors défilent en coupes franches derrière lui sur la musique.",
+  "when": "Condenser plusieurs lieux ou un voyage autour d'un même sujet.",
+  "shooting": "Un contraste net entre le sujet et le décor facilite le détourage.",
+  "steps": [
+    "Page Edit : place le clip du sujet sur V2 et tes fonds courts (0,15 à 0,35 s) sur V1.",
+    "Aligne chaque coupe de V1 sur les marqueurs du rythme audio.",
+    "Ouvre V2 dans Color et isole le sujet avec Magic Mask (Studio).",
+    "Affine les bords du masque pour éviter les franges du fond d'origine."
+  ],
+  "avoid": "Garder des fonds trop longs ou un contour de sujet qui bave.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": true,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "scoobafiles",
+      "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
+      "start": 10.16,
+      "end": 11.83,
+      "observed": "Le sujet immobile au premier plan reste parfaitement détouré pendant que six décors défilent en coupe franche derrière lui sur le rythme (effet repris à 7,08 s et 17,33 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

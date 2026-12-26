@@ -1,0 +1,40 @@
+{
+  "slug": "apparition-en-stop-motion-sur-plan-fixe",
+  "type": "effet",
+  "name": "Apparition en stop-motion sur plan fixe",
+  "nameEn": "Stop-motion prop burst",
+  "summary": "Des objets ou des personnes s'ajoutent ou disparaissent d'un même cadre fixe par à-coups rapides.",
+  "when": "Montrer une équipe, une accumulation ou le temps qui passe vite.",
+  "shooting": "Pose l'appareil sur trépied fixe et filme ou photographie chaque ajout sans bouger le cadre.",
+  "steps": [
+    "Page Edit : place tes prises ou photos successives bout à bout sur V1.",
+    "Coupe chaque palier entre 6 et 12 images (ou moins pour un effet rapide).",
+    "Cale chaque coupe franche sur la voix ou le rythme musical.",
+    "Option : passe un clip en vitesse inversée via Change Clip Speed > Reverse Speed."
+  ],
+  "avoid": "Un léger décalage du trépied ou des variations d'exposition entre les prises.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "krimium",
+      "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
+      "start": 0,
+      "end": 4.5,
+      "observed": "Les boules de papier autour du bureau disparaissent rapidement à l'ouverture (0,0 à 0,4 s) puis réapparaissent par vagues rapides (3,5 à 4,25 s) jusqu'à saturer le sol.",
+      "confident": true
+    },
+    {
+      "author": "karl_shakur",
+      "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
+      "start": 45.2,
+      "end": 47.8,
+      "observed": "Série de photos fixes au même endroit où les personnes s'ajoutent progressivement (deux, puis trois, puis quatre) en coupes sèches sur la voix.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

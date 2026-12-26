@@ -1,0 +1,48 @@
+{
+  "slug": "impact-vers-noir-silencieux",
+  "type": "son",
+  "name": "Impact vers noir silencieux",
+  "nameEn": "Hit to Black",
+  "summary": "Un bruit d'impact ou de cloche tombe sur une coupure vers un court écran noir silencieux avant que la musique ne reprenne.",
+  "when": "Marquer une pause nette entre une ouverture tendue et le reste du récit.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, crée un espace vide de 10 à 24 images (0,4 à 1 s) entre la fin de l'intro et la suite.",
+    "Coupe toutes les pistes audio continues au début de cet écran noir.",
+    "Place un SFX d'impact grave ou de cloche résonnante sur A2 pile sur la coupe vers le noir.",
+    "Laisse la fin naturelle du son s'éteindre dans le noir puis fais repartir la musique sur le plan suivant."
+  ],
+  "avoid": "Prolonger le noir trop longtemps au risque de perdre le spectateur.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "dehancer",
+      "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
+      "start": 5.3,
+      "end": 8.7,
+      "observed": "Succession rapide de trois plans teintés bleu avec bruit de clic synchronisé, impact grave puis silence noir d'environ une seconde avant la reprise musicale.",
+      "confident": true
+    },
+    {
+      "author": "aminohara92",
+      "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
+      "start": 0,
+      "end": 4.5,
+      "observed": "Impact grave et nappe montante sous le titre, coupure sèche vers un écran noir de 0,4 s, deux flashs rapides, puis démarrage de la musique douce.",
+      "confident": true
+    },
+    {
+      "author": "reo_film",
+      "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
+      "start": 2,
+      "end": 3.5,
+      "observed": "Arpège calme de guitare pendant le décompte, coup de cloche grave et résonnant au cut vers le noir, puis départ de la chanson complète.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

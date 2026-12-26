@@ -1,0 +1,48 @@
+{
+  "slug": "revelation-par-bandes-multiples",
+  "type": "transition",
+  "name": "Révélation par bandes multiples",
+  "nameEn": "Blinds wipe",
+  "summary": "Plusieurs bandes verticales ou obliques dévoilent le nouveau plan par paliers successifs jusqu'au plein écran.",
+  "when": "Introduire un nouveau plan ou casser un split-screen avec un rythme graphique.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : superpose le plan entrant sur V2 au-dessus du plan sortant sur V1.",
+    "Ouvre la page Fusion sur V2 et ajoute 3 à 5 nœuds Rectangle (ou Polygon inclinés).",
+    "Relie les masques en chaîne avec le mode Paint Mode sur Add.",
+    "Anime Width (de 0 à 0,25) ou Blend (de 0 à 1) de chaque bande en décalant leurs keyframes."
+  ],
+  "avoid": "Laisser de fines fentes non couvertes entre les bandes à la fin de l'animation.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "mikula.thome",
+      "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
+      "start": 3,
+      "end": 6.4,
+      "observed": "Trois bandes obliques révèlent le plan suivant de gauche à droite (3,0 à 4,2 s), puis cinq bandes parallèles convergent des bords vers le centre (5,6 à 6,4 s).",
+      "confident": true
+    },
+    {
+      "author": "mikula.thome",
+      "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
+      "start": 7.4,
+      "end": 8.6,
+      "observed": "Quatre bandes horizontales inclinées dévoilent progressivement le plan sous-marin de bas en haut jusqu'à reconstituer l'image entière.",
+      "confident": true
+    },
+    {
+      "author": "scoobafiles",
+      "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
+      "start": 8.92,
+      "end": 9.17,
+      "observed": "Quatre fines bandes verticales du nouveau plan apparaissent puis s'élargissent latéralement en quelques images pour effacer la grille précédente et révéler le plan plein écran.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "clonage-de-sujet-sur-plan-fixe",
+  "type": "effet",
+  "name": "Clonage de sujet sur plan fixe",
+  "nameEn": "Locked-off clone mask",
+  "summary": "La même personne apparaît plusieurs fois en même temps dans un seul plan fixe symétrique.",
+  "when": "Surprendre dans une scène simple ou montrer plusieurs actions simultanées.",
+  "shooting": "Trépied strictement fixe, exposition et mise au point manuelles, filme chaque passage séparément.",
+  "steps": [
+    "Page Edit : empile tes prises sur V1, V2 (et V3 si besoin), calées à l'image près.",
+    "Sur V2, découpe le côté vide avec Inspector > Cropping (Left ou Right) et un léger Softness.",
+    "Si les sujets se rapprochent, ouvre V2 dans Fusion et trace un masque Polygon avec Soft Edge.",
+    "Ajuste l'exposition d'une piste dans Color si la lumière a un peu bougé."
+  ],
+  "avoid": "Faire se croiser les ombres ou les bras des clones sur la ligne de masque.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "johnbucog_",
+      "url": "https://www.tiktok.com/@johnbucog_/video/7526824260414000440",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
+      "start": 37.3,
+      "end": 37.9,
+      "observed": "Sur un plan fixe symétrique de cour avec piscine, le même sujet en haut clair marche simultanément des deux côtés (voire apparaît une troisième fois assis au premier plan).",
+      "confident": false
+    }
+  ],
+  "related": []
+}

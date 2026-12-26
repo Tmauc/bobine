@@ -1,0 +1,41 @@
+{
+  "slug": "sujets-detoures-sur-carte-animee",
+  "type": "effet",
+  "name": "Sujets détourés sur carte animée",
+  "nameEn": "Keyed subjects on animated map",
+  "summary": "Des personnes détourées s'enchaînent au premier plan par-dessus un survol continu de carte géographique.",
+  "when": "Présenter les personnes et le parcours d'un voyage ou d'un projet.",
+  "shooting": "Filme chaque participant sur un fond vert ou uni bien éclairé.",
+  "steps": [
+    "Page Edit : place ta vidéo de carte animée sur V1 et les présentateurs sur V2.",
+    "Ouvre V2 dans Fusion et retire le fond uni avec un nœud Delta Keyer.",
+    "Ajuste l'échelle et la position de chaque sujet avec Transform et de légers keyframes.",
+    "Cale l'apparition de chaque personne sur son étape du trajet."
+  ],
+  "avoid": "Des ombres ou des reflets verts sur les vêtements qui trouent le détourage.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "nomadatoast",
+      "url": "https://www.tiktok.com/@nomadatoast/video/7453784495603469590",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "theanimemen",
+      "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
+      "start": 5,
+      "end": 15,
+      "observed": "Plusieurs personnes détourées s'enchaînent au premier plan par-dessus un survol continu de carte satellite reliant l'Amérique du Nord à l'Asie.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

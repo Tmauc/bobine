@@ -1,0 +1,32 @@
+{
+  "slug": "onde-de-choc-par-distorsion",
+  "type": "effet",
+  "name": "Onde de choc par distorsion",
+  "nameEn": "Shockwave distortion ripple",
+  "summary": "Une vague circulaire transparente se propage à l'écran et déforme brièvement le décor avec une frange colorée.",
+  "when": "Matérialiser le souffle d'un impact, d'une extinction ou d'un saut.",
+  "shooting": "",
+  "steps": [
+    "Page Fusion : crée une Ellipse non pleine (Border Width fin) reliée à un nœud FastNoise.",
+    "Anime Width, Height et Soft Edge de l'Ellipse par keyframes pour qu'elle s'élargisse vite.",
+    "Connecte le plan principal et cette carte dans un nœud Displace.",
+    "Ajoute un léger Prism Blur au moment du passage pour créer une fine frange colorée."
+  ],
+  "avoid": "Une déformation trop forte ou trop longue qui floute tout le décor.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "falcopunch",
+      "url": "https://www.tiktok.com/@falcopunch/video/7451244446286482710",
+      "start": 4.7,
+      "end": 5.4,
+      "observed": "Quand la flamme se disperse en étincelles, une vague de distorsion ondulatoire traverse la pièce et déforme nettement le mur et la porte vitrée avec une légère frange colorée.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

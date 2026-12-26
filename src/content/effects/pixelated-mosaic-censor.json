@@ -1,0 +1,32 @@
+{
+  "slug": "censure-par-mosaique-pixelisee",
+  "type": "effet",
+  "name": "Censure par mosaïque pixelisée",
+  "nameEn": "Pixelated mosaic censor",
+  "summary": "Un petit carré de gros pixels masque un détail précis en suivant son mouvement pendant un court instant.",
+  "when": "Masquer un objet sensible, un logo ou un visage en mouvement.",
+  "shooting": "",
+  "steps": [
+    "Page Color : crée un nouveau nœud dédié à la censure.",
+    "Ajoute une Power Window rectangulaire et place-la sur la zone à masquer.",
+    "Ouvre le panneau Tracker et lance le suivi automatique sur le clip.",
+    "Applique Effects > Mosaic Blur sur ce nœud et règle Pixel Frequency pour obtenir des carrés nets."
+  ],
+  "avoid": "Oublier de vérifier image par image si le masque décroche pendant un geste.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "nick.letrong",
+      "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
+      "start": 19.4,
+      "end": 19.6,
+      "observed": "Un petit carré de gros pixels masque brièvement la flamme et l'extrémité d'une cigarette pendant environ 0,2 seconde sur un gros plan face caméra.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

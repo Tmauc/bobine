@@ -1,0 +1,97 @@
+{
+  "slug": "rendu-mat-a-noirs-releves",
+  "type": "couleur",
+  "name": "Rendu mat à noirs relevés",
+  "nameEn": "Matte Faded Look",
+  "summary": "Les noirs deviennent gris doux, le contraste baisse et les tons clairs prennent une légère teinte chaude ou délavée.",
+  "when": "Donner une ambiance calme, douce ou rétro à un récit ou un vlog.",
+  "shooting": "Une lumière naturelle douce évite des écarts trop durs dans les hautes lumières.",
+  "steps": [
+    "Page Color : crée un nœud et ouvre Curves > Custom Curves (chaîne activée sur YRGB).",
+    "Remonte doucement le point tout en bas à gauche de la courbe entre 0.05 et 0.12 pour casser les noirs purs.",
+    "Baisse un peu Contrast vers 0.90 à 0.95 et Saturation entre 40 et 46 dans Primaries > Color Wheels.",
+    "Pousse légèrement Gamma ou Gain vers le jaune-ambre ou le jaune-vert selon l'ambiance voulue.",
+    "Si les verts paraissent vifs, calme-les avec Curves > Hue vs Sat."
+  ],
+  "avoid": "Relever trop les noirs jusqu'à obtenir une image grise sans relief.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "_______mikii",
+      "url": "https://www.tiktok.com/@_______mikii/video/7429984094580133127",
+      "start": 0,
+      "end": 14.5,
+      "observed": "Contraste doux aux noirs légèrement délavés (cheveux et ombres gris-olive), hautes lumières crème-chaud et tons chair adoucis, homogènes sur toute la vidéo.",
+      "confident": true
+    },
+    {
+      "author": "_______mikii",
+      "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
+      "start": 0,
+      "end": 14.5,
+      "observed": "L'ensemble des plans partage des hautes lumières chaudes jaune-vert, des noirs légèrement délavés et des bleus tirant vers le cyan désaturé.",
+      "confident": true
+    },
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
+      "start": 0,
+      "end": 30,
+      "observed": "Contraste modéré, noirs légèrement relevés, teintes chaudes/légèrement verdâtres et tons orangés soutenus rappelant la pellicule.",
+      "confident": true
+    },
+    {
+      "author": "mvzfxfilms",
+      "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
+      "start": 0,
+      "end": 34.4,
+      "observed": "Palette uniforme : ombres profondes teintées vert olive, hautes lumières jaune-ambre chaudes, saturation modérée et noirs légèrement relevés en intérieur comme en extérieur nocturne.",
+      "confident": true
+    },
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7423060477036547334",
+      "start": 0,
+      "end": 16.2,
+      "observed": "Teinte chaude dorée et ambrée sur l'ensemble du film, ombres mates légèrement relevées et hautes lumières orangées prononcées.",
+      "confident": true
+    },
+    {
+      "author": "julescathalapro",
+      "url": "https://www.tiktok.com/@julescathalapro/video/7435315023209057568",
+      "start": 0,
+      "end": 18.4,
+      "observed": "Rendu clair et adouci aux tons pastel, ombres légèrement relevées, verts naturels et contrastes modérés sur toute la séquence.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
+      "start": 0,
+      "end": 13.4,
+      "observed": "Teintes globales jaune-ocre chaudes associées à des bleus-verts décalés et des noirs légèrement relevés (aspect mat et délavé) donnant un rendu nostalgique homogène sur tous les plans.",
+      "confident": true
+    },
+    {
+      "author": "lough",
+      "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
+      "start": 0,
+      "end": 17.5,
+      "observed": "Image au contraste adouci avec des noirs laiteux très relevés, saturation réduite et dominante jaune pâle verdâtre marquée dans les ciels et hautes lumières.",
+      "confident": true
+    },
+    {
+      "author": "aminohara92",
+      "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
+      "start": 0,
+      "end": 34.4,
+      "observed": "Noirs légèrement relevés, contraste adouci, ciels tirés vers le bleu-cyan désaturé et tons clairs crème-beige donnant un aspect homogène et nostalgique.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

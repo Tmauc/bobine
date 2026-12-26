@@ -1,0 +1,32 @@
+{
+  "slug": "cadre-circulaire-fisheye",
+  "type": "cadre",
+  "name": "Cadre circulaire fisheye",
+  "nameEn": "Circular fisheye frame",
+  "summary": "Un plan rond fortement courbé apparaît isolé sur fond noir pur au milieu du montage.",
+  "when": "Marquer une rupture visuelle brève sur un accent ou une phrase.",
+  "shooting": "Idéalement, filme avec un objectif fisheye circulaire pour une déformation naturelle.",
+  "steps": [
+    "Page Edit : ouvre le clip dans Fusion pour créer la découpe ronde.",
+    "Ajoute un nœud LensDistort pour courber l'image si elle n'a pas été tournée au fisheye.",
+    "Crée un nœud Background noir placé derrière ton média via un Merge.",
+    "Relie un masque Ellipse centré à l'entrée masque du MediaIn pour ne garder que le disque."
+  ],
+  "avoid": "Maintenir ce format sur tout un film ou couper le sujet sur le bord rond.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "karl_shakur",
+      "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
+      "start": 17.5,
+      "end": 19.8,
+      "observed": "Coupe sèche vers un plan circulaire fortement déformé en œil-de-poisson isolé sur fond noir pur, encadrant les textes manuscrits haut et bas.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

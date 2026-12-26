@@ -1,0 +1,40 @@
+{
+  "slug": "collage-typographique-facon-rancon",
+  "type": "texte",
+  "name": "Collage typographique façon rançon",
+  "nameEn": "Ransom-Note Cutout",
+  "summary": "Des mots ou des lettres posés sur des bouts de papier irréguliers apparaissent un par un de façon saccadée.",
+  "when": "Habiller une réplique ou un titre pop avec un style carnet découpé.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Fusion, crée un nœud Background coloré ou importe une texture papier par bande ou par lettre.",
+    "Découpe chaque forme avec un nœud Polygon irrégulier pour imiter un bout de papier déchiré.",
+    "Relie un nœud Text+ devant chaque papier, en mode Multiply si le papier est clair.",
+    "Anime l'apparition via des keyframes sur Opacity ou Blend, décalées de 2 à 4 images sur le son."
+  ],
+  "avoid": "Multiplier les polices illisibles ou laisser trop d'éléments s'afficher en même temps.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "krimium",
+      "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
+      "start": 6.75,
+      "end": 7.85,
+      "observed": "Sur fond quadrillé sombre translucide, des bandelettes de papier portant les mots apparaissent séquentiellement, traversées par des ratures noires et des points d'interrogation.",
+      "confident": true
+    },
+    {
+      "author": "simplyme_t",
+      "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
+      "start": 13,
+      "end": 14.5,
+      "observed": "Les lettres de Take Off surgissent une par une au-dessus des nuages (13 à 13,75 s), chacune posée dans une vignette colorée différente (bleu, jaune, rose, rouge) façon coupures de presse.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

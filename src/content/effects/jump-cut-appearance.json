@@ -1,0 +1,32 @@
+{
+  "slug": "apparition-par-sauts-sur-trepied",
+  "type": "ouverture",
+  "name": "Apparition par sauts sur trépied",
+  "nameEn": "Jump cut appearance",
+  "summary": "Sur un cadre fixe, l'image saute du décor vide au sujet proche puis éloigné en quelques poses sèches calées sur la percussion.",
+  "when": "Faire entrer un personnage avec rythme sans transition ni effet lourd.",
+  "shooting": "Verrouille impérativement la caméra sur trépied sans rien changer au cadrage ni à l'exposition.",
+  "steps": [
+    "Page Edit : place la prise filmée sur trépied en tête de V1.",
+    "Repère trois états distincts : décor vide, sujet proche, sujet plus loin.",
+    "Coupe et supprime les intervalles avec Blade (B) pour ne garder que 2 à 5 images par pose.",
+    "Cale chaque coupe exactement sur les premières percussions audio (marqueurs M)."
+  ],
+  "avoid": "Bouger le trépied entre les prises, ce qui fait trembler le décor.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "benematics",
+      "url": "https://www.tiktok.com/@benematics/video/7436909826640235807",
+      "start": 0,
+      "end": 0.8,
+      "observed": "Sur un plan large fixe, l'image saute brutalement du décor vide au sujet proche puis lointain en trois sauts secs en moins d'une seconde.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

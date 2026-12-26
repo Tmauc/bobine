@@ -1,0 +1,32 @@
+{
+  "slug": "flash-jour-nuit-sur-plan-fixe",
+  "type": "effet",
+  "name": "Flash jour-nuit sur plan fixe",
+  "nameEn": "Day-to-night flash cut",
+  "summary": "Un plan fixe de jour clignote brièvement en version nocturne éclairée avant de revenir aussitôt au jour.",
+  "when": "Créer une accroche d'ouverture intrigante ou annoncer une ambiance nocturne.",
+  "shooting": "Laisse la caméra sur trépied fixe et filme exactement le même cadre le jour et la nuit.",
+  "steps": [
+    "Page Edit : garde le plan de jour sur V1.",
+    "Pose un court extrait de 18 à 22 images du plan de nuit sur V2, exactement au même endroit.",
+    "Vérifie l'alignement du décor (baisse temporairement Opacity à 50 % pour caler).",
+    "Si un titre est affiché, change sa couleur ou son mode de fusion pendant cet extrait."
+  ],
+  "avoid": "Un léger décalage de cadre entre les deux prises qui fait sauter l'image.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
+      "start": 2.8,
+      "end": 3.6,
+      "observed": "En plein titre d'ouverture diurne, le même plan fixe de bureau clignote brièvement en version nocturne éclairée en orange pendant environ 0,7 s avant de revenir au jour.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

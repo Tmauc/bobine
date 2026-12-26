@@ -1,0 +1,32 @@
+{
+  "slug": "structure-teaser-ultra-courte",
+  "type": "structure",
+  "name": "Structure teaser ultra-courte",
+  "nameEn": "Short Teaser Arc",
+  "summary": "Un plan large titré, quelques plans moyens et rapprochés calmes, puis un plan large de sortie en dix à quinze secondes.",
+  "when": "Présenter un vlog, un lieu ou un projet long sans tout dévoiler.",
+  "shooting": "Capte un plan d'entrée large, des inserts rapprochés et un plan de sortie.",
+  "steps": [
+    "Page Edit, limite la timeline à 10 à 15 s sur la musique.",
+    "Place un plan large d'ouverture avec un titre simple sur V2.",
+    "Enchaîne trois à cinq plans moyens et rapprochés en coupes franches.",
+    "Conclus par un plan large de départ ou d'éloignement pour donner envie de voir la suite."
+  ],
+  "avoid": "Raconter la conclusion ou multiplier les effets sur un format si court.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455929958720933128",
+      "start": 0,
+      "end": 12,
+      "observed": "Ouverture plan large avec titre, enchaînement calme de plans moyens et rapprochés en coupes sèches, puis plan large de départ annonçant la suite.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

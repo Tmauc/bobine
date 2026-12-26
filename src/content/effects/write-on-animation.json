@@ -1,0 +1,40 @@
+{
+  "slug": "ecriture-et-croquis-animes-au-trait",
+  "type": "texte",
+  "name": "Écriture et croquis animés au trait",
+  "nameEn": "Write-On Animation",
+  "summary": "Des mots manuscrits ou des croquis simples se dessinent trait par trait à l'écran, comme tracés à la main.",
+  "when": "Illustrer une citation, une idée ou un schéma simple au fil du récit.",
+  "shooting": "",
+  "steps": [
+    "Ouvre le plan dans la page Fusion et ajoute un nœud Paint après MediaIn.",
+    "Sélectionne l'outil Polyline Stroke puis trace chaque trait ou lettre à la souris ou au stylet.",
+    "Règle la couleur et l'épaisseur du trait dans Stroke Controls.",
+    "Pose des keyframes sur Write On de 0 à 1 pour caler le tracé sur la voix ou la musique."
+  ],
+  "avoid": "Tracer trop lentement ou surcharger l'image de traits simultanés.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "karl_shakur",
+      "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
+      "start": 15.3,
+      "end": 19.7,
+      "observed": "Lettres blanches irrégulières façon marqueur dessinées progressivement en haut puis en bas du cadre au rythme de la citation parlée.",
+      "confident": true
+    },
+    {
+      "author": "krimium",
+      "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
+      "start": 8.4,
+      "end": 11.5,
+      "observed": "« TRY », une flèche décorée et « NOT TRY » s'écrivent trait par trait en blanc lumineux sur le bureau, puis « TRY » est remplacé net par « FAIL?? » strié de noir à 11,2 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

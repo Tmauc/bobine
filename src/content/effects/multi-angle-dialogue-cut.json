@@ -1,0 +1,32 @@
+{
+  "slug": "decoupage-multi-angles-sur-dialogue",
+  "type": "structure",
+  "name": "Découpage multi-angles sur dialogue",
+  "nameEn": "Multi-Angle Dialogue Cut",
+  "summary": "Une conversation alterne trois cadrages en coupes sèches : large, profil moyen et gros plan sur l'émotion.",
+  "when": "Rythmer un dialogue statique ou une interview à une ou deux caméras.",
+  "shooting": "Capte plusieurs axes ou filme suffisamment large en 4K pour recadrer sans perte.",
+  "steps": [
+    "Page Edit, aligne et synchronise les différentes prises vidéo avec la piste audio principale.",
+    "Coupe en fonction des répliques et des réactions avec Blade (B).",
+    "Si tu n'as qu'un plan large 4K, duplique le clip et recadre-le dans Inspector > Video > Transform (Zoom/Position).",
+    "Garde le plan large pour poser l'espace et rapproche-toi au fil de l'émotion."
+  ],
+  "avoid": "Couper trop souvent ou recadrer trop fort au risque de pixeliser l'image.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
+      "start": 3.6,
+      "end": 8.9,
+      "observed": "La scène de dialogue nocturne alterne en coupes sèches trois valeurs de plan : large, moyen de profil et gros plan sur la main et le visage.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

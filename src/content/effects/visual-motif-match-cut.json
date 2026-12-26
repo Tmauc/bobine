@@ -1,0 +1,31 @@
+{
+  "slug": "raccord-par-motif-et-couleur",
+  "type": "transition",
+  "name": "Raccord par motif et couleur",
+  "nameEn": "Visual motif match cut",
+  "summary": "Des coupes sèches relient plusieurs lieux différents partageant une même couleur ou un même motif lumineux.",
+  "when": "Créer une cohérence graphique entre des lieux variés sans transition.",
+  "shooting": "Repère et filme un même repère coloré ou géométrique sous plusieurs échelles et angles.",
+  "steps": [
+    "Page Edit : sélectionne tes plans autour d'un motif ou d'une teinte dominante commune.",
+    "Enchaîne-les en coupes franches en alternant plans larges, reflets et gros plans.",
+    "Page Color : harmonise légèrement la teinte du motif sur chaque plan si nécessaire."
+  ],
+  "avoid": "Empiler des plans trop semblables en échelle qui donnent un effet répétitif.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "kamilsabathy",
+      "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
+      "start": 2.8,
+      "end": 16.7,
+      "observed": "Chaque coupe franche relie deux plans grâce au même motif lumineux circulaire orange (lanternes répétées, reflets sur vitre, miroir courbe, gros plan, enfilade).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

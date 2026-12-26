@@ -1,0 +1,41 @@
+{
+  "slug": "annotation-tracee-sur-arret-sur-image",
+  "type": "effet",
+  "name": "Annotation tracée sur arrêt sur image",
+  "nameEn": "Freeze frame annotation",
+  "summary": "La vidéo se fige puis des traits à main levée se dessinent progressivement à l'écran pour souligner un détail.",
+  "when": "Expliquer un détail de cadrage, un trajet ou un geste à l'écran.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : coupe le plan à l'instant voulu et fige la portion via Change Clip Speed > Freeze Frame.",
+    "Ouvre ce clip figé dans la page Fusion.",
+    "Ajoute un nœud Paint entre MediaIn et MediaOut.",
+    "Choisis l'outil Stroke ou PolylineStroke, choisis une couleur vive (ex. jaune) et trace ton trait.",
+    "Anime le paramètre Write On Start/End par keyframes de 0 à 1 pour le dessiner à l'écran."
+  ],
+  "avoid": "Tracer trop de lignes en même temps ou choisir une couleur invisible sur le fond.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
+      "start": 9,
+      "end": 48,
+      "observed": "La vidéo se fige puis des traits jaunes à main levée se dessinent à l'écran à côté du curseur pour souligner les contours et la perspective.",
+      "confident": true
+    },
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
+      "start": 49,
+      "end": 67,
+      "observed": "Pendant une pause, des traits jaune vif en zigzag se dessinent progressivement en surimpression devant le sujet et dans les coins pour souligner la direction des rayons lumineux.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

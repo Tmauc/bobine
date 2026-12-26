@@ -1,0 +1,32 @@
+{
+  "slug": "intertitre-de-chapitre-suivi-d-un-triplet",
+  "type": "structure",
+  "name": "Intertitre de chapitre suivi d'un triplet",
+  "nameEn": "Chapter Card and Triplet",
+  "summary": "Un écran noir titré d'une demi-seconde précède exactement trois plans fixes courts, en boucle régulière.",
+  "when": "Découper une longue liste de lieux ou de chapitres de façon rythmée.",
+  "shooting": "Prévois au moins trois plans fixes propres et reconnaissables par lieu.",
+  "steps": [
+    "Page Edit, trie les rushes en Bins contenant exactement trois plans par chapitre.",
+    "Crée un carton noir de 0,5 à 0,8 s avec Effects > Titles > Text+ (ou un fond noir + titre).",
+    "Place ensuite tes trois plans fixes de durée égale (0,5 à 0,7 s chacun) en coupe franche.",
+    "Duplique ce motif (1 carton + 3 plans) pour chaque chapitre et cale-le sur le tempo."
+  ],
+  "avoid": "Changer le nombre de plans en cours de route, ce qui casse la mécanique.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "reo_film",
+      "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
+      "start": 2.5,
+      "end": 31.5,
+      "observed": "Alternance régulière entre un écran noir de chapitre (~0,5-0,8 s) et exactement trois plans fixes courts (~0,5-0,7 s chacun) illustrant le lieu.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "chute-visuelle-decalee",
+  "type": "structure",
+  "name": "Chute visuelle décalée",
+  "nameEn": "Comedic Button Shot",
+  "summary": "La dernière seconde coupe sèchement sur un plan inattendu ou léger juste après le temps fort musical.",
+  "when": "Terminer une vidéo sérieuse ou contemplative sur une note mémorable.",
+  "shooting": "Garde les moments imprévus ou légers captés autour du sujet principal.",
+  "steps": [
+    "Page Edit, repère un plan court drôle ou hors sujet dans tes rushes.",
+    "Place-le tout à la fin de V1 pendant environ 1 s, juste après la dernière coupe forte.",
+    "Laisse une coupe franche sans transition avant et coupe net à la fin.",
+    "Si besoin, coupe aussi la musique à cet instant pour souligner la chute."
+  ],
+  "avoid": "Laisser la blague traîner plusieurs secondes ou expliquer la chute par un texte.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "andrewiwanicki",
+      "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
+      "start": 11.7,
+      "end": 12.6,
+      "observed": "Après sept plans centrés sur le voyageur, la toute dernière seconde coupe sèchement sur un animal seul en plan fixe avant la fin.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

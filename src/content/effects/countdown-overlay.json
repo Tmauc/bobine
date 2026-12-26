@@ -1,0 +1,41 @@
+{
+  "slug": "compte-a-rebours-d-accroche",
+  "type": "texte",
+  "name": "Compte à rebours d'accroche",
+  "nameEn": "Countdown Overlay",
+  "summary": "Un chiffre placé sous un titre descend de quatre à un en coupe sèche, avant le début de la séquence.",
+  "when": "Créer une courte attente pendant les deux premières secondes d'une accroche.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, place un premier Text+ sur V2 pour le titre principal.",
+    "Ajoute un second Text+ dessous sur V3 pour le chiffre de départ.",
+    "Découpe ce second bloc avec Blade en quatre segments de 12 à 18 images.",
+    "Change les chiffres de 4 à 1 et active un léger Drop Shadow pour la lisibilité."
+  ],
+  "avoid": "Prolonger le décompte et retarder le vrai contenu de la vidéo.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7418564737950059781",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "reo_film",
+      "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
+      "start": 0,
+      "end": 2.4,
+      "observed": "Titre japonais centré en haut, sous-titre anglais en dessous et chiffre passant de 4 à 1 toutes les 0,5 à 0,6 seconde sans animation.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

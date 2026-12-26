@@ -1,0 +1,32 @@
+{
+  "slug": "accroche-par-chute-d-objet",
+  "type": "ouverture",
+  "name": "Accroche par chute d'objet",
+  "nameEn": "Object drop hook",
+  "summary": "Une main lâche un objet face à l'objectif, après un très court noir, le montage démarre sur le temps fort.",
+  "when": "Créer un pivot vif entre une accroche courte et le montage principal.",
+  "shooting": "Filme une main qui lâche un objet net face à l'objectif sur fond flouté.",
+  "steps": [
+    "Page Edit : place la prise sur V1 et avance image par image jusqu'au lâcher de l'objet.",
+    "Coupe avec Blade (B) au moment où l'objet sort ou traverse le cadre.",
+    "Laisse un vide noir de 2 à 4 images (ou un Solid Color noir).",
+    "Lance le premier plan du montage principal exactement sur le temps fort musical."
+  ],
+  "avoid": "Allonger l'écran noir au-delà de quelques images, ce qui coupe l'élan.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
+      "start": 0,
+      "end": 2.2,
+      "observed": "La main lâche l'objet face caméra à 1,8 s, ouvrant sur une courte image noire à 2,1 s avant l'enchaînement rythmé des plans.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

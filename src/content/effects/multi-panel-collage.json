@@ -1,0 +1,32 @@
+{
+  "slug": "mosaique-multi-plans",
+  "type": "cadre",
+  "name": "Mosaïque multi-plans",
+  "nameEn": "Multi-panel collage",
+  "summary": "Sept rectangles recadrés du même sujet sous plusieurs angles remplissent tout l'écran sans marge noire.",
+  "when": "Traduire la répétition, le doute ou plusieurs facettes d'une scène.",
+  "shooting": "Filme plusieurs angles ou expressions variées du même sujet.",
+  "steps": [
+    "Page Edit : empile un clip par case sur des pistes superposées.",
+    "Dans Inspector > Cropping, découpe chaque clip à la taille de sa tuile.",
+    "Dans Inspector > Transform, règle Zoom et Position X/Y pour coller les bords sans trou.",
+    "Vérifie l'équilibre global et raccourcis la durée si l'image devient chargée."
+  ],
+  "avoid": "Multiplier les cases au point que chaque détail devienne trop petit.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iam_arthur7",
+      "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
+      "start": 7,
+      "end": 8,
+      "observed": "Sept rectangles recadrés du même visage sous différents angles remplissent simultanément tout l'écran vertical 9:16, sans marge noire entre les tuiles.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

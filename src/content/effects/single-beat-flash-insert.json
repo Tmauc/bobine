@@ -1,0 +1,31 @@
+{
+  "slug": "insert-flash-d-accent",
+  "type": "transition",
+  "name": "Insert flash d'accent",
+  "nameEn": "Single-beat flash insert",
+  "summary": "Un très court plan lumineux ou abstrait claque entre deux scènes pour marquer un accent musical.",
+  "when": "Ponctuer un accent sonore sans ajouter de transition lourde.",
+  "shooting": "Capte quelques lumières abstraites, néons ou enseignes très contrastées.",
+  "steps": [
+    "Page Edit : repère l'accent musical avec un marqueur (M).",
+    "Glisse un clip abstrait ou très contrasté de 3 à 6 images à cheval sur la coupe.",
+    "En l'absence de rush, crée un Solid Color vif masqué en bande fine avec Glow."
+  ],
+  "avoid": "Multiplier les micro-inserts jusqu'à fatiguer l'œil.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7424298540895178015",
+      "start": 11,
+      "end": 11.2,
+      "observed": "Apparition ultra-brève d'une barre lumineuse verticale jaune-vert sur fond noir (11,0 s) et d'un panneau LED orange encadré (5,3 s), servant d'éclair visuel entre deux scènes.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

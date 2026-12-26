@@ -1,0 +1,48 @@
+{
+  "slug": "transition-glitch-rvb",
+  "type": "transition",
+  "name": "Transition glitch RVB",
+  "nameEn": "RGB glitch transition",
+  "summary": "Des bandes horizontales se déchirent et les couleurs rouge, vert et bleu se décalent brièvement sur la coupe.",
+  "when": "Marquer un changement d'univers numérique ou un impact électronique.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : pose un Adjustment Clip de 6 à 12 images à cheval sur la coupe.",
+    "Ouvre la page Fusion et ajoute un nœud Displace relié à un Fast Noise très étiré à l'horizontale.",
+    "Duplique ou sépare brièvement les canaux RVB avec un nœud Transform légèrement décalé sur un canal.",
+    "Anime la force du Displace et du décalage en pic sec autour de la coupe."
+  ],
+  "avoid": "Appliquer un glitch sur une séquence calme ou narrative où il détonne.",
+  "difficulty": 3,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
+      "start": 1.33,
+      "end": 1.73,
+      "observed": "Brève salve de séparation RVB, déplacement horizontal de bandes et traînées lumineuses au raccord, même principe de déchirure glitch répété entre 3,15 s et 3,35 s.",
+      "confident": true
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
+      "start": 8.4,
+      "end": 8.8,
+      "observed": "Un flash de traînées lumineuses radiales précède une image fortement déformée horizontalement avec décalage des canaux rouge, vert et bleu juste avant le premier plan nocturne.",
+      "confident": true
+    },
+    {
+      "author": "kylenutt117",
+      "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
+      "start": 20.6,
+      "end": 20.9,
+      "observed": "Sur la coupe à 20.7 s, deux images parasites s'insèrent : pixellisation en gros blocs carrés (20.67 s) puis stries horizontales noires avec découpe décalée de la silhouette (20.75 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

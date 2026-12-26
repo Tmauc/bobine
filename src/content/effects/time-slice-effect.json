@@ -1,0 +1,32 @@
+{
+  "slug": "time-slice-en-bandes-verticales",
+  "type": "effet",
+  "name": "Time slice en bandes verticales",
+  "nameEn": "Time slice effect",
+  "summary": "Le même paysage fixe est découpé en bandes verticales qui affichent différents moments de la journée.",
+  "when": "Montrer l'écoulement du temps sur une même scène en un instant.",
+  "shooting": "Pose la caméra sur trépied strictement fixe pour filmer chaque moment sans bouger.",
+  "steps": [
+    "Page Edit : empile tes prises du même lieu sur V1 à V4, toutes calées exactement.",
+    "Sur chaque piste au-dessus de V1, ouvre Inspector > Cropping et rogne Left/Right pour créer ta bande.",
+    "Répartis les bandes de gauche à droite sur la largeur du cadre.",
+    "Décale légèrement le point d'entrée de chaque piste pour les faire apparaître en escalier."
+  ],
+  "avoid": "Des prises légèrement décalées qui cassent l'alignement de l'horizon.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
+      "start": 5.2,
+      "end": 6,
+      "observed": "L'horizon urbain est divisé en bandes verticales qui balayent l'image de gauche à droite en affichant différents moments du jour, de la nuit au brouillard.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "voix-filtree-effet-radio",
+  "type": "son",
+  "name": "Voix filtrée effet radio",
+  "nameEn": "Band-Pass Radio Voice",
+  "summary": "Une voix sonne comme à travers un haut-parleur, un talkie-walkie ou une annonce cabine grâce à une coupure des graves et des aigus.",
+  "when": "Simuler un message radio, une annonce cabine ou un extrait d'archive.",
+  "shooting": "",
+  "steps": [
+    "Page Fairlight, isole la voix à filtrer sur sa propre piste audio (A2) pour ne pas toucher aux autres.",
+    "Double-clique sur l'EQ de cette piste dans le Mixer pour ouvrir la fenêtre Equalizer.",
+    "Active le filtre Low Cut (coupe-bas) vers 300 à 400 Hz et le High Cut (coupe-haut) vers 3 à 3,5 kHz.",
+    "Ajoute éventuellement une légère bosse dans les médiums (vers 1 kHz) pour accentuer le timbre étroit.",
+    "Ajuste le volume sous ou au-dessus de la musique selon l'effet recherché."
+  ],
+  "avoid": "Couper trop serré autour des médiums jusqu'à rendre les mots incompréhensibles.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
+      "start": 5,
+      "end": 8.6,
+      "observed": "Une voix enregistrée avec timbre compressé et filtré façon haut-parleur est suivie d'une montée sonore qui débouche sur une basse marquée à l'entrée du montage musical.",
+      "confident": true
+    },
+    {
+      "author": "mvzfxfilms",
+      "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
+      "start": 2,
+      "end": 34.4,
+      "observed": "Voix radio anglaise avec compte à rebours (2 à 11 s) sur piano, puis second extrait radio (« Liftoff… ») de 26,5 à 34,4 s sur la montée musicale.",
+      "confident": true
+    },
+    {
+      "author": "jaysonrobertson",
+      "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
+      "start": 2.7,
+      "end": 20.9,
+      "observed": "La musique rythmée démarre à la révélation (2,7 s), accompagne les coupes courtes, puis laisse place à une annonce cabine d'au revoir filtrée sur le plan aérien final (15,0 à 20,9 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "titre-editorial-persistant-multi-plans",
+  "type": "texte",
+  "name": "Titre éditorial persistant multi-plans",
+  "nameEn": "Multi-Shot Persistent Title",
+  "summary": "Un bloc de titre composé de plusieurs lignes reste immobile pendant que plusieurs plans défilent rapidement derrière lui.",
+  "when": "Unifier une séquence d'ouverture rapide autour d'un même titre de thème.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit ou dans Fusion, compose le titre avec deux ou trois Text+ empilés.",
+    "Ajoute si besoin un fin filet horizontal avec un nœud Rectangle ou un Solid Color mince.",
+    "Étire ce bloc sur une piste supérieure couvrant toute la série de plans.",
+    "Ajoute un fondu d'opacité de 0,3 à 0,5 seconde au début ou garde des coupes sèches."
+  ],
+  "avoid": "Masquer le sujet principal des plans rapides placés juste dessous.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7447120167823346945",
+      "start": 0,
+      "end": 11.5,
+      "observed": "Titre centré en deux lignes séparées par un filet fin, qui apparaît en fondu puis reste immobile à la même place sur tous les plans.",
+      "confident": true
+    },
+    {
+      "author": "howell.wakayama",
+      "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
+      "start": 6,
+      "end": 16.5,
+      "observed": "Nom japonais, filet horizontal fin et sous-titre anglais espacé, apparus en fondu rapide à 6,0 s et maintenus fixes sur tous les plans jusqu'à la fin.",
+      "confident": true
+    },
+    {
+      "author": "mariseki",
+      "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
+      "start": 2.75,
+      "end": 15,
+      "observed": "Le titre associant « Tateyama » en cursive jaune pâle à « A day at » et « with me » en blanc reste immobile par-dessus huit plans successifs avant de disparaître net.",
+      "confident": true
+    },
+    {
+      "author": "capcut_huutuyen77",
+      "url": "https://www.tiktok.com/@capcut_huutuyen77/video/7421217853325528327",
+      "start": 4.25,
+      "end": 18.25,
+      "observed": "Un titre court centré surmonte un paragraphe de trois lignes, fixe en bas d'image pendant que les quatre plans défilent derrière en coupe franche.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

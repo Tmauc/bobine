@@ -1,0 +1,32 @@
+{
+  "slug": "fermeture-geometrique-au-noir",
+  "type": "transition",
+  "name": "Fermeture géométrique au noir",
+  "nameEn": "Soft-edge wipe to black",
+  "summary": "Une forme noire à bord flou descend depuis le haut jusqu'à recouvrir toute l'image en fin de vidéo.",
+  "when": "Fermer une vidéo avec un peu plus de relief qu'un simple fondu au noir.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place un Adjustment Clip ou Solid Color noir sur V2 sur la dernière seconde.",
+    "Ouvre la page Fusion sur ce clip noir et relie un masque Polygon à son entrée masque.",
+    "Coche Invert dans le masque Polygon et augmente Soft Edge pour adoucir la bordure.",
+    "Anime la forme du masque sur environ 25 images jusqu'à couvrir tout le cadre."
+  ],
+  "avoid": "Laisser un Soft Edge trop faible qui crée une barre noire dure peu esthétique.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "_______mikii",
+      "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
+      "start": 13.3,
+      "end": 14.5,
+      "observed": "Une forme noire à bord doux en chevron inversé descend depuis les coins supérieurs jusqu'au noir complet pour clore la vidéo.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

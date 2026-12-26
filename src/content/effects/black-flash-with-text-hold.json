@@ -1,0 +1,32 @@
+{
+  "slug": "trou-noir-avec-texte-maintenu",
+  "type": "transition",
+  "name": "Trou noir avec texte maintenu",
+  "nameEn": "Black flash with text hold",
+  "summary": "Un écran noir très court sépare deux plans tandis que le titre reste affiché net au-dessus.",
+  "when": "Marquer une respiration nette entre l'intro et le cœur du montage.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place ton titre Text+ sur la piste V2 au-dessus de la coupe.",
+    "Raccourcis la fin du plan A ou insère 2 à 4 images vides sur V1.",
+    "Prolonge le clip Text+ au-dessus du trou noir pour qu'il reste lisible.",
+    "Cale la reprise vidéo sur le temps fort de la musique."
+  ],
+  "avoid": "Faire un trou noir trop long qui donne l'impression d'un bug.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
+      "start": 2,
+      "end": 2.2,
+      "observed": "Entre le plan d'ouverture et la séquence rapide, un court écran noir conserve uniquement le titre net avant la coupe franche.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "flou-de-mouvement-en-obturation-lente",
+  "type": "effet",
+  "name": "Flou de mouvement en obturation lente",
+  "nameEn": "Slow shutter motion blur",
+  "summary": "Les sujets et lumières en mouvement laissent de longues traînées floues qui contrastent avec des plans nets.",
+  "when": "Suggérer la vitesse, l'énergie nocturne ou une sensation de rêve.",
+  "shooting": "Règle une obturation lente (1/25 s à 1/10 s, avec filtre ND de jour) pour obtenir de vraies traînées.",
+  "steps": [
+    "Pour simuler en post, ouvre le plan dans Color ou Edit.",
+    "Ajoute Effects > Directional Blur et oriente l'angle dans le sens du mouvement.",
+    "Garde Blur Strength bas à moyen pour ne pas rendre le plan illisible.",
+    "Sinon, dans Inspector > Retime and Scaling, essaie Frame Blend sur un ralenti."
+  ],
+  "avoid": "Appliquer un flou uniforme sur un plan où rien ne bouge.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
+      "start": 4.8,
+      "end": 11,
+      "observed": "Fort flou cinétique sur le coureur et le décor (4,8 à 7,8 s) et traînées lumineuses sur les reflets de l'écume (10,1 à 10,9 s), contrastant avec les plans fixes nets.",
+      "confident": false
+    },
+    {
+      "author": "nick.letrong",
+      "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
+      "start": 25.5,
+      "end": 26.5,
+      "observed": "Les silhouettes et cheveux en mouvement laissent une longue traînée floue et vaporeuse de nuit, donnant un effet d'énergie brute et de vitesse.",
+      "confident": false
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
+      "start": 10.2,
+      "end": 21.8,
+      "observed": "De brefs inserts en traînées lumineuses étirées ou radiales ponctuent les coupes (10,2 s, 12,2 s, 20,5 s) et ferment la vidéo par des filés colorés rapides (21,5 s).",
+      "confident": false
+    },
+    {
+      "author": "_______mikii",
+      "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
+      "start": 5,
+      "end": 7.2,
+      "observed": "Sur les plans d'escalator et de foule, les passants présentent des traînées de flou cinétique prononcées contrastant avec la netteté des plans fixes.",
+      "confident": false
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
+      "start": 6.1,
+      "end": 8.6,
+      "observed": "Dans la scène de l'escalier en double exposition, les passants se déplacent avec un flou traînant prononcé alors que le décor et le portrait restent stables.",
+      "confident": false
+    }
+  ],
+  "related": []
+}

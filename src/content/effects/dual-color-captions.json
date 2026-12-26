@@ -1,0 +1,65 @@
+{
+  "slug": "sous-titres-a-mot-cle-colore",
+  "type": "texte",
+  "name": "Sous-titres à mot-clé coloré",
+  "nameEn": "Dual-Color Captions",
+  "summary": "Des phrases courtes blanches mettent certains mots en valeur grâce à une autre couleur ou à l'italique.",
+  "when": "Souligner les mots importants d'une narration sans alourdir la lecture.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, ajoute un Text+ depuis Effects > Titles et saisis la phrase en blanc avec un léger Drop Shadow.",
+    "Fais un clic droit dans le champ Text et active Character Level Styling.",
+    "Ouvre la page Fusion, va dans l'onglet Modifiers et sélectionne les mots à mettre en avant directement dans le viewer.",
+    "Change leur couleur ou leur style en italique sans toucher au reste de la phrase."
+  ],
+  "avoid": "Colorer trop de mots par phrase, ce qui annule la hiérarchie.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7454560017681861893",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7440107833690950968",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
+      "start": 1.7,
+      "end": 22.2,
+      "observed": "Phrases courtes centrées en police à empattements, blanches avec mots-clés en rouge vif (dernière phrase toute rouge). Apparitions/disparitions par coupe franche, souvent maintenues à travers les cuts.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
+      "start": 0.5,
+      "end": 31.5,
+      "observed": "Courtes phrases en police serif blanche avec légère ombre portée, dont certains mots émotionnels (« In-Yun », « fate », « relationships », « Past Lives ») passent en rouge vif.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
+      "start": 0.5,
+      "end": 35,
+      "observed": "Sous-titres centrés mêlant serif blanc et mots clés en italique rouge, certains titres (12,5 s) se révèlent par un bref brouillage de lettres avant stabilisation.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

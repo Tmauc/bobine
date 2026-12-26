@@ -1,0 +1,32 @@
+{
+  "slug": "balayage-organique-a-bord-doux",
+  "type": "transition",
+  "name": "Balayage organique à bord doux",
+  "nameEn": "Feathered organic wipe",
+  "summary": "Un bord naturel très flouté, comme de l'écume, descend sur l'image avant de révéler le plan suivant.",
+  "when": "Relier deux plans très contrastés de manière douce et naturelle.",
+  "shooting": "Filme une zone claire ou mouvante (vague, fumée, feuillage) pour guider le bord du masque.",
+  "steps": [
+    "Page Edit : place le plan sortant sur V1 et le plan entrant texturé sur V2.",
+    "Ouvre la page Fusion sur V2 et ajoute un masque Polygon ou un Luma Keyer.",
+    "Monte fortement Soft Edge pour obtenir une lisière très diffuse.",
+    "Anime la position verticale du masque pour balayer tout le cadre."
+  ],
+  "avoid": "Utiliser un bord trop net qui rend la découpe artificielle.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "mikula.thome",
+      "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
+      "start": 6.8,
+      "end": 7.2,
+      "observed": "Le bord flouté de l'écume d'une vague descend du haut sur le plan sombre avant une coupe nette vers le plan aérien correspondant.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

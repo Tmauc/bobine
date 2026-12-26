@@ -1,0 +1,49 @@
+{
+  "slug": "revelation-par-parallaxe",
+  "type": "mouvement",
+  "name": "Révélation par parallaxe",
+  "nameEn": "Parallax reveal",
+  "summary": "La caméra glisse devant un élément proche, qui se décale pour dévoiler progressivement le sujet ou le paysage derrière.",
+  "when": "Dévoiler un décor ou ouvrir une scène avec de la profondeur.",
+  "shooting": "Place un objet proche de l'objectif et décale la caméra latéralement ou verticalement sans à-coup.",
+  "steps": [
+    "Ouvre la page Edit et place le plan continu sur la timeline.",
+    "Active Inspector > Stabilization si le glissement de la caméra tremble.",
+    "Si le mouvement traîne, utilise Retime Controls pour accélérer le début jusqu'à 150 %.",
+    "Accentue la dérive au besoin avec deux keyframes de Position dans Inspector > Transform."
+  ],
+  "avoid": "Laisser un tremblement au moment où le sujet apparaît dans le cadre.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "big3sg",
+      "url": "https://www.tiktok.com/@big3sg/video/7543930636415913272",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "mmpluie",
+      "url": "https://www.tiktok.com/@mmpluie/video/7572662554644860181",
+      "start": 0,
+      "end": 7,
+      "observed": "Un plan ascendant continu fait glisser le premier plan vers le bas, dévoilant progressivement un second plan massif caché puis un ciel uni derrière la silhouette fixe.",
+      "confident": true
+    },
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
+      "start": 3.1,
+      "end": 4.1,
+      "observed": "Main et hautes herbes floues glissent en très gros plan devant l'objectif, découvrant progressivement le paysage net en arrière-plan lors d'un lent mouvement latéral.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

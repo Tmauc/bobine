@@ -1,0 +1,31 @@
+{
+  "slug": "cadrage-zenithal-symetrique",
+  "type": "cadre",
+  "name": "Cadrage zénithal symétrique",
+  "nameEn": "Overhead symmetrical framing",
+  "summary": "Une vue plongeante verticale centre les pieds et des portes coulissantes qui s'ouvrent de façon symétrique.",
+  "when": "Transformer un passage quotidien en révélation graphique simple.",
+  "shooting": "Pointe la caméra droit vers le bas, fente des portes centrée dans l'écran.",
+  "steps": [
+    "Page Edit : active View > Safe Area ou une grille pour visualiser l'axe central.",
+    "Dans Inspector > Transform, règle Rotation Angle pour aligner la fente à la verticale.",
+    "Ajuste Position X et Zoom pour centrer les portes sans créer de bord noir."
+  ],
+  "avoid": "Un axe légèrement penché qui casse la symétrie.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "efimmmmmm",
+      "url": "https://www.tiktok.com/@efimmmmmm/video/7451329296133524758",
+      "start": 11.5,
+      "end": 16.5,
+      "observed": "Vue plongeante verticale centrée sur les pieds et l'axe central de portes coulissantes, leur ouverture symétrique dévoile progressivement le sol extérieur juste avant le premier pas.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "accent-chromatique-selectif",
+  "type": "couleur",
+  "name": "Accent chromatique sélectif",
+  "nameEn": "Selective Color Pop",
+  "summary": "Une couleur précise comme un bonnet orange ou un objet rouge ressort nettement sur un décor sombre ou froid.",
+  "when": "Attirer l'œil sur un vêtement ou un détail clé.",
+  "shooting": "Un vêtement ou accessoire de couleur vive sur un décor sobre simplifie tout.",
+  "steps": [
+    "Page Color : équilibre l'exposition et crée une légère dominante froide ou sobre sur le premier nœud.",
+    "Ajoute un second nœud et ouvre Curves > Hue vs Sat.",
+    "Clique sur la couleur à faire ressortir dans le viewer pour placer trois points sur la courbe.",
+    "Monte le point central vers le haut pour saturer cette teinte, et baisse légèrement les autres teintes.",
+    "Si la zone déborde sur la peau, isole l'objet avec une Power Window ou le Color Warper."
+  ],
+  "avoid": "Saturer la zone jusqu'à créer des aplats artificiels ou des halos.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "maxbotox",
+      "url": "https://www.tiktok.com/@maxbotox/video/7455765936826502422",
+      "start": 0,
+      "end": 25.5,
+      "observed": "L'environnement (brume, eau, ciel, herbe) est poussé vers un bleu-cyan froid et saturé, tandis que le bonnet orange du sujet et quelques touches rousses ressortent nettement.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
+      "start": 0,
+      "end": 36.8,
+      "observed": "Contraste soutenu avec des ombres denses, des rouges vifs et des blancs maîtrisés donnant un aspect argentique constant.",
+      "confident": true
+    },
+    {
+      "author": "dangleberrries",
+      "url": "https://www.tiktok.com/@dangleberrries/video/7447149671790677256",
+      "start": 0,
+      "end": 13.5,
+      "observed": "Contraste élevé avec noirs denses et couleurs très marquées : rouges/orangés vifs (musée, veste, installation artistique), jaunes/ambre chauds (manège, lampadaire) face aux bleus et verts nocturnes.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

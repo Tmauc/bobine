@@ -1,0 +1,40 @@
+{
+  "slug": "intro-longue-puis-montage-rythme",
+  "type": "structure",
+  "name": "Intro longue puis montage rythmé",
+  "nameEn": "Slow Intro to Beat Montage",
+  "summary": "Un plan d'ouverture tenu quatre à sept secondes précède une suite de plans courts calés sur le tempo.",
+  "when": "Laisser le spectateur s'installer avant de lancer un montage dynamique.",
+  "shooting": "Filme un plan large stable qui présente le décor pendant au moins 6 secondes.",
+  "steps": [
+    "Page Edit, place un plan d'ouverture large et stable (4 à 7 s) au début de V1.",
+    "Pose éventuellement un titre court par-dessus sur V2.",
+    "Place des marqueurs (M) sur chaque temps fort à partir du changement musical.",
+    "Enchaîne ensuite des coupes franches de 0,7 à 2 s alignées sur ces marqueurs."
+  ],
+  "avoid": "Choisir un plan d'ouverture vide ou trop long qui fait décrocher.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
+      "start": 7.4,
+      "end": 21.7,
+      "observed": "Après un plan d'ouverture fixe de plus de sept secondes, la vidéo enchaîne une dizaine de plans courts (0,7 à 1,8 s) calés sur le tempo.",
+      "confident": true
+    },
+    {
+      "author": "julescathalapro",
+      "url": "https://www.tiktok.com/@julescathalapro/video/7435315023209057568",
+      "start": 0,
+      "end": 18.4,
+      "observed": "Un plan d'ouverture lent de quatre secondes précède dix plans fixes très courts d'une à deux secondes chacun.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

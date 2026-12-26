@@ -1,0 +1,32 @@
+{
+  "slug": "cadre-blanc-facon-archive",
+  "type": "cadre",
+  "name": "Cadre blanc façon archive",
+  "nameEn": "White-bordered archive frame",
+  "summary": "Des plans réduits de formats variés flottent au centre d'un large fond blanc avant de revenir en plein écran.",
+  "when": "Séparer visuellement des souvenirs ou des archives du reste du film.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : place un Solid Color blanc (Effects > Generators) sur la piste V1.",
+    "Superpose tes clips d'archive sur V2 au-dessus du fond blanc.",
+    "Dans Inspector > Transform et Cropping, réduis Zoom et varie le ratio selon chaque plan.",
+    "Coupe le fond blanc pour revenir en plein écran au passage vers le présent."
+  ],
+  "avoid": "Garder un fond blanc pur trop longtemps sur un visionnage sombre.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iam_arthur7",
+      "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
+      "start": 12,
+      "end": 18,
+      "observed": "Les plans du passé s'affichent réduits au centre d'un épais fond blanc, en ratios variés (vertical, horizontal, réduit), avant de revenir en plein écran à 18 s.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,71 @@
+---
+title: "Finitions, export et erreurs"
+description: "## Relire comme un spectateur"
+slug: "finitions-export-et-erreurs"
+guide: "editing"
+track: "Progresser"
+order: 17
+level: 3
+updated: "2026-12-26"
+---
+
+## Relire comme un spectateur
+
+1. **Laisse reposer** une nuit si possible.
+2. Regarde **sans t'arrêter**, en notant seulement les timecodes.
+3. Regarde **sans le son**, puis écoute **sans l'image**.
+4. Regarde l'**export**, pas la timeline, en plein écran. [Jack 0:40](https://youtu.be/S9OYXrZ69rU?t=40)
+5. Regarde sur un téléphone.
+6. Fais tes propres retours avant de demander ceux des autres. [Jack 9:20](https://youtu.be/2hgc2-rulco?t=560)
+
+### Demander un avis utile
+Pas « c'est bien ? » mais : où as-tu décroché ? qu'as-tu compris ? qu'as-tu ressenti à la fin ? Accepte les remarques sans te défendre. [Jack 38:40](https://youtu.be/5-OV-f82AQ0?t=2320)
+
+## Export pour YouTube
+
+| Réglage | HD 1080p | 4K 2160p |
+|---|---|---|
+| Conteneur, codec | MP4, H.264 High Profile | MP4, H.264 High Profile |
+| Débit conseillé par YouTube, 24 à 30 i/s | 8 Mb/s | 35 à 45 Mb/s |
+| Débit conseillé par YouTube, 48 à 60 i/s | 12 Mb/s | 53 à 68 Mb/s |
+| Minimum donné par Jack | 12 Mb/s | 40 Mb/s |
+| Cadence | Celle du tournage | Celle du tournage |
+| Son | AAC-LC, 48 kHz, stéréo 384 kb/s | Identique |
+| Couleur | Rec.709 (BT.709) en SDR | Identique |
+
+Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?hl=fr) et [Jack 0:00](https://youtu.be/QRsqXZd2h-0?t=0). Jack ajoute : même résolution que la séquence, débit variable en deux passes.
+
+- **Archive** : garde aussi un fichier de haute qualité, ProRes 422 HQ ou DNxHR HQX.
+- **Vertical** : 1080 × 1920. YouTube conseille de ne pas ajouter de bandes noires soi-même. [YouTube, formats](https://support.google.com/youtube/answer/6375112?hl=fr)
+- **Sous-titres** : exporte un fichier `.srt` séparé quand c'est possible.
+
+## Erreurs qui trahissent un montage pressé
+
+| Erreur | Comment la trouver |
+|---|---|
+| Image noire entre deux clips | Parcourir la timeline zoomée [Jack 0:00](https://youtu.be/EqiKLoDGASA?t=0) |
+| Image parasite d'un autre plan | Lecture image par image autour des coupes [Jack 2:00](https://youtu.be/ScbxXTqafLU?t=120) |
+| Mot coupé | Écoute au casque |
+| Clic sonore | Fondus courts sur chaque coupe audio |
+| Musique qui s'arrête net sans raison | Écoute des fins de séquence |
+| Log non converti | Comparer deux plans voisins |
+| Média hors ligne | Écran rouge dans la timeline |
+| Titre trop court | Le lire deux fois à voix haute |
+| Voix couverte | Écoute à faible volume |
+| Boucle non refermée | Reprendre la liste des boucles |
+
+## Dernière vérification
+
+- [ ] L'histoire se comprend sans explication
+- [ ] Chaque promesse est tenue
+- [ ] Aucune image noire ou parasite
+- [ ] Voix claire partout
+- [ ] Noms et textes vérifiés
+- [ ] Droits musicaux vérifiés
+- [ ] Couleur contrôlée sur deux écrans
+- [ ] Export regardé en entier
+- [ ] Projet et rushs sauvegardés
+- [ ] Miniature et titre cohérents avec le début
+
+## Savoir s'arrêter
+Le temps passé a un rendement décroissant, Jack parle d'un compromis entre finition et temps. [Jack 1:00](https://youtu.be/h903p09X8yc?t=60) Si trois relectures ne révèlent que des détails invisibles pour quelqu'un d'autre, publie.

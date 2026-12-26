@@ -1,0 +1,32 @@
+{
+  "slug": "teaser-mosaique-puis-plein-ecran",
+  "type": "structure",
+  "name": "Teaser mosaïque puis plein écran",
+  "nameEn": "Preview-to-Sequence",
+  "summary": "Quatre plans apparaissent réunis en écran scindé au début, puis reviennent un par un en plein écran.",
+  "when": "Annoncer d'un coup d'œil le contenu d'une vidéo courte.",
+  "shooting": "Prévois au moins quatre plans lisibles et visuellement variés.",
+  "steps": [
+    "Page Edit, choisis quatre plans stables et duplique-les sur la timeline.",
+    "Empile les quatre copies sur V1 à V4 au tout début (0 à 4 s).",
+    "Utilise Inspector > Video > Transform et Cropping pour disposer les quatre cases sans chevauchement.",
+    "Place ensuite les quatre originaux plein écran bout à bout sur V1 (~3 s chacun) dans le même ordre."
+  ],
+  "avoid": "Changer l'ordre entre la mosaïque d'intro et les plans plein écran.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "capcut_huutuyen77",
+      "url": "https://www.tiktok.com/@capcut_huutuyen77/video/7421217853325528327",
+      "start": 0.5,
+      "end": 18.2,
+      "observed": "Les quatre plans affichés dans l'écran scindé initial (0-4 s) reviennent ensuite un par un en plein écran, dans le même ordre, tenus environ 3 à 3,5 secondes chacun.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

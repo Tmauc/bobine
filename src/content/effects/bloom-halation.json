@@ -1,0 +1,305 @@
+{
+  "slug": "halo-lumineux-sur-hautes-lumieres",
+  "type": "effet",
+  "name": "Halo lumineux sur hautes lumières",
+  "nameEn": "Bloom / Halation",
+  "summary": "Un halo doux et chaud déborde autour des néons, lampadaires et contre-jours pour adoucir les contours.",
+  "when": "Adoucir la netteté numérique sur des néons, lampes ou contre-jours.",
+  "shooting": "Optionnel : visse un filtre diffusion type Black Pro-Mist 1/8 ou 1/4 devant l'objectif.",
+  "steps": [
+    "Page Color : ajoute un nœud en fin de chaîne.",
+    "Ouvre Effects et glisse Glow sur ce nœud.",
+    "Monte Shine Threshold autour de 0,75 pour cibler les zones claires.",
+    "Passe Composite Mode sur Screen ou Soft Light.",
+    "Teinte légèrement en orange chaud et garde Blend entre 0,15 et 0,25."
+  ],
+  "avoid": "Baisser trop le seuil : les visages et toute l'image deviennent laiteux.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "_______mikii",
+      "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
+      "start": 0,
+      "end": 14.5,
+      "observed": "Les sources lumineuses et le ciel débordent doucement en un voile chaud sur les contours sombres, notamment aux plans en contre-jour.",
+      "confident": false
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
+      "start": 10.3,
+      "end": 21.8,
+      "observed": "Halo rouge-orangé diffusant autour des hautes lumières, très marqué sur les néons d'arcade (20,8 s), feux arrière et ciels en contre-jour.",
+      "confident": true
+    },
+    {
+      "author": "nick.letrong",
+      "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
+      "start": 0,
+      "end": 31.3,
+      "observed": "Les lampadaires nocturnes et néons dégagent un halo lumineux chaud diffus qui déborde doucement sur les zones sombres avoisinantes, surtout dans le plan final sur la route.",
+      "confident": false
+    },
+    {
+      "author": "tarantinho_",
+      "url": "https://www.tiktok.com/@tarantinho_/video/7449482432492899606",
+      "start": 0,
+      "end": 6.9,
+      "observed": "Halo lumineux diffus autour des sources vives (néons, ciels clairs, feuillage rétroéclairé, lanternes) adoucissant les contours contrastés.",
+      "confident": true
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
+      "start": 0,
+      "end": 27.3,
+      "observed": "Les zones très claires (néons à 17 s, fenêtre à 23 s, soleil filtrant à 0 s) présentent une diffusion douce évoquant une optique filtrée.",
+      "confident": false
+    },
+    {
+      "author": "kamilsabathy",
+      "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
+      "start": 0,
+      "end": 19.8,
+      "observed": "Les lanternes et enseignes lumineuses dégagent un halo diffus chaud qui déborde légèrement sur les contours sombres environnants tout au long de la vidéo.",
+      "confident": false
+    },
+    {
+      "author": "jaywontonn",
+      "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
+      "start": 0,
+      "end": 5.8,
+      "observed": "Les sources lumineuses et néons affichent une diffusion douce et un halo coloré autour des hautes lumières.",
+      "confident": false
+    },
+    {
+      "author": "mvzfxfilms",
+      "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
+      "start": 0,
+      "end": 34.4,
+      "observed": "Halo doux et diffus autour des néons, réverbères, feux tricolores et enseignes lumineuses, particulièrement visible à 14,5 s, 26,2 s, 29,0 s et 33,8 s.",
+      "confident": false
+    },
+    {
+      "author": "cinematicmemories",
+      "url": "https://www.tiktok.com/@cinematicmemories/video/7421550360755571998",
+      "start": 0,
+      "end": 6,
+      "observed": "Les néons, enseignes lumineuses et fenêtres de train dégagent un halo diffus qui déborde légèrement autour des hautes lumières sur les trois plans.",
+      "confident": false
+    },
+    {
+      "author": "zidanzul",
+      "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
+      "start": 0,
+      "end": 25.5,
+      "observed": "Les néons et lampes blanches diffusent un halo vaporeux doux sur les contours sombres (effet pouvant venir d'un filtre optique au tournage).",
+      "confident": false
+    },
+    {
+      "author": "yu_xion",
+      "url": "https://www.tiktok.com/@yu_xion/video/7446018800689892626",
+      "start": 4.2,
+      "end": 20.5,
+      "observed": "Les hautes lumières en contre-jour présentent un voile lumineux doux et un halo chaud enveloppant qui adoucissent la netteté numérique sur plusieurs plans.",
+      "confident": false
+    },
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
+      "start": 11.5,
+      "end": 22.9,
+      "observed": "Forte lueur diffuse dorée autour des sources de lumière vives (contre-jour à 11,5 s et phares à 19,1 s).",
+      "confident": false
+    },
+    {
+      "author": "fundaysfilms",
+      "url": "https://www.tiktok.com/@fundaysfilms/video/7423060477036547334",
+      "start": 0.5,
+      "end": 4.5,
+      "observed": "Halo lumineux diffus et légèrement orangé autour du ciel, des troncs et des zones surexposées, adoucissant les contours.",
+      "confident": false
+    },
+    {
+      "author": "kylenutt117",
+      "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
+      "start": 0,
+      "end": 20.7,
+      "observed": "Un léger halo laiteux entoure les sources lumineuses et les surfaces claires de la première partie chaude, adoucissant les contrastes durs (possible filtre optique au tournage).",
+      "confident": false
+    },
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
+      "start": 0,
+      "end": 10.5,
+      "observed": "Ombres froides bleu-cyan très prononcées contrastant avec des néons et feux rouges, oranges ou magenta saturés, accompagnés d'un léger halo diffus autour des sources vives.",
+      "confident": true
+    },
+    {
+      "author": "meenmeen_0",
+      "url": "https://www.tiktok.com/@meenmeen_0/video/7576251058603707666",
+      "start": 0,
+      "end": 14.8,
+      "observed": "Dominante chaude ambrée dans les ombres intérieures et halo lumineux doux autour des ouvertures en contre-jour, homogène sur tous les plans.",
+      "confident": false
+    },
+    {
+      "author": "alone_travell",
+      "url": "https://www.tiktok.com/@alone_travell/video/7455997819980123410",
+      "start": 0,
+      "end": 24.5,
+      "observed": "Hautes lumières dorées et saturées, ombres tirant fortement vers le vert sombre, légère brume lumineuse dans le ciel et dérive cyan/magenta sur les nuages.",
+      "confident": true
+    },
+    {
+      "author": "a.colacios",
+      "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
+      "start": 0,
+      "end": 34.5,
+      "observed": "Palette évoquant un rendu pellicule : ombres légèrement bleutées/cyan, hautes lumières orangées/dorées et léger halo doux autour des sources lumineuses vives.",
+      "confident": false
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
+      "start": 0,
+      "end": 22.8,
+      "observed": "Image contrastée aux ombres denses légèrement bleutées/froides, tons chauds dorés dans les hautes lumières et léger halo lumineux diffus autour du ciel, des néons et des reflets.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
+      "start": 0,
+      "end": 31.5,
+      "observed": "Noirs légèrement relevés, hautes lumières dorées avec halo doux autour des néons et contre-jours, ombres tirant vers le bleu-vert froid et rendu légèrement texturé.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
+      "start": 0,
+      "end": 7.6,
+      "observed": "Tons sombres denses et légèrement relevés, dominantes jaune-orange saturées sur les néons et ors des temples, contrebalancées par des bleus-verts profonds et un léger halo lumineux.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
+      "start": 0,
+      "end": 13.2,
+      "observed": "Noirs denses et profonds, rouges sélectifs éclatants répondant à la typographie, couchers de soleil dorés/rosés et halo lumineux doux autour des néons et sources vives.",
+      "confident": true
+    },
+    {
+      "author": "peace_gates",
+      "url": "https://www.tiktok.com/@peace_gates/video/7448594848635997447",
+      "start": 0,
+      "end": 18.5,
+      "observed": "Noirs légèrement adoucis, hautes lumières crème et chaudes, verts émeraude/cyan profonds, rouges vifs et discret halo lumineux sur les lampes et fenêtres intérieures.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
+      "start": 0,
+      "end": 37.5,
+      "observed": "Les ombres tirent vers le bleu-ardoise doux tandis que les hautes lumières restent crème et ambrées, avec un léger halo autour des néons blancs (la partie halo peut venir d'un filtre optique).",
+      "confident": false
+    },
+    {
+      "author": "tyron.shi",
+      "url": "https://www.tiktok.com/@tyron.shi/video/7424298540895178015",
+      "start": 0,
+      "end": 16.3,
+      "observed": "Ombres profondes tirant vers le bleu-sarcelle/émeraude et hautes lumières chaudes ambre, rouge et néon, avec halo diffus autour des sources lumineuses (tour illuminée, phares, enseignes).",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7436818179562704160",
+      "start": 0,
+      "end": 63.5,
+      "observed": "Noirs légèrement relevés et froids, hautes lumières chaudes, rouges et bleus denses, avec un discret halo rougeoyant autour des néons et sources vives.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
+      "start": 2.2,
+      "end": 17,
+      "observed": "Contraste film équilibré avec noirs denses détaillés, hautes lumières dorées ou rosées, bleus et rouges saturés homogènes d'une séquence à l'autre.",
+      "confident": true
+    },
+    {
+      "author": "benematics",
+      "url": "https://www.tiktok.com/@benematics/video/7436909826640235807",
+      "start": 0,
+      "end": 8.5,
+      "observed": "Dominante chaude dorée dans le ciel et les hautes lumières, ombres vert-sarcelle, et halo lumineux diffus adoucissant les zones de fort contraste.",
+      "confident": true
+    },
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7431937808132082976",
+      "start": 0,
+      "end": 11.5,
+      "observed": "Ombres denses tirant vers le vert-bleu froid (brume, forêts, neige) opposées à des hautes lumières dorées et un halo diffus autour des soleils et contre-jours.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
+      "start": 0,
+      "end": 58.5,
+      "observed": "Les ombres tirent vers le cyan/bleu sombre tandis que les peaux, néons et sources chaudes restent ambrés avec un léger halo doux autour des hautes lumières nocturnes.",
+      "confident": true
+    },
+    {
+      "author": "georgebaker430",
+      "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
+      "start": 0,
+      "end": 19.3,
+      "observed": "Teintes ambre-orangées dominantes dans les tons moyens et ombres chaudes, associées à un halo lumineux diffus autour des fenêtres surexposées.",
+      "confident": true
+    },
+    {
+      "author": "georgethedop",
+      "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
+      "start": 0,
+      "end": 63,
+      "observed": "Palette cohérente sur des dizaines de plans : hautes lumières dorées/ambrées aux couchers de soleil, ombres denses vert-sapin/bleu-sarcelle et diffusion douce autour des sources lumineuses.",
+      "confident": true
+    },
+    {
+      "author": "rob.focht",
+      "url": "https://www.tiktok.com/@rob.focht/video/7441110599502794015",
+      "start": 0,
+      "end": 15.4,
+      "observed": "Contraste net entre des ombres froides bleu-vert sur le bitume humide, un ciel noir profond, et des enseignes chaudes orange-rouge avec halo doux.",
+      "confident": true
+    },
+    {
+      "author": "lildadong_",
+      "url": "https://www.tiktok.com/@lildadong_/video/7442457202956307730",
+      "start": 0,
+      "end": 59.9,
+      "observed": "Les plans 16:9 partagent un ciel gris-vert sauge désaturé et des ombres profondes, tandis que les néons et enseignes nocturnes diffusent un léger halo lumineux.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
+      "start": 0,
+      "end": 40.5,
+      "observed": "Les tons d'intérieur sont chauds et ambrés, les ciels conservent un bleu doux et les noirs restent légèrement relevés avec un léger halo diffus autour des sources lumineuses et fenêtres.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

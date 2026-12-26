@@ -1,0 +1,32 @@
+{
+  "slug": "fondus-audio-et-fondus-croises",
+  "type": "son",
+  "name": "Fondus audio et fondus croisés",
+  "nameEn": "Audio Fade Handles",
+  "summary": "Les sons entrent, s'enchaînent et se terminent en douceur sans clic ni coupure brusque aux bords des clips.",
+  "when": "Nettoyer chaque début, fin et raccord audio sur une timeline.",
+  "shooting": "",
+  "steps": [
+    "Page Edit ou Fairlight, zoome sur les bords des clips audio pour voir les petits carrés blancs supérieurs.",
+    "Tire la poignée blanche de gauche vers l'intérieur pour un fondu d'entrée, ou celle de droite pour une sortie.",
+    "Entre deux clips adjacents sur la même piste, sélectionne le point de coupe et appuie sur Shift+T (Cross Fade).",
+    "Pour éviter juste un clic sur une coupe franche, limite le fondu croisé à 2 à 4 images."
+  ],
+  "avoid": "Oublier les micro-fondus et laisser passer des clics audibles aux coupes.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "iykezachariah",
+      "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
+      "start": 30,
+      "end": 35,
+      "observed": "L'extrémité droite du dernier clip Fire crackle sur A3 présente une poignée de fondu progressif qui atténue le bruitage avant la coupe suivante.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

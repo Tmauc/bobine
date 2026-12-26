@@ -1,0 +1,92 @@
+---
+title: "Organiser et dérusher"
+description: "Le dérushage (culling, logging) consiste à regarder toute la matière, jeter l'inutile et marquer le reste. C'est la passe la moins amusante et celle qui fait gagner le plus de…"
+slug: "organiser-et-derusher"
+guide: "editing"
+track: "Raconter"
+order: 6
+level: 2
+updated: "2026-12-26"
+---
+
+Le **dérushage** (culling, logging) consiste à regarder toute la matière, jeter l'inutile et marquer le reste. C'est la passe la moins amusante et celle qui fait gagner le plus de temps.
+
+## Ranger avant d'importer
+
+```
+nom-du-projet/
+  01_rushes/        un dossier par jour et par caméra
+  02_audio/         voix, ambiances, sons seuls
+  03_music/
+  04_sfx/
+  05_graphics/      titres, cartes, images
+  06_project/       fichiers .drp et sauvegardes
+  07_exports/       v0, v1, final
+```
+
+- Ne renomme et ne déplace plus les fichiers après l'import : le logiciel perdrait le lien (**média hors ligne**).
+- Importe les dossiers déjà nommés pour obtenir directement les mêmes chutiers (**bins**). [Jack 25:40](https://youtu.be/kdEo0YxzmD8?t=1540)
+- Garde un **modèle de projet** avec pistes nommées, titres, bruitages favoris et réglages. [Jack 4:40](https://youtu.be/S9OYXrZ69rU?t=280)
+
+### Proxys (proxy media)
+Des copies légères des rushs pour monter sans saccades. L'export repart des originaux.
+- **Quand** : H.265, 4K, fichiers de téléphone, ordinateur qui peine.
+- **Resolve** : clic droit sur les clips dans le Media Pool, puis génération des proxys. Le format se choisit dans les réglages du projet.
+
+## Méthode de dérushage
+
+1. **Tout regarder une fois**, en vitesse accélérée si besoin, sans monter.
+2. **Couper le superflu**. Jack dit enlever 90 % du superflu dès ce premier passage. [Jack 3:20](https://youtu.be/S9OYXrZ69rU?t=200)
+3. **Colorer** ce qui reste selon sa fonction.
+4. **Mettre de côté les phrases fortes**, cinq à dix, pour écrire l'ouverture. [Jack 20:20](https://youtu.be/kdEo0YxzmD8?t=1220)
+5. **Noter les manques** : quelle image, quelle phrase faudra-t-il trouver ?
+
+### Code couleur
+Celui de Jack, à adapter [Jack 3:20](https://youtu.be/S9OYXrZ69rU?t=200) :
+
+| Couleur | Contenu |
+|---|---|
+| Violet | B-roll |
+| Bleu-vert | Matière pour l'introduction |
+| Orange | Drone |
+| Beige | Hésitation |
+| Pourpre | Point d'entrée d'un segment |
+| Rouge | Important |
+
+Le choix exact importe peu. Ce qui compte : **toujours le même code**, d'un projet à l'autre.
+
+### Notation rapide
+- **3** : je le veux absolument
+- **2** : utile si besoin
+- **1** : seulement pour dépanner
+
+Avec beaucoup de rushs, monte d'abord uniquement les 3.
+
+## Monter en pancake (pancake editing)
+
+![Montage en pancake : la réserve au-dessus, le montage en dessous](diagram:pancake)
+
+Deux timelines l'une au-dessus de l'autre : en haut la réserve triée, en bas le montage. Tu fais descendre les meilleurs morceaux. Jack s'en sert pour sortir de l'ordre chronologique. [Jack 2:20](https://youtu.be/YDOmFWMfZ4E?t=140)
+- **Resolve** : dans les options d'affichage de la timeline, active les timelines empilées (*stacked timelines*), puis ouvre la réserve et le montage.
+- **Quand** : beaucoup de matière, récit à construire au montage.
+- **Erreur fréquente** : une réserve non triée. Le pancake déplace alors le désordre.
+
+## Organisation des pistes
+
+![Organisation des pistes : une piste, une fonction](diagram:tracks)
+
+Une piste, une fonction. Jack réserve A1 à A4 aux voix, A5 à A8 aux bruitages, A9 et A10 à la musique. [Jack 1:20](https://youtu.be/S9OYXrZ69rU?t=80)
+- **Avantage** : tu règles toute une famille de sons d'un seul geste.
+- **Vidéo** : V1 récit principal, V2 B-roll, V3 incrustations, V4 titres.
+
+## Synchroniser le son
+Sélectionne la vidéo et l'enregistrement externe dans le Media Pool, puis lance la synchronisation automatique par forme d'onde. Pour deux micros légèrement décalés, affine en unités audio plutôt qu'en images. [Jack 0:00](https://youtu.be/S9OYXrZ69rU?t=0)
+
+## Prêt à monter
+
+- [ ] Rushs copiés en trois exemplaires
+- [ ] Cadence de la timeline réglée avant le premier clip
+- [ ] Proxys créés si la lecture saccade
+- [ ] Clips colorés selon le code
+- [ ] Phrases fortes isolées
+- [ ] Pistes nommées

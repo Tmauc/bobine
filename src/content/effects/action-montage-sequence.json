@@ -1,0 +1,49 @@
+{
+  "slug": "sequence-d-action-multi-angles",
+  "type": "structure",
+  "name": "Séquence d'action multi-angles",
+  "nameEn": "Action Montage Sequence",
+  "summary": "Un geste banal est découpé en cinq plans courts d'environ une seconde sous des angles variés.",
+  "when": "Rendre une routine quotidienne vivante et agréable à regarder.",
+  "shooting": "Filme chaque micro-étape du geste sous un angle et une focale différents.",
+  "steps": [
+    "Page Edit, importe les micro-étapes de l'action et range-les dans l'ordre chronologique.",
+    "Sélectionne 20 à 30 images clés par geste, en coupant dès que l'action est comprise.",
+    "Alterne les axes (face, profil, plongée) et les distances pour éviter les faux raccords.",
+    "Enchaîne les plans sur V1 en coupes franches rythmées par les sons du geste."
+  ],
+  "avoid": "Garder deux axes trop proches consécutifs ou des plans trop longs à démarrer.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "jorgelim__",
+      "url": "https://www.tiktok.com/@jorgelim__/video/7427334093249072404",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    },
+    {
+      "author": "mathieulpp",
+      "url": "https://www.tiktok.com/@mathieulpp/video/7451296017963552023",
+      "start": null,
+      "end": null,
+      "observed": null,
+      "confident": null
+    }
+  ],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
+      "start": 7,
+      "end": 12,
+      "observed": "La préparation du café est découpée en cinq angles très brefs (plan large, moulin serré, mouture en plongée, eau versée en plongée, service de côté), environ une seconde chacun.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

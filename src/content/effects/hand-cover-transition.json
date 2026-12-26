@@ -1,0 +1,32 @@
+{
+  "slug": "transition-main-devant-l-objectif",
+  "type": "ouverture",
+  "name": "Transition main devant l'objectif",
+  "nameEn": "Hand-cover transition",
+  "summary": "Le sujet approche sa main ouverte vers la caméra, quand elle couvre l'image, un cut lance directement la scène suivante.",
+  "when": "Passer naturellement d'un face caméra à la suite d'un récit ou voyage.",
+  "shooting": "Approche la main ouverte bien près de l'objectif en fin de prise, sans trop ralentir.",
+  "steps": [
+    "Page Edit : place le plan face caméra sur V1 et avance image par image vers la fin.",
+    "Repère l'image exacte où la main couvre la plus grande partie de l'objectif.",
+    "Coupe avec Blade (B) sur cette image précise et supprime la suite.",
+    "Colle directement le plan suivant en coupe sèche, sans transition ajoutée."
+  ],
+  "avoid": "Couper trop tôt avant que la main cache une grande part du cadre.",
+  "difficulty": 1,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "mariseki",
+      "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
+      "start": 0,
+      "end": 3.5,
+      "observed": "Le sujet sourit à la caméra puis approche la main ouverte, au moment où les doigts passent devant une grande partie du cadre (3,5 s), coupe franche sur le plan suivant.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

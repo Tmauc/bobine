@@ -1,0 +1,32 @@
+{
+  "slug": "mot-central-qui-change-de-police-en-rafale",
+  "type": "texte",
+  "name": "Mot central qui change de police en rafale",
+  "nameEn": "Font-Cycling Title",
+  "summary": "Au milieu d'un titre fixe, un seul mot change rapidement de police, alternant versions pleines et contours.",
+  "when": "Attirer le regard dans la première seconde d'un titre d'ouverture dynamique.",
+  "shooting": "Garde une zone centrale calme ou un sujet fixe derrière le titre.",
+  "steps": [
+    "Sur la page Edit, place les lignes fixes sur V2 et le mot animé sur V3.",
+    "Découpe le clip de V3 avec Blade toutes les 3 à 5 images.",
+    "Change la police de chaque segment en ajustant Size pour garder une hauteur visuelle stable.",
+    "Alterne entre texte plein et contour seul via l'onglet Shading élément 2."
+  ],
+  "avoid": "Changer de police sans recaler la taille entre chaque segment.",
+  "difficulty": 1,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "aminohara92",
+      "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
+      "start": 0,
+      "end": 3.6,
+      "observed": "Trois lignes centrales sur fond en mouvement : lignes supérieure et inférieure fixes, mot central changeant rapidement de police, contour et remplissage jaune.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

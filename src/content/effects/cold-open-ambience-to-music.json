@@ -1,0 +1,72 @@
+{
+  "slug": "intro-en-ambiance-puis-musique",
+  "type": "son",
+  "name": "Intro en ambiance puis musique",
+  "nameEn": "Cold Open Ambience to Music",
+  "summary": "Les premières secondes laissent entendre uniquement les sons réels (foule, rue, annonce), puis la musique entre franchement sur une coupe clé.",
+  "when": "Plonger le spectateur dans le lieu réel avant de démarrer la musique.",
+  "shooting": "Enregistre au moins 5 secondes d'ambiance claire ou d'annonce avant de couper.",
+  "steps": [
+    "Page Edit, garde seul l'audio d'ambiance sur A1 pendant l'ouverture (3 à 20 secondes).",
+    "Repère la coupe visuelle qui lance la suite et poses-y le début de la musique sur A2.",
+    "Termine l'ambiance par une coupe sèche ou un court fondu croisé sur le cut.",
+    "Si tu veux une entrée progressive, ajoute un Fade Handle ou un filtre EQ High Cut automatisé relâché sur la coupe."
+  ],
+  "avoid": "Laisser une intro sonore confuse ou trop longue sans accroche claire.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "juansalafilms",
+      "url": "https://www.tiktok.com/@juansalafilms/video/7438841161789361464",
+      "start": 0,
+      "end": 4.5,
+      "observed": "Pendant les 4,3 premières secondes, seul le son d'ambiance réel (voix/brouhaha) est audible sur le plan du titre, puis la musique démarre net à la coupe vers 4,4 s.",
+      "confident": true
+    },
+    {
+      "author": "mariseki",
+      "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
+      "start": 3.5,
+      "end": 31.8,
+      "observed": "Les sons ambiants et petites voix du début laissent place à une musique orchestrale ample exactement lors de la coupe de sortie du véhicule à 3,5 s.",
+      "confident": true
+    },
+    {
+      "author": "pintst0n3",
+      "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
+      "start": 0,
+      "end": 15.5,
+      "observed": "Une forte ambiance de foule couvre l'ouverture (0 à 8 s), se fond via une transition sonore montante, puis la guitare et la batterie entrent vers 15 s.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
+      "start": 25.8,
+      "end": 36.8,
+      "observed": "Pendant vingt secondes seuls les bruits de rue accompagnent les plans, puis une chanson entre brusquement sur le dernier tiers.",
+      "confident": true
+    },
+    {
+      "author": "simplyme_t",
+      "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
+      "start": 0,
+      "end": 37.8,
+      "observed": "La vidéo démarre sur l'annonce réelle du train et son ambiance sonore (0 à 3,5 s), puis une musique rythmée entre franchement pour porter le montage avant de cohabiter avec les voix au café.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
+      "start": 1.6,
+      "end": 22.8,
+      "observed": "Le bruit ambiant de rue s'interrompt net à la pression du doigt pour laisser place à une musique continue accompagnée d'une voix off grave et réverbérée.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

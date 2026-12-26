@@ -1,0 +1,31 @@
+{
+  "slug": "flash-de-trainees-lumineuses",
+  "type": "transition",
+  "name": "Flash de traînées lumineuses",
+  "nameEn": "Light trail zoom burst",
+  "summary": "Deux ou trois images de néons étirés radialement éclatent entre deux plans urbains nocturnes.",
+  "when": "Relier deux ambiances urbaines de nuit avec un bref éclat lumineux.",
+  "shooting": "Filme si possible un court plan de néons avec une vitesse d'obturation lente.",
+  "steps": [
+    "Page Edit : pose un Adjustment Clip de 4 à 6 images sur la coupe (ou insère 2-3 images en vitesse lente).",
+    "Ajoute Open FX > Zoom Blur et un léger Glow sur l'Adjustment Clip.",
+    "Anime l'intensité par keyframes en pic rapide exactement sur la coupe."
+  ],
+  "avoid": "Utiliser cet effet sur des plans de jour peu contrastés où il paraît plat.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "sedyyfilms",
+      "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
+      "start": 5.45,
+      "end": 5.65,
+      "observed": "Explosion de 2 à 3 images de traînées de néons étirées radialement entre le plan rue et le plan large sur passerelle face aux gratte-ciel.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

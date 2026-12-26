@@ -1,0 +1,57 @@
+{
+  "slug": "montee-musicale-synchronisee",
+  "type": "son",
+  "name": "Montée musicale synchronisée",
+  "nameEn": "Audio Swell Sync",
+  "summary": "La musique enfle progressivement pendant un plan long ou une révélation, puis atteint son sommet quand le nouveau lieu apparaît.",
+  "when": "Accompagner un dévoilement lent, un paysage ample ou un moment calme.",
+  "shooting": "",
+  "steps": [
+    "Page Edit, repère dans la forme d'onde le moment où les cordes ou la voix montent en niveau.",
+    "Pose un marqueur (M) sur le sommet de la montée musicale.",
+    "Déplace la coupe de révélation sur ce marqueur, ou ajuste la vitesse du clip via Retime Curve pour coïncider.",
+    "Si besoin, anime Inspector > Audio > Volume avec deux keyframes (départ bas puis montée vers 0 dB).",
+    "Dans Fairlight, vérifie le niveau global pour éviter toute saturation sur le pic."
+  ],
+  "avoid": "Laisser la musique saturer au sommet ou couper juste avant l'apogée.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "mmpluie",
+      "url": "https://www.tiktok.com/@mmpluie/video/7572662554644860181",
+      "start": 0,
+      "end": 5.5,
+      "observed": "Les voix et la musique montent en intensité exactement pendant que le second plan émerge, atteignant leur sommet quand l'arrière-plan remplit le cadre.",
+      "confident": true
+    },
+    {
+      "author": "_______mikii",
+      "url": "https://www.tiktok.com/@_______mikii/video/7429984094580133127",
+      "start": 0,
+      "end": 14.5,
+      "observed": "Un piano arpégé porte les coupes rapides initiales, puis des cordes soutenues prennent de l'ampleur à partir du très gros plan prolongé sur les yeux (4,7 à 9,2 s).",
+      "confident": false
+    },
+    {
+      "author": "nolanontherun",
+      "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
+      "start": 8.8,
+      "end": 12.6,
+      "observed": "Une guitare discrète accompagne le dialogue, puis la voix et l'instrumentation complète démarrent pile sur la bascule vers les plans ensoleillés.",
+      "confident": true
+    },
+    {
+      "author": "cam_snaps",
+      "url": "https://www.tiktok.com/@cam_snaps/video/7423650508121967892",
+      "start": 0,
+      "end": 24.6,
+      "observed": "Musique acoustique et synthétique qui s'ouvre progressivement entre l'introduction urbaine calme et les plans de montagne plus amples, soutenant les coupes.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

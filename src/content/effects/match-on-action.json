@@ -1,0 +1,32 @@
+{
+  "slug": "raccord-d-action-multi-angles",
+  "type": "structure",
+  "name": "Raccord d'action multi-angles",
+  "nameEn": "Match on Action",
+  "summary": "Un geste commencé sous un angle coupe en plein mouvement vers un autre angle où il se poursuit.",
+  "when": "Rendre fluide le passage d'un angle large à un plan serré.",
+  "shooting": "Filme la même action sous deux axes différents en gardant la même énergie et direction.",
+  "steps": [
+    "Page Edit, place les deux prises de la même action bout à bout sur V1.",
+    "Coupe le premier plan quelques images avant la fin du geste avec Blade (B).",
+    "Démarre le second plan déjà en plein mouvement dans la continuité de la direction.",
+    "Utilise Dynamic Trim Mode (W) ou les touches virgule et point pour affiner le raccord à l'image près."
+  ],
+  "avoid": "Répéter la même portion du geste ou couper après son arrêt complet.",
+  "difficulty": 2,
+  "mustHave": 3,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "peace_gates",
+      "url": "https://www.tiktok.com/@peace_gates/video/7448594848635997447",
+      "start": 12,
+      "end": 13.3,
+      "observed": "Un plan serré sur le joueur alignant sa queue de billard coupe directement sur un contre-champ rasant où la bille orange roule déjà vers l'objectif.",
+      "confident": true
+    }
+  ],
+  "related": []
+}

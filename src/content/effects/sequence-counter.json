@@ -1,0 +1,40 @@
+{
+  "slug": "compteur-de-plans-en-coin",
+  "type": "texte",
+  "name": "Compteur de plans en coin",
+  "nameEn": "Sequence Counter",
+  "summary": "Un petit numéro en fraction reste fixé dans un coin et avance d'une unité à chaque changement de plan.",
+  "when": "Numéroter une série de plans ou un décompte visuel pour guider le rythme.",
+  "shooting": "",
+  "steps": [
+    "Sur la page Edit, place un petit Text+ dans le coin supérieur droit en respectant les marges.",
+    "Active un léger Drop Shadow pour qu'il reste lisible sur les zones claires.",
+    "Découpe le clip texte avec Blade à chaque raccord de la piste V1.",
+    "Incrémente le numéro manuellement sur chaque segment sans modifier sa position."
+  ],
+  "avoid": "Oublier un raccord ou coller les chiffres contre les bords de l'écran.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
+      "start": 6.3,
+      "end": 36.8,
+      "observed": "Petit compteur numérique blanc affiché dans le coin supérieur droit, incrémenté de 26/34 à 34/34 à chaque nouveau plan.",
+      "confident": true
+    },
+    {
+      "author": "amryraw",
+      "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
+      "start": 4.5,
+      "end": 37.5,
+      "observed": "Un numéro blanc de type fraction (16/24 à 24/24) reste fixe en haut à droite et s'incrémente à chaque coupe franche (le 20/24 est absent ou noyé sur le panneau blanc).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

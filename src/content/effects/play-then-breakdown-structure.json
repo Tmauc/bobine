@@ -1,0 +1,32 @@
+{
+  "slug": "diffusion-integrale-puis-analyse-commentee",
+  "type": "structure",
+  "name": "Diffusion intégrale puis analyse commentée",
+  "nameEn": "Play-Then-Breakdown Structure",
+  "summary": "Un extrait est diffusé en entier d'abord, puis décortiqué avec des arrêts sur image et retours en arrière commentés.",
+  "when": "Laisser apprécier une scène avant d'expliquer sa fabrication.",
+  "shooting": "Enregistre ta réaction ou ta voix off clairement, à part ou en direct.",
+  "steps": [
+    "Page Edit, pose d'abord le clip source intact sur V1 et A1.",
+    "Duplique ensuite les passages clés à la suite pour la partie analyse.",
+    "Utilise Blade (B), clic droit > Change Clip Speed > Freeze Frame et Reverse Speed pour marquer chaque point.",
+    "Ajoute ta voix off ou ta réaction filmée sur les pistes dédiées pour commenter chaque détail."
+  ],
+  "avoid": "Interrompre le premier visionnage, ce qui gâche l'extrait de départ.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [],
+  "examples": [
+    {
+      "author": "thecreatorscut",
+      "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
+      "start": 0,
+      "end": 85,
+      "observed": "La vidéo diffuse d'abord le clip source entier (0 à 31 s), puis enchaîne arrêts sur image et retours en arrière commentés jusqu'à la fin (31 à 85 s).",
+      "confident": true
+    }
+  ],
+  "related": []
+}

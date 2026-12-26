@@ -103,6 +103,43 @@ test("places cuts, taps a tempo and plays the rhythm", async ({ page }) => {
   await expect(page.locator(".rhythm-stage img").first()).toHaveAttribute("data-on", "");
 });
 
+for (const [path, listen, change] of [
+  ["/labo/rythme", "Lire", { name: "Tempo" }],
+  ["/labo/son-et-coupe", "Écouter la coupe", { name: /Entrée du son/ }],
+] as const)
+  test(`${path} gives up a sound still loading when a setting changes`, async ({ page }) => {
+    const { promise: held, resolve: release } = Promise.withResolvers<undefined>();
+    await page.route("**/media/audio/**", async (route) => {
+      await held;
+      await route.continue();
+    });
+    await page.addInitScript(() => {
+      Object.assign(globalThis, {
+        AudioContext: class extends AudioContext {
+          createBufferSource() {
+            document.documentElement.dataset.heard = "";
+            return super.createBufferSource();
+          }
+        },
+      });
+    });
+    await open(page, path);
+    const button = page.locator("[data-play]");
+    const asked = page.waitForRequest("**/media/audio/**");
+    await button.click();
+    await asked;
+    await page.getByRole("slider", change).press("ArrowRight");
+    const loaded = page.waitForResponse("**/media/audio/**");
+    release(undefined);
+    await (await loaded).finished();
+    await page.waitForTimeout(500);
+    await expect(page.locator("html")).not.toHaveAttribute("data-heard");
+    await expect(button).toHaveText(listen);
+    // The next click plays the new setting.
+    await button.click();
+    await expect(page.locator("html")).toHaveAttribute("data-heard", "");
+  });
+
 test("corrects a scope exercise and moves to the next one", async ({ page }) => {
   await open(page, "/labo/scopes?exercice=8");
   await expect(page.locator(".quiz-cover")).toBeVisible();

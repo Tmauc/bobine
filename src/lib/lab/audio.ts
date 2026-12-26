@@ -54,22 +54,17 @@ function schedule(audio: AudioContext, buffer: AudioBuffer, piece: Piece, origin
 
 /**
  * Play pieces after a click, and report the time heard on every frame. The audio clock leads, the
- * picture follows. `onTime` gets null once, when the sound ends or another module takes over.
+ * picture follows. `onTime` gets null once, when the sound ends or another module takes over. The
+ * returned function stops the sound, or gives it up while it is still loading.
  */
-export async function playPieces(
+export function playPieces(
   pieces: readonly Piece[],
   length: number,
   onTime: (time: number | null) => void,
-): Promise<() => void> {
+  onFail: () => void,
+): () => void {
   stopCurrent?.();
-  const audio = (context ??= new AudioContext());
-  await audio.resume();
-  const loaded = await Promise.all(
-    pieces.map(async (piece) => ({ piece, buffer: await load(audio, piece.sound) })),
-  );
-  stopCurrent?.();
-  const origin = audio.currentTime + 0.08;
-  const cancels = loaded.map(({ piece, buffer }) => schedule(audio, buffer, piece, origin));
+  let cancels: (() => void)[] = [];
   let request = 0;
   const stop = () => {
     if (stopCurrent !== stop) return;
@@ -78,16 +73,33 @@ export async function playPieces(
     for (const cancel of cancels) cancel();
     onTime(null);
   };
-  stopCurrent = stop;
-  const tick = () => {
-    const time = audio.currentTime - origin;
-    if (time >= length) {
-      stop();
-      return;
-    }
-    onTime(Math.max(0, time));
-    request = requestAnimationFrame(tick);
+  const start = async () => {
+    const audio = (context ??= new AudioContext());
+    await audio.resume();
+    const loaded = await Promise.all(
+      pieces.map(async (piece) => ({ piece, buffer: await load(audio, piece.sound) })),
+    );
+    // A setting changed, or another module started, while the files were loading.
+    if (stopCurrent !== stop) return;
+    const origin = audio.currentTime + 0.08;
+    cancels = loaded.map(({ piece, buffer }) => schedule(audio, buffer, piece, origin));
+    const tick = () => {
+      const time = audio.currentTime - origin;
+      if (time >= length) {
+        stop();
+        return;
+      }
+      onTime(Math.max(0, time));
+      request = requestAnimationFrame(tick);
+    };
+    tick();
   };
-  tick();
+  stopCurrent = stop;
+  onTime(0);
+  start().catch(() => {
+    if (stopCurrent !== stop) return;
+    stop();
+    onFail();
+  });
   return stop;
 }

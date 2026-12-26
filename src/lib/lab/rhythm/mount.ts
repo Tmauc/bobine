@@ -88,14 +88,9 @@ export function mount(root: HTMLElement): void {
       stop();
       return;
     }
-    playPieces(drumsFor(bpm), seconds(BEATS, bpm), onTime).then(
-      (cancel) => {
-        stop = cancel;
-      },
-      () => {
-        status.textContent = "Le son n’a pas pu être chargé. Recharge la page pour réessayer.";
-      },
-    );
+    stop = playPieces(drumsFor(bpm), seconds(BEATS, bpm), onTime, () => {
+      status.textContent = "Le son n’a pas pu être chargé. Recharge la page pour réessayer.";
+    });
   });
   show();
 }

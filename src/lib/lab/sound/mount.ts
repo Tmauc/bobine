@@ -91,14 +91,9 @@ export function mount(root: HTMLElement): void {
       stop();
       return;
     }
-    playPieces(piecesFor(offset), LENGTH, paint).then(
-      (cancel) => {
-        stop = cancel;
-      },
-      () => {
-        status.textContent = "Le son n’a pas pu être chargé. Recharge la page pour réessayer.";
-      },
-    );
+    stop = playPieces(piecesFor(offset), LENGTH, paint, () => {
+      status.textContent = "Le son n’a pas pu être chargé. Recharge la page pour réessayer.";
+    });
   });
   show(offset);
 }

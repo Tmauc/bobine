@@ -10,6 +10,8 @@ level: 3
 updated: "2026-12-26"
 ---
 
+La vidéo est montée. Il reste à la regarder avec des yeux neufs, à chasser les erreurs discrètes et à sortir un fichier propre.
+
 ## Relire comme un spectateur
 
 1. **Laisse reposer** une nuit si possible.
@@ -20,7 +22,7 @@ updated: "2026-12-26"
 6. Fais tes propres retours avant de demander ceux des autres. [Jack 9:20](https://youtu.be/2hgc2-rulco?t=560)
 
 ### Demander un avis utile
-Pas « c'est bien ? » mais : où as-tu décroché ? qu'as-tu compris ? qu'as-tu ressenti à la fin ? Accepte les remarques sans te défendre. [Jack 38:40](https://youtu.be/5-OV-f82AQ0?t=2320)
+Pose des questions précises et accepte les remarques sans te défendre. [Jack 38:40](https://youtu.be/5-OV-f82AQ0?t=2320) La méthode, du choix de la personne aux questions, est dans [montrer son montage](/montage/montrer-son-montage-et-ecouter).
 
 ## Export pour YouTube
 
@@ -39,6 +41,8 @@ Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?
 - **Archive** : garde aussi un fichier de haute qualité, ProRes 422 HQ ou DNxHR HQX.
 - **Vertical** : 1080 × 1920. YouTube conseille de ne pas ajouter de bandes noires soi-même. [YouTube, formats](https://support.google.com/youtube/answer/6375112?hl=fr)
 - **Sous-titres** : exporte un fichier `.srt` séparé quand c'est possible.
+- **Télévision, client ou festival** : les attentes changent, suis [livrer](/etalonnage/livrer-web-client-festival).
+- **Couleurs différentes sur Mac** : lis [exporter sans mauvaise surprise](/etalonnage/exporter-sans-mauvaise-surprise).
 
 ## Erreurs qui trahissent un montage pressé
 
@@ -69,4 +73,4 @@ Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?
 - [ ] Miniature et titre cohérents avec le début
 
 ## Savoir s'arrêter
-Le temps passé a un rendement décroissant, Jack parle d'un compromis entre finition et temps. [Jack 1:00](https://youtu.be/h903p09X8yc?t=60) Si trois relectures ne révèlent que des détails invisibles pour quelqu'un d'autre, publie.
+Plus tu avances, moins chaque heure améliore la vidéo. Jack parle d'un compromis entre finition et temps. [Jack 1:00](https://youtu.be/h903p09X8yc?t=60) Si trois relectures ne révèlent que des détails invisibles pour quelqu'un d'autre, publie.

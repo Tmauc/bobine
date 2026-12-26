@@ -10,7 +10,7 @@ level: 3
 updated: "2026-12-26"
 ---
 
-On apprend en faisant et en publiant. Chaque exercice isole une compétence, fais-les courts et termine-les. Ils sont de ma composition, à partir des principes du book.
+On apprend en faisant et en publiant. Voici dix exercices courts, un par compétence, et un programme de six semaines pour les enchaîner. Termine chacun avant de passer au suivant.
 
 | Exercice | Durée finale | Compétence |
 |---|---|---|
@@ -48,19 +48,24 @@ Vingt plans en dix secondes, puis cinq plans en trente secondes. Mêmes rushs.
 - **Réussi si** : la seconde partie repose sans ennuyer.
 
 ### 6. Trois ouvertures
-Pour la même vidéo : un teaser de répliques, une phrase tronquée, un plan calme. Montre-les à trois personnes et demande laquelle donne envie de continuer.
+Pour la même vidéo : un teaser de répliques, une phrase tronquée, un plan calme. Les modèles sont dans [l'ouverture](/montage/l-ouverture). Montre-les à trois personnes.
+- **Réussi si** : elles savent dire laquelle leur donne envie de continuer.
 
 ### 7. Même scène, trois émotions
-Mêmes images, trois musiques, trois ordres de plans. Note ce qui change.
+Mêmes images, trois musiques, trois ordres de plans.
+- **Réussi si** : on te cite trois émotions différentes.
 
 ### 8. Raccord de forme
 Trouve six objets ronds, filme-les au même endroit du cadre, enchaîne-les.
+- **Réussi si** : l'œil reste au même endroit pendant toute la série.
 
 ### 9. Cinq plans raccordés
 Cinq plans de la même scène, réglages différents. Rends-les cohérents à la forme d'onde avant d'ajouter un look.
+- **Réussi si** : aucun plan ne saute aux yeux en lecture.
 
 ### 10. Une histoire complète
-Remplis la fiche histoire, tourne avec la liste de couverture, monte par passes, fais une V0 et une V1.
+Remplis la [fiche histoire](/montage/construire-l-histoire), tourne avec la [liste de couverture](/montage/couverture-d-une-scene), monte par passes, fais une V0 et une V1.
+- **Réussi si** : quelqu'un qui n'a rien vu te raconte l'histoire.
 
 ## Analyser une vidéo que tu aimes
 

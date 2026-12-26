@@ -10,11 +10,9 @@ level: 1
 updated: "2026-12-26"
 ---
 
-À la fin, tu auras un premier montage complet, posé sur la page Cut et prêt à être fignolé sur la page Edit.
+Tu vas poser un premier montage complet sur la page Cut, prêt à être affiné sur la page Edit. Fil rouge : une minute sur un atelier de poterie, à partir d'une vingtaine de plans. Tout se fait en version gratuite.
 
-L'exemple est inventé : une minute sur un atelier de poterie, à partir d'une vingtaine de plans. Tout ce qui suit est dans la version gratuite : le manuel ne marque aucune de ces fonctions « Studio Version Only ».
-
-Les noms de menus sont ceux du manuel, en anglais. Pour les retrouver à l'identique : *DaVinci Resolve > Preferences > User > UI Settings > Language*. [Manuel Resolve 21, p. 113](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les raccourcis sont donnés pour Mac, puis Windows. Le manuel n'imprime que la version Mac et la règle de passage : Cmd devient Ctrl, Option devient Alt. [Manuel Resolve 21, p. 56](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Les menus sont donnés en anglais. Pour les retrouver à l'identique, change la langue dans *DaVinci Resolve > Preferences > User > UI Settings > Language*. [Manuel Resolve 21, p. 113](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les raccourcis sont ceux du Mac. Sous Windows, Cmd devient Ctrl et Option devient Alt. [Manuel Resolve 21, p. 56](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ![Quatre boutons, quatre endroits où le plan D arrive](diagram:cut-buttons)
 
@@ -26,7 +24,7 @@ Tu n'as pas à choisir pour de bon. Les deux pages ouvrent la même timeline, av
 
 ## 1. Importer
 
-1. Clique sur la page **Cut** dans la barre du bas, ou fais Maj + 3. Le manuel donne la plage Maj + 2 à 8 pour les pages, et 3 se déduit de leur ordre. [Manuel Resolve 21, p. 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Tu vois le Media Pool à gauche, un seul viewer (l'écran de visionnage) et la timeline en bas.
+1. Clique sur la page **Cut** dans la barre du bas, ou fais Maj + 3. [Manuel Resolve 21, p. 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Tu vois le Media Pool à gauche, un seul viewer (l'écran de visionnage) et la timeline en bas.
 2. En haut du Media Pool, clique sur *Import Media Folder* et choisis ton dossier de rushs. Le dossier devient un chutier (bin), un classeur de clips.
 3. Si Resolve propose de changer la cadence d'images du projet, clique sur *Change*, à condition que tes rushs soient bien à la cadence voulue. [Manuel Resolve 21, p. 673](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -43,8 +41,6 @@ La *Source Tape* (bande source) colle bout à bout tous les clips du chutier ouv
 5. À la fin, appuie sur **O** (point de sortie). La plage choisie se dessine sur la bande.
 
 **La bande montre un seul clip ?** Tu es en mode *Source Clip* : reclique sur l'icône de la bande. **Des plans inutiles l'encombrent ?** Déplace-les dans un autre chutier. [Manuel Resolve 21, p. 674](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-
-Maxime, de la chaîne Pile et Face, garde une main sur la lecture et l'autre sur I et O, avec des touches qu'il a lui-même reprogrammées (AZER et IOP). [Pile et Face 19:40](https://youtu.be/4EkjNoUMG6k?t=1180) Ce ne sont pas les réglages d'usine : avec eux, J, K, L, I et O font le travail.
 
 ## 3. Poser les plans
 
@@ -85,7 +81,7 @@ La page Cut montre deux timelines : en haut tout le montage, en bas un gros plan
 - **Couper en deux** : place la tête de lecture, puis Cmd + \ (Ctrl + \). [Manuel Resolve 21, p. 744](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Supprimer** : sélectionne, puis touche Suppr. Sur la piste 1, le trou se referme. [Manuel Resolve 21, p. 746](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Pour repérer les plans qui traînent, ouvre les options de la timeline et active *Boring Detector*. Tu choisis la durée au-delà de laquelle un plan est signalé, et celle en dessous de laquelle il est jugé trop court. [Manuel Resolve 21, p. 709 et 710](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) C'est un compteur, pas un avis : un long geste du potier peut être ton meilleur moment.
+Pour repérer les plans qui traînent, ouvre les options de la timeline et active *Boring Detector*. Tu choisis la durée au-delà de laquelle un plan est signalé, et celle en dessous de laquelle il est jugé trop court. [Manuel Resolve 21, p. 709 et 710](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Il mesure des durées, pas l'ennui : un long geste du potier peut être ton meilleur moment.
 
 ## 5. Passer à la page Edit
 
@@ -105,7 +101,7 @@ Deux différences surprennent. Sur Edit, l'image et le son d'un clip apparaissen
 | La bande source mélange tout | Chutier maître ouvert | Ouvre le bon chutier |
 | Gros plan flou | *Close Up* sur un rush à la résolution de la timeline | Réduis le zoom ou retire le plan |
 
-## Avant de passer à la suite
+## Contrôle
 
 - [ ] Tous les rushs sont dans des chutiers nommés
 - [ ] L'ours raconte le geste dans l'ordre

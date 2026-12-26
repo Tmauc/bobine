@@ -10,16 +10,11 @@ level: 3
 updated: "2026-12-26"
 ---
 
-Ce chapitre sépare ce que Jack l'Éditeur **enseigne** de ce qu'on **voit** dans ses propres vidéos. Les deux sont utiles.
+Jack l'Éditeur donne des conseils de montage et publie ses propres vlogs. Comparer ce qu'il **enseigne** à ce qu'on **voit** t'aide à choisir quoi reprendre.
 
 ## Ce qui a été étudié
 
-- **53 vidéos longues** : la parole de toutes a été transcrite, 46 ont aussi une analyse de l'image et du son faite par l'IA Gemini, les 7 autres reposent sur le texte seul.
-- **50 vidéos courtes** : étudiées par leur transcription.
-- **206 vidéos TikTok** recensées, 202 analysées : 36 Shoots, 42 Davinci, 25 Tools, 99 Inspiration.
-- **Contrôle** : les citations de Jack ont été comparées aux transcriptions, seules quelques analyses d'image ont été vérifiées à l'œil.
-
-[Consulte les sources](/sources).
+**53 vidéos longues** et **50 vidéos courtes**, à partir de leur transcription. L'image et le son de 46 longues ont aussi été analysés par une IA, puis vérifiés à l'œil par endroits. [Consulte les sources](/sources).
 
 ## Ce qu'il enseigne et ce qu'il fait
 
@@ -31,7 +26,7 @@ Ce chapitre sépare ce que Jack l'Éditeur **enseigne** de ce qu'on **voit** dan
 | Travailler finement la musique | Une vraie signature : clips musicaux, coupures nettes, retour au son brut [Jack 5:00](https://youtu.be/tdAOxvETnbg?t=300) |
 | Montrer le doute | Très présent, et c'est ce qui rend ses vlogs attachants |
 
-**Pourquoi l'écart n'invalide pas ses conseils** : il présente ses capsules comme un journal, alors que ses conseils visent des vidéos longues, scénarisées, pour des clients. Prends ses principes pour construire, et ses vlogs pour la spontanéité.
+L'écart s'explique : il présente ses capsules comme un journal, alors que ses conseils visent des vidéos longues, scénarisées, pour des clients. Prends ses principes pour construire, et ses vlogs pour la spontanéité.
 
 ## Le rythme mesuré
 
@@ -71,5 +66,3 @@ Les coupes ont été détectées automatiquement sur 47 vidéos longues. Dans 45
 - Garde une note par client : couleurs, musiques, goûts, interdits. [Jack 10:40](https://youtu.be/mbuSlRFZ_nc?t=640)
 - Annonce l'avancement avant qu'on te le demande. [Jack 6:20](https://youtu.be/mbuSlRFZ_nc?t=380)
 - Traite les retours comme une information, pas comme un jugement. [Jack 38:40](https://youtu.be/5-OV-f82AQ0?t=2320)
-
-Son site propose surtout du coaching payant, ses vidéos gratuites contiennent l'essentiel de ce qui sert ici.

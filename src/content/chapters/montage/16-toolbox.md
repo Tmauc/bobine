@@ -10,7 +10,7 @@ level: 3
 updated: "2026-12-26"
 ---
 
-Trié selon l'utilité. Les outils viennent de Jack et de la sélection Tools, je ne les ai pas essayés. Prix, licences et gratuité peuvent avoir changé.
+Des outils en ligne pour ce que Resolve ne fait pas : une carte animée, un bruitage, une police. Ils viennent de Jack et de vidéos TikTok. Prix et licences changent, vérifie-les avant de t'en servir. Pour des sons, musiques, plans et polices dont les conditions ont été lues, commence par la page [Ressources](/ressources).
 
 ## À garder sous la main
 
@@ -55,5 +55,4 @@ Trié selon l'utilité. Les outils viennent de Jack et de la sélection Tools, j
 
 Jack résume : automatiser environ 80 % et garder 20 % de goût. [Jack 0:20](https://youtu.be/M3oH5gITmsI?t=20) Il l'emploie pour créer des éléments visuels uniques [Jack 1:00](https://youtu.be/S9OYXrZ69rU?t=60), mais il déconseille de s'en servir pour écrire à ta place quand tu écris déjà bien : les tournures sonnent « IA ». [Jack 29:00](https://youtu.be/kdEo0YxzmD8?t=1740)
 
-**À confier** : transcription, recherche dans les rushs, détourage, sous-titres, liste de contrôle.
-**À garder** : intention, choix des moments, rythme, dernière écoute.
+Ce que tu peux lui confier et ce qu'il faut relire est dans [monter avec un assistant IA](/montage/monter-avec-un-assistant-ia).

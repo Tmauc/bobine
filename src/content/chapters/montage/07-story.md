@@ -1,6 +1,6 @@
 ---
 title: "Construire l'histoire"
-description: "!"
+description: "Problème, tension, résolution : les outils pour construire une histoire qui tient, même en trente secondes."
 slug: "construire-l-histoire"
 guide: "editing"
 track: "Raconter"

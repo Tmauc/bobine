@@ -10,15 +10,15 @@ level: 1
 updated: "2026-12-26"
 ---
 
-À la fin, tu sauras si ta machine suffit, quelle pièce te freine, et quoi vérifier sur la suivante avant de payer.
+Avant de payer, vérifie si ta machine suffit et quelle pièce te freine. Ce chapitre te donne les questions, les calculs et un essai à faire en magasin. Il ne cite aucun modèle : ils vieillissent en quelques mois, tes critères non. Ce site ne touche rien sur un achat.
 
-L'exemple est inventé : Sami filme au téléphone en H.265 et à l'hybride en H.264, monte sur un portable sous Windows, et songe à tout remplacer. Aucune marque ni aucun modèle ici : ils vieillissent en quelques mois, tes critères non. Ce site ne touche rien sur un achat.
+Imaginons Sami, qui filme au téléphone en H.265 et à l'hybride en H.264, monte sur un portable sous Windows, et songe à tout remplacer.
 
 ![Le trajet d'une image dans la machine, et la pièce qui peut la freiner à chaque étape](diagram:hardware-path)
 
 ## 1. Le minimum officiel
 
-Relevé le 26 décembre 2026 dans le read me de Resolve 21.2.2, daté du 14 décembre. [Blackmagic, read me](https://www.blackmagicdesign.com/support/content/readme/11690d9607014e7584a3818a6d69d955)
+Pour Resolve 21.2.2, au 26 décembre 2026. [Blackmagic, notes de version](https://www.blackmagicdesign.com/support/content/readme/11690d9607014e7584a3818a6d69d955)
 
 | Système | Version et processeur | Mémoire vive | Carte graphique |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Relevé le 26 décembre 2026 dans le read me de Resolve 21.2.2, daté du 14 déc
 
 Avec une carte NVIDIA sous Windows, il faut aussi le pilote *Studio* 581.57 ou plus récent. Les Mac à processeur Intel ne sont plus dans la liste.
 
-**Minimum ne veut pas dire confortable.** Le tableau dit que le logiciel est prévu pour tourner, pas que tes rushs se liront sans à-coups. Resolve s'autorise par défaut 75 % de la mémoire vive, au maximum. [Manuel Resolve 21, p. 100](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur 16 Go, cela fait 12.
+**Ce minimum n'est pas un confort.** Le logiciel démarre, mais tes rushs peuvent saccader. Resolve s'autorise par défaut 75 % de la mémoire vive, au maximum. [Manuel Resolve 21, p. 100](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur 16 Go, cela fait 12.
 
 ## 2. Tes fichiers décident
 
@@ -57,7 +57,7 @@ La carte graphique les développe. Vérifie qu'elle est activée dans *Preferenc
 
 ### Les effets
 
-La réduction de bruit, les compositions Fusion et les outils d'IA chargent la carte graphique et la mémoire, quel que soit le format. Le minimum double d'ailleurs la mémoire avec Fusion sur Mac et Windows. Plusieurs de ces outils sont réservés à Studio.
+La réduction de bruit, les compositions Fusion et les outils d'IA chargent la carte graphique et la mémoire, quel que soit le format. Avec Fusion, le minimum de mémoire double sur Mac et Windows. Plusieurs de ces outils sont réservés à Studio.
 
 ## 3. La place, à calculer
 
@@ -74,8 +74,7 @@ Trois rôles à prévoir : le système et les logiciels, les médias et le cache
 ## 4. Diagnostiquer avant d'acheter
 
 1. Suis [un montage fluide](/montage/un-montage-fluide-sur-une-machine-modeste) : résolution de travail, proxys, cache.
-2. Regarde en haut du viseur le compteur d'images par seconde et le voyant de la carte graphique. Vert, il reste de la marge. Rouge, elle ne suit pas. [Manuel Resolve 21, p. 199](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-3. Note ce qui bloque : la lecture simple, les effets, l'export ou la place.
+2. Note ce qui bloque : la lecture simple, les effets, l'export ou la place.
 
 | Ce qui bloque | Première piste |
 |---|---|
@@ -117,7 +116,7 @@ Tu compares deux chiffres sur **tes** fichiers. Un test fait sur d'autres format
 | Lecture hachée depuis une clé | Disque trop lent | Copie sur le disque rapide |
 | Resolve ne démarre pas | Sous le minimum, ou pilote ancien | Compare avec le tableau, mets le pilote à jour |
 
-## Avant de dépenser
+## Contrôle
 
 - [ ] Ma machine a été comparée au minimum officiel du jour
 - [ ] Je connais le format et le débit de mes rushs

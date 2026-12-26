@@ -10,7 +10,7 @@ level: 1
 updated: "2026-12-26"
 ---
 
-Étalonner sur un écran mal réglé revient à mixer un morceau avec un casque défectueux : tes corrections compensent ton écran au lieu de corriger l'image. Avant d'acheter des panneaux de contrôle ou un Stream Deck, investis dans l'écran. [Chloé 48:40](https://youtu.be/ITwIkrQQC7c?t=2920) Un moniteur calibré reste indispensable quelle que soit la qualité de ta perception visuelle. [Chloé 33:20](https://youtu.be/1M2uPbBnBoE?t=2000)
+Étalonner sur un écran mal réglé revient à mixer un morceau avec un casque défectueux : tes corrections compensent ton écran au lieu de corriger l'image. Tu vas régler ton écran et ta pièce avec ce que tu as, puis savoir quoi acheter en premier. Avant d'acheter des panneaux de contrôle ou un Stream Deck, investis dans l'écran. [Chloé 48:40](https://youtu.be/ITwIkrQQC7c?t=2920) Un moniteur calibré reste indispensable quelle que soit la qualité de ta perception visuelle. [Chloé 33:20](https://youtu.be/1M2uPbBnBoE?t=2000)
 
 ## Les repères de référence en SDR
 
@@ -27,16 +27,16 @@ En vidéo standard (*Standard Dynamic Range*, SDR), la norme [ITU](https://www.i
 
 Un **nit** mesure la luminosité d'un écran (1 nit = 1 candela par mètre carré, cd/m²). **D65** désigne un blanc standard proche de la lumière du jour moyenne. Chloé règle bien son écran sur **100 nits**, le standard SDR Rec.709. [Chloé 76:20](https://youtu.be/qBv4stfM8gU?t=4580)
 
-En revanche, une divergence mérite d'être notée : Chloé déclare étalonner dans le noir complet [Chloé 7:20](https://youtu.be/oANK-EZ4FaM?t=440), alors que la norme [ITU](https://www.itu.int/rec/R-REC-BT.2035-0-201307-I/en) BT.2035 prévoit une pièce faiblement éclairée (10 lux) et un fond neutre derrière l'écran (*bias lighting*) autour de 10 % du blanc, en D65.
+Chloé, elle, étalonne dans le noir complet. [Chloé 7:20](https://youtu.be/oANK-EZ4FaM?t=440) La norme prévoit une pièce faiblement éclairée et un fond neutre derrière l'écran : si tu débutes, suis la norme.
 
 ## Aménager une pièce simple
 
-Une pièce blanche ou aux murs peints reflète sa propre couleur dans ton champ de vision et fausse l'adaptation chromatique de ton œil.
+Un mur coloré renvoie sa couleur dans ton champ de vision, et ton œil s'y adapte sans te prévenir.
 
 ![Le poste d’étalonnage : écran réglé, mur neutre, lumière douce](diagram:viewing-env)
 
 - **Lumière ambiante constante** : ferme les volets pour éviter les variations du soleil au fil de la journée.
-- **Murs neutres** : vise un gris neutre mat derrière l'écran si tu le peux, à défaut, élimine tout objet ou éclairage très coloré (LED RVB, lampe chaude) autour du moniteur.
+- **Murs neutres** : vise un gris mat derrière l'écran. À défaut, éloigne tout objet ou éclairage très coloré (LED RVB, lampe chaude).
 - **Éclairage de fond (*bias lighting*)** : place une réglette LED calibrée à **6 500 K (D65)** à indice de rendu des couleurs (IRC/CRI) élevé derrière l'écran. Elle limite la fatigue visuelle et stabilise la perception des noirs.
 - **Luminosité verrouillée** : désactive toute luminosité automatique, *Night Shift* et *True Tone*.
 
@@ -54,26 +54,26 @@ Si tu travailles sur un Mac récent doté d'un mode de référence (MacBook Pro 
 
 ## Sortie vidéo dédiée
 
-Sur un ordinateur classique, le système d'exploitation (macOS, Windows) applique ses propres profils ICC et conversions. Sur Mac, Chloé explique que *ColorSync* affiche QuickTime, Safari et Aperçu avec une courbe proche de **1,96** au lieu de 2,2 ou 2,4. [Chloé 1:40](https://youtu.be/rLr4rhBvkrw?t=100) Apple ne publie pas ce chiffre dans les sources que nous avons lues.
+Sur un ordinateur, macOS et Windows appliquent leurs propres conversions de couleur avant l'affichage. C'est ce qui explique les écarts entre Resolve et QuickTime, détaillés dans [exporter sans mauvaise surprise](/etalonnage/exporter-sans-mauvaise-surprise).
 
-Pour voir le vrai signal vidéo sorti par DaVinci Resolve, les studios contournent le système graphique via une interface d'entrées/sorties (*I/O device*) dédiée de type **Blackmagic DeckLink** (PCIe) ou **UltraStudio** (Thunderbolt) reliée en SDI ou HDMI au moniteur de référence. Ce chemin matériel reste indépendant de l'interface du logiciel et des profils du système.
+Pour voir le vrai signal de DaVinci Resolve, les studios passent par un boîtier dédié, **Blackmagic DeckLink** (une carte interne) ou **UltraStudio** (en Thunderbolt), relié au moniteur de référence en SDI ou HDMI. Ce chemin ne dépend ni du logiciel ni du système.
 
 Le manuel réserve le contrôle fidèle des couleurs à ce type de matériel [Manuel Resolve 21, p. 4348](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Ne le confonds pas avec `Video Clean Feed`, réservé à Studio, qui envoie simplement le viewer sur un second écran d'ordinateur [Manuel Resolve 21, p. 62](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Sans boîtier, ton viewer n'est jamais une garantie d'exactitude.
 
 ## Choisir un budget réaliste
 
-Tu n'as pas besoin d'un moniteur à 10 000 € pour apprendre. Voici des repères réalistes évoqués par Chloé :
+Tu n'as pas besoin d'un moniteur à 10 000 € pour apprendre. Voici des ordres de grandeur cités par Chloé :
 
 | Budget indicatif | Exemples cités | Usage |
 |---|---|---|
 | ~0 € (départ) | Écran existant + contrôle sur iPad | Apprendre, vérifier (*QC*) les dérives flagrantes [Chloé 45:20](https://youtu.be/ITwIkrQQC7c?t=2720) |
 | ~500 € | **Asus ProArt PA279CV** ou gammes **BenQ SW / PD** | Montage et étalonnage débutant, une fois calibré [Chloé 79:40](https://youtu.be/qBv4stfM8gU?t=4780) [Chloé 80:20](https://youtu.be/qBv4stfM8gU?t=4820) |
-| ~2 000 € | **Asus ProArt PA32UCDM** (QD-OLED, sonde externe) | Étalonnage sérieux (note : Chloé a aussi assuré une démo pour Asus au NAB [Chloé 1:20](https://youtu.be/vmERtb73ECI?t=80)) [Chloé 53:20](https://youtu.be/qBv4stfM8gU?t=3200) |
+| ~2 000 € | **Asus ProArt PA32UCDM** (QD-OLED, sonde externe) | Étalonnage sérieux [Chloé 53:20](https://youtu.be/qBv4stfM8gU?t=3200). Chloé a aussi fait une démo pour Asus [Chloé 1:20](https://youtu.be/vmERtb73ECI?t=80) |
 | ~10 000 € et + | **Flanders Scientific** (**Eizo** également cité sans prix [Chloé 14:20](https://youtu.be/qBv4stfM8gU?t=860)) | Étalonnage de référence [Chloé 15:20](https://youtu.be/qBv4stfM8gU?t=920) |
 
 Un écran à 500 € calibré pour ton montage et tes premiers étalonnages fait déjà un bon travail. Chloé utilise elle-même un PA279CV pour son écran d'interface à côté de son moniteur principal. [Chloé 14:20](https://youtu.be/oANK-EZ4FaM?t=860)
 
-Pour livrer sur le web en **gamma 2.2** sans recalibrer ton moniteur principal en permanence, Chloé garde son écran calibré en **Rec.709 gamma 2.4** et vérifie son export sur un téléphone ou un iPad. [Chloé 72:40](https://youtu.be/qBv4stfM8gU?t=4360) [Chloé 73:00](https://youtu.be/qBv4stfM8gU?t=4380) Ce contrôle reste indicatif : il dépend de la luminosité, de True Tone et du modèle d'appareil.
+Pour livrer sur le web en **gamma 2.2** sans recalibrer ton moniteur principal en permanence, Chloé garde son écran calibré en **Rec.709 gamma 2.4** et vérifie son export sur un téléphone ou un iPad. [Chloé 72:40](https://youtu.be/qBv4stfM8gU?t=4360) [Chloé 73:00](https://youtu.be/qBv4stfM8gU?t=4380) Ce contrôle reste indicatif : il dépend de la luminosité et de l'appareil.
 
 ## Contrôle
 
@@ -81,5 +81,5 @@ Pour livrer sur le web en **gamma 2.2** sans recalibrer ton moniteur principal e
 - [ ] J'ai désactivé True Tone, Night Shift et la luminosité automatique
 - [ ] La luminance de mon moniteur SDR est fixée (idéalement **100 nits**, blanc **D65**)
 - [ ] J'ai prévu une calibration régulière à la sonde ou un mode de référence adapté
-- [ ] Je connais la différence entre le visualiseur logiciel et une sortie vidéo dédiée (DeckLink/UltraStudio)
+- [ ] Je connais la différence entre le viewer logiciel et une sortie vidéo dédiée (DeckLink/UltraStudio)
 - [ ] Je vérifie toujours mes exports finaux sur un second appareil représentatif de mon public

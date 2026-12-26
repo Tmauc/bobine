@@ -10,13 +10,13 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, un disque mort ou une timeline massacrée te coûtera une heure, pas ton film. Tu auras fait une restauration complète au moins une fois, pour de vrai.
+Un disque mort ou une timeline massacrée doit te coûter une heure, pas ton film. Tu vas régler les sauvegardes, puis faire une vraie restauration, au moins une fois.
 
-L'exemple est inventé : le film d'un mariage, 300 Go de rushs sur un disque externe, et un montage commencé il y a trois semaines.
+Prenons le film d'un mariage, 300 Go de rushs sur un disque externe, et un montage commencé il y a trois semaines.
 
 ![Ce que chaque sauvegarde emporte : presque toutes gardent le montage, seule l'archive emporte les rushs](diagram:backup-scope)
 
-Les sauvegardes, l'archive et la copie des cartes sont dans la version gratuite : le manuel ne les marque pas « Studio Version Only ».
+Les sauvegardes, l'archive et la copie des cartes sont dans la version gratuite.
 
 ## 1. Savoir où vit ton travail
 
@@ -111,7 +111,7 @@ Ce qui a manqué pendant le test (une police, une LUT, une musique restée dans 
 
 **Sans serveur**, passez-vous le travail à tour de rôle : mêmes rushs chez chacun, puis un `.drp` pour le projet, ou un `.drt` pour une seule timeline (*File > Export > Export AAF, XML, DRT*). [Manuel Resolve 21, p. 391](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Une règle évite le pire : une seule personne a la main à la fois.
 
-**En même temps**, il faut une bibliothèque partagée, sur *Blackmagic Cloud* ou sur un serveur de projets du réseau, et des médias accessibles à chaque poste. Ouvre le projet puis *File > Multiple User Collaboration*. Un chutier (bin) ouvert par quelqu'un est verrouillé pour les autres, et une pastille signale ce qui a changé chez eux. [Manuel Resolve 21, p. 4329 à 4336](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Le tableau officiel, daté de la version 19, indique que la collaboration n'est pas réservée à Studio. [Blackmagic, Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) Un service en ligne peut avoir son propre tarif : vérifie-le avant.
+**En même temps**, il faut une bibliothèque partagée, sur *Blackmagic Cloud* ou sur un serveur de projets du réseau, et des médias accessibles à chaque poste. Ouvre le projet puis *File > Multiple User Collaboration*. Un chutier (bin) ouvert par quelqu'un est verrouillé pour les autres, et une pastille signale ce qui a changé chez eux. [Manuel Resolve 21, p. 4329 à 4336](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La collaboration est possible en version gratuite, selon la liste officielle de la version 19. [Blackmagic, fonctions Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) Un service en ligne peut avoir son propre tarif : vérifie-le avant.
 
 Un projet partagé n'est pas un projet sauvegardé : ce que l'un efface disparaît pour tous.
 
@@ -125,7 +125,7 @@ Un projet partagé n'est pas un projet sauvegardé : ce que l'un efface dispara�
 | Projet et sauvegardes perdus ensemble | Même disque | Change le dossier des versions |
 | Police remplacée dans un titre | Police absente de la machine | Installe-la depuis ton dossier de projet |
 
-## Avant de refermer le projet
+## Contrôle
 
 - [ ] *Live Save*, *Project Backups* et *Timeline Backups* actifs
 - [ ] Les versions automatiques vont sur un autre disque que le projet

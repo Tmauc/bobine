@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu auras fait tester ta vidéo en une vingtaine de minutes, et tu repartiras avec une courte liste de corrections au lieu d'un « c'est sympa ».
+En une vingtaine de minutes, tu peux faire tester ta vidéo et repartir avec une courte liste de corrections, au lieu d'un « c'est sympa ».
 
-L'exemple est inventé : un portrait de trois minutes d'une boulangère, Nadia, que tu montes depuis deux semaines. Tu connais chaque plan par cœur, et c'est le problème.
+Imaginons le portrait de Nadia, une boulangère : trois minutes, que tu montes depuis deux semaines. Tu connais chaque plan par cœur, et c'est le problème.
 
 ![Taux de réussite estimés par ceux qui connaissent la chanson, comparés au taux réel](diagram:tapping-study)
 
@@ -24,22 +24,20 @@ En 1990, à Stanford, la psychologue Elizabeth Newton forme quarante paires d'é
 - Sur 120 chansons tapées, **3** sont trouvées : **2,5 %**. [Newton, thèse, p. 40 et 41](https://www.proquest.com/docview/303855973)
 - Quatre-vingts autres personnes, informées du titre mais qui n'ont ni tapé ni deviné, estiment elles aussi 50 %. [Newton, thèse, p. 44](https://www.proquest.com/docview/303855973)
 
-Connaître la réponse suffit donc à se tromper. Le résumé de la thèse annonce d'ailleurs « 2 sur 150 », alors que le texte et le tableau donnent 3 sur 120 : nous retenons le tableau.
+Connaître la réponse suffit donc à se tromper.
 
-C'est de cette expérience que part Maxime, de la chaîne Pile et Face : en montant, tu entends toute la chanson, le public n'entend que les coups sur la table. [Pile et Face 0:54](https://youtu.be/Q4coR7-BMpA?t=54) L'étude ne porte pas sur la vidéo. C'est une comparaison, et elle vise juste.
+C'est de cette expérience que part Maxime, de la chaîne Pile et Face : en montant, tu entends toute la chanson, le public n'entend que les coups sur la table. [Pile et Face 0:54](https://youtu.be/Q4coR7-BMpA?t=54) L'étude ne porte pas sur la vidéo : c'est une comparaison.
 
 Il ajoute une nuance utile. Un plan flou ou un son saturé se voit, et tu le corriges sans aide. Un plan qui manque ne fait aucun bruit sur la timeline. [Pile et Face 7:20](https://youtu.be/Q4coR7-BMpA?t=440)
 
 ## 1. Préparer un fichier
-
-L'export rapide, les marqueurs et le plein écran sont dans la version gratuite : le manuel ne les marque pas « Studio Version Only ».
 
 1. Termine un montage regardable : voix audible, musique posée, titres présents. La couleur peut attendre.
 2. *File > Quick Export*, choisis un préréglage, *Export*. Depuis n'importe quelle page. [Manuel Resolve 21, p. 4177](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 3. Copie le fichier sur l'appareil où le public le verra : un téléphone pour du vertical.
 4. Duplique ta timeline et nomme la copie « test 1 ». Tu corrigeras une autre copie.
 
-Si la personne doit regarder dans Resolve, **Cmd + F** (Ctrl + F) met le viseur en plein écran. Elle n'a rien à voir de ta timeline. [Manuel Resolve 21, p. 31](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Si la personne doit regarder dans Resolve, **Cmd + F** (Ctrl + F) met le viewer en plein écran. Elle n'a rien à voir de ta timeline. [Manuel Resolve 21, p. 31](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## 2. Choisir la personne
 
@@ -105,7 +103,7 @@ Arrête quand la réponse aux deux premières questions est celle que tu attenda
 | Dix avis contraires | Tout corrigé d'un coup | Ne traite que ce qui revient |
 | La vidéo s'allonge après le test | Une explication ajoutée à chaque remarque | Coupe d'abord, ajoute ensuite |
 
-## Avant de publier
+## Contrôle
 
 - [ ] La personne n'avait rien vu ni rien entendu
 - [ ] Je n'ai rien expliqué avant la fin

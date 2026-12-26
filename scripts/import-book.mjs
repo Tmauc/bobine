@@ -130,7 +130,7 @@ const tracks = {
 };
 for (const [folder, labels] of Object.entries(tracks)) {
   for (const file of readdirSync(join(book, "chapters", folder)).filter((f) =>
-    /^\d\d-[\w-]+\.md$/.test(f),
+    /^\d\d-[\w-]+\.md$/.test(f) && f !== "20-glossary.md",
   )) {
     const path = join("chapters", folder, file);
     const [heading, ...lines] = read(path).split("\n");

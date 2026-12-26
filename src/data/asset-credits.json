@@ -1,1 +1,223 @@
-[]
+[
+  {
+    "id": "tos-04-2b-ivy-house-log",
+    "files": [
+      "/media/images/tos-04-2b-ivy-house-log-1920.avif",
+      "/media/images/tos-04-2b-ivy-house-log-1920.jpg",
+      "/media/images/tos-04-2b-ivy-house-log-1280.avif",
+      "/media/images/tos-04-2b-ivy-house-log-1280.jpg"
+    ],
+    "title": "Tears of Steel, shot 04_2b (frame 000430, scene-linear EXR converted to ARRI LogC3)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://media.xiph.org/tearsofsteel/tearsofsteel-frames-exr/04_2b/",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "True log conversion from 16-bit half-float scene-linear OpenEXR (04_2b_000430.exr) using ARRI LogC3 EI 800 transfer function, resized to 1920px and 1280px, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-04-2b-ivy-house",
+    "files": [
+      "/media/images/tos-04-2b-ivy-house-1920.avif",
+      "/media/images/tos-04-2b-ivy-house-1920.jpg",
+      "/media/images/tos-04-2b-ivy-house-1280.avif",
+      "/media/images/tos-04-2b-ivy-house-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 04_2b (ivy-covered house)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_04_2b.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-09-1a-robot-junkyard",
+    "files": [
+      "/media/images/tos-09-1a-robot-junkyard-1920.avif",
+      "/media/images/tos-09-1a-robot-junkyard-1920.jpg",
+      "/media/images/tos-09-1a-robot-junkyard-1280.avif",
+      "/media/images/tos-09-1a-robot-junkyard-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 09_1a (robot junkyard)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_09_1a.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-04-3e-warm-trio",
+    "files": [
+      "/media/images/tos-04-3e-warm-trio-1920.avif",
+      "/media/images/tos-04-3e-warm-trio-1920.jpg",
+      "/media/images/tos-04-3e-warm-trio-1280.avif",
+      "/media/images/tos-04-3e-warm-trio-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 04_3e (trio in warm tungsten interior)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_04_3e.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-01-2a-amsterdam-bridge",
+    "files": [
+      "/media/images/tos-01-2a-amsterdam-bridge-1920.avif",
+      "/media/images/tos-01-2a-amsterdam-bridge-1920.jpg",
+      "/media/images/tos-01-2a-amsterdam-bridge-1280.avif",
+      "/media/images/tos-01-2a-amsterdam-bridge-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 01_2a (Amsterdam bridge in daylight)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_01_2a.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-03-1a-blue-city",
+    "files": [
+      "/media/images/tos-03-1a-blue-city-1920.avif",
+      "/media/images/tos-03-1a-blue-city-1920.jpg",
+      "/media/images/tos-03-1a-blue-city-1280.avif",
+      "/media/images/tos-03-1a-blue-city-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 03_1a (blue city skyline)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_03_1a.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-07-3f-golden-backlight",
+    "files": [
+      "/media/images/tos-07-3f-golden-backlight-1920.avif",
+      "/media/images/tos-07-3f-golden-backlight-1920.jpg",
+      "/media/images/tos-07-3f-golden-backlight-1280.avif",
+      "/media/images/tos-07-3f-golden-backlight-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 07_3f (golden backlight)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_07_3f.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-04-5h-magenta-portrait",
+    "files": [
+      "/media/images/tos-04-5h-magenta-portrait-1920.avif",
+      "/media/images/tos-04-5h-magenta-portrait-1920.jpg",
+      "/media/images/tos-04-5h-magenta-portrait-1280.avif",
+      "/media/images/tos-04-5h-magenta-portrait-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 04_5h (magenta neon portrait)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_04_5h.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-05-6a-bridge-robot",
+    "files": [
+      "/media/images/tos-05-6a-bridge-robot-1920.avif",
+      "/media/images/tos-05-6a-bridge-robot-1920.jpg",
+      "/media/images/tos-05-6a-bridge-robot-1280.avif",
+      "/media/images/tos-05-6a-bridge-robot-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 05_6a (bridge confrontation with robot)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_05_6a.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "tos-00-1c-rocket-factory",
+    "files": [
+      "/media/images/tos-00-1c-rocket-factory-1920.avif",
+      "/media/images/tos-00-1c-rocket-factory-1920.jpg",
+      "/media/images/tos-00-1c-rocket-factory-1280.avif",
+      "/media/images/tos-00-1c-rocket-factory-1280.jpg"
+    ],
+    "title": "Tears of Steel, frame 00_1c (rocket launch industrial skyline)",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_frame_00_1c.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 3840x1600 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
+  },
+  {
+    "id": "misty-dark-forest",
+    "files": [
+      "/media/images/misty-dark-forest-1920.avif",
+      "/media/images/misty-dark-forest-1920.jpg",
+      "/media/images/misty-dark-forest-1280.avif",
+      "/media/images/misty-dark-forest-1280.jpg"
+    ],
+    "title": "Mist over a dark forest",
+    "author": "Paul Gilmore",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mist_over_a_dark_forest_(Unsplash).jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Resized from 5472x3080 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "Paul Gilmore, CC0 1.0 via Wikimedia Commons"
+  },
+  {
+    "id": "sunset-sea-cliffs",
+    "files": [
+      "/media/images/sunset-sea-cliffs-1920.avif",
+      "/media/images/sunset-sea-cliffs-1920.jpg",
+      "/media/images/sunset-sea-cliffs-1280.avif",
+      "/media/images/sunset-sea-cliffs-1280.jpg"
+    ],
+    "title": "Sunset Ursa Beach",
+    "author": "Nuno Miguel Valente",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_Ursa_Beach_(246278841).jpeg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Resized from 2048x1333 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "Nuno Miguel Valente, CC BY 3.0 via Wikimedia Commons"
+  },
+  {
+    "id": "desert-dunes-sunset",
+    "files": [
+      "/media/images/desert-dunes-sunset-1920.avif",
+      "/media/images/desert-dunes-sunset-1920.jpg",
+      "/media/images/desert-dunes-sunset-1280.avif",
+      "/media/images/desert-dunes-sunset-1280.jpg"
+    ],
+    "title": "Muscat desert sunset",
+    "author": "Giorgio Parravicini",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muscat_desert_sunset_(Unsplash).jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifications": "Resized from 5155x3437 to 1920px and 1280px wide, encoded to AVIF and JPEG",
+    "accessed": "2026-12-26",
+    "attribution": "Giorgio Parravicini, CC0 1.0 via Wikimedia Commons"
+  }
+]

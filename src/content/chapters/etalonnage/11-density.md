@@ -1,6 +1,6 @@
 ---
 title: "Densité et saturation soustractive"
-description: "Si tu pousses le curseur Saturation classique et que l'image devient criarde et plate, c'est normal . Tu utilises une saturation additive. Pour retrouver des couleurs profondes…"
+description: "Si tu pousses le curseur Saturation classique et que l'image devient criarde et plate, c'est normal. Tu utilises une saturation additive. Pour retrouver des couleurs profondes…"
 slug: "densite-et-saturation-soustractive"
 guide: "grading"
 track: "Sculpter"

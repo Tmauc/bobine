@@ -14,7 +14,7 @@ Dans Resolve, chaque réglage vit dans un **nœud** : une boîte qui reçoit l'i
 
 ## Pourquoi séparer tes réglages ?
 
-À l'intérieur d'un même nœud, Resolve applique un ordre fixe [Manuel Resolve 21, p. 3469](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Une LUT posée sur un nœud passe notamment en dernier [Manuel Resolve 21, p. 3207](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Chloé montre qu'une réduction de bruit active dans le même nœud qu'une saturation agit avant celle-ci : pour inverser la priorité, il faut placer chaque outil sur un nœud distinct [Chloé 4:18](https://youtu.be/G581AnXvIYY?t=258).
+À l'intérieur d'un même nœud, Resolve applique un ordre fixe [Manuel Resolve 21, p. 3469](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Une LUT (table de couleurs toute faite) posée sur un nœud passe notamment en dernier [Manuel Resolve 21, p. 3207](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Chloé montre qu'une réduction de bruit active dans le même nœud qu'une saturation agit avant celle-ci : pour inverser la priorité, il faut placer chaque outil sur un nœud distinct [Chloé 4:18](https://youtu.be/G581AnXvIYY?t=258).
 
 L'ordre des nœuds change aussi le résultat en cascade. Si tu refroidis fortement l'image *en amont* d'un nœud de **sélection** (*qualifier*) sur la peau, tu détruis le signal que ce masque cherchait [Chloé 7:36](https://youtu.be/G581AnXvIYY?t=456). Donne donc une seule fonction à chaque nœud.
 

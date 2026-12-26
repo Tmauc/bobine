@@ -72,7 +72,7 @@ Profites-en pour supprimer une piste inutile, ou pour changer l'ordre des angles
 
 Ne corrige rien pendant la passe. Une erreur ? Continue. Ensuite, place la tête de lecture sur le morceau fautif et fais **Option + clic** sur le bon angle. Pour ajuster le moment d'une coupe, repasse le viewer en *Source* et travaille comme sur n'importe quel raccord.
 
-**La mosaïque saccade ?** Affiche quatre cases au lieu de neuf, et crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste) avant de commencer.
+**La mosaïque saccade ?** Affiche quatre cases au lieu de neuf, et crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste) (des copies légères des rushs) avant de commencer.
 
 ### Qui montrer
 

@@ -18,7 +18,7 @@ La **plage dynamique** (*dynamic range*) mesure l'écart entre le noir le plus s
 
 Le **Log** (logarithmique) est une courbe d'encodage qui tasse cette grande dynamique dans un signal plat et grisâtre, pour garder un maximum de détails dans les ombres et les hautes lumières en post-production. [Chloé 3:21](https://youtu.be/gEBD2tv5JbE?t=201) Il n'est pas fait pour être livré tel quel : il exige une conversion.
 
-Quelques repères officiels pour reconnaître un Log bien exposé sur le Waveform :
+Quelques repères officiels pour reconnaître un Log bien exposé sur le Waveform (le graphe de luminosité, détaillé dans [lire les scopes](/etalonnage/lire-les-scopes)) :
 - **Sony S-Log3** : noir **0 %** à **3,5 %** (code 10 bits **95**), gris moyen **18 %** à **41 %** (code **420**), blanc **90 %** à **61 %** (code **598**) [Sony](https://pro.sony/s3/cms-static-content/uploadfile/06/1237494271406.pdf).
 - **ARRI LogC3** (EI 800) : gris moyen **18 %** vers **39 %** (code 10 bits ≈ **400**) [ARRI](https://www.arri.com/resource/blob/31918/66f56e6abb6e5b6553929edf9aa7483e/2017-03-alexa-logc-curve-in-vfx-data.pdf).
 - **ARRI LogC4** : gris moyen **18 %** placé plus bas vers **28 %** pour libérer de la réserve dans les hautes lumières, indépendant de l'EI [ARRI](https://www.arri.com/resource/blob/278790/bea879ac0d041a925bed27a096ab3ec2/2022-05-arri-logc4-specification-data.pdf).

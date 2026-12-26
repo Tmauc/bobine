@@ -69,7 +69,7 @@ Une **version** garde un second étalonnage du même plan : *Color > Grade Versi
 
 ## Les pièges du clip
 
-**Les LED saturées.** Une lumière très colorée écrête un canal avant les autres : le visage devient un aplat. Regarde la parade et le vecteurscope, puis réduis la saturation de cette teinte seule avec les courbes ou le *Color Warper*. Ce qui est écrêté au tournage ne revient pas.
+**Les LED saturées.** Une lumière très colorée écrête un canal avant les autres : le visage devient un aplat. Regarde la parade et le vecteurscope, deux [graphes de mesure](/etalonnage/lire-les-scopes), puis réduis la saturation de cette teinte seule avec les courbes ou le *Color Warper*. Ce qui est écrêté au tournage ne revient pas.
 
 **Les aplats en escalier.** Un ciel ou un mur dégradé poussé fort fait des bandes. L'effet *Deband* les atténue, sur un nœud à part, avec une fenêtre pour épargner le sujet. Il est réservé à **Studio**. [Manuel Resolve 21, p. 3710](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 17:17](https://youtu.be/NCubXqEd-pY?t=1037) En version gratuite, pousse moins.
 

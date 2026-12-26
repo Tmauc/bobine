@@ -13,26 +13,26 @@ Un export réussi reproduit l'image validée dans DaVinci Resolve sur l'écran d
 
 ## Pourquoi macOS décale l'image
 
-La norme [ITU](https://www.itu.int/rec/R-REC-BT.709-6-201506-I/en) Rec.709 définit les couleurs primaires et l'encodage caméra. La courbe de lecture de référence en studio est fixée par [ITU](https://www.itu.int/rec/R-REC-BT.1886-0-201103-I/en) BT.1886 avec un gamma de **2,4**. En environnement lumineux (web, écrans d'ordinateur), on vise **2,2**.
+La norme [ITU](https://www.itu.int/rec/R-REC-BT.709-6-201506-I/en) Rec.709 définit les couleurs primaires et l'encodage caméra. La courbe de lecture de référence en studio est fixée par [ITU](https://www.itu.int/rec/R-REC-BT.1886-0-201103-I/en) BT.1886 avec un gamma de **2,4**, pour un moniteur de référence en HD. Elle ne fixe aucun gamma officiel pour le web : teste ton export sur les écrans visés et suis la demande de ton destinataire.
 
-Sur macOS, le système **ColorSync Utility** gère l'affichage de QuickTime Player, de Safari et d'Aperçu avec une courbe voisine de **1,96**. [Chloé 1:40](https://youtu.be/LnICPQ9vZII?t=100) [Chloé 1:40](https://youtu.be/rLr4rhBvkrw?t=100) Cette valeur précise est une convention documentée par la communauté technique, pas une spécification publique d'Apple. Résultat : un export **gamma 2,4** converti à la volée vers **1,96** paraît délavé (*lifté*) ou écrasé (*crushé*). [Chloé 3:40](https://youtu.be/LnICPQ9vZII?t=220)
+Sur Mac, un même fichier peut paraître différent selon son balisage, le lecteur, l'écran et la gestion des couleurs de macOS (*ColorSync*). Chloé l'explique par une courbe voisine de **1,96** dans QuickTime Player, Safari et Aperçu. [Chloé 1:40](https://youtu.be/LnICPQ9vZII?t=100) [Chloé 1:40](https://youtu.be/rLr4rhBvkrw?t=100) Ce chiffre vient de la communauté technique, pas d'une spécification d'Apple que nous ayons trouvée. Selon son explication, un export en **gamma 2,4** y paraît délavé (*lifté*) ou écrasé (*crushé*). [Chloé 3:40](https://youtu.be/LnICPQ9vZII?t=220)
 
 ![Même fichier, trois lectures : d’où vient le décalage de gamma](diagram:gamma-shift-mac)
 
-Chloé affirme qu'il est impossible de contourner ColorSync sur Mac. [Chloé 4:20](https://youtu.be/LnICPQ9vZII?t=260) En studio, un boîtier vidéo dédié (Blackmagic DeckLink ou UltraStudio) contourne pourtant la pile graphique de l'OS vers un moniteur calibré.
+Chloé affirme qu'il est impossible de contourner ColorSync sur Mac. [Chloé 4:20](https://youtu.be/LnICPQ9vZII?t=260) En studio, le manuel conseille un boîtier DeckLink ou UltraStudio vers un moniteur calibré pour un contrôle des couleurs fidèle. [Manuel Resolve 21, p. 4348](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Rec.709-A, Rec.709 (Scene) et étiquettes NCLC
 
-Les fichiers vidéo portent trois étiquettes numériques **NCLC** (*primaires - transfert - matrice*) qui indiquent au lecteur comment décoder l'image :
+Les fichiers vidéo portent trois étiquettes numériques **NCLC** (*primaires - transfert - matrice*) qui indiquent au lecteur comment décoder l'image (table des codes, [Manuel Resolve 21, p. 236](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)) :
 
 | Réglage Resolve | Code NCLC | Rôle et risque |
 |---|---|---|
 | `Rec.709` / `Rec.709 (Scene)` | `1-1-1` | Code HD officiel reconnu par Apple. Limite le décalage sur Mac en fin de chaîne. [Chloé 5:00](https://youtu.be/LnICPQ9vZII?t=300) |
-| `Rec.709-A` | `1-1-1` ([Blackmagic, forum](https://forum.blackmagicdesign.com/viewtopic.php?p=629393)) | Contournement Apple ajouté dans Resolve 16.2.2. Peut boucher les noirs hors Apple. [Chloé 2:20](https://youtu.be/rLr4rhBvkrw?t=140) |
-| `Gamma 2.4` | `1-2-1` *(tests d'utilisateurs, à vérifier sur ta version)* | Standard télévision et diffusion TV. [Chloé 6:00](https://youtu.be/LnICPQ9vZII?t=360) |
+| `Rec.709-A` | `1-1-1` ([Blackmagic, forum](https://forum.blackmagicdesign.com/viewtopic.php?p=629393)) | Contournement pour les lecteurs Apple. Peut boucher les noirs hors Apple. [Chloé 2:20](https://youtu.be/rLr4rhBvkrw?t=140) |
+| `Gamma 2.4` | `1-2-1` *(tests d'utilisateurs, à vérifier sur ta version : dans la table du manuel, `2` veut dire « non précisé »)* | Standard télévision et diffusion TV. [Chloé 6:00](https://youtu.be/LnICPQ9vZII?t=360) |
 | `Gamma 2.2` | `1-4-1` *(tests d'utilisateurs, à vérifier sur ta version)* | Standard web, ordinateur et téléphone. [Chloé 68:20](https://youtu.be/qBv4stfM8gU?t=4100) |
 
-Depuis **DaVinci Resolve 20.2.2**, une nouvelle option aligne le visualiseur interne sur QuickTime en mode `Rec.709 (Scene)`. [Chloé 2:40](https://youtu.be/rLr4rhBvkrw?t=160) Elle ne corrige pas le décalage de `Gamma 2.4`. [Chloé 7:20](https://youtu.be/rLr4rhBvkrw?t=440) Si tu travailles en version antérieure à 20.2.2, cette case est absente.
+Depuis **DaVinci Resolve 20.2.2**, une nouvelle option aligne le visualiseur interne sur QuickTime en mode `Rec.709 (Scene)` (préférences, [Manuel Resolve 21, p. 110](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)). [Chloé 2:40](https://youtu.be/rLr4rhBvkrw?t=160) Elle ne corrige pas le décalage de `Gamma 2.4`. [Chloé 7:20](https://youtu.be/rLr4rhBvkrw?t=440) Si tu travailles en version antérieure à 20.2.2, cette case est absente.
 
 ## Choisir ton gamma selon la destination
 
@@ -53,7 +53,7 @@ Ce flux correspond au réglage **Resolve 20.2.2 et Resolve 21** montré par Chlo
 2. Ouvre **Project Settings > Color Management** : `Color science: DaVinci YRGB`, `Timeline color space: DaVinci WG/Intermediate`, `Output color space: Rec.709 (Scene)`. [Chloé 1:20](https://youtu.be/LnICPQ9vZII?t=80)
 3. Dans **Project Settings > Color Management**, vérifie que `Output Color Space` et `Output Gamma` sont sur `Rec.709 (Scene)`. [Chloé 4:20](https://youtu.be/LnICPQ9vZII?t=260) Si ton arbre contient un **Color Space Transform (CST)** de sortie sur `Group Post-Clip`, règle-le sur `Rec.709` : son menu n'affiche pas « Scene ».
 4. Page **Deliver**, profil **`Custom Export`**, `Format: QuickTime`. [Chloé 3:00](https://youtu.be/LnICPQ9vZII?t=180) Choisis ensuite ton codec, par exemple `Apple ProRes 422 HQ` pour un master ou `H.264` pour une diffusion légère : Chloé ne détaille pas ce choix. Garde `Resolution` et `Frame rate` identiques à la timeline.
-5. Ouvre **`Advanced Settings`** : `Pixel aspect ratio: Square`, `Data Levels: Auto`, `Color Space Tag: Rec.709`, `Gamma Tag: Rec.709` (ou `Same as project` si le projet est déjà sur `Rec.709 (Scene)`). [Chloé 41:40](https://youtu.be/oANK-EZ4FaM?t=2500) [Chloé 5:40](https://youtu.be/rLr4rhBvkrw?t=340)
+5. Ouvre **`Advanced Settings`** (`Color Space Tag` et `Gamma Tag` valent `Same as project` par défaut [Manuel Resolve 21, p. 251](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)) : `Pixel aspect ratio: Square`, `Data Levels: Auto`, `Color Space Tag: Rec.709`, `Gamma Tag: Rec.709` (ou `Same as project` si le projet est déjà sur `Rec.709 (Scene)`). [Chloé 41:40](https://youtu.be/oANK-EZ4FaM?t=2500) [Chloé 5:40](https://youtu.be/rLr4rhBvkrw?t=340)
 6. Clique sur **Add to Render Queue**, puis **Render All**.
 
 *Astuce Gamma 2.4* : dans son test Resolve 20.2.2 en `Rec.709 Gamma 2.4`, Chloé place un nœud `COMP` sur la portée `Timeline` et abaisse la roue **Gamma** à **`-0.06`** (elle prononce « -6 » à l'oral) avant d'exporter avec un tag `Rec.709` ou `Rec.709-A`. [Chloé 7:40](https://youtu.be/rLr4rhBvkrw?t=460) [Chloé 8:40](https://youtu.be/rLr4rhBvkrw?t=520) Cette valeur est un essai empirique sur son plan, pas une règle mathématique universelle. Désactive `COMP` si tu compares directement dans Resolve. [Chloé 8:20](https://youtu.be/rLr4rhBvkrw?t=500)
@@ -62,7 +62,7 @@ Ce flux correspond au réglage **Resolve 20.2.2 et Resolve 21** montré par Chlo
 
 Vérifie ton export sur un iPad si tu n'as pas de moniteur calibré [Chloé 45:40](https://youtu.be/ITwIkrQQC7c?t=2740), ou sur un téléphone/iPad pour contrôler un livrable en gamma 2,2. [Chloé 72:40](https://youtu.be/qBv4stfM8gU?t=4360)
 
-Pour un contrôle fiable en studio, la norme [ITU](https://www.itu.int/rec/R-REC-BT.2035-0-201307-I/en) fixe un blanc à **100 nits**, un point blanc **D65** et un entourage immédiat à **5 nits** (périphérie ≤ **5 nits**). Vérifie aussi le rendu sur YouTube ou Vimeo : le décalage observé dans QuickTime s'y retrouve [Chloé 4:00](https://youtu.be/LnICPQ9vZII?t=240), et en `Gamma 2.4` tous les tags testés y sortent également liftés. [Chloé 7:20](https://youtu.be/rLr4rhBvkrw?t=440)
+Pour un contrôle fiable en studio, la recommandation [UIT-R BT.2035](https://www.itu.int/rec/R-REC-BT.2035-0-201307-I/en) prévoit un blanc à **100 nits** en **D65**, un fond derrière l'écran autour de **10 %** de ce blanc et une pièce éclairée à **10 lux**. Vérifie aussi le rendu sur YouTube ou Vimeo : le décalage observé dans QuickTime s'y retrouve [Chloé 4:00](https://youtu.be/LnICPQ9vZII?t=240), et en `Gamma 2.4` tous les tags testés y sortent également liftés. [Chloé 7:20](https://youtu.be/rLr4rhBvkrw?t=440)
 
 ## Contrôle
 

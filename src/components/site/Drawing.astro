@@ -1,0 +1,21 @@
+---
+import { diagram } from "../../lib/content/diagrams";
+import "../../styles/chapter-art.css";
+interface Props {
+  name: string;
+  /** The opening of a page: the drawing keeps its words and rolls in once. */
+  opening?: boolean;
+}
+const { name, opening = false } = Astro.props;
+// Small copies drop the words, too small to read: the caption beside them says it all.
+const svg = diagram(name).replace(
+  opening ? /<title>.*?<\/title>/gs : /<(title|text)\b.*?<\/\1>/gs,
+  "",
+);
+---
+
+<span
+  class:list={["art art-diagram diagram-inks", opening && "art-opening"]}
+  aria-hidden="true"
+  set:html={svg}
+/>

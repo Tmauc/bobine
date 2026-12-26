@@ -34,19 +34,3 @@ export function still(id: StillId) {
     [`${base}-1280.${type} 1280w`, ...(wide ? [`${base}-1920.${type} 1920w`] : [])].join(", ");
   return { src: base + "-1280.jpg", avif: srcset("avif"), jpg: srcset("jpg"), height, alt, focus };
 }
-
-/** One picture per workshop, so that no two share the same one. */
-const reel: readonly [StillId, ...StillId[]] = [
-  "bridge",
-  "rope",
-  "robot",
-  "celia",
-  "trio",
-  "junkyard",
-  "reverse",
-  "factory",
-];
-
-export function workshopStill(order: number): StillId {
-  return reel[(order - 1) % reel.length] ?? reel[0];
-}

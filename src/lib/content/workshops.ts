@@ -1,5 +1,4 @@
 import { getCollection } from "astro:content";
-import { workshopStill } from "../../data/stills";
 import { listChapters, type Chapter } from "./guides";
 
 export const LEVELS = ["Pour débuter", "Niveau intermédiaire", "Niveau avancé"];
@@ -15,7 +14,7 @@ export async function listWorkshops() {
     return found;
   };
   return (await getCollection("workshops"))
-    .map(({ data }) => {
+    .map(({ id, data }) => {
       const steps = data.steps.map((step) => ({
         ...step,
         chapter: step.chapter ? chapter(step.chapter) : undefined,
@@ -24,7 +23,8 @@ export async function listWorkshops() {
         ...data,
         steps,
         href: "/ateliers/" + data.slug,
-        still: workshopStill(data.order),
+        // Drawn for its subject in src/diagrams, named after the workshop file.
+        drawing: "workshop-" + id,
         chapters: [...new Set(steps.flatMap((step) => step.chapter?.href ?? []))],
       };
     })

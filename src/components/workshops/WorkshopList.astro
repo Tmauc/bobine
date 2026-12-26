@@ -1,7 +1,7 @@
 ---
 import { LEVELS, type Workshop } from "../../lib/content/workshops";
 import { typeset } from "../../lib/content/typeset";
-import Still from "../site/Still.astro";
+import Drawing from "../site/Drawing.astro";
 import "../../styles/workshop-list.css";
 interface Props {
   workshops: Workshop[];
@@ -16,7 +16,7 @@ const { workshops, detailed = false } = Astro.props;
     <li data-section={item.section}>
       {detailed && (
         <a class="workshop-picture" href={item.href} tabindex="-1" aria-hidden="true">
-          <Still id={item.still} sizes="(max-width: 45rem) 100vw, 20rem" />
+          <Drawing name={item.drawing} />
         </a>
       )}
       <div>

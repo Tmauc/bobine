@@ -1,5 +1,5 @@
 ---
-import Still from "../../components/site/Still.astro";
+import Drawing from "../../components/site/Drawing.astro";
 import Materials from "../../components/workshops/Materials.astro";
 import MenuText from "../../components/workshops/MenuText.astro";
 import Steps from "../../components/workshops/Steps.astro";
@@ -47,7 +47,7 @@ const longest = Math.max(...title.split(/[\s-]/).map((word) => word.length));
           <li>Durée estimée : {typeset(duration)}</li>
         </ul>
       </div>
-      <Still id={workshop.still} eager sizes="(max-width: 60rem) 100vw, 50vw" />
+      <Drawing name={workshop.drawing} opening />
     </header>
     <div class="workshop-intro">
       <p class="workshop-result">{typeset(result)}</p>

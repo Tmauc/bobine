@@ -1,6 +1,6 @@
 ---
-import { diagram } from "../../lib/content/diagrams";
 import type { Chapter } from "../../lib/content/guides";
+import Drawing from "../site/Drawing.astro";
 import Still from "../site/Still.astro";
 import "../../styles/chapter-art.css";
 interface Props {
@@ -12,10 +12,6 @@ interface Props {
 const { chapter, sizes, opening = false } = Astro.props;
 const { stills, diagram: name } = chapter.art;
 const lesson = chapter.section === "etalonnage" ? "" : undefined;
-// Small copies drop the words, too small to read: the caption beside them says it all.
-const drawing =
-  name &&
-  diagram(name).replace(opening ? /<title>.*?<\/title>/gs : /<(title|text)\b.*?<\/\1>/gs, "");
 ---
 
 {stills && (
@@ -25,14 +21,8 @@ const drawing =
     ))}
   </span>
 )}
-{drawing && (
-  <span
-    class:list={["art art-diagram diagram-inks", opening && "art-opening"]}
-    aria-hidden="true"
-    set:html={drawing}
-  />
-)}
-{!stills && !drawing && (
+{name && <Drawing name={name} opening={opening} />}
+{!stills && !name && (
   <span class="art art-flat" aria-hidden="true">
     <b>{chapter.number}</b>
   </span>

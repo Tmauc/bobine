@@ -80,7 +80,22 @@ describe("effect wall", () => {
         effect("e", "texte", 1),
       ],
       (slug) => slug === "c",
+      ({ name }) => name,
     );
     expect(wall.map(({ name }) => name)).toEqual(["c", "d", "a", "b", "e"]);
+  });
+
+  it("keeps the same scene away from itself while another one is left", () => {
+    const wall = arrangeWall(
+      ["maison 1", "maison 2", "pont", "ville"].map((name) => ({
+        slug: name,
+        name,
+        type: "cadre",
+        mustHave: 3,
+      })),
+      () => false,
+      ({ name }) => name.split(" ")[0] ?? "",
+    );
+    expect(wall.map(({ name }) => name)).toEqual(["maison 1", "pont", "ville", "maison 2"]);
   });
 });

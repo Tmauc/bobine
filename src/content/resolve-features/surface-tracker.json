@@ -1,0 +1,22 @@
+{
+  "name": "Suivi de surface",
+  "nameEn": "Surface Tracker",
+  "category": "effects",
+  "availability": "studio",
+  "note": "Mention « Studio Version Only » dans le manuel 21.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve 21, manuel de référence",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=3775",
+      "page": 3775,
+      "version": "21"
+    },
+    {
+      "title": "DaVinci Resolve Studio, liste des fonctions réservées",
+      "url": "https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf#page=8",
+      "page": 8,
+      "version": "19"
+    }
+  ],
+  "checked": "2026-12-26"
+}

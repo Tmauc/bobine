@@ -17,5 +17,9 @@ export const collections = {
   glossary: defineCollection({ loader: files("glossary"), schema: schemas.glossary }),
   creators: defineCollection({ loader: files("creators"), schema: schemas.creators }),
   sources: defineCollection({ loader: files("sources"), schema: schemas.sources }),
+  "resolve-features": defineCollection({
+    loader: files("resolve-features"),
+    schema: schemas["resolve-features"],
+  }),
   resources: defineCollection({ loader: files("resources"), schema: schemas.resources }),
 };

@@ -1,0 +1,16 @@
+{
+  "name": "Nvidia RTX Video HDR",
+  "nameEn": "Nvidia RTX Video HDR",
+  "category": "hdr",
+  "availability": "studio",
+  "note": "La liste Studio de Resolve 19 le classe Studio (Windows avec carte Nvidia RTX). Non retrouvé dans le manuel 21.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve Studio, liste des fonctions réservées",
+      "url": "https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf#page=7",
+      "page": 7,
+      "version": "19"
+    }
+  ],
+  "checked": "2026-12-26"
+}

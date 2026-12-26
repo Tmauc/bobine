@@ -1,0 +1,22 @@
+{
+  "name": "Dolby Vision",
+  "nameEn": "Dolby Vision workflows",
+  "category": "hdr",
+  "availability": "studio",
+  "note": "Le manuel dit p. 154 que le moteur de mapping (CMU) existe aussi dans la version gratuite, et p. 270 que l'iCMU est réservé à Studio. Les fonctions HDR sont Studio (p. 261). On classe donc Studio.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve 21, manuel de référence",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=270",
+      "page": 270,
+      "version": "21"
+    },
+    {
+      "title": "DaVinci Resolve Studio, liste des fonctions réservées",
+      "url": "https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf#page=6",
+      "page": 6,
+      "version": "19"
+    }
+  ],
+  "checked": "2026-12-26"
+}

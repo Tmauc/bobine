@@ -72,6 +72,27 @@ export const schemas = {
     published: date.nullable(),
     accessed: date,
   }),
+  "resolve-features": z.strictObject({
+    name: text,
+    nameEn: text,
+    category: z.enum([
+      "ai",
+      "color",
+      "delivery",
+      "edit",
+      "effects",
+      "fairlight",
+      "fusion",
+      "hdr",
+      "workflow",
+    ]),
+    availability: z.enum(["free", "studio", "unknown"]),
+    note: text,
+    sources: z
+      .array(z.strictObject({ title: text, url, page: z.int().positive(), version: text }))
+      .min(1),
+    checked: date,
+  }),
   resources: z.strictObject({
     name: text,
     url,

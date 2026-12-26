@@ -1,0 +1,16 @@
+{
+  "name": "Effet aquarelle",
+  "nameEn": "Watercolor",
+  "category": "effects",
+  "availability": "studio",
+  "note": "Mention « Studio Version Only » dans le manuel 21.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve 21, manuel de référence",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=3749",
+      "page": 3749,
+      "version": "21"
+    }
+  ],
+  "checked": "2026-12-26"
+}

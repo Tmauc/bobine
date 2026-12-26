@@ -1,0 +1,16 @@
+{
+  "name": "Zoom dynamique",
+  "nameEn": "Dynamic Zoom",
+  "category": "edit",
+  "availability": "free",
+  "note": "Décrit dans le manuel 21 sans la mention « Studio Version Only ». Certaines options peuvent différer en Studio.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve 21, manuel de référence",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=442",
+      "page": 442,
+      "version": "21"
+    }
+  ],
+  "checked": "2026-12-26"
+}

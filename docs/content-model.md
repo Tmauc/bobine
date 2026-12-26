@@ -117,6 +117,29 @@ Préfixe les identifiants par youtube-, tiktok- ou web-. published vaut null si 
 }
 ```
 
+## resolve-features/dynamic-zoom.json
+
+Une fonction de Resolve par fichier. availability vaut studio, free ou unknown. La mention « Studio Version Only » du manuel fait foi. Chaque source donne la page du PDF et la version du document.
+
+```json
+{
+  "name": "Zoom dynamique",
+  "nameEn": "Dynamic Zoom",
+  "category": "edit",
+  "availability": "free",
+  "note": "Décrit dans le manuel sans la mention « Studio Version Only ».",
+  "sources": [
+    {
+      "title": "Manuel de référence",
+      "url": "https://example.org/manual#page=442",
+      "page": 442,
+      "version": "21"
+    }
+  ],
+  "checked": "2026-12-26"
+}
+```
+
 ## src/data/asset-credits.json
 
 Une entrée couvre toutes les variantes du même média. Utilise des chemins publics depuis la racine du site.

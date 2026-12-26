@@ -1,0 +1,22 @@
+{
+  "name": "Réduction de bruit temporelle",
+  "nameEn": "Temporal noise reduction",
+  "category": "color",
+  "availability": "studio",
+  "note": "Le manuel 21 le réserve à la version Studio.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve 21, manuel de référence",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=3583",
+      "page": 3583,
+      "version": "21"
+    },
+    {
+      "title": "DaVinci Resolve Studio, liste des fonctions réservées",
+      "url": "https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf#page=6",
+      "page": 6,
+      "version": "19"
+    }
+  ],
+  "checked": "2026-12-26"
+}

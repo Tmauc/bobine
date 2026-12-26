@@ -1,0 +1,16 @@
+{
+  "name": "Lecture des claps (Slate ID)",
+  "nameEn": "Slate Finder and Slate ID",
+  "category": "ai",
+  "availability": "studio",
+  "note": "Mention « Studio Version Only » dans le manuel 21.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve 21, manuel de référence",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=426",
+      "page": 426,
+      "version": "21"
+    }
+  ],
+  "checked": "2026-12-26"
+}

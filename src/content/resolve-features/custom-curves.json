@@ -1,0 +1,16 @@
+{
+  "name": "Courbes personnalisées",
+  "nameEn": "Custom Curves",
+  "category": "color",
+  "availability": "free",
+  "note": "Décrit dans le manuel 21 sans la mention « Studio Version Only ». Certaines options peuvent différer en Studio.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve 21, manuel de référence",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=3249",
+      "page": 3249,
+      "version": "21"
+    }
+  ],
+  "checked": "2026-12-26"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Étalonnage HDR",
+  "nameEn": "High Dynamic Range grading",
+  "category": "hdr",
+  "availability": "studio",
+  "note": "Le manuel 21 le réserve à la version Studio.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve 21, manuel de référence",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf#page=261",
+      "page": 261,
+      "version": "21"
+    }
+  ],
+  "checked": "2026-12-26"
+}

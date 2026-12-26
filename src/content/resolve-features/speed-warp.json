@@ -1,0 +1,16 @@
+{
+  "name": "Ralenti IA Speed Warp",
+  "nameEn": "Speed Warp",
+  "category": "edit",
+  "availability": "studio",
+  "note": "La liste Studio de Resolve 19 le classe Studio. Le manuel 21 le décrit sans la mention, à revérifier sur ta version.",
+  "sources": [
+    {
+      "title": "DaVinci Resolve Studio, liste des fonctions réservées",
+      "url": "https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf#page=6",
+      "page": 6,
+      "version": "19"
+    }
+  ],
+  "checked": "2026-12-26"
+}

@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-L'ouverture (hook, cold open) doit tenir la promesse du titre et donner une raison de rester. On la monte **en dernier**, quand on connaît les meilleurs moments. [Jack 0:00](https://youtu.be/dEyWIy1KBDE?t=0)
+L'ouverture (hook, cold open) doit tenir la promesse du titre et donner une raison de rester. On la monte **en dernier**, quand on connaît les meilleurs moments. [Jack 0:00](https://youtu.be/dEyWIy1KBDE?t=0) Voici ce qu'elle doit contenir et cinq modèles à essayer sur ta vidéo.
 
 ## Ce qu'une ouverture doit contenir
 
@@ -45,7 +45,7 @@ Pose la phrase d'une scène sur une autre image du même lieu. Le teaser gagne e
 
 ![Coupes par minute : vlogs 29 au début puis 11, tutoriels 24 puis 8](diagram:rhythm)
 
-Dans les vidéos mesurées, l'ouverture est presque toujours plus dense que la suite. C'est une observation sur cette chaîne, pas une règle.
+Dans les vidéos de Jack, l'ouverture est presque toujours plus dense que la suite. C'est une observation sur sa chaîne, pas une règle.
 
 ## Titre, miniature et ouverture
 Pense-les ensemble : le récit commence avant la lecture. [Jack 6:40](https://youtu.be/94zpDVGey-c?t=400)

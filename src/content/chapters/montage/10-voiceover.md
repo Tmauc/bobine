@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-La voix off (voice-over, VO) relie les scènes et donne accès aux pensées. Elle **ajoute** à l'image, elle ne la décrit pas.
+La voix off (voice-over, VO) relie les scènes et donne accès aux pensées. Elle **ajoute** à l'image, elle ne la décrit pas. Ce chapitre t'aide à l'écrire, à l'enregistrer chez toi et à la mêler aux paroles du terrain.
 
 ## Écrire
 
@@ -53,16 +53,9 @@ Alterne les deux avec des coupes en J et en L pour éviter la monotonie. [Jack 6
 
 ## Traiter la voix
 
-![Chaîne de traitement de la voix, du nettoyage au limiteur](diagram:voice-chain)
+Retire le bruit avec retenue : trop de réduction rend la voix métallique. Réduis ensuite l'écart entre murmure et éclat, calme les « s », puis pose un limiteur contre la saturation. Jack met un traitement dynamique sur ses pistes de voix. [Jack 1:20](https://youtu.be/S9OYXrZ69rU?t=80) Écoute toujours avec et sans.
 
-1. **Nettoyage** : réduction de bruit légère. Trop forte, elle rend la voix métallique.
-2. **Filtre passe-haut** (high-pass) : coupe les grondements sous 80 Hz environ.
-3. **Égalisation** (EQ) : un peu moins vers 200 à 400 Hz si la voix est sourde, un peu plus vers 3 à 5 kHz si elle manque de clarté.
-4. **Compression** : réduit l'écart entre murmure et éclat. Départ : ratio 3:1, 3 à 6 dB de réduction.
-5. **Dé-esseur** (de-esser) : calme les « s ».
-6. **Limiteur** (limiter) : empêche la saturation. Jack met un traitement dynamique sur ses pistes de voix. [Jack 1:20](https://youtu.be/S9OYXrZ69rU?t=80)
-
-Les valeurs sont des points de départ du savoir général. Écoute toujours avec et sans.
+La chaîne complète, avec les réglages de départ, est dans [nettoyer une voix dans Fairlight](/montage/nettoyer-une-voix-dans-fairlight).
 
 ## Sans voix off
 

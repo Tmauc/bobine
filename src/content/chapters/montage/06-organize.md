@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-Le **dérushage** (culling, logging) consiste à regarder toute la matière, jeter l'inutile et marquer le reste. C'est la passe la moins amusante et celle qui fait gagner le plus de temps.
+Le **dérushage** (culling, logging) consiste à regarder toute la matière, jeter l'inutile et marquer le reste. C'est la passe la moins amusante et celle qui fait gagner le plus de temps. À la sortie, tu auras un projet rangé et une réserve de plans triés, prête à monter.
 
 ## Ranger avant d'importer
 
@@ -30,9 +30,7 @@ nom-du-projet/
 - Garde un **modèle de projet** avec pistes nommées, titres, bruitages favoris et réglages. [Jack 4:40](https://youtu.be/S9OYXrZ69rU?t=280)
 
 ### Proxys (proxy media)
-Des copies légères des rushs pour monter sans saccades. L'export repart des originaux.
-- **Quand** : H.265, 4K, fichiers de téléphone, ordinateur qui peine.
-- **Resolve** : clic droit sur les clips dans le Media Pool, puis génération des proxys. Le format se choisit dans les réglages du projet. [Manuel Resolve 21, p. 213](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Des copies légères des rushs, pour monter sans saccades. L'export repart des originaux. Utiles avec du H.265, de la 4K, des fichiers de téléphone ou un ordinateur qui peine. Dans le Media Pool, un clic droit sur les clips lance leur génération, et le format se choisit dans les réglages du projet. [Manuel Resolve 21, p. 213](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les réglages pas à pas sont dans [un montage fluide](/montage/un-montage-fluide-sur-une-machine-modeste).
 
 ## Méthode de dérushage
 
@@ -54,7 +52,7 @@ Celui de Jack, à adapter [Jack 3:20](https://youtu.be/S9OYXrZ69rU?t=200) :
 | Pourpre | Point d'entrée d'un segment |
 | Rouge | Important |
 
-Le choix exact importe peu. Ce qui compte : **toujours le même code**, d'un projet à l'autre.
+Choisis les couleurs que tu veux, mais garde **toujours le même code** d'un projet à l'autre.
 
 ### Notation rapide
 - **3** : je le veux absolument
@@ -81,7 +79,7 @@ Une piste, une fonction. Jack réserve A1 à A4 aux voix, A5 à A8 aux bruitages
 - **Vidéo** : V1 récit principal, V2 B-roll, V3 incrustations, V4 titres.
 
 ## Synchroniser le son
-Sélectionne la vidéo et l'enregistrement externe dans le Media Pool, puis lance la synchronisation automatique par forme d'onde. Pour deux micros légèrement décalés, affine en unités audio plutôt qu'en images. [Jack 0:00](https://youtu.be/S9OYXrZ69rU?t=0)
+Sélectionne la vidéo et l'enregistrement externe dans le Media Pool, puis lance la synchronisation automatique par forme d'onde. Pour deux micros légèrement décalés, affine en unités audio plutôt qu'en images. [Jack 0:00](https://youtu.be/S9OYXrZ69rU?t=0) Avec plusieurs caméras, fabrique plutôt un [clip multicaméra](/montage/monter-a-plusieurs-cameras).
 
 ## Prêt à monter
 

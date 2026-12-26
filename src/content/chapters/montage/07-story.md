@@ -10,6 +10,8 @@ level: 2
 updated: "2026-12-26"
 ---
 
+Une histoire, même de trente secondes, fait passer quelqu'un d'un état à un autre. Tu vas trouver le problème de la tienne, ranger tes rushs autour de lui et tenir l'attention jusqu'à la fin.
+
 ![Arc narratif : la tension monte puis se résout, les boucles se chevauchent](diagram:story-arc)
 
 ## La structure minimale
@@ -94,7 +96,7 @@ Tes rushs sont bruts et il n'y a pas de fil ? Jack ajoute après coup une couche
 ## Construire en blocs déplaçables
 
 Pour un documentaire, Jack découpe la V0 en segments autonomes : interview, confession, terrain, préparation. Chaque bloc a une couleur et une étiquette, donc on peut le déplacer entier. [Jack 12:00](https://youtu.be/SDOqpqRUH5M?t=720)
-- **Au tournage** : fais raconter les événements **au présent**. La phrase pourra se placer n'importe où dans l'histoire. [Jack 9:00](https://youtu.be/SDOqpqRUH5M?t=540)
+- **Au tournage** : fais raconter les événements **au présent**, comme dans [couverture d'une scène](/montage/couverture-d-une-scene). La phrase se placera n'importe où.
 - **Avec quelqu'un** : la V0 devient un terrain de jeu où l'autre ajoute sa voix off ou déplace des blocs. [Jack 5:40](https://youtu.be/SDOqpqRUH5M?t=340)
 - **Resolve** : une couleur par type de clip, un marqueur nommé au début de chaque bloc, ou un clip composé par bloc.
 

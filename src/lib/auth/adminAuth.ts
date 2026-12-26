@@ -10,6 +10,12 @@ export interface AdminAuthEnv {
   readonly CF_ACCESS_AUD?: string;
 }
 
+/** Tied to the password too: changing either one ends every session. */
+export function sessionKey(env: AdminAuthEnv): string | undefined {
+  const { ADMIN_SESSION_SECRET: secret, ADMIN_PASSWORD_HASH: hash } = env;
+  return secret && hash ? `${secret}:${hash}` : undefined;
+}
+
 function adminCookieName(isHttps: boolean): string {
   return isHttps ? `__Host-${SITE_CONFIG.cookiePrefix}_admin` : `${SITE_CONFIG.cookiePrefix}_admin`;
 }
@@ -141,8 +147,8 @@ export async function isAdminAuthenticated(
       return true;
     }
   }
-  if (!env.ADMIN_SESSION_SECRET) return false;
+  const key = sessionKey(env);
   const token = readCookieValue(request.headers.get("cookie"), adminCookieName(isHttps));
-  if (!token) return false;
-  return verifySessionToken(token, env.ADMIN_SESSION_SECRET, env.ADMIN_SESSION_VERSION ?? "1");
+  if (!key || !token) return false;
+  return verifySessionToken(token, key, env.ADMIN_SESSION_VERSION ?? "1");
 }

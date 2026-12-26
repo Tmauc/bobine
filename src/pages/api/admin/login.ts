@@ -1,6 +1,6 @@
 import type { APIRoute } from "astro";
 import { Effect, Schema } from "effect";
-import { buildAdminSetCookie } from "../../../lib/auth/adminAuth";
+import { buildAdminSetCookie, sessionKey } from "../../../lib/auth/adminAuth";
 import { signSessionToken, verifyPasswordPbkdf2 } from "../../../lib/auth/crypto";
 import { checkSlidingRateLimit } from "../../../lib/db/rateLimitRepo";
 import { runDb } from "../../../lib/db/runtime";
@@ -18,7 +18,8 @@ const LoginSchema = Schema.Struct({
 
 export const POST: APIRoute = async ({ request, url, clientAddress }) => {
   const env = readServerEnv();
-  if (!env.ADMIN_PASSWORD_HASH || !env.ADMIN_SESSION_SECRET || !env.RATE_LIMIT_SECRET) {
+  const key = sessionKey(env);
+  if (!env.ADMIN_PASSWORD_HASH || !key || !env.RATE_LIMIT_SECRET) {
     return Response.json({ error: "Service unavailable" }, { status: 503 });
   }
 
@@ -63,7 +64,7 @@ export const POST: APIRoute = async ({ request, url, clientAddress }) => {
     return Response.json({ error: "Invalid credentials" }, { status: 401 });
   }
 
-  const token = await signSessionToken(env.ADMIN_SESSION_SECRET, env.ADMIN_SESSION_VERSION ?? "1");
+  const token = await signSessionToken(key, env.ADMIN_SESSION_VERSION ?? "1");
   const isHttps = url.protocol === "https:";
   return Response.json(
     { ok: true },

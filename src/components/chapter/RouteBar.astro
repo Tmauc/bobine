@@ -4,12 +4,12 @@ import "../../styles/route-step.css";
 interface Props {
   step: RouteStep;
 }
-const { route, number, total, chapter } = Astro.props.step;
+const { route, number, total } = Astro.props.step;
 ---
 
 <nav class="route-bar" data-path={route.slug} aria-label={"Parcours " + route.title} hidden>
   <p>
-    Étape {number} sur {total} : <b>{chapter.title}</b>
+    <b>Étape {number}</b> sur {total}
   </p>
   <a href={"/parcours/" + route.slug}>Retour au parcours «&nbsp;{route.title}&nbsp;»</a>
 </nav>

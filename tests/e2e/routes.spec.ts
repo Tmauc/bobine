@@ -15,7 +15,8 @@ test("follows a route from step to step and ticks a chapter from its end", async
   const href = (await titles.first().getAttribute("href")) ?? "";
   await titles.first().click();
   const bar = page.getByRole("navigation", { name: "Parcours Mon premier vlog" });
-  await expect(bar).toContainText(`Étape 1 sur ${total} : ${first}`);
+  await expect(bar).toContainText(`Étape 1 sur ${total}`);
+  await expect(page.locator("main h1")).toHaveText(first);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     "href",
     SITE_CONFIG.defaultSiteUrl + href.replace(/\?.*/, ""),
@@ -23,7 +24,8 @@ test("follows a route from step to step and ticks a chapter from its end", async
   await page.getByRole("checkbox", { name: /^Lu/ }).check();
   await expect(page.locator(".next-chapter:visible")).toHaveCount(1);
   await page.locator(".next-chapter:visible").click();
-  await expect(bar).toContainText(`Étape 2 sur ${total} : ${second}`);
+  await expect(bar).toContainText(`Étape 2 sur ${total}`);
+  await expect(page.locator("main h1")).toHaveText(second);
   await expect(page.getByRole("checkbox", { name: /^Lu/ })).not.toBeChecked();
   await bar.getByRole("link").click();
   await expect(page.locator("#route-count")).toHaveText(`1 sur ${total} chapitres lus`);

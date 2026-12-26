@@ -71,6 +71,11 @@ export function mountTimeline(): void {
     event.preventDefault();
   });
 
+  const contents = root.querySelector<HTMLElement>("#contents");
+  contents?.addEventListener("click", ({ target }) => {
+    if (target instanceof Element && target.closest("a")) contents.hidePopover();
+  });
+
   addEventListener("scroll", schedule, { passive: true });
   new ResizeObserver(schedule).observe(document.body);
   follow();

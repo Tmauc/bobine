@@ -11,6 +11,16 @@ const { parts } = Astro.props;
   <p class="timeline-now" aria-hidden="true">
     {parts[0]?.title}
   </p>
+  <button type="button" class="btn timeline-open" popovertarget="contents">
+    Sommaire
+  </button>
+  <ol id="contents" class="timeline-contents" popover>
+    {parts.map(({ id, title }) => (
+      <li>
+        <a href={"#" + id}>{title}</a>
+      </li>
+    ))}
+  </ol>
   <div class="timeline-clips">
     {parts.map(({ id, title, length }) => (
       <a href={"#" + id} style={`--length:${length}`} title={title}>

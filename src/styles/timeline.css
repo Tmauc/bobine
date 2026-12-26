@@ -1,8 +1,12 @@
 /* The strip covers the bottom of the screen: focus must land above it. */
 html:has(#timeline) {
-  scroll-padding-bottom: calc(var(--band) + 2.75rem);
+  scroll-padding-bottom: calc(2 * var(--band) + var(--sp-3));
 }
 .timeline {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  padding-left: var(--gut);
   position: sticky;
   bottom: 0;
   z-index: 10;
@@ -12,12 +16,39 @@ html:has(#timeline) {
 .timeline-now {
   display: none;
 }
+.timeline-open {
+  padding-block: 0;
+  font-size: var(--fs-small);
+}
+.timeline-contents {
+  position: fixed;
+  inset: auto auto calc(var(--band) + var(--sp-3)) var(--gut);
+  width: min(30rem, 100vw - 2 * var(--gut));
+  max-height: calc(100svh - var(--band) - 5rem);
+  overflow-y: auto;
+  padding: var(--sp-3) 0;
+  border: 0;
+  background: var(--raised);
+  color: var(--ink);
+}
+.timeline-contents a {
+  display: block;
+  padding: var(--sp-3) var(--sp-4);
+  line-height: 1.3;
+}
+.timeline-contents a:hover {
+  background: var(--section);
+  color: var(--on-flat);
+}
+.timeline-contents a:focus-visible {
+  outline-offset: -3px;
+}
 .timeline-clips {
   position: relative;
   display: flex;
   gap: var(--gap);
   height: var(--band);
-  padding: var(--sp-1) var(--gut);
+  padding: var(--sp-1) var(--gut) var(--sp-1) var(--sp-3);
   cursor: ew-resize;
   touch-action: none;
 }
@@ -52,7 +83,7 @@ html:has(#timeline) {
   width: var(--marker);
   margin-left: calc(var(--marker) / -2);
   background: var(--ink);
-  transform: translateX(var(--at, var(--gut)));
+  transform: translateX(var(--at, 0));
   pointer-events: none;
 }
 .timeline-head::before {
@@ -68,10 +99,20 @@ html:has(#timeline) {
 }
 
 @media (max-width: 60rem) {
+  .timeline {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: var(--sp-1) var(--gut) 0;
+  }
+  .timeline-clips {
+    grid-column: 1 / -1;
+    padding-inline: 0;
+  }
+  .timeline-contents {
+    bottom: calc(2 * var(--band) + var(--sp-3));
+  }
   .timeline-now {
     display: block;
     overflow: hidden;
-    padding: var(--sp-2) var(--gut) 0;
     font-size: var(--fs-small);
     font-weight: 600;
     text-overflow: ellipsis;

@@ -151,6 +151,21 @@ test("corrects a scope exercise and moves to the next one", async ({ page }) => 
   await expect(page).toHaveURL(/exercice=9/);
 });
 
+test("marks the clipped pixels cited in the scope correction", async ({ page }) => {
+  await open(page, "/labo/scopes");
+  await page.getByRole("button", { name: "À gauche", exact: true }).click();
+  await expect(page.locator(".quiz-verdict")).toContainText("Oui.");
+  const quiz = page.locator(".quiz");
+  await expect(quiz).toHaveAttribute("data-marked", "");
+  const painted = await quiz.locator(".quiz-marks").evaluate((canvas: HTMLCanvasElement) => {
+    const data = canvas.getContext("2d")?.getImageData(0, 0, canvas.width, canvas.height).data;
+    return data?.some((value, i) => i % 4 === 3 && value > 0);
+  });
+  expect(painted).toBe(true);
+  await page.getByRole("button", { name: "Exercice suivant" }).press("Enter");
+  await expect(quiz).not.toHaveAttribute("data-marked");
+});
+
 test("matches the second shot and reads the gap live", async ({ page }) => {
   await open(page, "/labo/raccord");
   const skin = page.locator("[data-patch=skin] b");

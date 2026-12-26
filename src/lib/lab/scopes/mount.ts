@@ -44,6 +44,8 @@ export function mount(root: HTMLElement): void {
     }),
   });
   let index = readExercise(readShared(root).get("exercice"));
+  let ready: Promise<boolean>;
+  let marking: AbortController | undefined;
 
   function current(): Exercise {
     const exercise = EXERCISES[index];
@@ -51,7 +53,7 @@ export function mount(root: HTMLElement): void {
     return exercise;
   }
 
-  async function show(): Promise<void> {
+  async function show(): Promise<boolean> {
     const exercise = current();
     delete root.dataset.answered;
     root.toggleAttribute("data-covered", exercise.hidden === true);
@@ -68,10 +70,26 @@ export function mount(root: HTMLElement): void {
     const image = new Image();
     image.src = src;
     await image.decode();
-    if (exercise !== current()) return;
+    if (exercise !== current()) return false;
     draw(source, image, exercise);
     renderer.setSource(source);
     renderer.setLook(lookOf(exercise));
+    return true;
+  }
+
+  function reveal(exercise: Exercise): void {
+    const { mark } = exercise;
+    if (!mark || marking) return;
+    const { signal } = (marking = new AbortController());
+    void ready
+      .then(async (loaded) => {
+        if (!loaded || signal.aborted) return;
+        if (await paintMarks(marks, source, lookOf(exercise), mark, signal))
+          root.dataset.marked = "";
+      })
+      .catch((error: unknown) => {
+        if (!signal.aborted) console.error("Cannot mark scope exercise pixels", error);
+      });
   }
 
   function answer(button: HTMLElement): void {
@@ -90,14 +108,16 @@ export function mount(root: HTMLElement): void {
       (right ? "Oui. " : `Non, la réponse est « ${exercise.choices[exercise.answer]} ». `) +
       exercise.why +
       legend;
-    if (exercise.mark) paintMarks(marks, source, lookOf(exercise), exercise.mark);
-    root.toggleAttribute("data-marked", exercise.mark !== undefined);
+    reveal(exercise);
   }
 
   const load = () => {
+    marking?.abort();
+    marking = undefined;
     root.removeAttribute("data-marked");
-    show().catch(() => {
+    ready = show().catch(() => {
       verdict.textContent = "L’image n’a pas pu être chargée. Recharge la page pour réessayer.";
+      return false;
     });
   };
   root.addEventListener("click", ({ target }) => {

@@ -80,15 +80,30 @@ export function verifySameOriginMutation(
   return { ok: true };
 }
 
+/** One subscriber owns a whole IPv6 /64 and could use a new address for each request. */
+function networkOf(ip: string): string {
+  if (!ip.includes(":") || ip.includes(".")) return ip;
+  const [head = "", tail] = ip.split("::");
+  const groups = head.split(":");
+  const last = tail ? tail.split(":").length : 0;
+  if (tail !== undefined) while (groups.length + last < 8) groups.push("0");
+  if (tail) groups.push(...tail.split(":"));
+  return groups
+    .slice(0, 4)
+    .map((group) => parseInt(group || "0", 16).toString(16))
+    .join(":");
+}
+
+/** The visitor's IPv4 address or IPv6 network. Cloudflare overwrites the header it is read from. */
 export function extractTrustedIp(
   request: Request,
   clientAddress: string | undefined,
   isDev: boolean,
 ): string {
-  if (isDev && clientAddress) return clientAddress;
+  if (isDev && clientAddress) return networkOf(clientAddress);
   const cfIp = request.headers.get("cf-connecting-ip")?.trim();
-  if (cfIp) return cfIp;
-  return clientAddress?.trim() ?? "0.0.0.0";
+  if (cfIp) return networkOf(cfIp);
+  return networkOf(clientAddress?.trim() ?? "0.0.0.0");
 }
 
 export async function hashDailyIdentifier(

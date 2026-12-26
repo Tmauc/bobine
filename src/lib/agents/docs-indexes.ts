@@ -28,6 +28,7 @@ export function indexDocs(library: Library, entries: Doc[]): Doc[] {
   const sections = [
     link("Guide montage", "/montage"),
     link("Guide étalonnage", "/etalonnage"),
+    link("Ateliers", "/ateliers"),
     link("Effets", "/effets"),
     link("Glossaire", "/glossaire"),
     link("Créateurs cités", "/createurs"),
@@ -42,6 +43,12 @@ export function indexDocs(library: Library, entries: Doc[]): Doc[] {
       sections.map((item) => "- " + item).join("\n"),
     ),
     ...guideIndexes,
+    index(
+      "/ateliers",
+      "Ateliers",
+      "Projets à faire dans DaVinci Resolve gratuit.",
+      list(under("/ateliers")),
+    ),
     index("/effets", "Effets", "Catalogue des effets et de leurs recettes.", effects.join("\n")),
     index("/glossaire", "Glossaire", "Termes français et anglais.", list(under("/glossaire"))),
     index("/createurs", "Créateurs", "Qui le site cite.", list(under("/createurs"))),

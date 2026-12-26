@@ -4,7 +4,7 @@ import { absolute, markdownPath, markdownTwin } from "./urls";
 export interface Doc {
   /** Path of the HTML page, or of the Markdown file without its extension. */
   path: string;
-  kind: "chapter" | "effect" | "term" | "creator" | "index" | "reference";
+  kind: "chapter" | "workshop" | "effect" | "term" | "creator" | "index" | "reference";
   title: string;
   summary: string;
   verification: string;

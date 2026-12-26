@@ -9,6 +9,7 @@ const links = { id, pageUrl: link, markdownUrl: link };
 const itemSchemas = {
   chapters: schemas.chapters.extend(links),
   effects: schemas.effects.extend(links),
+  workshops: schemas.workshops.extend(links),
   glossary: schemas.glossary.extend(links),
   creators: schemas.creators.extend(links),
   sources: schemas.sources.extend({ id }),
@@ -16,7 +17,7 @@ const itemSchemas = {
   search: z.strictObject({
     pageUrl: link,
     markdownUrl: link,
-    kind: z.enum(["chapter", "effect", "term", "creator", "index", "reference"]),
+    kind: z.enum(["chapter", "workshop", "effect", "term", "creator", "index", "reference"]),
     title: z.string(),
     summary: z.string(),
     keywords: z.array(z.string()),

@@ -18,6 +18,7 @@ export async function loadLibrary() {
   return {
     chapters: await chapters(),
     effects: await entries("effects"),
+    workshops: (await entries("workshops")).sort((a, b) => a.order - b.order),
     glossary: await entries("glossary"),
     creators: await entries("creators"),
     sources: await entries("sources"),

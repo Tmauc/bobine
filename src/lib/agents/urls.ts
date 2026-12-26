@@ -4,7 +4,7 @@ export const absolute = (path: string) => SITE_CONFIG.defaultSiteUrl + path;
 export const markdownPath = (path: string) => (path === "/" ? "/index.md" : path + ".md");
 
 const TWINNED =
-  /^\/(?:(?:montage|etalonnage|effets|glossaire|createurs)(?:\/[^/]+)?|sources|agents)?$/;
+  /^\/(?:(?:montage|etalonnage|effets|ateliers|glossaire|createurs)(?:\/[^/]+)?|sources|agents)?$/;
 
 /** Pages whose Markdown twin lives under another address. */
 const ELSEWHERE: Partial<Record<string, string>> = {

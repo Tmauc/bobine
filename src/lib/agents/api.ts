@@ -10,6 +10,7 @@ export const API_VERSION = "1.0.0";
 const DESCRIPTIONS: Record<CollectionName, string> = {
   chapters: "Chapitres des guides montage et étalonnage, sans le texte (suivre markdownUrl).",
   effects: "Effets et leurs recettes.",
+  workshops: "Ateliers pratiques : matériel, fichiers, étapes et critères.",
   glossary: "Termes français et anglais.",
   creators: "Créateurs cités.",
   sources: "Vidéos et documentation étudiées.",
@@ -30,6 +31,7 @@ function items(library: Library, docs: Doc[]): Record<CollectionName, object[]> 
       ...pages(`/${chapterSection(chapter.guide)}/${chapter.slug}`),
     })),
     effects: library.effects.map((item) => ({ ...item, ...pages("/effets/" + item.slug) })),
+    workshops: library.workshops.map((item) => ({ ...item, ...pages("/ateliers/" + item.slug) })),
     glossary: library.glossary.map((item) => ({ ...item, ...pages("/glossaire/" + item.slug) })),
     creators: library.creators.map((item) => ({ ...item, ...pages("/createurs/" + item.slug) })),
     sources: library.sources,

@@ -24,7 +24,9 @@ test("the wall only keeps the pictures of the demos near the screen", async ({ p
   await page.evaluate(() => {
     scrollTo(0, 0);
   });
-  await expect(canvases.first()).toHaveJSProperty("width", 390);
+  await expect(canvases.first()).toHaveAttribute("data-ready");
+  // An emptied tile shows its name again, as before its first picture.
+  await expect(canvases.last()).not.toHaveAttribute("data-ready");
 });
 
 test("a clip is erased once no demo shows it", async ({ page }, info) => {

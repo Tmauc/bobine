@@ -26,9 +26,6 @@ function drop(canvas: HTMLCanvasElement, error: unknown): void {
 function preview(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
   mount(canvas, id, {
     target: canvas.closest("a") ?? canvas,
-    onReady() {
-      canvas.dataset.ready = "";
-    },
     onError: (error) => {
       drop(canvas, error);
     },
@@ -44,7 +41,6 @@ function player(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
   const demo = mount(canvas, id, {
     mode: "player",
     onReady(loaded) {
-      canvas.dataset.ready = "";
       sound?.ready(loaded);
     },
     onFrame(position, playing) {

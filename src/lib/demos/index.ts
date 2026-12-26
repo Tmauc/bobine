@@ -67,6 +67,7 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
       canvas.height = Math.round((width * 9) / 16);
       canvas.setAttribute("role", "img");
       canvas.setAttribute("aria-label", loaded.description);
+      canvas.dataset.ready = "";
       demo = loaded;
       clock.setDuration(loaded.duration);
       if (resting) clock.seek(loaded.poster);
@@ -84,6 +85,7 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
     stay = undefined;
     demo = undefined;
     canvas.width = 0;
+    delete canvas.dataset.ready;
   }
 
   /** Away from the screen, the demo gives back its memory, its own picture included. */

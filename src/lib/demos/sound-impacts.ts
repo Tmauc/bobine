@@ -59,11 +59,15 @@ export const impacts: Record<string, Definition> = {
       length: 3.4,
       cuts: [take("bridge", 0), take("city", 1.7)],
       sounds: [
-        effect("whoosh", 1.1, 2.3, [
-          [1.1, 0],
-          [1.7, 1],
-          [2.3, 0],
-        ]),
+        {
+          ...effect("whoosh", 1.1, 2.3, [
+            [1.1, 0],
+            [1.7, 1],
+            [2.3, 0],
+          ]),
+          // The second gust of the recording peaks 1.25 s in: on the cut.
+          from: 0.65,
+        },
       ],
       notes: [{ from: 1.1, to: 2.3, text: "Whoosh centré" }],
       overlay: (f) => {

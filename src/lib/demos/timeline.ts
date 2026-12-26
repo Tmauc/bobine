@@ -25,6 +25,8 @@ export interface Sound {
   from?: number;
   /** Volume keyframes, linear between two points. */
   gain?: readonly (readonly [time: number, value: number])[];
+  /** muffled: only the lows, as through a wall. radio: only the mids, as in a small speaker. */
+  filter?: "muffled" | "radio";
 }
 interface Note {
   from: number;

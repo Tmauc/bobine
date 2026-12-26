@@ -1,4 +1,5 @@
 import type { mountDemo } from "../demos";
+import { mountSound } from "./sound";
 
 type Mount = typeof mountDemo;
 
@@ -39,12 +40,15 @@ function player(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
   const root = canvas.closest(".effect-player");
   const range = root?.querySelector<HTMLInputElement>("input[type=range]");
   const button = root?.querySelector<HTMLButtonElement>("button");
+  const speaker = root?.querySelector<HTMLButtonElement>("button[data-sound]");
   const demo = mount(canvas, id, {
     mode: "player",
-    onReady() {
+    onReady(loaded) {
       canvas.dataset.ready = "";
+      sound?.ready(loaded);
     },
     onFrame(position, playing) {
+      sound?.follow(position, playing);
       if (range) range.value = String(position);
       if (button) button.textContent = playing ? "Pause" : "Lire";
     },
@@ -55,6 +59,7 @@ function player(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
       root?.remove();
     },
   });
+  const sound = speaker ? mountSound(speaker, canvas, demo) : undefined;
   range?.addEventListener("input", () => {
     demo.seek(range.valueAsNumber);
   });

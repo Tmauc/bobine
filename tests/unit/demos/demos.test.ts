@@ -126,7 +126,7 @@ describe("demo time", () => {
   });
 
   it("keeps measured peaks between 0 and 1", () => {
-    for (const wave of ["voice", "tone", "drums", "forest", "impact", "whoosh", "wind"] as const)
+    for (const wave of ["voice", "drums", "forest", "impact", "whoosh", "wind"] as const)
       for (let time = 0; time < 12; time += 0.07) {
         expect(peak(wave, time)).toBeGreaterThanOrEqual(0);
         expect(peak(wave, time)).toBeLessThanOrEqual(1);

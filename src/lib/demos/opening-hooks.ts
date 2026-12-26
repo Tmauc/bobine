@@ -33,7 +33,7 @@ export const hooks: Record<string, Definition> = {
         ...run(["rope", "junkyard", "robot", "dunes"], 3),
       ],
       sounds: [
-        voice(0.3, 2.7, [[0.3, 0.38]]),
+        { ...voice(0.3, 2.7, [[0.3, 0.38]]), filter: "radio" },
         music(3, 5.4),
         effect("whoosh", 0, 0.5, [[0, 0.35]]),
         effect("whoosh", 2.6, 3, [[2.6, 0.4]]),

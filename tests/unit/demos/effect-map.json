@@ -389,7 +389,7 @@
     "demo": "opening-radio",
     "params": {},
     "honesty": "illustrative",
-    "note": "Le filtrage ne s’entend pas, la voix est dessinée plus étroite."
+    "note": "Voix synthétique, sans paroles."
   },
   {
     "effectId": "coupe-franche-du-large-vers-le-serre",
@@ -685,7 +685,7 @@
     "demo": "rhythm-volley",
     "params": {},
     "honesty": "faithful",
-    "note": ""
+    "note": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "mots-cinetiques-disperses",
@@ -861,7 +861,7 @@
     "demo": "text-paper",
     "params": {},
     "honesty": "faithful",
-    "note": ""
+    "note": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "revelation-par-parallaxe",
@@ -877,7 +877,7 @@
     "demo": "opening-black-flashes",
     "params": {},
     "honesty": "faithful",
-    "note": ""
+    "note": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "introduction-lente-en-deux-plans-longs",
@@ -917,7 +917,7 @@
     "demo": "text-number",
     "params": {},
     "honesty": "faithful",
-    "note": ""
+    "note": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "titres-cales-sur-la-musique",
@@ -1021,7 +1021,7 @@
     "demo": "transition-object",
     "params": {},
     "honesty": "faithful",
-    "note": ""
+    "note": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "revelation-par-masque-en-croix",
@@ -1149,7 +1149,7 @@
     "demo": "speed-constant",
     "params": {},
     "honesty": "faithful",
-    "note": ""
+    "note": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "volet-naturel-de-premier-plan",
@@ -1357,7 +1357,7 @@
     "demo": "text-glow",
     "params": {},
     "honesty": "faithful",
-    "note": ""
+    "note": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "texte-sur-bandeau-translucide",
@@ -1482,10 +1482,10 @@
   {
     "effectId": "voix-filtree-effet-radio",
     "contentId": "band-pass-radio-voice",
-    "demo": null,
+    "demo": "sound-radio",
     "params": {},
-    "honesty": "none",
-    "note": "Un filtre de voix s’entend, il ne se voit pas."
+    "honesty": "faithful",
+    "note": ""
   },
   {
     "effectId": "titre-a-echo-et-bascule-de-couleur",
@@ -1749,7 +1749,7 @@
     "demo": "text-paper-screen",
     "params": {},
     "honesty": "faithful",
-    "note": ""
+    "note": "Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "revelation-par-paliers-sur-le-rythme",
@@ -1925,7 +1925,7 @@
     "demo": "transition-streaks",
     "params": {},
     "honesty": "illustrative",
-    "note": "Lampes d’intérieur à la place de néons."
+    "note": "Lampes d’intérieur à la place de néons. Démo ralentie pour rester sous trois flashs par seconde, le seuil qui protège les personnes photosensibles."
   },
   {
     "effectId": "tourbillon-floute",

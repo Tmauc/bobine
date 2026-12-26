@@ -30,7 +30,7 @@ const measured = {
       "mjqvrkilllkjoqpjjmkoponnovmqtmm",
   },
 } as const;
-export type WaveName = keyof typeof measured | "voice" | "tone";
+export type WaveName = keyof typeof measured | "voice";
 
 /** The drum loop hits every 0.6 s, with extra hits between some of them. */
 export const beat = 0.6;
@@ -44,7 +44,6 @@ function speech(time: number) {
 
 export function peak(name: WaveName, time: number) {
   if (name === "voice") return speech(time);
-  if (name === "tone") return 0.62 + 0.2 * Math.sin(time * 2.4) + 0.1 * Math.sin(time * 41);
   const { rate, peaks } = measured[name];
   const position = Math.floor(Math.max(0, time) * rate);
   if (name === "impact" || name === "whoosh") return parseInt(peaks[position] ?? "0", 36) / 35;

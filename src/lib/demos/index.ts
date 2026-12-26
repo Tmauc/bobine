@@ -5,6 +5,8 @@ import { loadFilm } from "./media";
 import { createDemo, type Demo, type Settings } from "./model";
 import { createPlayback } from "./playback";
 
+export type { Demo };
+
 export async function loadDemo(id: string, settings: Settings = {}): Promise<Demo> {
   const definition = await findDemo(id);
   if (!definition) throw new RangeError(`Unknown demo: ${id}`);

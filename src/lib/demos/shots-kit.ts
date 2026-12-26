@@ -52,7 +52,8 @@ export const voice = (start: number, end: number, gain?: Gain): Sound => ({
   end,
   gain,
 });
-export const ambience = (start: number, end: number, gain?: Gain, from = 0): Sound => ({
+/** Starts after the fade in of the recording. */
+export const ambience = (start: number, end: number, gain?: Gain, from = 0.5): Sound => ({
   track: "Ambiance",
   wave: "forest",
   start,

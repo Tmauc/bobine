@@ -24,7 +24,7 @@ function program(f: Frame, cuts: readonly Cut[], area: Area) {
 
 /** A demo made of shots and sounds on a timeline, shown under the resulting picture. */
 export function edit(description: string, options: Edit): Definition {
-  const { cuts, length, overlay, poster } = options;
+  const { cuts, length, overlay, poster, sounds } = options;
   const sources = new Set<ShotName>();
   for (const { shot } of cuts) if (shot) sources.add(shot);
   const area: Area = [0, 0, 960, timelineTop(options)];
@@ -39,6 +39,6 @@ export function edit(description: string, options: Edit): Definition {
         });
       drawTimeline(f, options);
     },
-    { duration: length, poster: poster ?? 0.5 },
+    { duration: length, poster: poster ?? 0.5, sounds },
   );
 }

@@ -7,6 +7,8 @@ import demoNotes from "../../data/demo-notes.json" with { type: "json" };
 import { hasPicture } from "../../data/effect-stills";
 import Layout from "../../layouts/Layout.astro";
 import { typeset } from "../../lib/content/typeset";
+import { findDemo } from "../../lib/demos/catalog";
+import { transcript } from "../../lib/demos/transcript";
 import { effectMeta } from "../../lib/seo/meta";
 import LinkGroups from "../../components/site/LinkGroups.astro";
 import { siteLinks } from "../../lib/content/siteLinks";
@@ -35,6 +37,7 @@ const links = (await siteLinks()).effect.get("/effets/" + effect.slug);
 const longest = Math.max(...effect.name.split(/[\s-]/).map((word) => word.length));
 const notes: Partial<Record<string, string>> = demoNotes;
 const note = effect.demo && notes[effect.slug];
+const demo = effect.demo && (await findDemo(effect.demo));
 const pictured = hasPicture(effect);
 const difficulty = ["Facile", "Difficulté moyenne", "Difficile"][effect.difficulty - 1];
 const status = {
@@ -66,8 +69,26 @@ const status = {
             <button type="button" class="btn">
               Lire
             </button>
+            {demo && demo.sounds && (
+              <button type="button" class="btn" data-sound>
+                Lire avec le son
+              </button>
+            )}
             <input type="range" min="0" max="1" step="0.001" value="0" aria-label="Position" />
           </div>
+        )}
+        {demo && demo.sounds && (
+          <p class="effect-note">
+            {demo.description} Ce qu’on entend : {transcript(demo.sounds)}.
+            {demo.sounds.some(({ wave }) => wave === "voice") &&
+              " La voix est synthétique et sans paroles."}
+            {demo.sounds.some(({ wave }) => wave !== "voice") && (
+              <>
+                {" "}
+                Enregistrements libres de droits, voir les <a href="/credits">crédits</a>.
+              </>
+            )}
+          </p>
         )}
         {note && <p class="effect-note">{typeset(note)}</p>}
       </div>

@@ -81,12 +81,13 @@ export const entries: Record<string, Definition> = {
       sounds: [
         music(0, 1.2),
         music(4.2, 5.4),
-        ...[1.5, 2.4, 3.3].map((at) =>
-          effect("impact", at, at + 0.75, [
+        ...[1.5, 2.4, 3.3].map((at) => ({
+          ...effect("impact", at, at + 0.75, [
             [at, 0.7],
             [at + 0.5, 0],
           ]),
-        ),
+          filter: "muffled" as const,
+        })),
       ],
       notes: [{ from: 1.2, to: 4.2, text: "Battement seul" }],
       poster: 0.5,

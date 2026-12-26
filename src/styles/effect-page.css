@@ -40,18 +40,26 @@
 }
 .effect-transport {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--sp-4);
+  gap: var(--sp-2) var(--sp-4);
   min-height: 4rem;
   padding: var(--sp-2) var(--gut) var(--sp-2) var(--sp-4);
   background: var(--surface);
   color: var(--muted);
 }
 .effect-transport .btn {
+  flex: none;
   min-width: 5.5rem;
   justify-content: center;
   background: var(--section);
   color: var(--on-flat);
+}
+.effect-transport [data-sound] {
+  min-width: 10.5rem;
+}
+.effect-transport input {
+  flex: 1 1 12rem;
 }
 
 .effect-note {

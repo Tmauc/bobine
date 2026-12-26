@@ -2,6 +2,7 @@ import { cutouts, type CutoutName } from "./cutouts";
 import { black, clip, full, layer, rect, unit, type Area, type Context } from "./drawing";
 import { filter, type Effect } from "./fx";
 import { pictureAt, shots, type Film, type ShotName } from "./media";
+import type { Sound } from "./timeline";
 
 export interface View {
   /** Destination, the whole frame by default. */
@@ -36,6 +37,8 @@ export interface Definition {
   duration: number;
   /** Position of the most telling still picture. */
   poster: number;
+  /** What the timeline shows, heard only on request. */
+  sounds?: readonly Sound[];
 }
 export interface Settings {
   duration?: number;
@@ -46,9 +49,9 @@ export function define(
   description: string,
   sources: readonly ShotName[],
   paint: (frame: Frame) => void,
-  { duration = 4, poster = 0.5 } = {},
+  { duration = 4, poster = 0.5, sounds }: Partial<Definition> = {},
 ): Definition {
-  return { paint, description, sources, duration, poster };
+  return { paint, description, sources, duration, poster, sounds };
 }
 
 function place(film: Film, view: View) {
@@ -128,7 +131,7 @@ function makeFrame(c: Context, now: Pick<Frame, "t" | "time" | "strength">, reel
 }
 
 export function createDemo(definition: Definition, reel: Reel, settings: Settings = {}) {
-  const { description, poster, paint, sources } = definition;
+  const { description, poster, paint, sources, sounds = [] } = definition;
   const wanted = settings.duration ?? definition.duration;
   const duration = Number.isFinite(wanted)
     ? Math.min(20, Math.max(1, wanted))
@@ -142,6 +145,7 @@ export function createDemo(definition: Definition, reel: Reel, settings: Setting
       paint(makeFrame(c, { t, time: t * definition.duration, strength }, reel));
     });
   }
-  return { description, poster, duration, draw, media: sources.map((name) => shots[name]) };
+  const media = sources.map((name) => shots[name]);
+  return { description, poster, duration, sounds, draw, media };
 }
 export type Demo = ReturnType<typeof createDemo>;

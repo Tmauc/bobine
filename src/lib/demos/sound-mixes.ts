@@ -64,6 +64,19 @@ export const mixes: Record<string, Definition> = {
     cuts: run(["robot", "portrait", "junkyard", "rope"], 0, 1.1),
     sounds: [0, 1.1, 2.2, 3.3].map((at) => effect("impact", at, at + 0.7)),
   }),
+  "sound-radio": edit(
+    "La même voix deux fois. D’abord entière, puis sans graves ni aigus, comme dans un petit haut-parleur. L’onde devient plus étroite.",
+    {
+      length: 5.4,
+      cuts: [take("thom", 0, { look: [0.32, 0.45] }), take("city", 2.7)],
+      sounds: [voice(0.2, 2.5), { ...voice(2.9, 5.2, [[2.9, 0.5]]), filter: "radio" }],
+      notes: [
+        { from: 0.2, to: 2.5, text: "Voix entière" },
+        { from: 2.9, to: 5.2, text: "Voix filtrée" },
+      ],
+      poster: 0.7,
+    },
+  ),
   "sound-reactions": edit(
     "La musique porte les images. Deux fois, une réaction réelle perce par-dessus et la musique baisse un instant.",
     {

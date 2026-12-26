@@ -3,6 +3,7 @@
   "term": "Coupe en L",
   "termEn": "L-cut",
   "definition": "Coupe où le son du plan précédent continue sur l'image suivante. On entend encore une phrase ou une ambiance alors qu'on voit déjà la réaction ou le nouveau lieu. Avec la coupe en J, elle évite l'effet de blocs quand image et son tombent au même instant.",
+  "example": "La personne finit sa phrase pendant qu'on voit déjà l'atelier dont elle parle.",
   "related": ["j-cut", "sound-bridge", "shot-reverse-shot"],
   "sources": []
 }

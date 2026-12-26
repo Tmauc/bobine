@@ -3,6 +3,7 @@
   "term": "Coupe franche",
   "termEn": "Cut, hard cut",
   "definition": "Passage direct d'un plan au suivant, sans transition. C'est la coupe par défaut, invisible quand elle suit un geste, un regard ou une phrase. En cas de doute sur une transition, elle est presque toujours le meilleur choix.",
+  "example": "Une question, coupe, la réponse : aucun effet entre les deux.",
   "related": ["cross-dissolve", "cut-on-action", "jump-cut"],
   "sources": []
 }

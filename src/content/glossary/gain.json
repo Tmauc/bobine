@@ -3,6 +3,7 @@
   "term": "Gain",
   "termEn": "Gain",
   "definition": "Commande des roues primaires qui agit surtout sur les hautes lumières. Monter le gain éclaircit le haut de l'image, le pousser vers une couleur teinte les blancs. En prise de vue, le mot désigne aussi l'amplification du signal, l'équivalent de l'ISO sur certaines caméras.",
+  "example": "Tu montes un peu la molette Gain : la nappe blanche s'éclaircit, les ombres bougent peu.",
   "related": ["lift", "gamma-wheel", "offset", "iso"],
   "sources": []
 }

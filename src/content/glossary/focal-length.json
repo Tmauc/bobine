@@ -3,6 +3,7 @@
   "term": "Focale",
   "termEn": "Focal length",
   "definition": "Distance, en millimètres, qui détermine l'angle de vue d'un objectif. Une courte focale comme 24 mm montre un champ large, une longue focale comme 85 mm cadre serré et semble rapprocher l'arrière-plan. Les valeurs usuelles se donnent en équivalent plein format.",
+  "example": "À 24 mm toute la pièce entre dans le cadre, à 85 mm il ne reste que le visage.",
   "related": ["crop-factor", "depth-of-field", "shot-size"],
   "sources": []
 }

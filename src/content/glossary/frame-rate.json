@@ -3,6 +3,7 @@
   "term": "Cadence",
   "termEn": "Frame rate",
   "definition": "Nombre d'images enregistrées ou diffusées par seconde, noté i/s ou fps. 24 et 25 i/s donnent un rendu cinéma ou télévision européenne, 30 et 60 i/s sont courants sur le web. Dans Resolve, règle-la avant de créer ta première timeline, car elle devient difficile à modifier ensuite.",
+  "example": "Tu filmes et montes en 25 i/s, et tu passes à 50 i/s pour un geste à ralentir.",
   "related": ["shutter-speed", "slow-motion", "variable-frame-rate"],
   "sources": []
 }

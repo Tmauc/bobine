@@ -3,6 +3,7 @@
   "term": "Débouchage",
   "termEn": "Fill light",
   "definition": "Lumière plus faible placée du côté opposé à la lumière principale pour éclaircir les ombres. Un réflecteur, un mur blanc ou un carton suffisent souvent. Plus le débouchage est faible, plus l'image paraît contrastée et dramatique.",
+  "example": "Un carton blanc à côté du visage, face à la fenêtre, éclaircit la joue restée dans l'ombre.",
   "related": ["key-light", "three-point-lighting", "backlight"],
   "sources": []
 }

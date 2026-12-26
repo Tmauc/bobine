@@ -3,6 +3,7 @@
   "term": "Air au-dessus de la tête",
   "termEn": "Headroom",
   "definition": "Espace entre le haut de la tête et le bord supérieur du cadre. Trop peu, le sujet semble écrasé. Trop, il paraît flotter en bas de l'image. Placer les yeux vers le tiers supérieur est un bon point de départ.",
+  "example": "Sur un face caméra, les yeux au tiers haut laissent juste un peu d'air au-dessus des cheveux.",
   "related": ["rule-of-thirds", "lead-room"],
   "sources": []
 }

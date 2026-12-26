@@ -2,7 +2,7 @@
   "slug": "grain",
   "term": "Grain",
   "termEn": "Film grain",
-  "definition": "Micro-texture aléatoire issue des cristaux d'argent de la pellicule, imitée en numérique pour casser l'aspect lisse d'une image. Il unifie des plans de sources différentes et masque un peu le banding. Il se juge en plein écran et en lecture, jamais sur une vignette.",
+  "definition": "Micro-texture aléatoire issue des cristaux d'argent de la pellicule, imitée en numérique pour casser l'aspect lisse d'une image. Il unifie des plans de sources différentes et masque un peu le banding. Il se juge en plein écran et en lecture, jamais sur une vignette. Le Resolve FX Film Grain est réservé à Studio.",
   "related": ["noise", "halation", "banding"],
   "sources": []
 }

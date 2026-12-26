@@ -3,6 +3,7 @@
   "term": "Points d'entrée et de sortie",
   "termEn": "In and out points",
   "definition": "Marques qui délimitent la partie utile d'un clip ou d'une timeline : le point d'entrée au début, le point de sortie à la fin. Seule cette portion est insérée dans le montage ou exportée. Dans Resolve, les touches I et O les placent.",
+  "example": "Tu appuies sur I au début de la bonne phrase, sur O à la fin, puis tu l'ajoutes au montage.",
   "related": ["three-point-editing", "playhead", "render-queue"],
   "sources": []
 }

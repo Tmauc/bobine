@@ -3,6 +3,7 @@
   "term": "Raccord regard",
   "termEn": "Eyeline match",
   "definition": "Raccord où un personnage regarde hors champ, puis le plan suivant montre ce qu'il voit. Le spectateur relie les deux images sans explication. La direction du regard doit correspondre à la position de l'objet dans l'espace.",
+  "example": "Léo lève les yeux, plan suivant : l'avion qu'il regarde.",
   "related": ["continuity", "pov-shot", "shot-reverse-shot"],
   "sources": []
 }

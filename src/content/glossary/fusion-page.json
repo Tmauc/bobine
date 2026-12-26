@@ -3,7 +3,7 @@
   "term": "Page Fusion",
   "termEn": "Fusion page",
   "definition": "Page de Resolve dédiée aux effets visuels et à l'animation graphique par nœuds : incrustation, suivi, titres animés, particules, 3D. Chaque clip ouvert dans Fusion devient une composition dont le résultat revient dans la timeline.",
-  "example": "Tu veux coller un texte animé derrière ton invité: tu ouvres le plan dans Fusion et tu construis les nœuds.",
+  "example": "Tu veux coller un texte animé derrière ton invité : tu ouvres le plan dans Fusion et tu construis les nœuds.",
   "related": ["node", "text-plus", "planar-tracking"],
   "sources": ["web-0ba1074a19f2"]
 }

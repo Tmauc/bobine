@@ -3,7 +3,7 @@
   "term": "Mélangeur de calques",
   "termEn": "Layer mixer",
   "definition": "Assemblage de branches où la branche du bas a la priorité sur celle du haut là où elles se recouvrent. Il donne accès aux modes de fusion. Pratique pour protéger une peau isolée pendant qu'on refroidit le reste de l'image.",
-  "example": "Tu refroidis tout le décor sans que la peau vire au bleu: tu protèges la peau isolée dans un mélangeur de calques.",
+  "example": "Tu refroidis tout le décor sans que la peau vire au bleu : tu protèges la peau isolée dans un mélangeur de calques.",
   "related": ["parallel-node", "blend-mode", "serial-node"],
   "sources": []
 }

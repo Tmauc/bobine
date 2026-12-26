@@ -3,7 +3,7 @@
   "term": "Cercle chromatique",
   "termEn": "Color wheel",
   "definition": "Représentation des teintes disposées en cercle : rouge, jaune, vert, cyan, bleu, magenta, puis retour au rouge. Les couleurs face à face sont complémentaires. Le vecteurscope suit la même logique, ce qui permet d'y lire directement l'harmonie d'une image.",
-  "example": "Tu hésites sur la couleur d'un décor: tu regardes le cercle chromatique pour voir lesquelles sont face à celle de ton sujet.",
+  "example": "Tu hésites sur la couleur d'un décor : tu regardes le cercle chromatique pour voir lesquelles sont face à celle de ton sujet.",
   "related": ["hue", "complementary-harmony", "vectorscope"],
   "sources": []
 }

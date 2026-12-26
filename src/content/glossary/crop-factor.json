@@ -3,7 +3,7 @@
   "term": "Facteur de recadrage",
   "termEn": "Crop factor",
   "definition": "Rapport entre la taille d'un capteur plein format et celle d'un capteur plus petit. Sur un capteur APS-C, au facteur d'environ 1,5, un 35 mm cadre à peu près comme un 50 mm en plein format. Sur un capteur Micro 4/3, le facteur est d'environ 2.",
-  "example": "Ton 35 mm monté sur un capteur APS-C ne cadre pas comme sur un plein format: il se rapproche d'un 50 mm.",
+  "example": "Ton 35 mm monté sur un capteur APS-C ne cadre pas comme sur un plein format : il se rapproche d'un 50 mm.",
   "related": ["focal-length", "depth-of-field"],
   "sources": []
 }

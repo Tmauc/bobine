@@ -3,7 +3,7 @@
   "term": "Luminance",
   "termEn": "Luminance, luma",
   "definition": "Luminosité d'une image indépendamment de sa couleur. En vidéo, le luma se calcule à partir des canaux rouge, vert et bleu, le vert comptant le plus. C'est ce que mesure la forme d'onde en mode luma. Une image en noir et blanc ne garde que cette information.",
-  "example": "Tu passes l'image en noir et blanc pour juger ton contraste: il ne reste que la luminance.",
+  "example": "Tu passes l'image en noir et blanc pour juger ton contraste : il ne reste que la luminance.",
   "related": ["waveform", "hue", "contrast"],
   "sources": []
 }

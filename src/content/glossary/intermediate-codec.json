@@ -3,7 +3,7 @@
   "term": "Codec intermédiaire",
   "termEn": "Intermediate codec",
   "definition": "Codec conçu pour le montage et la finition plutôt que pour la diffusion : chaque image est compressée seule, ce qui rend la lecture fluide et les coupes précises. ProRes et DNxHR en sont les exemples courants. On s'en sert pour les proxys, les médias optimisés et les masters.",
-  "example": "Tu convertis tes plans H.264 en ProRes avant le montage: la lecture devient fluide et chaque coupe tombe à l'image près.",
+  "example": "Tu convertis tes plans H.264 en ProRes avant le montage : la lecture devient fluide et chaque coupe tombe à l'image près.",
   "related": ["prores", "dnxhr", "proxy"],
   "sources": []
 }

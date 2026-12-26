@@ -3,7 +3,7 @@
   "term": "Color Warper",
   "termEn": "Color Warper",
   "definition": "Outil de la page Color qui affiche une grille de teinte et de saturation que l'on déforme en tirant des points. Les couleurs voisines suivent en douceur, sans masque. Il sert à ramener une peau vers sa teinte naturelle ou à resserrer une palette. Resolve 20 y a ajouté le mode Chroma Warp.",
-  "example": "Les peaux de ton plan tirent vers le jaune: tu attrapes le point de la grille à cet endroit et tu le tires doucement vers une teinte plus naturelle.",
+  "example": "Les peaux de ton plan tirent vers le jaune : tu attrapes le point de la grille à cet endroit et tu le tires doucement vers une teinte plus naturelle.",
   "related": ["colorslice", "hue-curves", "skin-tone"],
   "sources": ["web-7e417f519e51"]
 }

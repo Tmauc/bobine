@@ -3,7 +3,7 @@
   "term": "Filtre passe-bas",
   "termEn": "Low-pass filter",
   "definition": "Filtre qui laisse passer les graves et atténue les aigus au-dessus d'un seuil. En montage, il donne l'impression qu'une musique joue derrière une porte ou sous l'eau. Animé, il crée une transition vers une scène plus intime.",
-  "example": "Pendant une scène de cuisine, la musique doit sembler venir de derrière la porte: tu coupes les aigus.",
+  "example": "Pendant une scène de cuisine, la musique doit sembler venir de derrière la porte : tu coupes les aigus.",
   "related": ["high-pass-filter", "eq"],
   "sources": []
 }

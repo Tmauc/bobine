@@ -3,7 +3,7 @@
   "term": "Glissement interne",
   "termEn": "Slip edit",
   "definition": "Ajustement qui change la portion du rush montrée dans un clip sans bouger sa position ni sa durée sur la timeline. Le contenu glisse à l'intérieur de la fenêtre. Pratique pour choisir un meilleur moment dans un plan déjà bien placé.",
-  "example": "Le bon sourire arrive un peu plus loin dans le plan: tu fais glisser le contenu sans bouger le clip.",
+  "example": "Le bon sourire arrive un peu plus loin dans le plan : tu fais glisser le contenu sans bouger le clip.",
   "related": ["roll-edit", "slide-edit", "trim-edit"],
   "sources": []
 }

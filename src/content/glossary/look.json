@@ -3,7 +3,7 @@
   "term": "Look",
   "termEn": "Look",
   "definition": "Signature visuelle d'une séquence ou d'un film : palette, contraste, densité, texture. Il se construit après une correction propre, à partir d'une intention et souvent d'images de référence. Un même look plaqué sans adaptation sur des plans différents donne rarement un résultat cohérent.",
-  "example": "Tu poses le même look sur le plan du matin et sur celui du soir: il marche dans l'un et sonne faux dans l'autre.",
+  "example": "Tu poses le même look sur le plan du matin et sur celui du soir : il marche dans l'un et sonne faux dans l'autre.",
   "related": ["color-grading", "lut", "split-toning", "film-print-emulation"],
   "sources": []
 }

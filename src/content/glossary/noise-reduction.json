@@ -3,7 +3,7 @@
   "term": "Réduction de bruit",
   "termEn": "Noise reduction",
   "definition": "Traitement qui atténue le bruit numérique d'une image. La version temporelle compare plusieurs images successives, la version spatiale lisse à l'intérieur d'une seule image. On la place tôt dans l'arbre, avant le contraste. Sur la page Color de Resolve, ces outils relèvent de la version Studio.",
-  "example": "Un plan de nuit grouille de bruit: tu passes la réduction tôt dans l'arbre, avant de pousser le contraste.",
+  "example": "Un plan de nuit grouille de bruit : tu passes la réduction tôt dans l'arbre, avant de pousser le contraste.",
   "related": ["noise", "node-tree", "davinci-resolve-studio"],
   "sources": ["web-645892c01dd6"]
 }

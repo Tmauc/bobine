@@ -3,7 +3,7 @@
   "term": "Sans blanchiment",
   "termEn": "Bleach bypass",
   "definition": "Procédé de laboratoire qui saute l'étape de blanchiment lors du développement et laisse l'argent dans le film. L'image devient plus contrastée et beaucoup moins saturée, avec un aspect métallique. En étalonnage, on l'imite en mélangeant l'image avec sa version noir et blanc.",
-  "example": "Pour une scène de guerre sale et dure, tu mélanges l'image avec sa version noir et blanc: les couleurs s'éteignent et le contraste monte.",
+  "example": "Pour une scène de guerre sale et dure, tu mélanges l'image avec sa version noir et blanc : les couleurs s'éteignent et le contraste monte.",
   "related": ["look", "film-print-emulation", "saturation"],
   "sources": []
 }

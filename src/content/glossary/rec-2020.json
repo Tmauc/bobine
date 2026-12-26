@@ -3,7 +3,7 @@
   "term": "Rec.2020",
   "termEn": "ITU-R BT.2020",
   "definition": "Recommandation de l'UIT pour la télévision ultra haute définition, avec un gamut beaucoup plus large que Rec.709. Elle sert de base aux livraisons HDR, associée aux courbes PQ ou HLG définies dans la recommandation BT.2100. Peu d'écrans couvrent tout son gamut.",
-  "example": "Tu livres un film en HDR: tu travailles dans le gamut Rec.2020 même si peu d'écrans le couvrent en entier.",
+  "example": "Tu livres un film en HDR : tu travailles dans le gamut Rec.2020 même si peu d'écrans le couvrent en entier.",
   "related": ["rec-709", "hdr", "pq", "hlg"],
   "sources": []
 }

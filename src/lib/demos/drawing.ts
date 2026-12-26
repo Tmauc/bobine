@@ -1,27 +1,16 @@
 export type Context = CanvasRenderingContext2D;
-export interface Frame {
-  c: Context;
-  t: number;
-  strength: number;
-  images: readonly HTMLImageElement[];
-}
-export type Painter = (frame: Frame) => void;
+export type Area = readonly [x: number, y: number, width: number, height: number];
+export const full: Area = [0, 0, 960, 540];
 export const black = "#0d0d0d";
 export const white = "#ededed";
+export const yellow = "#f2c22e";
+export const magenta = "#ea6bb8";
 export const cyan = "#45cbd6";
+export const red = "#ff6a55";
+export const green = "#6fce6b";
 
 export function unit(value: number) {
   return Number.isNaN(value) ? 0 : Math.max(0, Math.min(1, value));
-}
-export function ease(t: number, start = 0, end = 1) {
-  const x = unit((t - start) / (end - start));
-  return x * x * (3 - 2 * x);
-}
-export function pulse(t: number, width = 0.26) {
-  return ease(width - Math.abs(t - 0.5), 0, width);
-}
-export function index(t: number, count: number) {
-  return Math.min(count - 1, Math.floor(unit(t) * count));
 }
 export function layer(c: Context, draw: () => void) {
   c.save();
@@ -54,19 +43,4 @@ export function center(c: Context, zoom: number, angle = 0) {
   c.rotate(angle);
   c.scale(zoom, zoom);
   c.translate(-480, -270);
-}
-export function label(
-  c: Context,
-  text: string,
-  x: number,
-  y: number,
-  size: number,
-  color = white,
-  width = 880,
-) {
-  c.font = `800 ${size}px Anybody, "Anybody Variable", sans-serif`;
-  c.fillStyle = color;
-  c.textAlign = "center";
-  c.textBaseline = "middle";
-  c.fillText(text, x, y, width);
 }

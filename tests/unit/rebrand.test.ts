@@ -21,6 +21,7 @@ describe("Rebrand guardrail", () => {
     expect(worker.name).toBe(SITE_CONFIG.id);
     expect(worker.domains).toEqual([new URL(SITE_CONFIG.defaultSiteUrl).hostname]);
     expect(worker.env.DB.name).toBe(`${SITE_CONFIG.id}-db`);
+    expect(worker.domains).toEqual([new URL(SITE_CONFIG.defaultSiteUrl).hostname]);
   });
 
   it("derives cookies, fallback origins, JSON-LD, and meta titles dynamically under a rebrand", () => {

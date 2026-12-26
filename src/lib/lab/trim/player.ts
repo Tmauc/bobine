@@ -39,7 +39,8 @@ async function load(videos: readonly HTMLVideoElement[]): Promise<void> {
   };
   await Promise.all(
     videos.map(async (video) => {
-      const type = video.canPlayType('video/webm; codecs="vp9"') ? ".webm" : ".mp4";
+      // MP4 first, as in the demos, for Safari.
+      const type = video.canPlayType('video/mp4; codecs="avc1.64001f"') ? ".mp4" : ".webm";
       const file = (video.dataset.file ?? "") + type;
       const url = files.get(file) ?? fetchFile(file);
       files.set(file, url);

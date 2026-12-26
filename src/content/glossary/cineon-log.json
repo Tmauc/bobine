@@ -3,6 +3,7 @@
   "term": "Cineon Film Log",
   "termEn": "Cineon log",
   "definition": "Courbe logarithmique conçue par Kodak pour numériser le négatif, toujours utilisée comme entrée par beaucoup de LUT d'émulation pellicule. Dans Resolve, on règle la sortie du CST placé juste avant une telle LUT : Output Color Space sur Rec.709, Output Gamma sur Cineon Film Log.",
+  "example": "Avant une LUT d'émulation pellicule, tu règles le CST en sortie Rec.709 avec le gamma Cineon Film Log, car c'est ce qu'elle attend.",
   "related": ["film-print-emulation", "log-profile", "color-space-transform"],
   "sources": []
 }

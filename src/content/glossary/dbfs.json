@@ -3,6 +3,7 @@
   "term": "Décibel pleine échelle",
   "termEn": "dBFS",
   "definition": "Unité de niveau d'un signal audio numérique, où 0 dBFS est le maximum possible. Toutes les valeurs utiles sont donc négatives. Viser des pointes de voix autour de -12 à -6 dBFS laisse une marge avant la saturation.",
+  "example": "Ton compteur affiche 0 dBFS sur un éclat de rire: le son sature et aucun réglage ne le répare vraiment.",
   "related": ["clipping", "loudness", "true-peak"],
   "sources": []
 }

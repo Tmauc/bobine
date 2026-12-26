@@ -3,6 +3,7 @@
   "term": "Nuit américaine",
   "termEn": "Day for night",
   "definition": "Technique qui transforme un plan tourné de jour en scène de nuit : on sous-expose, on refroidit, on baisse la saturation et on assombrit le ciel. Le tournage aide beaucoup avec un soleil de côté ou derrière le sujet, peu de ciel visible et aucune lampe censée être allumée.",
+  "example": "Tu tournes l'après-midi avec le soleil de côté, puis tu sous-exposes, refroidis et assombris le ciel pour en faire une nuit.",
   "related": ["color-grading", "look"],
   "sources": []
 }

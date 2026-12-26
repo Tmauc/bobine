@@ -3,6 +3,7 @@
   "term": "Calibrage",
   "termEn": "Calibration",
   "definition": "Mesure de ce qu'affiche réellement un écran avec une sonde, puis correction de l'écart avec une cible, par exemple Rec.709, gamma 2,4, D65 et 100 nits. La correction se charge dans l'écran ou sous forme de LUT. Un écran dérive avec le temps, on recommence régulièrement.",
+  "example": "Tes étalonnages paraissent trop magenta sur tous les autres écrans: la sonde révèle que le tien a dérivé vers le vert.",
   "related": ["colorimeter", "bias-lighting", "white-point"],
   "sources": []
 }

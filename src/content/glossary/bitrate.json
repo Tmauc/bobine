@@ -3,6 +3,7 @@
   "term": "Débit",
   "termEn": "Bitrate",
   "definition": "Quantité de données par seconde dans un fichier, en mégabits par seconde. À codec égal, un débit plus élevé garde plus de détail. YouTube conseille par exemple 8 Mb/s pour de la HD SDR à 24 ou 30 i/s. Le débit peut être constant ou variable.",
+  "example": "Le grain de ton plan se transforme en gros pâtés à l'export parce que le débit est trop bas pour le porter.",
   "related": ["codec", "h264", "deliverables"],
   "sources": ["web-c260299222a9"]
 }

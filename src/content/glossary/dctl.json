@@ -3,6 +3,7 @@
   "term": "DCTL",
   "termEn": "DaVinci Color Transform Language",
   "definition": "Langage de script de Resolve qui permet d'écrire ses propres transformations de couleur, exécutées par la carte graphique. Des développeurs en publient, gratuits ou payants, pour des courbes, des conversions ou des effets. Le Resolve FX DCTL est réservé à Studio. Vérifie la compatibilité avant d'en installer un.",
+  "example": "Tu charges la conversion de couleur qu'un développeur a publiée, après avoir vérifié qu'elle fonctionne avec ta version de Resolve.",
   "related": ["lut", "color-page"],
   "sources": []
 }

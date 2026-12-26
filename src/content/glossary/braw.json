@@ -3,6 +3,7 @@
   "term": "Blackmagic RAW",
   "termEn": "Blackmagic RAW (BRAW)",
   "definition": "Format RAW des caméras Blackmagic, lisible dans Resolve sans conversion. Il propose plusieurs niveaux de compression, à débit constant ou à qualité constante. Les réglages de développement, comme l'ISO et la balance des blancs, se modifient dans la palette Camera Raw de la page Color.",
+  "example": "Tu as filmé en Blackmagic RAW et tu corriges l'ISO et la balance des blancs dans la palette Camera Raw, sans convertir le fichier.",
   "related": ["raw", "color-page"],
   "sources": []
 }

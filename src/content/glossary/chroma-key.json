@@ -3,6 +3,7 @@
   "term": "Incrustation sur fond vert",
   "termEn": "Chroma key",
   "definition": "Technique qui rend transparente une couleur unie, souvent un fond vert ou bleu, pour placer le sujet sur une autre image. Un fond éclairé uniformément, un sujet éloigné du fond et un fichier 4:2:2 donnent une découpe plus propre. Dans Resolve, elle se fait sur la page Color ou dans Fusion.",
+  "example": "Ton intervenant est filmé devant un mur vert, et tu le retrouves sur une plage sans le mur.",
   "related": ["matte", "spill", "alpha-channel", "chroma-subsampling"],
   "sources": []
 }

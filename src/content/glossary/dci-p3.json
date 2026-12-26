@@ -3,6 +3,7 @@
   "term": "DCI-P3",
   "termEn": "DCI-P3",
   "definition": "Espace colorimétrique défini pour la projection en salle de cinéma numérique, au gamut plus large que Rec.709, surtout dans les rouges et les verts. On étalonne dans cet espace, puis le DCP code l'image en X'Y'Z'. Une variante, Display P3, équipe beaucoup d'écrans de téléphones et d'ordinateurs récents.",
+  "example": "Ton court métrage est projeté en salle: tu étalonnes en DCI-P3 et tes rouges et tes verts ont plus de place qu'en Rec.709.",
   "related": ["gamut", "dcp", "rec-709"],
   "sources": []
 }

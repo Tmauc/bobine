@@ -17,6 +17,8 @@ Couches, par priorité : voix, ambiance du lieu, bruitages de ce qu'on voit, eff
 2. Creuser les médiums ou les aigus de la musique, plutôt que tout baisser.
 3. Écouter au casque, sur téléphone, puis à faible volume.
 
+Pas de musique chantée sous quelqu'un qui parle. Music Remixer retire la voix d'un morceau, avec Studio.
+
 Fondus de 2 à 5 images à chaque extrémité de son pour éviter les clics. Au moins un vrai silence. Vérifie la licence de la musique.
 
 Source : {{site}}/montage/musique-et-sound-design.md

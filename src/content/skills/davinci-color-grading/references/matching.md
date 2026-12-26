@@ -3,7 +3,7 @@
 L'objectif est une continuité crédible à l'œil, pas des scopes identiques.
 
 1. Choisis un plan de référence par scène, souvent un plan moyen au visage lisible. Étalonne-le en premier.
-2. Grab Still, puis Image Wipe. Ou Split Screen > Selected Clips pour voir deux plans côte à côte.
+2. Grab Still, puis Image Wipe. Ou Split Screen > Selected Clips pour voir deux plans côte à côte. Avec des images fixes : Split Screen > Selected Still Images, puis compare les traces au vectorscope.
 3. Sur le plan cible : exposition, puis balance des blancs, puis contraste.
 4. Pour copier un seul nœud : clic droit sur le still > Display Node Graph, glisse le nœud sur un emplacement vide.
 5. Relis les coupes en lecture continue.

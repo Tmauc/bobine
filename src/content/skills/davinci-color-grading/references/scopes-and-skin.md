@@ -6,6 +6,9 @@
 - Parade RVB : dominante dans les ombres ou les hautes lumières.
 - Vectorscope : teinte (angle) et saturation (distance au centre).
 
+- Pour viser un point : coche Display Qualifier Focus, mets le viewer en mode Qualifier et survole la zone.
+- Pour grossir une dominante : sur un nœud provisoire en fin de chaîne, monte Saturation au maximum, corrige Temp et Tint en amont, puis supprime ce nœud.
+
 En SDR 10 bits l'échelle va de 0 à 1023. Un plan de nuit n'a pas à toucher le haut.
 
 ## Peau

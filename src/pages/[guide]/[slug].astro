@@ -43,6 +43,7 @@ const links = (await siteLinks()).chapter.get(chapter.href);
 <Layout
   title={chapter.seoTitle ?? `${chapter.title}, ${guides[chapter.section]}`}
   description={chapter.description}
+  subject={{ heading: chapter.title, type: "TechArticle", modified: chapter.updated }}
 >
   <ChapterBand chapter={chapter} />
   <article class="reading prose">

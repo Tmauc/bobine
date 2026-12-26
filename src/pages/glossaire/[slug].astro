@@ -29,7 +29,7 @@ const lookup = await getSources();
 const links = (await siteLinks()).term.get("/glossaire/" + entry.slug);
 ---
 
-<Layout {...termMeta(entry)}>
+<Layout {...termMeta(entry)} subject={{ heading: entry.term, type: "DefinedTerm" }}>
   <PageBand title={entry.term} size="h1">
     {entry.termEn !== entry.term && (
       <p>

@@ -20,7 +20,7 @@ const sources = (await getCollection("sources"))
   .map(({ data }) => ({ source: data }));
 ---
 
-<Layout {...creatorMeta(creator)}>
+<Layout {...creatorMeta(creator)} subject={{ heading: creator.name }}>
   <PageBand title={creator.name} text={creator.role}>
     <p>
       <a href="/createurs">Toutes les personnes citées</a>

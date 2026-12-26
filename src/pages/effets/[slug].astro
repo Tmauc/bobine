@@ -43,7 +43,7 @@ const status = {
 }[effect.recipeStatus];
 ---
 
-<Layout {...effectMeta(effect)}>
+<Layout {...effectMeta(effect)} subject={{ heading: effect.name, type: "TechArticle" }}>
   <header
     class:list={["effect-head", !pictured && "effect-head-plain"]}
     style={`--chars:${longest}`}

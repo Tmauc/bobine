@@ -7,14 +7,15 @@ import SiteHeader from "../components/site/SiteHeader.astro";
 import displayFont from "@fontsource-variable/anybody/files/anybody-latin-standard-normal.woff2?url";
 import textFont from "@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2?url";
 import { markdownTwin } from "../lib/agents/urls";
-import { buildSiteJsonLd } from "../lib/seo/jsonLd";
+import { buildSiteJsonLd, type PageSubject } from "../lib/seo/jsonLd";
 import "../styles/global.css";
 interface Props {
   title: string;
   description: string;
   noindex?: boolean;
+  subject?: PageSubject;
 }
-const { title, description, noindex = false } = Astro.props;
+const { title, description, noindex = false, subject } = Astro.props;
 const path =
   Astro.url.pathname
     .replace(/^\/index\.html$/, "/")
@@ -25,7 +26,7 @@ const card = section && section in sections ? section : "accueil";
 const origin = SITE_CONFIG.defaultSiteUrl;
 const fullTitle = title.includes(SITE_CONFIG.name) ? title : title + " | " + SITE_CONFIG.name;
 const twin = noindex ? undefined : markdownTwin(path);
-const json = buildSiteJsonLd(origin, DEFAULT_LOCALE, path, fullTitle, description);
+const json = buildSiteJsonLd(origin, DEFAULT_LOCALE, path, fullTitle, description, subject);
 ---
 
 <!doctype html>

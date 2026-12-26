@@ -3,6 +3,7 @@
   "term": "Valeur de plan",
   "termEn": "Shot size",
   "definition": "Taille du sujet dans le cadre, du plan d'ensemble au très gros plan. Chaque valeur sert un but : situer, montrer l'action, lire une émotion, donner un détail. Changer nettement de valeur entre deux plans du même sujet évite un saut gênant au montage.",
+  "example": "Plan large sur la cuisine, plan taille sur la personne, gros plan sur ses mains.",
   "related": ["establishing-shot", "medium-shot", "close-up", "extreme-close-up"],
   "sources": []
 }

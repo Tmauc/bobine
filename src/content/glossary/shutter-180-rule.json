@@ -3,6 +3,7 @@
   "term": "Obturation à 180 degrés",
   "termEn": "180-degree shutter rule",
   "definition": "Repère qui fixe la vitesse d'obturation à environ deux fois la cadence : 1/50 pour 25 i/s, 1/60 pour 30 i/s, 1/100 pour 50 i/s. Le flou de mouvement paraît alors naturel. Le nom vient de l'obturateur rotatif des caméras film, ouvert sur un demi-tour. À ne pas confondre avec la règle des 180 degrés de l'axe.",
+  "example": "Tu filmes en 25 i/s : règle l'obturation sur 1/50 s.",
   "related": ["shutter-speed", "frame-rate", "motion-blur", "nd-filter"],
   "sources": []
 }

@@ -3,6 +3,7 @@
   "term": "Format vertical",
   "termEn": "Vertical video",
   "definition": "Vidéo plus haute que large, en 9:16, souvent en 1080 par 1920 pixels, pensée pour les téléphones tenus droits. Les interfaces des applications couvrent le bas et un côté de l'image, donc titres et visages restent dans une zone centrale. Filmer en 4K horizontal permet aussi de recadrer.",
+  "example": "Une timeline en 1080 × 1920 pour un Short ou un Reel.",
   "related": ["aspect-ratio", "smart-reframe", "safe-area"],
   "sources": ["web-dda3e005a14f"]
 }

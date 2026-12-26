@@ -3,6 +3,7 @@
   "term": "Timecode",
   "termEn": "Timecode",
   "definition": "Adresse de chaque image d'un fichier sous la forme heures, minutes, secondes et images, par exemple 01:02:03:12. Il sert à repérer un moment précis, à synchroniser plusieurs caméras et à échanger un montage entre logiciels.",
+  "example": "« La bonne réaction est à 00:04:12:08 » suffit à la retrouver.",
   "related": ["audio-sync", "edl", "multicam"],
   "sources": []
 }

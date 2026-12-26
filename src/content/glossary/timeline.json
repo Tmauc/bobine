@@ -3,6 +3,7 @@
   "term": "Timeline",
   "termEn": "Timeline",
   "definition": "Zone du logiciel où les clips sont placés les uns après les autres sur des pistes, de gauche à droite dans le temps. Un projet peut contenir plusieurs timelines : sélection, montage, version courte. Dans Resolve, chacune peut garder ses propres réglages de définition et de cadence.",
+  "example": "Une timeline « sélection », une « montage long » et une « short » dans le même projet.",
   "related": ["track", "playhead", "nested-timeline"],
   "sources": []
 }

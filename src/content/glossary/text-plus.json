@@ -3,6 +3,7 @@
   "term": "Text+",
   "termEn": "Text+",
   "definition": "Générateur de titres de Resolve fondé sur Fusion, plus complet que le titre simple : styles par caractère, ombres, contours, animation lettre par lettre. Il se place depuis la bibliothèque d'effets de la page Edit et s'ouvre dans Fusion pour aller plus loin.",
+  "example": "Depuis Effects > Titles, tu glisses Text+ sur la piste au-dessus de ton plan.",
   "related": ["fusion-page", "lower-third", "title-card"],
   "sources": []
 }

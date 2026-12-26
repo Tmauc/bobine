@@ -3,6 +3,7 @@
   "term": "Zone de sécurité",
   "termEn": "Safe area",
   "definition": "Partie centrale de l'image où titres et éléments importants restent visibles quel que soit l'écran ou l'interface. En vidéo verticale, les boutons et légendes des applications couvrent le bas et la droite. Resolve peut afficher des repères de zone de sécurité dans le visualiseur.",
+  "example": "Ton titre en vertical reste assez haut pour ne pas passer sous les boutons de l'application.",
   "related": ["vertical-video", "lower-third", "subtitles"],
   "sources": []
 }

@@ -3,6 +3,7 @@
   "term": "Correction secondaire",
   "termEn": "Secondary correction",
   "definition": "Réglage limité à une zone ou à une couleur de l'image : un visage, un ciel, un vêtement trop vif. On l'isole avec un masque géométrique, une sélection de couleur ou un masque calculé par IA. Elle affine une bonne correction primaire mais ne la remplace pas.",
+  "example": "L'image est juste, puis tu calmes seulement le vert trop vif de la pelouse.",
   "related": ["qualifier", "power-window", "magic-mask"],
   "sources": []
 }

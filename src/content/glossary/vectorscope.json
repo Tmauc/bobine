@@ -3,6 +3,7 @@
   "term": "Vecteurscope",
   "termEn": "Vectorscope",
   "definition": "Scope circulaire qui montre la teinte et la saturation des pixels. L'angle indique la teinte, la distance au centre la saturation. Un nuage resserré au centre signale une image peu saturée, une traînée vers un bord une couleur dominante.",
+  "example": "Tu recadres sur un visage : le nuage doit se ranger près de la ligne de peau.",
   "related": ["skin-tone-indicator", "waveform", "saturation"],
   "sources": []
 }

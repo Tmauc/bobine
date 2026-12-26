@@ -3,6 +3,7 @@
   "term": "Piste",
   "termEn": "Track",
   "definition": "Ligne horizontale de la timeline qui accueille un type de média. Les pistes vidéo s'empilent, celle du dessus couvre celles du dessous. Les pistes audio se mixent. Donner une fonction à chaque piste, voix, bruitages, musique, permet de régler une famille de sons d'un seul geste.",
+  "example": "La voix sur A1, les bruitages sur A2, la musique sur A3.",
   "related": ["timeline", "adjustment-clip", "fairlight-page"],
   "sources": []
 }

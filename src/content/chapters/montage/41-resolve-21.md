@@ -32,7 +32,7 @@ Dans les tableaux, « Studio » veut dire que Blackmagic réserve la fonction à
 | Comparer deux états | Clic droit sur la timeline, *Compare with Timeline Backup* : ce qui a changé depuis une sauvegarde | Gratuit | Oui si tu fais des retours client |
 | Texte | Correction orthographique, fenêtre de choix des polices, rechercher et remplacer dans les sous-titres | Gratuit | Oui si tu sous-titres |
 | Image dans l'image | Effet *Picture in Picture*, une fenêtre sur le plan | Gratuit | Confort |
-| *Trim Editor* (21.1) | Raccords à la souris, couper et coller un trou | Gratuit | Confort |
+| *Trim Editor* (21.1) | Ajustements à la souris, couper et coller un trou | Gratuit | Confort |
 
 [Guide des nouveautés 21, p. 62 à 81](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) [Manuel Resolve 21, p. 3773](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Notes 21.1](https://www.blackmagicdesign.com/support/content/readme/baf7c071c0524fbf8ccc961925c9f443)
 

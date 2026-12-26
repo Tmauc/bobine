@@ -57,11 +57,11 @@ Deux poses méritent un exemple.
 - **Replace** : la main du potier touche la terre à un instant précis dans ta timeline. Place la tête de lecture dessus. Dans le rush d'une autre prise, place la sienne sur le même contact. F11 : les deux instants coïncident. [Manuel Resolve 21, p. 1006](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Fit to Fill** : il reste un trou de 3 secondes et ton plan du tour n'en dure que 2. Marque le trou avec **X**, tête de lecture dedans, marque le rush, puis Maj + F11. Le plan passe au ralenti. [Manuel Resolve 21, p. 994 et 1009](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) S'il saccade, vois [ralentis et rampes](/montage/ralentis-et-rampes-propres) ou prends un autre plan.
 
-## 3. Les raccords : ce qui bouge
+## 3. Les ajustements : ce qui bouge
 
 ![Roll, ripple, slip et slide sur trois clips A, B et C](diagram:trim-moves)
 
-Un raccord (trim) change la coupe après coup. Deux outils : la flèche de sélection (**A**) et l'outil *Trim* (**T**). [Manuel Resolve 21, p. 963 et 1087](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Avec la flèche, tirer un bord laisse un trou ou écrase le voisin. Avec *Trim*, la timeline se referme.
+Un **ajustement** (*trim*) déplace une coupe déjà faite. Ne le confonds pas avec le [raccord](/montage/couverture-d-une-scene), qui est le lien entre deux plans : regard, geste, forme. Deux outils : la flèche de sélection (**A**) et l'outil *Trim* (**T**). [Manuel Resolve 21, p. 963 et 1087](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Avec la flèche, tirer un bord laisse un trou ou écrase le voisin. Avec *Trim*, la timeline se referme.
 
 | Geste | Avec l'outil T | Durée totale | Ce que tu vois pendant |
 |---|---|---|---|
@@ -106,7 +106,7 @@ Deux autres gestes, qui raccourcissent jusqu'à la tête de lecture et referment
 
 | Ce que tu vois | Cause | Remède |
 |---|---|---|
-| Un trou noir après un raccord | Fait avec la flèche (A) | Refais le geste avec l'outil T |
+| Un trou noir après un ajustement | Fait avec la flèche (A) | Refais le geste avec l'outil T |
 | Un trou après une suppression | La touche Retour arrière retire le clip sans refermer | Utilise la touche Suppr avant (Fn + Retour arrière sur un portable Mac) [Manuel Resolve 21, p. 933](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | La musique ne tombe plus juste | *Ripple* en amont | Annule, verrouille la piste son |
 | F10 a mangé le plan suivant | *Overwrite* plus long que prévu | Annule, marque une sortie dans la timeline |

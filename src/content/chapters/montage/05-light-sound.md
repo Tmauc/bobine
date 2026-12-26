@@ -52,7 +52,8 @@ Le spectateur pardonne une image imparfaite, rarement une voix incompréhensible
 | Micro | Anglais | Fort | Faible |
 |---|---|---|---|
 | Cravate | Lavalier | Voix constante, mains libres | Frottements, vent |
-| Directionnel | Shotgun | Naturel, hors champ | Doit être proche et bien orienté |
+| Canon | Shotgun | Voix isolée, dehors ou dans un lieu mat | Doit être proche et bien orienté, colore la voix dans une pièce qui résonne |
+| Hypercardioïde | Hypercardioid | Voix naturelle en intérieur, sur perche | Isole moins, doit rester proche |
 | Enregistreur | Field recorder | Ambiances, secours | À synchroniser |
 | Micro intégré | On-board | Référence, ambiance | Loin de la voix |
 
@@ -64,11 +65,13 @@ Le spectateur pardonne une image imparfaite, rarement une voix incompréhensible
 - **Bruit caché** : le ventilateur d'un moniteur, près du micro, s'entend. [Pile et Face 9:54](https://youtu.be/HChJ25qIsMY?t=594)
 - **Chute** : leste les pieds, Maxime a cassé un micro faute de sac de sable. [Pile et Face 19:00](https://youtu.be/9caRoYQ7HMo?t=1140)
 
-### Son seul du lieu (room tone, wild track)
-Trente secondes de silence du lieu, sans parler ni bouger. Ce son comble les trous entre deux phrases et rend les coupes invisibles.
+**Canon ou hypercardioïde ?** Le canon a un long tube qui atténue les côtés. Dans une petite pièce nue, les échos y entrent aussi et donnent une voix creuse. Choisis alors un hypercardioïde, ou un micro-cravate, et ajoute des tissus autour. Si tu n'as qu'un canon, rapproche-le et écoute au casque.
 
-### Sons à ramener
-Pas, porte, moteur, annonce, vaisselle, eau, foule, déclic. Enregistre-les de près, séparément : ils serviront de bruitages. Principe des trois couches : [TikTok @ckstudiio](https://www.tiktok.com/@ckstudiio/video/7438672799604100398)
+### Silence plateau (room tone)
+Trente secondes du lieu, sans parler ni bouger. Ce son comble les trous entre deux phrases et rend les coupes inaudibles.
+
+### Sons seuls (wild track)
+Tout ce que tu enregistres sans la caméra : une réplique redite, un bruit, une ambiance. Pas, porte, moteur, annonce, vaisselle, eau, foule, déclic. Enregistre-les de près, séparément : ils serviront de bruitages. Principe des trois couches : [TikTok @ckstudiio](https://www.tiktok.com/@ckstudiio/video/7438672799604100398)
 
 ### Double système
 Son enregistré à part. Fais un **clap**, même avec les mains, pour synchroniser. Resolve peut aussi [aligner par la forme d'onde](/montage/organiser-et-derusher).

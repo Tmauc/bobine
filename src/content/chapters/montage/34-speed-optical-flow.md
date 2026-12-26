@@ -43,7 +43,7 @@ Commence par là : beaucoup de ralentis n'ont pas besoin de rampe.
 
 Les mêmes réglages sont dans l'Inspecteur, section *Speed Change*, sur les pages Cut et Edit. [Manuel Resolve 21, p. 1255 et 1256](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-**Tout le rush est à ralentir ?** Fais-le à la source : dans le Media Pool, clic droit, *Clip Attributes*, onglet *Video*, *Video Frame Rate* sur la cadence de la timeline. Le fichier de 50 i/s lu à 25 joue deux fois plus lentement, partout où tu le poses. Le son du clip, lui, ne change pas. [Manuel Resolve 21, p. 463](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+**Tout le rush est à ralentir ?** Fais-le à la source : dans le Media Pool, clic droit, *Clip Attributes*, onglet *Video*, *Video Frame Rate* sur la cadence de la timeline. Le fichier de 50 i/s lu à 25 joue deux fois plus lentement, partout où tu le poses. **Attention au son** : il garde sa vitesse d'origine. [Manuel Resolve 21, p. 463](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) À 25 au lieu de 50, il finit donc deux fois plus tôt que l'image et n'est plus synchrone. Coupe-le, et refais une ambiance à part.
 
 **À l'envers.** Dans la même fenêtre, coche *Reverse Speed*. [Manuel Resolve 21, p. 1255](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Pour finir un mouvement net, pars du détail au point, recule, puis inverse. [Pile et Face 9:17](https://youtu.be/WfXuea8tLmM?t=557) Au drone, avancer puis inverser évite de reculer vers les arbres. Pas avec des passants : ils marcheraient à reculons. [Pile et Face 9:14](https://youtu.be/yriRCkxzTgo?t=554)
 

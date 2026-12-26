@@ -36,7 +36,7 @@ Pose des questions précises et accepte les remarques sans te défendre. [Jack 3
 | Son | AAC-LC, 48 kHz, stéréo 384 kb/s | Identique |
 | Couleur | Rec.709 (BT.709) en SDR | Identique |
 
-Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?hl=fr) et [Jack](https://youtu.be/QRsqXZd2h-0). Jack ajoute : même résolution que la séquence, débit variable en deux passes.
+Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?hl=fr) et [Jack](https://youtu.be/QRsqXZd2h-0). Jack ajoute : même résolution que la séquence, et débit variable en deux passes. Ce dernier réglage vient de Premiere, son logiciel. Dans Resolve, le manuel ne donne *Multi-pass encode* que pour le H.264 et le H.265 en **QuickTime**, avec un nombre de passes automatique. [Manuel Resolve 21, p. 4201](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) En MP4, garde un débit suffisant avec *Restrict to* : il compte plus que le nombre de passes. [Manuel Resolve 21, p. 4200](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 - **Archive** : garde aussi un fichier de haute qualité, ProRes 422 HQ ou DNxHR HQX.
 - **Vertical** : 1080 × 1920. YouTube conseille de ne pas ajouter de bandes noires soi-même. [YouTube, formats](https://support.google.com/youtube/answer/6375112?hl=fr)

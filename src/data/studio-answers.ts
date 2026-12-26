@@ -57,7 +57,7 @@ export const answers = [
   {
     need: "Travailler en 10 bits, au-delà de l’Ultra HD ou de 60 images par seconde",
     verdict: "check",
-    text: "La version gratuite va jusqu’en 3840 × 2160 à 60 images par seconde et lit la plupart des formats 8 bits. Pour le 10 bits, cela dépend de ton système et du codec : essaie un de tes fichiers avant d’acheter quoi que ce soit.",
+    text: "La version gratuite va jusqu’en 3840 × 2160 à 60 images par seconde et lit le 10 bits en ProRes et en DNxHR. En H.264 et H.265, cela dépend de ton système : le H.264 en 10 bits ne passe pas sous Windows. Essaie un de tes fichiers avant d’acheter quoi que ce soit.",
     links: [{ href: "/montage/choisir-son-materiel", label: "Vérifier tes fichiers" }],
   },
   {

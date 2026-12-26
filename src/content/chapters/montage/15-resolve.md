@@ -27,7 +27,7 @@ Des gestes courts, à ouvrir quand tu en as besoin : titres, sons, effets d'imag
 
 ## Gratuit ou Studio
 
-La version gratuite monte et finalise jusqu'en Ultra HD 3840 × 2160 à 60 i/s et accepte la plupart des formats 8 bits. [Blackmagic, Resolve](https://www.blackmagicdesign.com/products/davinciresolve) Les recettes qui demandent la version payante portent la mention **Studio**. Pour une fonction précise, cherche-la dans la table [gratuit ou Studio](/gratuit-ou-studio).
+La version gratuite monte et finalise jusqu'en Ultra HD 3840 × 2160 à 60 i/s. [Blackmagic, Resolve](https://www.blackmagicdesign.com/products/davinciresolve) Elle lit aussi le 10 bits : ProRes et DNxHR partout, H.265 sur Mac et sous Windows si le système le lit. Le blocage courant est le **H.264 en 10 bits sous Windows**, et sous Linux tout le H.264 et le H.265 demandent Studio. [Blackmagic, formats et codecs](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf) Vérifie tes fichiers avec [choisir son matériel](/montage/choisir-son-materiel). Les recettes qui demandent la version payante portent la mention **Studio**. Pour une fonction précise, cherche-la dans la table [gratuit ou Studio](/gratuit-ou-studio).
 
 ## Raccourcis de départ
 

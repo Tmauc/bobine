@@ -70,7 +70,7 @@ Profites-en pour supprimer une piste inutile, ou pour changer l'ordre des angles
 
 [Manuel Resolve 21, p. 1066 à 1069](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur un clavier français, teste les chiffres avant de lancer une longue prise.
 
-Ne corrige rien pendant la passe. Une erreur ? Continue. Ensuite, place la tête de lecture sur le morceau fautif et fais **Option + clic** sur le bon angle. Pour ajuster le moment d'une coupe, repasse le viewer en *Source* et travaille comme sur n'importe quel raccord.
+Ne corrige rien pendant la passe. Une erreur ? Continue. Ensuite, place la tête de lecture sur le morceau fautif et fais **Option + clic** sur le bon angle. Pour ajuster le moment d'une coupe, repasse le viewer en *Source* et travaille comme sur n'importe quelle coupe.
 
 **La mosaïque saccade ?** Affiche quatre cases au lieu de neuf, et crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste) (des copies légères des rushs) avant de commencer.
 

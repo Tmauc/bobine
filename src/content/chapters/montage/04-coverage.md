@@ -66,7 +66,7 @@ Avant (doute), consigne, premier essai raté, gros plan des mains, regard de l'e
 ### Un entretien
 Plan principal, deuxième valeur, mains, écoute silencieuse, lieu vide, objets dont on parle, trente secondes de silence du lieu. Le montage est dans [monter une interview](/montage/monter-une-interview).
 
-Demande de raconter au présent (« je passe la ligne, je ne sens plus mes jambes ») : ces phrases se placent partout. [Jack 9:00](https://youtu.be/SDOqpqRUH5M?t=540)
+Dans un récit de sport ou d'aventure, tu peux proposer de raconter au présent : « je passe la ligne, je ne sens plus mes jambes ». Jack apprécie ces phrases, qui se placent partout dans l'histoire. [Jack 9:00](https://youtu.be/SDOqpqRUH5M?t=540) Dans un documentaire, ne force personne : un souvenir raconté au passé, avec ses hésitations, sonne souvent plus vrai.
 
 ### Se filmer seul
 Entrer dans le cadre, détails, lignes directrices, centré, plus haut, plus bas. [TikTok @jorgelim__](https://www.tiktok.com/@jorgelim__/video/7435110522019679489) Exemple au bureau en six angles : [TikTok @mathieulpp](https://www.tiktok.com/@mathieulpp/video/7451296017963552023)

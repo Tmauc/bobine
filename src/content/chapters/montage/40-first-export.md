@@ -50,7 +50,7 @@ Clique sur **Cut**, dans la rangée du bas. C'est la page la plus simple pour as
 
 ## 5. Importe trois clips et règle la cadence
 
-La cadence est le nombre d'images par seconde. Elle se fixe avec le premier import : ensuite, Resolve ne te laisse plus la changer. [Manuel Resolve 21, p. 144](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+La cadence est le nombre d'images par seconde. Celle du projet se fixe avec le premier import : ensuite, ce réglage est bloqué. [Manuel Resolve 21, p. 144](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Tu t'es trompé ? Rien n'est perdu : *File > New Timeline*, puis *Use Custom Settings*, crée une timeline avec sa propre cadence. [Manuel Resolve 21, p. 697 et 861](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Clique sur **Import Media**, en haut du Media Pool, et sélectionne tes trois vidéos. Si Resolve propose de changer la cadence du projet, clique sur **Change** : il prend celle de tes clips. [Manuel Resolve 21, p. 673](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

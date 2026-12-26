@@ -46,11 +46,11 @@ Jack déconseille de monter dans l'ordre du tournage par défaut : choisis d'abo
 Sauter ce que le spectateur peut deviner. Ce que tu ne montres pas travaille aussi. [Jack 0:39](https://youtu.be/YDOmFWMfZ4E?t=39)
 
 ### Rétention d'information
-Décider **quand** le spectateur apprend quelque chose. Dans une vidéo qu'il a montée sur l'Ironman (une course de triathlon) d'Eric Flagg, la disqualification est gardée secrète longtemps, parce que la révéler tôt aurait cassé la tension. [Jack 0:40](https://youtu.be/kdEo0YxzmD8?t=40)
+Décider **quand** le spectateur apprend quelque chose. Dans une vidéo qu'il a montée sur l'Ironman (une course de triathlon) d'Eric Flag, la disqualification est gardée secrète longtemps, parce que la révéler tôt aurait cassé la tension. [Jack 0:40](https://youtu.be/kdEo0YxzmD8?t=40)
 - **Trois positions** : le public en sait moins que le personnage (surprise), autant (partage), ou plus (suspense).
 
-### Montage alterné (intercutting)
-Avancer deux fils en alternance : une action et son explication, un atelier et le retour à froid. Lance l'action pendant la parole plutôt que l'une après l'autre. [Jack 13:56](https://youtu.be/5-OV-f82AQ0?t=836)
+### Alterner deux fils (intercutting)
+Avancer deux fils en alternance : une action et son explication, un atelier et le retour à froid. Si les deux actions se passent en même temps, c'est un [montage alterné](/montage/le-rythme). Lance l'action pendant la parole plutôt que l'une après l'autre. [Jack 13:56](https://youtu.be/5-OV-f82AQ0?t=836)
 
 ### Point de vue
 Qui raconte, et que sait cette personne ? Choisis-le volontairement. [Jack 5:53](https://youtu.be/YDOmFWMfZ4E?t=353)
@@ -96,7 +96,7 @@ Tes rushs sont bruts et il n'y a pas de fil ? Jack ajoute après coup une couche
 ## Construire en blocs déplaçables
 
 Pour un documentaire, Jack découpe la V0 en segments autonomes : interview, confession, terrain, préparation. Chaque bloc a une couleur et une étiquette, donc on peut le déplacer entier. [Jack 12:00](https://youtu.be/SDOqpqRUH5M?t=720)
-- **Au tournage** : fais raconter les événements **au présent**, comme dans [couverture d'une scène](/montage/couverture-d-une-scene). La phrase se placera n'importe où.
+- **Au tournage** : une personne qui raconte **au présent** donne des phrases faciles à déplacer. À proposer, pas à imposer : voir [couverture d'une scène](/montage/couverture-d-une-scene).
 - **Avec quelqu'un** : la V0 devient un terrain de jeu où l'autre ajoute sa voix off ou déplace des blocs. [Jack 5:40](https://youtu.be/SDOqpqRUH5M?t=340)
 - **Resolve** : une couleur par type de clip, un marqueur nommé au début de chaque bloc, ou un clip composé par bloc.
 

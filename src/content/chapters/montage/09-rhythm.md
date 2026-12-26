@@ -71,8 +71,11 @@ Coupe dans une même prise, qui fait sauter le sujet. Pour un face caméra, Jack
 Un rire ou une respiration en fin de phrase laisse un trou. Garde ce son, baisse-le de quelques décibels et fais commencer la phrase suivante par-dessus, avec ou sans son image. Répété, ce geste rend la parole continue. [Jack 9:20](https://youtu.be/K6sjbTjd83I?t=560)
 - **À éviter** quand le silence porte l'émotion.
 
-### Montage parallèle (cross-cutting)
-Alterner deux actions simultanées pour faire monter la tension.
+### Montage alterné et montage parallèle
+- **Montage alterné** (*cross-cutting*) : tu passes de l'une à l'autre de deux actions qui se déroulent **en même temps**. La tension monte parce qu'elles vont se rejoindre : le train part, elle court encore dans la rue.
+- **Montage parallèle** (*parallel editing*) : tu rapproches deux actions **sans lien de temps**, pour les comparer. Un repas de fête, puis un repas seul.
+
+En anglais, les deux termes se mélangent souvent. Regarde ce que fait la scène, pas l'étiquette.
 
 ### Images orphelines
 Un bout de plan de quelques images entre deux B-rolls fait saccader. Jack cite un reste de 8 images et prolonge le B-roll jusqu'à la coupe suivante. [Jack 17:54](https://youtu.be/wfuzaWH3D8Q?t=1074)
@@ -90,8 +93,8 @@ Tu peux les essayer et les apprendre dans [la page Edit](/montage/la-page-edit-e
 - Alterne parole, action, silence et musique.
 - Change la **valeur** de plan avant de changer la vitesse.
 - Ralentis avant un moment important.
-- Pour adapter une image à une phrase, une variation légère passe inaperçue : dans une vidéo où il fait des pompes, Jack accélère un passage à 118 % puis ralentit le suivant à 91 % pour que les mouvements se raccordent. [Jack 23:43](https://youtu.be/5-OV-f82AQ0?t=1423)
-- Sur un face caméra, il ajoute un élément visuel environ toutes les 7 secondes. [Jack 4:19](https://youtu.be/2hgc2-rulco?t=259) C'est utile en tutoriel, trop agité pour un récit calme.
+- Pour adapter une image à une phrase, une variation légère de vitesse passe inaperçue. Dans une vidéo de sport d'un client, Jack accélère un passage à 118 % puis ralentit le suivant à 91 %, pour que deux plans du même exercice bougent ensemble. [Jack 23:43](https://youtu.be/5-OV-f82AQ0?t=1423)
+- Pour un client qui parle face caméra sur YouTube, il ajoute un élément visuel environ toutes les 7 secondes. [Jack 4:19](https://youtu.be/2hgc2-rulco?t=259) C'est une habitude de ce format, pas une règle de montage. Dans un documentaire ou une fiction, un plan dure tant qu'il apprend ou fait ressentir quelque chose.
 
 Thomas Flight appelle *blender cutting* le réflexe inverse : empiler les angles sans jamais laisser vivre un plan [Thomas Flight 1:55](https://youtu.be/kQBWPGYGJkk?t=115).
 

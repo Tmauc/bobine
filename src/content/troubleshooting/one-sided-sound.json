@@ -5,9 +5,9 @@
   "order": 19,
   "words": "mono, stéréo, gauche, droite, micro-cravate, un seul écouteur",
   "cause": "Le micro a enregistré sur un seul des deux canaux.",
-  "action": "Avant de poser le clip, fais un clic droit dessus dans le Media Pool, *Clip Attributes*, onglet *Audio*, et passe le format en *Mono* sur le canal qui contient la voix.",
-  "check": "Pose le clip de nouveau : la voix arrive au centre.",
-  "next": "Tous les clips font pareil. Essaie un autre casque, puis vérifie la balance de ton système.",
+  "action": "Clic droit sur le clip dans la timeline, *Clip Attributes*, onglet *Audio*. Passe le format en *Mono* et choisis le canal qui contient la voix. Tes coupes restent en place.",
+  "check": "La voix arrive au centre, dans les deux oreilles.",
+  "next": "Un même rush sert plusieurs fois ? Fais le réglage dans le Media Pool avant de le poser. Tous les clips font pareil ? Essaie un autre casque, puis vérifie la balance de ton système.",
   "chapter": "editing/24",
-  "pages": [466, 1125]
+  "pages": [1123, 1124]
 }

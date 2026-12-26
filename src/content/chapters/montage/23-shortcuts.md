@@ -57,7 +57,7 @@ Le marqueur se pose sans arrêter la lecture : utile pour noter les temps d'une 
 | Geste | Mac | Windows | Page |
 |---|---|---|---|
 | 11. Outil sélection | A | A | [963](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
-| 12. Outil raccord (*Trim*) | T | T | [1087](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
+| 12. Outil d'ajustement (*Trim*) | T | T | [1087](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | 13. Lame | B | B | [963](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | 14. Couper à la tête de lecture | Cmd + \ | Ctrl + \ | [963](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |
 | 15. Aimantation oui ou non | N | N | [963](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) |

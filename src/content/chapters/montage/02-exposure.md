@@ -65,7 +65,7 @@ L'unité de l'exposition. Un diaph de plus double la lumière. Passer de f/2.8 �
 L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.
 
 - **Histogramme** : la répartition des tons, noirs à gauche, blancs à droite. Un pic collé au bord droit signale des hautes lumières perdues.
-- **Zébra** : des hachures sur les zones au-dessus d'un seuil. Règle-le près de 100 % pour repérer ce qui brûle.
+- **Zébra** : des hachures sur les zones au-dessus d'un seuil. En Rec.709, règle-le vers 95 % pour être prévenu juste avant que ça brûle. En Log, ce seuil trompe : beaucoup de profils atteignent leur maximum bien plus bas, et le zébra ne s'allumerait jamais. Cherche la valeur de ton profil dans le manuel de la caméra.
 - **Forme d'onde** (waveform) : la luminosité de l'image de gauche à droite. L'outil le plus fiable, sur la caméra comme au montage.
 - **Fausses couleurs** (false color) : chaque niveau d'exposition a sa couleur.
 - **Focus peaking** : un liseré coloré sur ce qui est net.
@@ -74,10 +74,10 @@ L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.
 
 ## Cadence d'images (frame rate)
 
-Le nombre d'images par seconde. Choisis la cadence du **projet** en premier, elle est difficile à changer ensuite. Dans Resolve, la cadence du projet ne se change plus dès qu'un fichier est dans le Media Pool. [Manuel Resolve 21, p. 144](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Le nombre d'images par seconde. Choisis la cadence du **projet** en premier, elle est difficile à changer ensuite. Dans Resolve, ce réglage se bloque dès qu'un fichier est dans le Media Pool. [Manuel Resolve 21, p. 144](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Une nouvelle timeline peut quand même avoir la sienne, avec *Use Custom Settings*. [Manuel Resolve 21, p. 697](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **24 ou 25** : récit, voyage, documentaire.
 - **50, 60 et plus** : seulement pour les plans que tu comptes ralentir. À débit égal, chaque image y reçoit moins de données. [Pile et Face 6:11](https://youtu.be/9jHdmr24IT4?t=371)
-- **VFR** (cadence variable) : fréquente avec les téléphones, elle peut décaler le son ou faire saccader la lecture. Crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste). [Jack 3:56](https://youtu.be/S9OYXrZ69rU?t=236)
+- **VFR** (cadence variable) : fréquente avec les téléphones, elle peut décaler le son ou faire saccader la lecture. [Jack 3:56](https://youtu.be/S9OYXrZ69rU?t=236) Convertis ces fichiers en cadence fixe **avant** de les importer, par exemple avec un outil gratuit de la page [ressources](/ressources). Des proxys allègent la lecture, mais l'export repart des fichiers d'origine : ils ne corrigent pas un son qui dérive.
 
 ## Couleur à la prise de vue
 

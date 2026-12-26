@@ -28,6 +28,8 @@ function extractHost(rawUrl: string | undefined): string {
 }
 
 export const POST: APIRoute = async ({ request, clientAddress }) => {
+  const optedOut = ["sec-gpc", "dnt"].some((name) => request.headers.get(name) === "1");
+  if (optedOut) return new Response(null, { status: 204 });
   let raw: unknown;
   try {
     raw = await readJsonWithLimit(request, 1024);

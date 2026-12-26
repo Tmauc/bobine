@@ -135,4 +135,35 @@ describe("Zero-mock real SQLite integration", () => {
 
     await Effect.runPromise(purgeExpiredTelemetry(90).pipe(Effect.provide(layer)));
   });
+
+  it("drops raw events after 24 hours and keeps the daily counters", async () => {
+    const { driver, close } = await createNodeSqliteDriver(":memory:");
+    cleanup = close;
+    const layer = Layer.succeed(SqlDriverTag, driver);
+    const view = recordPageView({
+      path: "/",
+      locale: "fr",
+      referrerHost: "",
+      deviceType: "desktop",
+      visitorHash: "visitor-a",
+    });
+    const count = () =>
+      Effect.runPromise(driver.query("SELECT COUNT(*) AS n FROM analytics_events"));
+    const summary = await Effect.runPromise(
+      Effect.gen(function* () {
+        yield* ensureLocalSchema(driver);
+        yield* view;
+        yield* view;
+        yield* driver.execute("UPDATE analytics_events SET created_at = ? WHERE id = 1", [
+          new Date(Date.now() - 25 * 3_600_000).toISOString(),
+        ]);
+        yield* purgeExpiredTelemetry();
+        return yield* getAnalyticsSummary(30);
+      }).pipe(Effect.provide(layer)),
+    );
+    expect(await count()).toEqual([{ n: 1 }]);
+    expect(summary.totalViews).toBe(2);
+    expect(summary.dailyUniqueSum).toBe(1);
+    expect(summary.topPages).toEqual([{ label: "/", count: 2 }]);
+  });
 });

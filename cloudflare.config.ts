@@ -1,4 +1,4 @@
-import { bindings, defineConfig } from "cf/config";
+import { bindings, defineConfig, triggers } from "cf/config";
 import { SITE_CONFIG } from "./src/config/site.ts";
 import manifest from "./package.json" with { type: "json" };
 
@@ -14,7 +14,10 @@ export default defineConfig(() => ({
     domains: [new URL(SITE_CONFIG.defaultSiteUrl).hostname],
     workersDev: false,
     previewUrls: false,
-    observability: { enabled: true },
+    // Request logs would keep visitor addresses, which /confidentialite says we do not store.
+    observability: { enabled: true, logs: { invocationLogs: false } },
+    entrypoint: "./src/worker.ts",
+    triggers: [triggers.scheduled({ schedule: "0 * * * *" })],
     env: {
       DB: bindings.d1({ name: manifest.name + "-db", id: D1_DATABASE_ID }),
       ADMIN_SESSION_VERSION: bindings.text("1"),

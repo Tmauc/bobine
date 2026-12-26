@@ -9,6 +9,9 @@ function detectDeviceType(): "mobile" | "tablet" | "desktop" {
 
 export function sendPageViewBeacon(locale: Locale): void {
   if (typeof window === "undefined") return;
+  // Global Privacy Control and Do Not Track: nothing is sent.
+  if ("globalPrivacyControl" in navigator && navigator.globalPrivacyControl === true) return;
+  if (navigator.doNotTrack === "1") return;
   const payload = JSON.stringify({
     path: window.location.pathname.replace(/\/$/, "") || "/",
     locale,

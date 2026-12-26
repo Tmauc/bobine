@@ -1,0 +1,91 @@
+---
+import { getCollection, type CollectionEntry } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import SourceLink from "../../components/SourceLink.astro";
+import { getSources } from "../../lib/content/sources";
+export const prerender = true;
+interface Props {
+  data: CollectionEntry<"effects">["data"];
+  related: CollectionEntry<"effects">[];
+}
+export async function getStaticPaths() {
+  const all = await getCollection("effects");
+  return all.map(({ data }) => ({
+    params: { slug: data.slug },
+    props: { data, related: all.filter((item) => data.related.includes(item.id)) },
+  }));
+}
+const { data, related } = Astro.props;
+const lookup = await getSources();
+const status = {
+  tutorial: "Recette issue d’un tutoriel",
+  reconstructed: "Recette reconstituée à partir du résultat visible",
+  verified: "Recette vérifiée",
+};
+const groups = [
+  { title: "Tutoriels", clips: data.tutorials },
+  { title: "Exemples", clips: data.examples },
+];
+---
+
+<Layout title={data.name} description={data.summary}>
+  <a href="/effets">Tous les effets</a>
+  <article class="prose">
+    <h1>{data.name}</h1>
+    <p lang="en">{data.nameEn}</p>
+    <p class="lead">{data.summary}</p>
+    <p>
+      Difficulté {data.difficulty} sur 3.{" "}
+      {data.studioOnly ? "Studio uniquement." : "Version gratuite."} {status[data.recipeStatus]}.
+    </p>
+    <h2>Quand l’utiliser</h2>
+    <p>{data.when}</p>
+    {data.shooting && (
+      <>
+        <h2>Au tournage</h2>
+        <p>{data.shooting}</p>
+      </>
+    )}
+    <h2>Dans Resolve</h2>
+    <ol>
+      {data.steps.map((step) => (
+        <li>{step}</li>
+      ))}
+    </ol>
+    <h2>À éviter</h2>
+    <p>{data.avoid}</p>
+    {related.length > 0 && (
+      <>
+        <h2>Effets liés</h2>
+        <ul>
+          {related.map((item) => (
+            <li>
+              <a href={"/effets/" + item.data.slug}>{item.data.name}</a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+    {groups.map(
+      ({ title, clips }) =>
+        clips.length > 0 && (
+          <section>
+            <h2>{title}</h2>
+            <ul class="sources">
+              {clips.map((clip) => (
+                <li>
+                  {clip.observed && (
+                    <p>
+                      {clip.confident === false ? "Interprétation à confirmer. " : ""}
+                      {clip.observed}
+                    </p>
+                  )}
+                  <SourceLink {...lookup(clip.url)} start={clip.start} end={clip.end} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ),
+    )}
+  </article>
+</Layout>

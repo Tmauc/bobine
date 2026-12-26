@@ -1,6 +1,6 @@
 import type { APIRoute } from "astro";
 import { Effect, Schema } from "effect";
-import { isKnownPublicPath, isLocale } from "../../i18n/registry";
+import { publicPaths } from "../../lib/content/paths";
 import { recordPageView } from "../../lib/db/analyticsRepo";
 import { checkSlidingRateLimit } from "../../lib/db/rateLimitRepo";
 import { runDb } from "../../lib/db/runtime";
@@ -12,7 +12,7 @@ import {
 import { readServerEnv } from "../../lib/server/env";
 
 const BeaconSchema = Schema.Struct({
-  path: Schema.String.check(Schema.isMinLength(1), Schema.isMaxLength(120)),
+  path: Schema.String.check(Schema.isMinLength(1), Schema.isMaxLength(240)),
   locale: Schema.String.check(Schema.isMinLength(2), Schema.isMaxLength(8)),
   referrer: Schema.optional(Schema.String.check(Schema.isMaxLength(240))),
   deviceType: Schema.Literals(["mobile", "tablet", "desktop"]),
@@ -40,7 +40,8 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
   if (decoded._tag === "Failure") return new Response(null, { status: 204 });
 
   const body = decoded.success;
-  if (!isKnownPublicPath(body.path)) return new Response(null, { status: 204 });
+  if (body.locale !== "fr" || !(await publicPaths()).has(body.path))
+    return new Response(null, { status: 204 });
 
   const env = readServerEnv();
   if (!env.RATE_LIMIT_SECRET) {
@@ -68,7 +69,7 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
         if (!rl.allowed) return;
         yield* recordPageView({
           path: body.path,
-          locale: isLocale(body.locale) ? body.locale : "en",
+          locale: "fr",
           referrerHost: extractHost(body.referrer),
           deviceType: body.deviceType,
           visitorHash,

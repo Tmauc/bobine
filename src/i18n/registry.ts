@@ -1,8 +1,8 @@
-import { LOCALES, SITE_SUB_PATHS, type Locale, type LocaleConfig, type SiteSubPath } from "./types";
+import { LOCALES, type Locale, type LocaleConfig } from "./types";
 
-export { LOCALES, SITE_SUB_PATHS };
+export { LOCALES };
 
-export const DEFAULT_LOCALE: Locale = "en";
+export const DEFAULT_LOCALE: Locale = "fr";
 
 export const LOCALE_CONFIGS: Record<Locale, LocaleConfig> = {
   en: {
@@ -10,14 +10,14 @@ export const LOCALE_CONFIGS: Record<Locale, LocaleConfig> = {
     bcp47: "en-US",
     shortLabel: "EN",
     englishName: "English",
-    pathPrefix: "",
+    pathPrefix: "/en",
   },
   fr: {
     code: "fr",
     bcp47: "fr-FR",
     shortLabel: "FR",
     englishName: "French",
-    pathPrefix: "/fr",
+    pathPrefix: "",
   },
 };
 
@@ -31,39 +31,6 @@ export function normalizeLocale(value: string | null | undefined): Locale {
   return isLocale(base) ? base : DEFAULT_LOCALE;
 }
 
-export function homePath(locale: Locale): string {
-  return locale === DEFAULT_LOCALE ? "/" : `${LOCALE_CONFIGS[locale].pathPrefix}/`;
-}
-
-export function localizedPath(locale: Locale, subPath: SiteSubPath): string {
-  if (subPath === "") return homePath(locale);
-  const prefix = LOCALE_CONFIGS[locale].pathPrefix;
-  return `${prefix}/${subPath}`;
-}
-
-export function isKnownPublicPath(pathname: string): boolean {
-  for (const locale of LOCALES) {
-    for (const subPath of SITE_SUB_PATHS) {
-      if (localizedPath(locale, subPath) === pathname) return true;
-    }
-  }
-  return false;
-}
-
-export interface AlternateHref {
-  readonly hreflang: string;
-  readonly href: string;
-}
-
-export function buildAlternateLinks(siteOrigin: string, subPath: SiteSubPath): AlternateHref[] {
-  const origin = siteOrigin.replace(/\/$/, "");
-  const links: AlternateHref[] = LOCALES.map((code) => ({
-    hreflang: code,
-    href: `${origin}${localizedPath(code, subPath)}`,
-  }));
-  links.push({
-    hreflang: "x-default",
-    href: `${origin}${localizedPath(DEFAULT_LOCALE, subPath)}`,
-  });
-  return links;
+export function localizedPath(locale: Locale, subPath: string): string {
+  return LOCALE_CONFIGS[locale].pathPrefix + "/" + subPath.replace(/^\/+/, "");
 }

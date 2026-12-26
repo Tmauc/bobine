@@ -10,9 +10,9 @@ function detectDeviceType(): "mobile" | "tablet" | "desktop" {
 export function sendPageViewBeacon(locale: Locale): void {
   if (typeof window === "undefined") return;
   const payload = JSON.stringify({
-    path: window.location.pathname,
+    path: window.location.pathname.replace(/\/$/, "") || "/",
     locale,
-    referrer: document.referrer || undefined,
+    referrer: document.referrer ? new URL(document.referrer).origin : undefined,
     deviceType: detectDeviceType(),
   });
   void fetch("/api/t", {

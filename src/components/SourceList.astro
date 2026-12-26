@@ -1,0 +1,19 @@
+---
+import type { Reference } from "../lib/content/sources";
+import SourceLink from "./SourceLink.astro";
+interface Props {
+  items: Reference[];
+  compact?: boolean;
+}
+const { items, compact } = Astro.props;
+---
+
+{items.length > 0 && (
+  <ul class="sources">
+    {items.map((item) => (
+      <li>
+        <SourceLink {...item} compact={compact} />
+      </li>
+    ))}
+  </ul>
+)}

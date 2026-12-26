@@ -1,11 +1,11 @@
 import { SITE_CONFIG } from "../../config/site";
 import { LOCALE_CONFIGS, localizedPath } from "../../i18n/registry";
-import type { Locale, SiteSubPath } from "../../i18n/types";
+import type { Locale } from "../../i18n/types";
 
 export function buildSiteJsonLd(
   siteUrl: string,
   locale: Locale,
-  subPath: SiteSubPath,
+  subPath: string,
   pageTitle: string,
   description: string,
 ): Record<string, unknown> {

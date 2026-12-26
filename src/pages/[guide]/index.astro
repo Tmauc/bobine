@@ -1,0 +1,39 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import { chapterSection, guides } from "../../lib/content/paths";
+export const prerender = true;
+export function getStaticPaths() {
+  return Object.entries(guides).map(([guide, title]) => ({ params: { guide }, props: { title } }));
+}
+const { guide } = Astro.params;
+const { title } = Astro.props;
+const chapters = (await getCollection("chapters"))
+  .filter((item) => chapterSection(item.data.guide) === guide)
+  .sort((a, b) => a.data.order - b.data.order);
+const tracks = Map.groupBy(chapters, (item) => item.data.track);
+const description =
+  guide === "montage"
+    ? "Prépare ton tournage, construis une histoire et affine le rythme du montage."
+    : "Apprends à lire une image, à la corriger et à créer un rendu cohérent entre les plans.";
+---
+
+<Layout {title} {description}>
+  <h1>{title}</h1>
+  <p class="lead">{description}</p>
+  {Array.from(tracks, ([track, entries]) => (
+    <section>
+      <h2>{track}</h2>
+      <ol class="directory">
+        {entries.map(({ data }) => (
+          <li>
+            <a href={`/${guide}/${data.slug}`}>
+              <span>{String(data.order).padStart(2, "0")}</span> {data.title}
+            </a>
+            <p>{data.description}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+</Layout>

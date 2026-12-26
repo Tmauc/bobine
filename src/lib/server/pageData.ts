@@ -4,18 +4,15 @@ import type { Locale, MessageDict } from "../../i18n/types";
 import { SqlDriverTag } from "../db/driver";
 import { getI18nOverridesMap } from "../db/i18nRepo";
 import { resolveSqlDriver } from "../db/runtime";
-import { normalizeSiteOrigin, readServerEnv } from "./env";
+import { readServerEnv } from "./env";
 
 export interface PublicPageData {
   readonly locale: Locale;
   readonly messages: MessageDict;
-  readonly siteUrl: string;
 }
 
-export async function loadPublicPageData(
-  locale: Locale,
-  requestUrl?: URL,
-): Promise<PublicPageData> {
+export async function loadPublicPageData(locale: Locale): Promise<PublicPageData> {
+  if (import.meta.env.PROD) return { locale, messages: mergeMessageOverrides(locale, new Map()) };
   const env = readServerEnv();
   let overrides = new Map<string, string>();
   try {
@@ -30,6 +27,5 @@ export async function loadPublicPageData(
   return {
     locale,
     messages: mergeMessageOverrides(locale, overrides),
-    siteUrl: normalizeSiteOrigin(env.SITE_URL, requestUrl?.origin),
   };
 }

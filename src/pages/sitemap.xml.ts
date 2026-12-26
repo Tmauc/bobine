@@ -1,6 +1,7 @@
 import type { APIRoute } from "astro";
-import { buildAlternateLinks, LOCALES, localizedPath, SITE_SUB_PATHS } from "../i18n/registry";
-import { normalizeSiteOrigin, readServerEnv } from "../lib/server/env";
+import { SITE_CONFIG } from "../config/site";
+import { publicPaths } from "../lib/content/paths";
+export const prerender = true;
 
 function escapeXml(value: string): string {
   return value
@@ -11,26 +12,13 @@ function escapeXml(value: string): string {
     .replace(/'/g, "&apos;");
 }
 
-export const GET: APIRoute = ({ url }) => {
-  const origin = normalizeSiteOrigin(readServerEnv().SITE_URL, url.origin);
-  const entries: string[] = [];
-
-  for (const subPath of SITE_SUB_PATHS) {
-    const alternates = buildAlternateLinks(origin, subPath);
-    const altXml = alternates
-      .map(
-        (a) =>
-          `    <xhtml:link rel="alternate" hreflang="${escapeXml(a.hreflang)}" href="${escapeXml(a.href)}" />`,
-      )
-      .join("\n");
-    for (const locale of LOCALES) {
-      const loc = escapeXml(`${origin}${localizedPath(locale, subPath)}`);
-      entries.push(`  <url>\n    <loc>${loc}</loc>\n${altXml}\n  </url>`);
-    }
-  }
-
+export const GET: APIRoute = async () => {
+  const entries = Array.from(
+    await publicPaths(),
+    (path) => `  <url><loc>${escapeXml(SITE_CONFIG.defaultSiteUrl + path)}</loc></url>`,
+  );
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${entries.join("\n")}
 </urlset>`;
 

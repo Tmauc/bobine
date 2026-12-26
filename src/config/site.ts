@@ -11,15 +11,14 @@ export interface SiteConfig {
 
 /**
  * Single source of truth for site branding and defaults.
- * Edit this file first when creating a new site from mauc-starter.
  */
 export const SITE_CONFIG: SiteConfig = {
-  id: "mauc-starter",
-  name: "mauc-starter",
-  defaultSiteUrl: "https://example.com",
-  authorName: "Your Name",
-  contactEmail: "hello@example.com",
-  themeColor: "#f8f8f6",
-  cookiePrefix: "mauc_starter",
+  id: "raccord",
+  name: "Raccord",
+  defaultSiteUrl: "https://raccord.example",
+  authorName: "Éditeur à renseigner",
+  contactEmail: "contact-a-renseigner@example.invalid",
+  themeColor: "#1b1b1b",
+  cookiePrefix: "raccord",
   hstsIncludeSubdomains: false,
 };

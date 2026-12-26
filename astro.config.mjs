@@ -8,6 +8,7 @@ import { LOCALES } from "./src/i18n/types.ts";
 export default defineConfig({
   site: SITE_CONFIG.defaultSiteUrl,
   output: "server",
+  build: { format: "file" },
   adapter: cloudflare({
     imageService: "compile",
   }),
@@ -19,7 +20,7 @@ export default defineConfig({
     enabled: false,
   },
   i18n: {
-    defaultLocale: "en",
+    defaultLocale: "fr",
     locales: [...LOCALES],
     routing: {
       prefixDefaultLocale: false,

@@ -1,0 +1,81 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+export const prerender = true;
+const effects = (await getCollection("effects")).sort(
+  (a, b) => b.data.mustHave - a.data.mustHave || a.data.name.localeCompare(b.data.name, "fr"),
+);
+const types = Array.from(new Set(effects.map((item) => item.data.type))).sort();
+---
+
+<Layout
+  title="Effets"
+  description="Choisis un effet de montage selon le geste, la difficulté et la version de DaVinci Resolve."
+>
+  <h1>Effets</h1>
+  <form class="filters" id="filters">
+    <label>
+      Type{" "}
+      <select name="type">
+        <option value="">Tous</option>
+        {types.map((type) => (
+          <option>{type}</option>
+        ))}
+      </select>
+    </label>
+    <label>
+      Difficulté{" "}
+      <select name="difficulty">
+        <option value="">Toutes</option>
+        {[1, 2, 3].map((rank) => (
+          <option>{rank}</option>
+        ))}
+      </select>
+    </label>
+    <label>
+      Version{" "}
+      <select name="studio">
+        <option value="">Toutes</option>
+        <option value="false">Gratuite</option>
+        <option value="true">Studio uniquement</option>
+      </select>
+    </label>
+    <label>
+      <input name="essential" type="checkbox" value="3" /> Indispensables
+    </label>
+    <button type="reset">Réinitialiser</button>
+  </form>
+  <p aria-live="polite" id="count">
+    {effects.length} effets
+  </p>
+  <ul class="directory" id="effects">
+    {effects.map(({ data }) => (
+      <li
+        data-type={data.type}
+        data-difficulty={data.difficulty}
+        data-studio={String(data.studioOnly)}
+        data-essential={data.mustHave}
+      >
+        <a href={"/effets/" + data.slug}>{data.name}</a>
+        <p>{data.summary}</p>
+      </li>
+    ))}
+  </ul>
+</Layout>
+<script>
+  const form = document.querySelector<HTMLFormElement>("#filters");
+  const count = document.querySelector("#count");
+  function filter() {
+    if (!form || !count) return;
+    const filters = Array.from(new FormData(form));
+    let total = 0;
+    for (const row of document.querySelectorAll<HTMLElement>("#effects li")) {
+      row.hidden = filters.some(([key, value]) => value !== "" && row.dataset[key] !== value);
+      if (!row.hidden) total++;
+    }
+    count.textContent = total + (total === 1 ? " effet" : " effets");
+  }
+  form?.addEventListener("input", filter);
+  form?.addEventListener("reset", () => requestAnimationFrame(filter));
+  filter();
+</script>

@@ -1,0 +1,47 @@
+---
+import { timecode, playerUrl, displayTitle, type Reference } from "../lib/content/sources";
+interface Props extends Reference {
+  compact?: boolean;
+}
+const { source, start, end, compact = false } = Astro.props;
+const player = compact ? null : playerUrl(Astro.props);
+const platform = source.platform === "youtube" ? "YouTube" : "TikTok";
+const href =
+  source.platform === "youtube" && start != null
+    ? source.url + "?t=" + Math.floor(start)
+    : source.url;
+const title = displayTitle(source);
+---
+
+<a class="citation" href={href}>
+  {source.author}
+  {start != null && " " + timecode(start)}
+  {end != null && " à " + timecode(end)}
+</a>
+<span>{title}</span>
+{source.published && (
+  <time datetime={source.published}>{source.published.split("-").reverse().join("/")}</time>
+)}
+{player && (
+  <div class="player">
+    <p>Si tu ouvres le lecteur, ton navigateur contacte {platform}.</p>
+    <button type="button" data-player={player} data-title={title}>
+      Ouvrir le lecteur {platform}
+      <span class="sr-only"> pour {title}</span>
+    </button>
+  </div>
+)}
+<script>
+  document.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element)) return;
+    const button = event.target.closest<HTMLButtonElement>("button[data-player]");
+    if (!button?.dataset.player) return;
+    const frame = document.createElement("iframe");
+    frame.src = button.dataset.player;
+    frame.title = button.dataset.title ?? "Lecteur vidéo";
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    button.replaceWith(frame);
+    frame.focus();
+  });
+</script>

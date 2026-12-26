@@ -1,8 +1,6 @@
 @import "tailwindcss";
-@import "@fontsource-variable/inter";
-@import "@fontsource/ibm-plex-mono/400.css";
-@import "@fontsource/ibm-plex-mono/500.css";
-@import "@fontsource/ibm-plex-mono/600.css";
+@import "@fontsource-variable/instrument-sans";
+@import "@fontsource-variable/anybody/standard.css";
 
 @theme {
   --color-app-bg: #f8f8f6;
@@ -32,7 +30,7 @@
   html {
     background-color: var(--app-bg);
     color: var(--app-ink);
-    font-family: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
@@ -45,7 +43,7 @@
   code,
   pre,
   .font-mono {
-    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    font-family: ui-monospace, SFMono-Regular, monospace;
   }
 
   :focus-visible {

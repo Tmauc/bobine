@@ -1,8 +1,8 @@
 ---
 import LegalPage from "../components/LegalPage.astro";
 import { loadPublicPageData } from "../lib/server/pageData";
-
-const data = await loadPublicPageData("en", Astro.url);
+export const prerender = true;
+const data = await loadPublicPageData("fr");
 ---
 
 <LegalPage data={data} kind="privacy" />

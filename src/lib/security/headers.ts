@@ -9,6 +9,7 @@ const PUBLIC_CSP = [
   "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
+  "frame-src https://www.youtube-nocookie.com https://www.tiktok.com",
   "font-src 'self'",
   "connect-src 'self'",
   "upgrade-insecure-requests",

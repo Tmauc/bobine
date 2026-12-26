@@ -1,8 +1,31 @@
 ---
-import HomePage from "../components/HomePage.astro";
+import Layout from "../layouts/Layout.astro";
+import { SITE_CONFIG } from "../config/site";
+import { t } from "../i18n/translator";
 import { loadPublicPageData } from "../lib/server/pageData";
-
-const data = await loadPublicPageData("en", Astro.url);
+import { sections } from "../lib/content/paths";
+export const prerender = true;
+const { messages } = await loadPublicPageData("fr");
+const description = t(messages, "meta.description");
+const summaries = {
+  montage: "Choisir les plans, construire une scène et trouver le rythme.",
+  etalonnage: "Lire les scopes, équilibrer la lumière et raccorder deux plans.",
+  effets: "Trouver un effet et le reproduire étape par étape.",
+  glossaire: "Passer du terme anglais à son usage en français.",
+  createurs: "Retrouver les personnes citées dans les guides.",
+  ressources: "Vérifier les conditions d’utilisation des outils et des médias.",
+};
 ---
 
-<HomePage data={data} />
+<Layout title={t(messages, "meta.title", { siteName: SITE_CONFIG.name })} description={description}>
+  <h1>{t(messages, "hero.title")}</h1>
+  <p class="lead">{description}</p>
+  <ul class="directory">
+    {Object.entries(sections).map(([key, label]) => (
+      <li data-section={key}>
+        <a href={"/" + key}>{label}</a>
+        <p>{summaries[key as keyof typeof summaries]}</p>
+      </li>
+    ))}
+  </ul>
+</Layout>

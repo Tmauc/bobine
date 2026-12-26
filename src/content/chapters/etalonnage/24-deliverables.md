@@ -10,11 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu auras un fichier par destination, avec la bonne image, le bon niveau sonore et les bons sous-titres.
+Chaque destination attend son fichier, avec sa propre image, son niveau sonore et ses sous-titres. Tu vas les préparer un par un. **Si le destinataire a une fiche technique, suis-la avant ce chapitre.** Demande-la avant de commencer, pas la veille.
 
-Une règle passe avant toutes les autres : **si le destinataire a une fiche technique, elle gagne.** Demande-la avant de commencer, pas la veille.
-
-L'exemple est inventé : un court métrage de six minutes. Il part sur YouTube, chez la personne qui l'a commandé, et dans un festival.
+Prenons un court métrage de six minutes. Il part sur YouTube, chez la personne qui l'a commandé, et dans un festival.
 
 ![Un master, un export par destination](diagram:delivery-map)
 
@@ -24,10 +22,10 @@ Relevé le 26 décembre 2026.
 
 | Destination | Image | Son |
 |---|---|---|
-| YouTube | MP4, H.264, Rec.709, cadence du tournage | AAC, 48 kHz |
+| YouTube | MP4, H.264, Rec.709, cadence du tournage | AAC, 48 kHz, autour de −14 LUFS |
 | Client | Master peu compressé et copie légère | Selon sa fiche |
-| Télévision en Europe | Rec.709, gamma 2,4 | -23 LUFS, crête à -1 dBTP au plus |
-| Netflix, commande | Selon le cahier des charges | Dialogues à -27 LKFS, crête vers -2 dBTP |
+| Télévision en Europe | Rec.709, gamma 2,4 | −23 LUFS, crête à −1 dBTP au plus |
+| Netflix, commande | Selon le cahier des charges | Dialogues à −27 LKFS, crête vers −2 dBTP |
 | Festival de Clermont-Ferrand | DCP non chiffré | Toutes les salles n'ont pas le 5.1 |
 | Berlinale | DCP ou ProRes | Selon sa page technique |
 
@@ -39,20 +37,13 @@ Sources : [YouTube](https://support.google.com/youtube/answer/1722171?hl=fr), [E
 
 Sur la page Deliver, le préréglage **YouTube** produit un MP4 en H.264, profil High, avec un son AAC, à la cadence de la timeline. La case *Normalize Audio* ajuste le niveau. [Manuel Resolve 21, p. 4187](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Débits vidéo que [YouTube recommande](https://support.google.com/youtube/answer/1722171?hl=fr) en SDR :
-
-| Définition | 24 à 30 images | 48 à 60 images |
-|---|---|---|
-| 1080p | 8 Mbit/s | 12 Mbit/s |
-| 2160p | 35 à 45 Mbit/s | 53 à 68 Mbit/s |
-
-La page de YouTube ne donne pas de niveau sonore. Le manuel de Resolve indique une cible de -14 LUFS pour YouTube. [Manuel Resolve 21, p. 4140](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Les débits à choisir sont dans [finitions, export et erreurs](/montage/finitions-export-et-erreurs). Les −14 LUFS viennent du manuel de Resolve [Manuel Resolve 21, p. 4140](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) : YouTube ne publie pas de cible.
 
 Vertical : vois [monter pour l'écran vertical](/montage/monter-pour-l-ecran-vertical). HDR : vois [HDR](/etalonnage/hdr-comprendre-avant-de-livrer).
 
 ## Un client
 
-Envoie deux fichiers, c'est notre conseil :
+Envoie deux fichiers :
 
 - un **master** en ProRes 422 HQ ou DNxHR, qu'on pourra recompresser plus tard
 - une **copie de visionnage** en H.264, qui s'ouvre partout
@@ -102,7 +93,7 @@ Pour notre court : une copie YouTube, un master et une copie légère pour la co
 | Image saccadée | Cadence changée à l'export | Garde celle de la timeline |
 | Couleurs ternes en salle | Master web envoyé au DCP | Sors une version pour le cinéma |
 
-## Avant d'envoyer
+## Contrôle
 
 - [ ] La fiche du destinataire est lue et suivie
 - [ ] Un rendu et un nom clair par destination

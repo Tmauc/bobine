@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu reconnaîtras ce que ton téléphone a filmé, tu le convertiras correctement et l'image fera moins « téléphone ».
+Un téléphone filme en SDR, en HDR ou en Log, et chacun se traite autrement. Tu vas reconnaître ce que le tien a enregistré, le convertir, puis calmer l'aspect trop net qui trahit l'appareil.
 
-L'exemple est inventé : une balade au marché filmée sur iPhone, avec des plans dans les trois profils. Sur Android, les noms changent, la logique reste.
+Prenons une balade au marché filmée sur iPhone, avec des plans dans les trois profils. Sur Android, les noms changent, la logique reste.
 
 ## Trois profils, trois libertés
 
@@ -24,7 +24,7 @@ L'exemple est inventé : une balade au marché filmée sur iPhone, avec des plan
 | **HDR** | Plus d'information, à convertir | Fort contraste, iPhone sans Log |
 | **Log** | Image grise, le plus de latitude | Tu étalonnes et tu exposes avec soin |
 
-Maxime, de la chaîne Pile et Face, résume : en SDR Apple décide, en Log c'est toi. [Pile et Face 1:40](https://youtu.be/mJF9hddIvPk?t=100) Après comparaison sur un contre-jour, Maxime préfère le Log : le HDR garde un peu plus d'information, mais son image lui paraît trop accentuée. C'est son avis sur ses plans. [Pile et Face 11:40](https://youtu.be/mJF9hddIvPk?t=700)
+Maxime, de Pile et Face, résume : en SDR Apple décide, en Log c'est toi. [Pile et Face 1:40](https://youtu.be/mJF9hddIvPk?t=100) Après comparaison sur un contre-jour, Maxime préfère le Log : le HDR garde un peu plus d'information, mais son image lui paraît trop accentuée. C'est son avis sur ses plans. [Pile et Face 11:40](https://youtu.be/mJF9hddIvPk?t=700)
 
 ## Régler le téléphone
 
@@ -75,10 +75,8 @@ Sur notre marché : le plan à l'ombre remonte, l'étal en plein soleil redescen
 Le téléphone accentue beaucoup les détails. Trois gestes, du plus sûr au plus visible :
 
 1. **Midtone Detail** en négatif, sur un nœud à part, dans les roues primaires. La commande adoucit les zones peu détaillées et épargne les arêtes. Elle va de -100 à 100. [Manuel Resolve 21, p. 3193](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur son plan, Maxime est à -30. [Pile et Face 7:48](https://youtu.be/LYoiSfDycUA?t=468)
-2. Une **lueur diffuse** (*Glow*) légère sur les hautes lumières. Elle ne figure pas dans les effets réservés à Studio.
-3. Un **grain** fin : **Studio** pour l'effet *Film Grain*, comme pour *Soften and Sharpen*.
-
-[Tableau Studio, Resolve 19](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf)
+2. Une **lueur diffuse** (*Glow*) légère sur les hautes lumières. L'effet est dans la version gratuite.
+3. Un **grain** fin. L'effet *Film Grain* demande **Studio** [Blackmagic, fonctions Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf), mais il existe une [méthode gratuite](/etalonnage/halation-et-grain).
 
 Juge en plein écran, en lecture, avec et sans le nœud. Si les cils ou le texte d'une enseigne disparaissent, c'est trop.
 
@@ -92,7 +90,7 @@ Juge en plein écran, en lecture, avec et sans le nœud. Si les cils ou le texte
 | Couleur qui change entre deux prises | Balance des blancs automatique | Verrouille-la au tournage |
 | Peau en plastique | Adoucissement trop fort | Remonte *Midtone Detail* |
 
-## Avant d'exporter
+## Contrôle
 
 - [ ] Je sais dans quel profil chaque plan a été filmé
 - [ ] Chaque profil a sa conversion d'entrée, et une seule

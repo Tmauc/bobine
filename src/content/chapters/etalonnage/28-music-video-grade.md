@@ -10,9 +10,9 @@ level: 3
 updated: "2026-12-26"
 ---
 
-À la fin, ton clip aura des ambiances franches, une par partie de la chanson, et l'artiste restera reconnaissable dans chacune.
+Un clip supporte des ambiances franches. Tu vas en donner une à chaque partie de la chanson, en gardant l'artiste reconnaissable dans toutes.
 
-L'exemple est inventé : un morceau de trois minutes, environ cent vingt plans, deux décors, une chanteuse. Un couloir de nuit pour les couplets, un toit au soir pour les refrains.
+Prenons un morceau de trois minutes, environ cent vingt plans, deux décors, une chanteuse. Un couloir de nuit pour les couplets, un toit au soir pour les refrains.
 
 ## Ce que tu reçois
 
@@ -20,13 +20,11 @@ L'exemple est inventé : un morceau de trois minutes, environ cent vingt plans, 
 - Des images souvent difficiles : néons, LED colorées, nuit, parfois un petit fichier 8 bits.
 - Des références envoyées par l'artiste, qui ne vont pas toujours ensemble.
 
-Le clip autorise ce que les autres projets refusent : noirs fermés, dominante assumée, rupture entre deux parties. La contrainte est que le choix se voie.
+Le clip autorise ce que les autres projets refusent : noirs fermés, dominante assumée, rupture entre deux parties. Le choix doit se voir : une demi-mesure passe pour une erreur.
 
 ## L'ordre de travail
 
-Ordre de grandeur pour notre exemple, pas une promesse.
-
-| Étape | Temps |
+| Étape | Temps, à peu près |
 |---|---|
 | Références et intention, avec l'artiste | 30 min |
 | Base neutre sur tous les plans | 2 h |
@@ -46,20 +44,20 @@ Convertis et équilibre chaque plan sans aucun style, avec [la correction primai
 
 **Sur un fichier 8 bits**, la marge est faible. Sur un plan de clip nocturne, Chloé évite le *Qualifier*, dont le masque se morcelle, et déplace la peau avec le *Color Warper* sans rien découper. [Chloé 2:40](https://youtu.be/NCubXqEd-pY?t=160) [Chloé 12:40](https://youtu.be/NCubXqEd-pY?t=760) Travailler en DaVinci Wide Gamut lui donne aussi moins de plaques qu'en Rec.709. [Chloé 4:00](https://youtu.be/NCubXqEd-pY?t=240) Cela ne recrée aucune information absente du fichier.
 
-**Pour faire sortir la chanteuse**, pose une fenêtre très adoucie, ajoute un nœud *Outside* (**Option+O** / **Alt+O**) et assombris le décor. [Chloé 15:40](https://youtu.be/NCubXqEd-pY?t=940) Suis le mouvement avec le tracker : voir [suivre, isoler, incruster](/etalonnage/suivre-isoler-incruster).
+**Pour faire sortir la chanteuse**, pose une fenêtre très adoucie, ajoute un nœud *Outside* (**Option + O** / **Alt + O**) et assombris le décor. [Chloé 15:40](https://youtu.be/NCubXqEd-pY?t=940) Suis le mouvement avec le tracker : voir [suivre, isoler, incruster](/etalonnage/suivre-isoler-incruster).
 
 ## 3. Une ambiance par section
 
-Fais **un groupe par section** : les plans des couplets dans l'un, ceux des refrains dans l'autre, avec *Add Into New Group*. [Manuel Resolve 21, p. 3439](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Fais **un groupe par section** : les plans des couplets dans l'un, ceux des refrains dans l'autre, comme dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
 
 - La conversion d'entrée va en *Group Pre-Clip*, la même dans chaque groupe.
 - La base reste au niveau *Clip*.
 - Le style va en *Group Post-Clip* : une retouche change toute la section.
 - La conversion de sortie va au niveau *Timeline*, qui passe en dernier. [Manuel Resolve 21, p. 3441](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Tes groupes servent déjà à séparer deux caméras ? Pose alors un **Adjustment clip** au-dessus de chaque section et étalonne-le comme un plan : son réglage s'applique à tout ce qui est dessous. Cale ses bords sur les coupes. [Manuel Resolve 21, p. 3437 et 3438](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Le manuel ne précise pas son ordre face au niveau *Timeline* : juge toujours sur l'image finale.
+Tes groupes servent déjà à séparer deux caméras ? Pose alors un **Adjustment clip** au-dessus de chaque section et étalonne-le comme un plan : son réglage s'applique à tout ce qui est dessous. Cale ses bords sur les coupes. [Manuel Resolve 21, p. 3437 et 3438](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Juge ensuite sur l'image finale, conversion de sortie comprise.
 
-Pour séparer ombres et lumières, les trois méthodes du *split tone* sont dans [construire un look](/etalonnage/construire-un-look). Essaie d'abord les extrêmes sur une image, pour savoir jusqu'où tu veux aller :
+Pour séparer ombres et lumières, les méthodes du *split tone* sont dans [harmonies de couleurs](/etalonnage/harmonies-de-couleurs). Essaie d'abord les extrêmes sur une image, pour savoir jusqu'où tu veux aller :
 
 ::lab{id="grade"}
 
@@ -67,11 +65,11 @@ Dans le labo, pousse la roue des ombres vers le bleu et celle des lumières vers
 
 ### Proposer des variantes sans perdre la tienne
 
-Une **version** garde un second étalonnage du même plan : *Color > Grade Version > Add* (**Cmd+Y** / **Ctrl+Y**). [Manuel Resolve 21, p. 3418](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Nomme-les « bleu froid » et « rouge », montre les deux, garde l'ancienne.
+Une **version** garde un second étalonnage du même plan : *Color > Grade Version > Add* (**Cmd + Y** / **Ctrl + Y**). [Manuel Resolve 21, p. 3418](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Nomme-les « bleu froid » et « rouge », montre les deux, garde l'ancienne.
 
 ## Les pièges du clip
 
-**Les LED saturées.** Une lumière très colorée écrête un canal avant les autres : le visage devient un aplat. Regarde la parade et le vectorscope, puis réduis la saturation de cette teinte seule avec les courbes ou le *Color Warper*. Ce qui est écrêté au tournage ne revient pas.
+**Les LED saturées.** Une lumière très colorée écrête un canal avant les autres : le visage devient un aplat. Regarde la parade et le vecteurscope, puis réduis la saturation de cette teinte seule avec les courbes ou le *Color Warper*. Ce qui est écrêté au tournage ne revient pas.
 
 **Les aplats en escalier.** Un ciel ou un mur dégradé poussé fort fait des bandes. L'effet *Deband* les atténue, sur un nœud à part, avec une fenêtre pour épargner le sujet. Il est réservé à **Studio**. [Manuel Resolve 21, p. 3710](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 17:20](https://youtu.be/NCubXqEd-pY?t=1040) En version gratuite, pousse moins.
 
@@ -93,7 +91,7 @@ Exporte selon la destination avec [livrer](/etalonnage/livrer-web-client-festiva
 | Plaques sur la peau | *Qualifier* serré sur du 8 bits | Passe au *Color Warper* |
 | Chaque plan a son look | Style posé plan par plan | Un réglage par section |
 
-## Avant d'envoyer
+## Contrôle
 
 - [ ] Le montage est verrouillé
 - [ ] La base tient sans aucun look

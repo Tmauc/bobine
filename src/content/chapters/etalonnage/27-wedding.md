@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, la journée se suivra d'un bout à l'autre : la robe garde sa matière, les visages restent justes, et tu n'auras pas réglé trois cents fois la même chose.
+Trois cents plans, dix lumières, une robe blanche. Tu vas organiser ton travail pour que la journée se suive d'un bout à l'autre, sans régler trois cents fois la même chose.
 
-L'exemple est inventé : un film de vingt minutes, environ trois cents plans, deux hybrides en Log et un drone.
+Prenons un film de vingt minutes, tourné avec deux hybrides en Log et un drone.
 
 ## Ce que tu reçois
 
@@ -25,9 +25,7 @@ Un mariage empile les difficultés que les autres projets ont une par une.
 
 ## L'ordre de travail
 
-Les durées sont notre estimation pour cet exemple. Prends-les comme un ordre de grandeur.
-
-| Étape | Temps |
+| Étape | Temps, à peu près |
 |---|---|
 | Gestion des couleurs et groupes | 30 min |
 | Un plan de référence par scène | 1 h 30 |
@@ -41,7 +39,7 @@ Compte une bonne journée, davantage si l'exposition a été manquée.
 
 ## 1. Ranger avant de toucher une roue
 
-Fixe d'abord ta [gestion des couleurs](/etalonnage/rcm-ou-cst). Puis fais **un groupe par caméra** : dans la page Color, sélectionne ses plans, clic droit sur une vignette, *Add Into New Group*. [Manuel Resolve 21, p. 3439](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) La conversion va en *Group Pre-Clip*. Une seule fois pour tous les plans de l'appareil.
+Fixe d'abord ta [gestion des couleurs](/etalonnage/rcm-ou-cst). Puis fais **un groupe par caméra**, avec sa conversion en *Group Pre-Clip* : tu la règles une seule fois pour tous les plans de l'appareil. Les gestes sont dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
 
 Ensuite, repère tes scènes. Pose un drapeau d'une couleur par lieu et filtre la bande de vignettes avec le menu à droite du bouton *Clips* : *Flagged Clips* n'affiche que la couleur voulue. [Manuel Resolve 21, p. 3169](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -67,7 +65,7 @@ Garde donc le même arbre partout, même avec des nœuds vides.
 
 Pour les discours, découpés dans une longue prise, les **versions distantes** (*remote versions*) lient tous les morceaux d'un même fichier : un réglage les change ensemble. Active-les avant de monter les plans en coupant *Use local version for new clips in timeline* dans les réglages du projet, ou bascule les plans concernés. [Manuel Resolve 21, p. 3412 et 3413](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-*Shot Match* peut dégrossir des caméras entre elles, en version gratuite aussi. Le manuel le prévoit sur des images déjà normalisées et passées au bouton **A**. [Manuel Resolve 21, p. 3184](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Tableau Studio, Resolve 19](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) Vérifie chaque résultat : la méthode complète est dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras).
+*Shot Match* peut dégrossir des caméras entre elles, à certaines conditions. Elles sont dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras).
 
 ## 4. Les pièges du mariage
 
@@ -75,9 +73,9 @@ Pour les discours, découpés dans une longue prise, les **versions distantes** 
 
 **Le scintillement.** Certaines lampes et LED battent à l'image. L'effet *Deflicker* le corrige, avec un préréglage *Fluoro Light*. Il est réservé à **Studio**. [Manuel Resolve 21, p. 3711](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-**Le bruit du soir.** La réduction de bruit est réservée à **Studio**. [Tableau Studio, Resolve 19](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) En version gratuite, accepte des ombres sombres plutôt que de les remonter et de révéler le grain numérique.
+**Le bruit du soir.** La réduction de bruit est réservée à **Studio**. [Blackmagic, fonctions Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) En version gratuite, accepte des ombres sombres plutôt que de les remonter et de révéler le grain numérique.
 
-**Le look trop marqué.** Ce film sera regardé dans vingt ans. Pose un look discret en *Group Post-Clip* ou sur la timeline, et compare avec et sans avec **Shift+D**. [Manuel Resolve 21, p. 621](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+**Le look trop marqué.** Ce film sera regardé dans vingt ans. Pose un look discret en *Group Post-Clip* ou sur la timeline, et compare avec et sans avec **Maj + D**. [Manuel Resolve 21, p. 621](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 **La mise à jour en cours de route.** Un retour des mariés peut arriver des semaines plus tard. Chloé déconseille de changer de version de Resolve avant la validation finale. [Chloé 4:02](https://youtu.be/PZG0hWRdso8?t=242)
 
@@ -97,7 +95,7 @@ On livre souvent le film long et une version courte. Étalonne le long, puis rep
 | Plan du drone trop dur | Même conversion que les hybrides | Un groupe à part |
 | La fête ressemble à un bureau | LED neutralisées | Rends la couleur d'ambiance |
 
-## Avant de livrer
+## Contrôle
 
 - [ ] Chaque caméra a son groupe et sa conversion
 - [ ] La robe garde du détail sur tous les plans où le fichier en avait

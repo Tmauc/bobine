@@ -11,6 +11,7 @@ export default [
       "dist/**",
       ".astro/**",
       ".source/**",
+      ".shots/**",
       ".wrangler/**",
       ".cloudflare/**",
       "node_modules/**",

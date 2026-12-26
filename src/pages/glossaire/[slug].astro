@@ -1,52 +1,67 @@
 ---
 import { getCollection, type CollectionEntry } from "astro:content";
-import Layout from "../../layouts/Layout.astro";
 import SourceList from "../../components/SourceList.astro";
+import PageBand from "../../components/site/PageBand.astro";
+import Layout from "../../layouts/Layout.astro";
 import { getSources } from "../../lib/content/sources";
+import { typeset } from "../../lib/content/typeset";
 export const prerender = true;
+type Term = CollectionEntry<"glossary">["data"];
 interface Props {
-  data: CollectionEntry<"glossary">["data"];
-  related: CollectionEntry<"glossary">[];
+  entry: Term;
+  related: Term[];
 }
 export async function getStaticPaths() {
   const entries = await getCollection("glossary");
   return entries.map(({ data }) => ({
     params: { slug: data.slug },
-    props: { data, related: entries.filter((item) => data.related.includes(item.id)) },
+    props: {
+      entry: data,
+      related: entries.filter(({ id }) => data.related.includes(id)).map((item) => item.data),
+    },
   }));
 }
-const { data, related } = Astro.props;
+const { entry, related } = Astro.props;
 const lookup = await getSources();
 ---
 
-<Layout title={data.term} description={data.definition}>
-  <a href="/glossaire">Glossaire</a>
-  <article class="prose">
-    <h1>{data.term}</h1>
-    <p lang="en">{data.termEn}</p>
-    <p class="lead">{data.definition}</p>
-    {data.example && (
+<Layout title={entry.term} description={entry.definition}>
+  <PageBand title={entry.term} size="h1">
+    {entry.termEn !== entry.term && (
+      <p>
+        En anglais, <span lang="en">{entry.termEn}</span>
+      </p>
+    )}
+    <p>
+      <a href="/glossaire">Tout le glossaire</a>
+    </p>
+  </PageBand>
+  <article class="prose page-body">
+    <p class="definition">{typeset(entry.definition)}</p>
+    {entry.example && (
       <>
         <h2>Exemple</h2>
-        <p>{data.example}</p>
+        <p>{typeset(entry.example)}</p>
       </>
     )}
     {related.length > 0 && (
       <>
         <h2>Termes liés</h2>
-        <ul>
-          {related.map((item) => (
+        <ul class="term-links">
+          {related.map(({ slug, term }) => (
             <li>
-              <a href={"/glossaire/" + item.data.slug}>{item.data.term}</a>
+              <a class="big-link" href={"/glossaire/" + slug}>
+                {term}
+              </a>
             </li>
           ))}
         </ul>
       </>
     )}
-    {data.sources.length > 0 && (
+    {entry.sources.length > 0 && (
       <>
         <h2>Sources</h2>
-        <SourceList items={data.sources.map(lookup)} />
+        <SourceList items={entry.sources.map(lookup)} />
       </>
     )}
   </article>

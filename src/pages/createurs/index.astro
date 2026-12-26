@@ -1,22 +1,29 @@
 ---
 import { getCollection } from "astro:content";
+import PageBand from "../../components/site/PageBand.astro";
 import Layout from "../../layouts/Layout.astro";
+import "../../styles/people.css";
 export const prerender = true;
-const entries = (await getCollection("creators")).sort((a, b) =>
-  a.data.name.localeCompare(b.data.name, "fr"),
-);
+const creators = (await getCollection("creators"))
+  .map(({ data }) => data)
+  .sort((a, b) => a.name.localeCompare(b.name, "fr"));
+const description =
+  "Les personnes dont les vidéos ont nourri les guides, et ce que chacune apporte.";
 ---
 
-<Layout
-  title="Créateurs"
-  description="Retrouve les monteurs et les étalonneurs cités dans les guides et consulte leurs vidéos."
->
-  <h1>Créateurs</h1>
-  <ul class="directory">
-    {entries.map(({ data }) => (
+<Layout title="Créateurs" description={description}>
+  <PageBand title="Créateurs" text={description} />
+  <ul class="people">
+    {creators.map(({ slug, name, role, bio, teaches }) => (
       <li>
-        <a href={"/createurs/" + data.slug}>{data.name}</a>
-        <p>{data.bio}</p>
+        <a href={"/createurs/" + slug}>
+          <h2 class="big-link">{name}</h2>
+          <div>
+            <p>{role}</p>
+            <p>{bio}</p>
+            <p>{teaches.join(", ")}</p>
+          </div>
+        </a>
       </li>
     ))}
   </ul>

@@ -1,29 +1,45 @@
 ---
 import { getCollection } from "astro:content";
+import PageBand from "../../components/site/PageBand.astro";
 import Layout from "../../layouts/Layout.astro";
+import { fold } from "../../lib/search/match";
+import "../../styles/glossary.css";
 export const prerender = true;
-const entries = (await getCollection("glossary")).sort((a, b) =>
-  a.data.term.localeCompare(b.data.term, "fr"),
-);
+const entries = (await getCollection("glossary"))
+  .map(({ data }) => data)
+  .sort((a, b) => a.term.localeCompare(b.term, "fr"));
+const letters = Map.groupBy(entries, ({ term }) => {
+  const initial = fold(term).charAt(0).toUpperCase();
+  return /[A-Z]/.test(initial) ? initial : "0";
+});
+const description =
+  "Le mot français, le mot anglais que tu lis dans Resolve, et ce qu’il veut dire.";
 ---
 
-<Layout
-  title="Glossaire"
-  description="Retrouve les termes français et anglais du montage et de l’étalonnage."
->
-  <h1>Glossaire</h1>
-  {entries.length === 0 && (
-    <p>
-      Consulte les lexiques du <a href="/montage/glossaire">montage</a> et de{" "}
-      <a href="/etalonnage/glossaire">l’étalonnage</a>.
-    </p>
-  )}
-  <ul class="directory">
-    {entries.map(({ data }) => (
-      <li>
-        <a href={"/glossaire/" + data.slug}>{data.term}</a>
-        <p lang="en">{data.termEn}</p>
-      </li>
+<Layout title="Glossaire" description={description}>
+  <PageBand title="Glossaire" text={description}>
+    <p>{entries.length} termes</p>
+  </PageBand>
+  <nav class="alphabet" aria-label="Lettres">
+    {Array.from(letters.keys(), (letter) => (
+      <a href={"#lettre-" + letter}>{letter}</a>
     ))}
-  </ul>
+  </nav>
+  <div class="glossary">
+    {Array.from(letters, ([letter, terms]) => (
+      <section id={"lettre-" + letter}>
+        <h2>{letter}</h2>
+        <ul>
+          {terms.map(({ slug, term, termEn }) => (
+            <li>
+              <a href={"/glossaire/" + slug}>
+                <b>{term}</b>
+                {termEn !== term && <span lang="en">{termEn}</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
 </Layout>

@@ -1,35 +1,40 @@
 ---
 import { getCollection } from "astro:content";
+import PageBand from "../components/site/PageBand.astro";
 import Layout from "../layouts/Layout.astro";
 export const prerender = true;
-const resources = await getCollection("resources");
+const resources = (await getCollection("resources")).map(({ data }) => data);
+const categories = Map.groupBy(resources, ({ category }) => category);
+const description =
+  "Outils et médias pour tes montages, avec leur licence et la date de vérification.";
 ---
 
-<Layout
-  title="Ressources"
-  description="Outils et médias pour tes montages, avec leur licence et la date de vérification."
->
-  <h1>Ressources</h1>
+<Layout title="Ressources" description={description}>
+  <PageBand title="Ressources" text={description} />
   {resources.length === 0 && (
-    <p>
-      La vérification des licences est en cours. Tu peux déjà consulter la{" "}
-      <a href="/montage/boite-a-outils">boîte à outils du montage</a>.
-    </p>
+    <article class="prose">
+      <p class="definition">
+        On vérifie encore les licences une par une. En attendant, la{" "}
+        <a href="/montage/boite-a-outils">boîte à outils du montage</a> liste l’essentiel.
+      </p>
+    </article>
   )}
-  <ul class="directory">
-    {resources.map(({ data }) => (
-      <li>
-        <a href={data.url}>{data.name}</a>
-        <div>
-          <p>
-            {data.category}. {data.summary}
-          </p>
-          <p>
-            {data.pricing}. <a href={data.checkUrl}>{data.license}</a> (vérification du{" "}
-            {data.checked}).
-          </p>
-        </div>
-      </li>
-    ))}
-  </ul>
+  {Array.from(categories, ([category, items]) => (
+    <section class="source-groups">
+      <h2>{category}</h2>
+      <ul class="resource-list">
+        {items.map((item) => (
+          <li>
+            <h3>
+              <a href={item.url}>{item.name}</a>
+            </h3>
+            <p>{item.summary}</p>
+            <p>
+              {item.pricing}. <a href={item.checkUrl}>{item.license}</a>, vérifié le {item.checked}.
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
 </Layout>

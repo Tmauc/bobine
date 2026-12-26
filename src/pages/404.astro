@@ -1,14 +1,20 @@
 ---
+import PageBand from "../components/site/PageBand.astro";
 import Layout from "../layouts/Layout.astro";
-import messages from "../i18n/locales/fr.json";
+import "../styles/not-found.css";
 export const prerender = true;
 ---
 
 <Layout
-  title={messages["error.notFoundTitle"]}
-  description={messages["error.notFoundBody"]}
+  title="Média hors ligne"
+  description="Cette page n’existe pas, ou elle a changé d’adresse."
   noindex
 >
-  <h1>{messages["error.notFoundTitle"]}</h1>
-  <a href="/">{messages["nav.backHome"]}</a>
+  <div class="not-found" data-section="labo">
+    <PageBand title="Média hors ligne" text="Cette page n’existe pas, ou elle a changé d’adresse.">
+      <p>
+        <a href="/recherche">Chercher dans le site</a> ou <a href="/">revenir à l’accueil</a>.
+      </p>
+    </PageBand>
+  </div>
 </Layout>

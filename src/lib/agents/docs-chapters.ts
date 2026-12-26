@@ -14,7 +14,12 @@ export function chapterDocs({ chapters }: Library): Doc[] {
       verification:
         "Rédaction du site avec aide d'IA. Les techniques attribuées renvoient à leur source. Les recettes n'ont pas toutes été refaites dans DaVinci Resolve.",
       sources: outsideLinks(chapter.body),
-      keywords: [guides[section], chapter.track],
+      // Section titles make the search index useful without shipping the full text.
+      keywords: [
+        guides[section],
+        chapter.track,
+        ...Array.from(chapter.body.matchAll(/^## (.+)$/gm), (match) => match[1] ?? ""),
+      ],
       body: plainMarkdown(chapter.body),
     };
   });

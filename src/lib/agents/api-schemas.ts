@@ -23,6 +23,7 @@ const itemSchemas = {
   }),
 };
 export type CollectionName = keyof typeof itemSchemas;
+export type ApiItem<N extends CollectionName> = z.infer<(typeof itemSchemas)[N]>;
 
 export const envelope = (name: CollectionName) =>
   z.strictObject({

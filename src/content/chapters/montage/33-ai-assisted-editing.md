@@ -1,0 +1,94 @@
+---
+title: "Monter avec un assistant IA"
+description: "Ce qu'un assistant IA peut faire dans Resolve Studio, comment le lui demander, comment vérifier son travail et ce que tu gardes pour toi."
+slug: "monter-avec-un-assistant-ia"
+guide: "editing"
+track: "Selon ton projet"
+order: 33
+level: 3
+updated: "2026-12-26"
+---
+
+À la fin, tu sauras confier à un assistant IA les tâches longues et mécaniques d'un montage, relire ce qu'il a fait, et garder les choix qui font le film.
+
+L'exemple est inventé : un reportage chez un maraîcher. Six heures d'images, trois heures de micro, un client qui veut quatre minutes.
+
+![Tu demandes, l'assistant exécute, tu vérifies](diagram:assistant-loop)
+
+## Ce qu'il faut
+
+**DaVinci Resolve Studio**, version 21.1 ou plus récente. Blackmagic annonce l'intégration avec les assistants IA dans la note de mise à jour 21.1, et l'a étendue en 21.2.1 à la transcription, la suppression des silences, le rangement des clips et le rendu de timeline. Les notes de la version gratuite n'en parlent pas. Vérifié le 26 décembre 2026. [Blackmagic, mises à jour](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion)
+
+Il faut aussi un assistant compatible, en dehors de Resolve. Maxime, de la chaîne Pile et Face, utilise Claude ou ChatGPT et précise qu'il lui a fallu une formule payante. [Pile et Face 2:00](https://youtu.be/Qkd-ptRpqhc?t=120) Les offres changent : vérifie avant de payer.
+
+La liaison passe par un protocole nommé **MCP**, qui permet à l'assistant d'agir dans le logiciel. Le manuel officiel que nous avons consulté ne décrit pas encore les menus de branchement : suis l'aide fournie avec ta version.
+
+## Ce que tu peux déléguer
+
+Ces cas viennent des essais de Maxime sur ses propres projets. Tes rushes donneront d'autres résultats.
+
+| Tâche | Son constat | Ta vérification |
+|---|---|---|
+| Ranger et renommer les médias | Ça marche, gain faible | Ouvre chaque chutier |
+| Synchroniser son continu et caméras sans timecode | Très bon, avec une liste de doutes | Contrôle les passages bruyants |
+| Classer les propos par thème | Utile sur de longues durées | Relis les extraits à la source |
+| Couper silences et reprises | Des bafouilles passent | Écoute toute la voix |
+| Poser des plans d'illustration | Une base, pas un montage fini | Regarde chaque plan bouger |
+| Marquer les plans manquants | Bien vu sur son essai | Décide de ce que tu retournes |
+
+[Pile et Face 2:40](https://youtu.be/Qkd-ptRpqhc?t=160) pour le rangement, [3:40](https://youtu.be/Qkd-ptRpqhc?t=220) pour la synchronisation, [5:00](https://youtu.be/Qkd-ptRpqhc?t=300) pour les thèmes, [7:40](https://youtu.be/Qkd-ptRpqhc?t=460) pour les reprises, [10:20](https://youtu.be/Qkd-ptRpqhc?t=620) pour les marqueurs.
+
+Côté durée, sur son projet : vingt à trente minutes pour la synchronisation. La transcription interne de Resolve lui a pris près de deux heures, contre quelques minutes avec un outil externe appliqué aux fichiers audio bruts. [Pile et Face 4:40](https://youtu.be/Qkd-ptRpqhc?t=280) et [6:00](https://youtu.be/Qkd-ptRpqhc?t=360) C'est un essai, sur sa machine.
+
+## La méthode, en six pas
+
+1. **Protège le projet.** Duplique la timeline et garde une sauvegarde. Les rushes restent copiés ailleurs.
+2. **Donne le contexte** : à quoi sert la vidéo, pour qui, quelle durée. Maxime l'explique avant de demander un classement. [Pile et Face 5:40](https://youtu.be/Qkd-ptRpqhc?t=340)
+3. **Commence sans rien modifier** : demande un inventaire et une proposition.
+4. **Une tâche à la fois**, avec un résultat que tu peux contrôler.
+5. **Exige les doutes** : ce qu'il n'a pas pu vérifier, fichier et timecode.
+6. **Corrige à voix claire.** Maxime explique ses erreurs à l'assistant et constate un meilleur essai sur la vidéo suivante. [Pile et Face 8:00](https://youtu.be/Qkd-ptRpqhc?t=480)
+
+Exemple de demande :
+
+```
+Projet : reportage de 4 minutes sur un maraîcher, pour le site d'une coopérative.
+Ne modifie rien pour l'instant.
+Liste les rushes, propose un classement par thème et signale
+les sons que tu n'as pas pu synchroniser, avec leur nom de fichier.
+```
+
+## Ses limites
+
+- **Il ne voit pas le mouvement.** Il regarde des captures d'écran. Sur un essai, deux images par plan ne suffisaient pas : Maxime conseille d'exiger une capture par seconde pour les plans longs. [Pile et Face 14:20](https://youtu.be/Qkd-ptRpqhc?t=860) Même ainsi, une secousse entre deux captures peut lui échapper.
+- **Certains réglages résistent.** Pour le style des sous-titres, l'assistant a dû prendre la souris, plus lentement. [Pile et Face 13:00](https://youtu.be/Qkd-ptRpqhc?t=780)
+- **Un seul projet ouvert** : pendant qu'il travaille, tu ne montes pas un autre film dans Resolve. [Pile et Face 14:00](https://youtu.be/Qkd-ptRpqhc?t=840)
+- **La créativité** reste son point faible selon Maxime. [Pile et Face 1:00](https://youtu.be/Qkd-ptRpqhc?t=60) Choisir ce que dit le film, c'est ton travail.
+
+## Ce qui sort de ta machine
+
+L'assistant agit sur ton ordinateur, mais ce que tu lui donnes part sur les serveurs de son éditeur. [Pile et Face 14:40](https://youtu.be/Qkd-ptRpqhc?t=880) Transcriptions, noms, images d'un client ou d'une personne interviewée : demande l'accord avant, lis les conditions du service, et n'envoie pas ce qui doit rester confidentiel. Ne lui ouvre pas plus de dossiers ou de comptes que la tâche n'en demande.
+
+## Sans Studio
+
+L'intégration n'existe pas en version gratuite. Tu peux quand même faire transcrire tes entretiens ailleurs, coller le texte dans un assistant et lui demander un plan par thèmes, avec la même prudence sur la confidentialité. Tu fais ensuite les coupes toi-même, comme dans [monter une interview](/montage/monter-une-interview).
+
+Avec Studio mais sans assistant externe, **IntelliSearch** cherche des personnes et des objets dans le Media Pool, après analyse par un modèle à télécharger. [Manuel Resolve 21, p. 409](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+## Erreurs fréquentes
+
+| Ce que tu vois | Cause | Remède |
+|---|---|---|
+| Une citation qui n'existe pas | Résumé pris pour du verbatim | Retrouve chaque phrase au timecode |
+| Un plan tremblé dans le montage | Jugé sur des images fixes | Regarde en lecture réelle |
+| Un son décalé sur un passage | Audio saturé, doute non relu | Vérifie les clips signalés |
+| Impossible de savoir ce qui a changé | Demande trop large, sans copie | Une tâche, une timeline dupliquée |
+| Un film plat | Structure laissée à l'assistant | Réécris l'[histoire](/montage/construire-l-histoire) toi-même |
+
+## Avant de livrer
+
+- [ ] La timeline d'origine est intacte
+- [ ] Les doutes signalés sont levés un par un
+- [ ] Chaque propos cité a été réécouté
+- [ ] J'ai regardé le film entier, image et son
+- [ ] Les personnes concernées savent ce qui a été envoyé

@@ -14,8 +14,8 @@ const presets = { neutral: "Neutre", warm: "Chaud", cool: "Froid", monochrome: "
 <div class="lab" data-section="labo" data-tool="grade">
   <div class="lab-screen">
     <div class="lab-frame">
-      <Still id={first} described class="lab-poster" />
-      <canvas class="lab-view" data-plate={still(first).src} aria-hidden="true"></canvas>
+      <Still id={first} described fixedSource class="lab-poster" />
+      <canvas class="lab-view" aria-hidden="true"></canvas>
     </div>
     <div class="lab-scopes" aria-hidden="true">
       <figure>

@@ -6,9 +6,18 @@ interface Props {
   /** Leave out for a picture that only repeats its caption. */
   described?: boolean;
   eager?: boolean;
+  /** Use the original JPEG when the image is also the source of a color tool. */
+  fixedSource?: boolean;
   class?: string;
 }
-const { id, sizes = "100vw", described = false, eager = false, class: name } = Astro.props;
+const {
+  id,
+  sizes = "100vw",
+  described = false,
+  eager = false,
+  fixedSource = false,
+  class: name,
+} = Astro.props;
 const { src, avif, jpg, height, alt, focus } = still(id);
 const base = src.replace(/-1280\.jpg$/, "");
 const candidates = `${base}-480.avif 480w, ${base}-800.avif 800w, ${avif}`;
@@ -17,11 +26,11 @@ const displaySizes = eager ? sizes : `auto, ${sizes}`;
 
 <span class:list={["still", name]} style={`--focus:${focus}`}>
   <picture>
-    <source type="image/avif" srcset={candidates} sizes={displaySizes} />
+    {!fixedSource && <source type="image/avif" srcset={candidates} sizes={displaySizes} />}
     <img
       src={src}
-      srcset={jpg}
-      sizes={displaySizes}
+      srcset={fixedSource ? undefined : jpg}
+      sizes={fixedSource ? undefined : displaySizes}
       width="1280"
       height={height}
       alt={described ? alt : ""}

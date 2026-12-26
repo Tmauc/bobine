@@ -29,20 +29,20 @@ function download(look: Look, encoding: string | undefined): void {
 
 export function mount(root: HTMLElement): void {
   const canvas = root.querySelector<HTMLCanvasElement>(".lab-view");
+  const poster = root.querySelector<HTMLImageElement>(".lab-poster img");
   const parade = root.querySelector<HTMLCanvasElement>("[data-scope=parade]");
   const vectorscope = root.querySelector<HTMLCanvasElement>("[data-scope=vectorscope]");
-  if (!canvas?.dataset.plate || !parade || !vectorscope) return;
+  if (!canvas || !poster || !parade || !vectorscope) return;
 
   const paint = createScopePainter({ parade, vectorscope });
   const renderer = createGradeRenderer(canvas, {
     onScopes(frame) {
       paint(frame);
-      root.dataset.live = "";
+      if (frame.sampleCount > 0) root.dataset.live = "";
     },
   });
   const plate = new Image();
-  plate.src = canvas.dataset.plate;
-  renderer.setSource(plate);
+  renderer.setSource(poster);
 
   const panel = mountPanel(root, saveLook);
   const share = root.querySelector<HTMLInputElement>("input[name=share]");
@@ -74,7 +74,13 @@ export function mount(root: HTMLElement): void {
   });
   root.addEventListener("change", ({ target }) => {
     if (!(target instanceof HTMLInputElement)) return;
-    if (target.name === "plate") plate.src = target.value;
+    if (target.name === "plate") {
+      if (target.value === poster.getAttribute("src")) renderer.setSource(poster);
+      else {
+        plate.src = target.value;
+        renderer.setSource(plate);
+      }
+    }
     if (target === share) shareLook(target.checked);
   });
 }

@@ -31,7 +31,7 @@ nom-du-projet/
 ### Proxys (proxy media)
 Des copies légères des rushs pour monter sans saccades. L'export repart des originaux.
 - **Quand** : H.265, 4K, fichiers de téléphone, ordinateur qui peine.
-- **Resolve** : clic droit sur les clips dans le Media Pool, puis génération des proxys. Le format se choisit dans les réglages du projet.
+- **Resolve** : clic droit sur les clips dans le Media Pool, puis génération des proxys. Le format se choisit dans les réglages du projet. [Manuel Resolve 21, p. 213](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Méthode de dérushage
 
@@ -67,7 +67,7 @@ Avec beaucoup de rushs, monte d'abord uniquement les 3.
 ![Montage en pancake : la réserve au-dessus, le montage en dessous](diagram:pancake)
 
 Deux timelines l'une au-dessus de l'autre : en haut la réserve triée, en bas le montage. Tu fais descendre les meilleurs morceaux. Jack s'en sert pour sortir de l'ordre chronologique. [Jack 2:20](https://youtu.be/YDOmFWMfZ4E?t=140)
-- **Resolve** : dans les options d'affichage de la timeline, active les timelines empilées (*stacked timelines*), puis ouvre la réserve et le montage.
+- **Resolve** : dans les options d'affichage de la timeline, active *Stacked Timelines*, puis le bouton *Add Timeline* à droite des onglets pour placer la réserve au-dessus du montage. [Manuel Resolve 21, p. 878](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Quand** : beaucoup de matière, récit à construire au montage.
 - **Erreur fréquente** : une réserve non triée. Le pancake déplace alors le désordre.
 

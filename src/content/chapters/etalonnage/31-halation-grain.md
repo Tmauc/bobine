@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Un liseré chaud autour des lampes, une matière fine sur toute l'image : tu vas les ajouter avec Studio ou en version gratuite, assez discrètement pour qu'on ne voie pas l'effet.
 
-Prenons une scène du soir : un personnage près d'une fenêtre, une ampoule nue dans le champ.
+La meilleure scène pour s'entraîner est une scène du soir : quelqu'un près d'une fenêtre, une ampoule nue dans le champ.
 
 ## Deux choses différentes
 

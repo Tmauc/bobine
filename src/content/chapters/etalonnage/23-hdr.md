@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Le **HDR** (*High Dynamic Range*) donne plus de marge aux hautes lumières et aux couleurs vives. Les ombres et les tons moyens restent proches de ceux d'une image classique, dite **SDR**. [Manuel Resolve 21, p. 261](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Tu vas voir si tu peux livrer en HDR, choisir entre PQ et HLG, et contrôler ton fichier avant la mise en ligne.
 
-Prenons le film d'un concert, avec des projecteurs de scène, pour YouTube.
+Un concert est un bon candidat : les projecteurs de scène dépassent de loin ce qu'un écran SDR sait montrer. Le film ira sur YouTube.
 
 ## D'abord, peux-tu le faire ?
 

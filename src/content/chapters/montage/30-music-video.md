@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Les lèvres et les gestes doivent tomber juste, et le clip monter avec la chanson en gardant une surprise pour le dernier refrain. Tu vas le construire dans cet ordre : la synchro, la forme, l'interprétation, puis le récit.
 
-Prenons un titre de 3 minutes. Tu as quatre prises où le groupe joue et chante en écoutant le morceau, et des plans d'une cycliste qui traverse la ville de nuit.
+Le morceau dure 3 minutes. Tu as quatre prises où le groupe joue et chante en écoutant le morceau, et des plans d'une cycliste qui traverse la ville de nuit.
 
 ![La forme de la chanson décide du nombre de coupes](diagram:music-video-map)
 

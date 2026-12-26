@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-Si tu pousses le curseur **Saturation** classique et que l'image devient criarde et plate, c'est normal [Chloé 0:00](https://youtu.be/IwDWgUJqHCU?t=0). Tu utilises une saturation **additive**. Pour obtenir des couleurs profondes, façon cinéma, il existe la **saturation soustractive** (*subtractive saturation*) et la **densité** (*density*). Voici ce qui les distingue et cinq façons de les régler.
+Si tu pousses le curseur **Saturation** classique et que l'image devient criarde et plate, c'est normal [Chloé 0:00](https://youtu.be/IwDWgUJqHCU?t=0). Tu utilises une saturation **additive**. Pour obtenir des couleurs profondes, façon cinéma, il existe la **saturation soustractive** (*subtractive saturation*) et la **densité**. Voici ce qui les distingue et cinq façons de les régler.
 
 ## Additif ou soustractif
 

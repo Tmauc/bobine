@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-Une voix claire, régulière d'une phrase à l'autre et à un volume mesuré : voilà ce que tu vas obtenir, étape par étape. Prenons trente secondes de voix off enregistrées dans une chambre, avec un léger souffle et des « s » qui sifflent. Pour écrire et enregistrer, vois [la voix off](/montage/la-voix-off-et-la-parole).
+Une voix claire, régulière d'une phrase à l'autre et à un volume mesuré : voilà ce que tu vas obtenir, étape par étape. Exerce-toi sur trente secondes de ta propre voix, enregistrées dans une chambre : tu y trouveras sûrement un léger souffle et des « s » qui sifflent. Pour écrire et enregistrer, vois [la voix off](/montage/la-voix-off-et-la-parole).
 
 ![Ordre du traitement par défaut dans Fairlight](diagram:fairlight-voice-path)
 

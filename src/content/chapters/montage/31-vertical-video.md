@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Sur un téléphone, l'application pose ses boutons par-dessus ton image. Tu vas recadrer ta vidéo, garder le sujet et les textes dans la zone libre, et la faire démarrer sans temps mort.
 
-Prenons une recette de crêpes filmée à l'horizontale, à réduire à trente secondes debout.
+Le point de départ est une recette de crêpes filmée à l'horizontale. Elle doit tenir debout, en trente secondes.
 
 ![La zone commune à YouTube et TikTok, sur une image de 1080 par 1920](diagram:vertical-safe-zone)
 

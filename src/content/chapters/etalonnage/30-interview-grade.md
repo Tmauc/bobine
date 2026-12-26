@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Dans une interview, on regarde un visage pendant des minutes. Tu vas le garder identique de la première à la dernière phrase, sur les deux caméras, sans que personne remarque la couleur.
 
-Prenons l'entretien d'une luthière dans son atelier, douze minutes montées, soixante morceaux, une caméra de face et une de trois quarts, une fenêtre à gauche.
+Tu reçois l'entretien d'une luthière dans son atelier : douze minutes montées, soixante morceaux, une caméra de face et une de trois quarts, une fenêtre à gauche.
 
 ## Ce que tu reçois
 

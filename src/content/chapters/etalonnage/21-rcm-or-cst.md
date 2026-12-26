@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Deux méthodes convertissent les images de tes caméras. Tu vas choisir la bonne pour ton projet, la régler, et repérer un plan converti deux fois ou pas du tout. Si les mots *Log*, *Rec.709* ou *DaVinci Wide Gamut* ne te disent rien, lis d'abord [gérer les couleurs](/etalonnage/gerer-les-couleurs).
 
-Prenons une vidéo dans un atelier de poterie. Une Sony filme le plan large en S-Log3, une Panasonic les gros plans en V-Log, un téléphone ajoute des détails en image normale. Destination : le web.
+Trois appareils pour une seule vidéo, dans un atelier de poterie. Une Sony filme le plan large en S-Log3, une Panasonic les gros plans en V-Log, un téléphone ajoute des détails en image normale. Destination : le web.
 
 ## La différence
 

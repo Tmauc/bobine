@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Un disque mort ou une timeline massacrée doit te coûter une heure, pas ton film. Tu vas régler les sauvegardes, puis faire une vraie restauration, au moins une fois.
 
-Prenons le film d'un mariage, 300 Go de rushs sur un disque externe, et un montage commencé il y a trois semaines.
+Un mariage ne se refilme pas. Imagine 300 Go de rushs sur un seul disque externe, trois semaines de montage, et ce disque qui tombe.
 
 ![Ce que chaque sauvegarde emporte : presque toutes gardent le montage, seule l'archive emporte les rushs](diagram:backup-scope)
 

@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Une fois les caméras et le micro calés à l'image près, tu montes en regardant : un clic, et l'angle change. C'est ce que tu vas mettre en place ici.
 
-Prenons une émission de cuisine à deux, trois caméras (large, visage, mains au-dessus du plan de travail) et un enregistreur audio posé sur la table.
+L'exemple : une émission de cuisine à deux, trois caméras (large, visage, mains au-dessus du plan de travail) et un enregistreur audio posé sur la table.
 
 ![Quatre fichiers lancés à des moments différents, alignés sur le même claquement de mains, puis une piste de montage qui passe d'un angle à l'autre](diagram:multicam-sync)
 

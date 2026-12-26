@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Ta lecture saccade ? Tu vas trouver ce qui bloque, puis appliquer le bon remède, du plus rapide au plus lourd. Les proxys, le cache et la résolution de travail sont dans la version gratuite.
 
-Prenons un cas courant : une heure de rushs en 4K H.265 tournés au téléphone, sur un portable de 8 Go de mémoire. En version gratuite, ce format est accéléré sur Mac, mais pas sous Windows, où il pèse souvent plus lourd. Sous Linux, il ne se lit qu'avec Studio. [Blackmagic, formats et codecs](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf) Le tableau par système est dans [choisir son matériel](/montage/choisir-son-materiel).
+Le cas le plus courant : une heure de rushs en 4K H.265 tournés au téléphone, sur un portable de 8 Go de mémoire. En version gratuite, ce format est accéléré sur Mac, mais pas sous Windows, où il pèse souvent plus lourd. Sous Linux, il ne se lit qu'avec Studio. [Blackmagic, formats et codecs](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf) Le tableau par système est dans [choisir son matériel](/montage/choisir-son-materiel).
 
 ![Quel remède selon l'endroit qui saccade](diagram:playback-diagnosis)
 

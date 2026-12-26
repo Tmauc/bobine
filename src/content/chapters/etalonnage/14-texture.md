@@ -35,7 +35,7 @@ Le **grain** (*film grain*) ajoute une matière fine et mouvante, qui casse l'as
 Les curseurs clés (dans `Film Grain`, `Film Look Creator` ou le plugin payant Dehancer) :
 
 - **Preset / taille** : les préréglages s'inspirent de formats de pellicule. Plus le format est petit, plus le grain se voit.
-- **Quantité (*Amount*) et saturation (*Saturation*)** : commence bas (dans les démos de Chloé, `Amount` entre `0.125` et `0.300` et `Saturation` à `0.300`, à doser à taille réelle, pas en vignette). [Chloé 10:14](https://youtu.be/VCj_XEcEQWQ?t=614) [Chloé 12:05](https://youtu.be/NaqraebIQFU?t=725)
+- **Quantité (*Amount*) et saturation** : commence bas (dans les démos de Chloé, `Amount` entre `0.125` et `0.300` et `Saturation` à `0.300`, à doser à taille réelle, pas en vignette). [Chloé 10:14](https://youtu.be/VCj_XEcEQWQ?t=614) [Chloé 12:05](https://youtu.be/NaqraebIQFU?t=725)
 
 `Film Grain` et `Film Look Creator` demandent Studio. Les réglages, et la méthode gratuite avec une vidéo de grain, sont dans [halation et grain](/etalonnage/halation-et-grain).
 

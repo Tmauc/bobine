@@ -42,7 +42,7 @@ Jack déconseille de monter dans l'ordre du tournage par défaut : choisis d'abo
 - **Retour en arrière** (flashback) : expliquer au moment où l'information devient utile. Une phrase de liaison permet même de le couper en deux. [Jack 24:00](https://youtu.be/94zpDVGey-c?t=1440)
 - **Quand garder la chronologie** : l'ordre des événements crée déjà la tension, ou le public risque de se perdre.
 
-### Ellipse (ellipsis)
+### Ellipse
 Sauter ce que le spectateur peut deviner. Ce que tu ne montres pas travaille aussi. [Jack 0:40](https://youtu.be/YDOmFWMfZ4E?t=40)
 
 ### Rétention d'information

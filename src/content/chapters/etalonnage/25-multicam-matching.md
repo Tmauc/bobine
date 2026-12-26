@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Tu vas faire passer trois caméras différentes de l'une à l'autre sans que le spectateur le remarque. Il te faut déjà savoir utiliser un plan de référence et le volet de comparaison : ces gestes sont dans [raccorder les plans](/etalonnage/raccorder-les-plans).
 
-Prenons la répétition d'un spectacle de danse. Une caméra cinéma en plan large, un hybride sur les visages, une petite caméra d'action au sol.
+Une répétition de danse, trois appareils. Une caméra cinéma en plan large, un hybride sur les visages, une petite caméra d'action au sol.
 
 ![Trois caméras, un espace commun, un raccord plan par plan, un look partagé](diagram:multicam-funnel)
 

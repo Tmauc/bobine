@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Avant de payer, vérifie si ta machine suffit et quelle pièce te freine. Ce chapitre te donne les questions, les calculs et un essai à faire en magasin. Il ne cite aucun modèle : ils vieillissent en quelques mois, tes critères non. Ce site ne touche rien sur un achat.
 
-Imaginons Sami, qui filme au téléphone en H.265 et à l'hybride en H.264, monte sur un portable sous Windows, et songe à tout remplacer.
+Le cas qui revient souvent : des rushs de téléphone en H.265, d'autres en H.264, un portable sous Windows qui peine, et l'envie de tout remplacer. Suivons-le jusqu'au bout.
 
 ![Le trajet d'une image dans la machine, et la pièce qui peut la freiner à chaque étape](diagram:hardware-path)
 
@@ -43,7 +43,7 @@ Téléphones, hybrides et drones enregistrent surtout ces formats compressés. I
 | Windows | Seulement les formats que Windows lit lui-même : 8 bits en H.264, 8 ou 10 bits en H.265 | Plus de profils et accélération |
 | Linux | Pas de lecture | Lecture, accélérée sur carte NVIDIA |
 
-Chez Sami, c'est peut-être là que ça bloque. Avant de changer d'ordinateur : ses fichiers sont-ils en 10 bits en H.264 ? Un plan ne s'importe-t-il pas, ou reste-t-il sans image ? Alors la machine n'est pas en cause. Deux sorties : convertir les rushs, ou passer à Studio.
+Avant de changer d'ordinateur, vérifie ce point : tes fichiers sont-ils en 10 bits en H.264 ? Un plan ne s'importe-t-il pas, ou reste-t-il sans image ? Alors la machine n'est pas en cause. Deux sorties : convertir les rushs, ou passer à Studio.
 
 Pour connaître le codec d'un rush, sélectionne-le sur la page Media : l'en-tête de l'éditeur de métadonnées l'affiche avec la résolution et la cadence. [Manuel Resolve 21, p. 365](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Pour savoir s'il est en 8 ou en 10 bits, regarde le réglage d'enregistrement de ton appareil.
 

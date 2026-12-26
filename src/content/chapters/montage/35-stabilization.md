@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Tu vas calmer un plan à main levée en perdant le moins de cadre possible, sans bords noirs ni décor qui gondole.
 
-Prenons deux plans d'une randonnée. Le premier suit un ami sur un sentier en marchant. Le second est un panneau, filmé à l'arrêt, les mains un peu tremblantes. Ils ne demandent pas le même réglage.
+Deux plans d'une même randonnée vont servir de test. Le premier suit un ami sur un sentier en marchant. Le second est un panneau, filmé à l'arrêt, les mains un peu tremblantes. Ils ne demandent pas le même réglage.
 
 ![La stabilisation échange du cadre contre du calme](diagram:stabilizer-crop)
 

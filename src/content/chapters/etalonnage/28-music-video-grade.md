@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Un clip supporte des ambiances franches. Tu vas en donner une à chaque partie de la chanson, en gardant l'artiste reconnaissable dans toutes.
 
-Prenons un morceau de trois minutes, environ cent vingt plans, deux décors, une chanteuse. Un couloir de nuit pour les couplets, un toit au soir pour les refrains.
+Le clip de ce chapitre dure trois minutes : environ cent vingt plans, deux décors, une chanteuse. Un couloir de nuit pour les couplets, un toit au soir pour les refrains.
 
 ## Ce que tu reçois
 

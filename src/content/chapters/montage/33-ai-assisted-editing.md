@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Un assistant IA peut prendre les tâches longues et mécaniques d'un montage. À toi de relire ce qu'il a fait et de garder les choix qui font le film. Ce chapitre te dit quoi lui confier, comment le demander et où il se trompe.
 
-Imaginons un reportage chez un maraîcher. Six heures d'images, trois heures de micro, un client qui veut quatre minutes.
+Un reportage chez un maraîcher : six heures d'images, trois heures de micro, un client qui veut quatre minutes.
 
 ![Tu demandes, l'assistant exécute, tu vérifies](diagram:assistant-loop)
 

@@ -63,7 +63,7 @@ Avec beaucoup de rushs, monte d'abord uniquement les 3.
 
 **D'un projet à l'autre** : Loris garde ses éléments récurrents dans le dossier **Master** des **Power Bins**, partagé entre les projets [Loris 2:05](https://youtu.be/CdvfWQWmd_4?t=125), enregistre ses réglages de projet en préréglages [Loris 4:11](https://youtu.be/CdvfWQWmd_4?t=251) et duplique une timeline modèle [Loris 6:12](https://youtu.be/CdvfWQWmd_4?t=372).
 
-## Monter en pancake (pancake editing)
+## Monter en pancake
 
 ![Montage en pancake : la réserve au-dessus, le montage en dessous](diagram:pancake)
 

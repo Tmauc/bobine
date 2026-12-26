@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 D'un long entretien, tu vas tirer un film court où la personne parle clairement, sans lui faire dire autre chose que ce qu'elle a voulu dire. L'ordre ne change pas : d'abord les mots, ensuite les images.
 
-Imaginons Nora, qui fabrique des guitares. Tu as 40 minutes d'entretien, deux caméras, un micro-cravate, et tu veux un film de 3 minutes.
+Nora fabrique des guitares. Tu as 40 minutes d'entretien avec elle, deux caméras, un micro-cravate, et il te faut un film de 3 minutes.
 
 ![Une voix continue, et trois façons de cacher les coupes](diagram:interview-cuts)
 

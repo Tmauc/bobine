@@ -25,7 +25,7 @@ Les **corrections locales** (*secondaries*, ou secondaires) modifient une zone p
 
 ## Qualifier (sélecteur HSL)
 
-Le **Qualifier** génère un masque à partir de la teinte (*Hue*), de la saturation (*Saturation*) et de la luminance (*Luminance*).
+Le **Qualifier** génère un masque à partir de la teinte (*Hue*), de la saturation et de la luminance.
 1. Page **Color**, crée un nœud série (`Alt + S` / `Option + S`).
 2. Palette **Qualifier** > mode **HSL**, clique la zone avec la pipette.
 3. Active aussitôt le mode **Highlight** (`Maj + H`) pour voir réellement ce que tu sélectionnes [Chloé 7:20](https://youtu.be/_NHOm_4Zgtc?t=440).

@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Un calcul de dix secondes te dit si ton ralenti sera propre. Ensuite, tu construiras une rampe qui freine sur le bon geste, et tu sauras quoi changer quand l'image se déforme.
 
-Prenons un vélo qui traverse une flaque. Le plan dure 4 secondes, filmé à 50 images par seconde, dans une timeline à 25 images par seconde. On veut arriver vite, ralentir sur la gerbe d'eau, repartir.
+Un vélo traverse une flaque. Le plan dure 4 secondes, filmé à 50 images par seconde, dans une timeline à 25 images par seconde. On veut arriver vite, ralentir sur la gerbe d'eau, repartir.
 
 ![Les images de la timeline à 100, 50 et 25 %, à partir d'un fichier filmé à 50 images par seconde](diagram:slowmo-frames)
 

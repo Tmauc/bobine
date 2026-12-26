@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Une correction doit suivre le sujet, et un fond vert disparaître sans bords qui grésillent. Tu vas apprendre les deux, avec les remèdes quand le suivi décroche.
 
-Prenons une courte présentation sur fond vert, puis un plan de rue où le visage passe à l'ombre et où la veste doit changer de couleur.
+Deux plans pour ce chapitre : une courte présentation sur fond vert, puis un plan de rue où le visage passe à l'ombre et où la veste doit changer de couleur.
 
 ## Ce que tu reçois, et l'ordre
 

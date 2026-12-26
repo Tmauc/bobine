@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Un téléphone filme en SDR, en HDR ou en Log, et chacun se traite autrement. Tu vas reconnaître ce que le tien a enregistré, le convertir, puis calmer l'aspect trop net qui trahit l'appareil.
 
-Prenons une balade au marché filmée sur iPhone, avec des plans dans les trois profils. Sur Android, les noms changent, la logique reste.
+L'exemple est une balade au marché filmée sur iPhone, avec des plans dans les trois profils. Sur Android, les noms changent, la logique reste.
 
 ## Trois profils, trois libertés
 

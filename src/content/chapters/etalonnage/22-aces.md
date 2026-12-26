@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 **ACES** (*Academy Color Encoding System*) est un système de couleur publié par l'Académie des Oscars. [Académie, documentation](https://docs.acescentral.com/) Son but : une image interprétée de la même façon d'une station et d'un logiciel à l'autre. [Chloé 0:00](https://youtu.be/O36mhnZLAsw?t=0) Tu vas voir si ton projet en a besoin, le régler, puis envoyer un plan aux effets visuels sans que les couleurs changent en route.
 
-Prenons un court métrage de science-fiction. Une scène sous des néons, et un hologramme qu'une autre personne ajoute dans un autre logiciel.
+ACES se justifie quand plusieurs personnes touchent aux images. Par exemple, un court métrage de science-fiction : une scène sous des néons, et un hologramme qu'une autre personne ajoute dans un autre logiciel.
 
 ## Trois étapes, toujours les mêmes
 

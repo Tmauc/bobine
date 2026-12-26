@@ -65,7 +65,7 @@ L'unité de l'exposition. Un diaph de plus double la lumière. Passer de f/2.8 �
 L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.
 
 - **Histogramme** : la répartition des tons, noirs à gauche, blancs à droite. Un pic collé au bord droit signale des hautes lumières perdues.
-- **Zébra** (zebra) : des hachures sur les zones au-dessus d'un seuil. Règle-le près de 100 % pour repérer ce qui brûle.
+- **Zébra** : des hachures sur les zones au-dessus d'un seuil. Règle-le près de 100 % pour repérer ce qui brûle.
 - **Forme d'onde** (waveform) : la luminosité de l'image de gauche à droite. L'outil le plus fiable, sur la caméra comme au montage.
 - **Fausses couleurs** (false color) : chaque niveau d'exposition a sa couleur.
 - **Focus peaking** : un liseré coloré sur ce qui est net.

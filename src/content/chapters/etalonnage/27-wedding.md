@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Trois cents plans, dix lumières, une robe blanche. Tu vas organiser ton travail pour que la journée se suive d'un bout à l'autre, sans régler trois cents fois la même chose.
 
-Prenons un film de vingt minutes, tourné avec deux hybrides en Log et un drone.
+Ici, le film dure vingt minutes. Il a été tourné avec deux hybrides en Log et un drone.
 
 ## Ce que tu reçois
 

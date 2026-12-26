@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Trente secondes suffisent pour dire ce qu'on vend, pourquoi, et quoi faire ensuite. Tu vas monter ce film, le faire valider, puis en tirer des versions de 15 et 6 secondes.
 
-Prenons une gourde qui garde l'eau froide toute la journée. Tu l'as filmée sur une table, avec quelques plans d'une randonneuse.
+Le produit de ce chapitre est une gourde. Tu l'as filmée sur une table, avec quelques plans d'une randonneuse. Une seule promesse : l'eau reste froide toute la journée.
 
 ![Un film de 30 secondes, puis ses versions de 15 et 6 secondes](diagram:commercial-cutdowns)
 

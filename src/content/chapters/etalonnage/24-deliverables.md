@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 Chaque destination attend son fichier, avec sa propre image, son niveau sonore et ses sous-titres. Tu vas les préparer un par un. **Si le destinataire a une fiche technique, suis-la avant ce chapitre.** Demande-la avant de commencer, pas la veille.
 
-Prenons un court métrage de six minutes. Il part sur YouTube, chez la personne qui l'a commandé, et dans un festival.
+Un même court métrage de six minutes part à trois endroits : sur YouTube, chez la personne qui l'a commandé, et dans un festival. Il lui faut trois fichiers.
 
 ![Un master, un export par destination](diagram:delivery-map)
 

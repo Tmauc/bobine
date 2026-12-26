@@ -21,7 +21,7 @@ Les **outils de mesure** (*scopes*) affichent la luminosité et la couleur réel
 | **Forme d'onde** (*waveform*) | Luminosité de gauche à droite, graduée de `0 à 1023` (10 bits) par défaut | Contrôler l'exposition, les noirs, les blancs et les canaux superposés |
 | **Parade RVB** (*RGB parade*) | Trois formes d'onde séparées : rouge, vert, bleu [Chloé 10:00](https://youtu.be/K96rqXEQfjs?t=600) | Repérer une dominante colorée dans les ombres ou hautes lumières |
 | **Vecteurscope** (*vectorscope*) | Teinte (angle) et saturation (distance du centre) | Vérifier la carnation [Chloé 11:00](https://youtu.be/YyjhW5eXYa8?t=660), l'harmonie [Chloé 1:40](https://youtu.be/vvzI6IIMD0g?t=100) et la saturation [Chloé 12:00](https://youtu.be/K96rqXEQfjs?t=720) |
-| **Histogramme** (*histogram*) | Répartition globale des pixels du noir au blanc | Repérer vite un signal comprimé ou écrêté |
+| **Histogramme** | Répartition globale des pixels du noir au blanc | Repérer vite un signal comprimé ou écrêté |
 
 Chloé préfère la forme d'onde, surtout pour débuter, parce qu'elle conserve la géographie horizontale de l'image : un élément à gauche du cadre apparaît à gauche du graphe [Chloé 10:20](https://youtu.be/K96rqXEQfjs?t=620). Elle utilise aussi la forme d'onde sur une rampe de gris (*grayscale*) pour comprendre ce qu'un effet modifie dans les canaux RVB [Chloé 1:00](https://youtu.be/qRpT-H46eYQ?t=60).
 

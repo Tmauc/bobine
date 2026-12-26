@@ -19,6 +19,9 @@ export function llmsIndex() {
     `> Montage et étalonnage avec DaVinci Resolve, en français. Chaque page de contenu existe en Markdown : ajoute .md à son adresse.`,
     `Base URL: ${absolute("/")}`,
     NOTICE,
+    section("Partir d'un objectif", [
+      `- ${link("Parcours", "/parcours")}: des chapitres dans l'ordre et un exercice final`,
+    ]),
     section("Monter une vidéo", [
       `- ${link("Guide montage", "/montage")}: du tournage à l'export, un chapitre par étape`,
     ]),

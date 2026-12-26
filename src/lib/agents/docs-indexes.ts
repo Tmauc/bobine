@@ -26,6 +26,7 @@ export function indexDocs(library: Library, entries: Doc[]): Doc[] {
       `- ${link(effect.name, "/effets/" + effect.slug)} (${effect.nameEn}, ${effect.type}, difficulté ${String(effect.difficulty)}, ${effect.studioOnly ? "Studio" : "gratuit"})`,
   );
   const sections = [
+    link("Parcours", "/parcours"),
     link("Guide montage", "/montage"),
     link("Guide étalonnage", "/etalonnage"),
     link("Dépannage", "/depannage"),

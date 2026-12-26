@@ -1,6 +1,7 @@
 ---
 title: "Texture"
-description: "La texture regroupe tout ce qui retire l'aspect plat, sec ou « plastique » d'une image numérique : grain, halation, diffusion, netteté et réduction de bruit. Elle vient en bout…"
+seoTitle: "Grain, halation et diffusion dans DaVinci Resolve"
+description: "Réduction de bruit, grain pellicule, halation, Bloom, diffusion et netteté, pour retirer l'aspect plastique d'une image."
 slug: "texture"
 guide: "grading"
 track: "Créer un look"

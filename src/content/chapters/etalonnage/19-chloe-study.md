@@ -1,6 +1,7 @@
 ---
 title: "Étude : comment Chloé travaille"
-description: "Cette synthèse regroupe ce que les vidéos analysées, les transcriptions et les sources publiques confirment sur la méthode de Chloé Tavel (Frenchie Color). Aucune donnée privée…"
+seoTitle: "Chloé Tavel : sa méthode d'étalonnage analysée"
+description: "Le parcours public de Chloé Tavel (Frenchie Color), son arbre type, ses principes et trois vidéos à voir en premier."
 slug: "etude-comment-chloe-travaille"
 guide: "grading"
 track: "Progresser"

@@ -1,6 +1,7 @@
 ---
 title: "L'écran et la pièce"
-description: "Étalonner sur un écran mal réglé revient à mixer un morceau avec un casque défectueux : tes corrections compensent ton écran au lieu de corriger l'image. Avant d'acheter des…"
+seoTitle: "Écran et pièce pour étalonner : calibrage et repères"
+description: "Les repères SDR, une pièce simple à aménager, la sonde de calibrage, la sortie vidéo dédiée et les budgets réalistes."
 slug: "l-ecran-et-la-piece"
 guide: "grading"
 track: "Comprendre"

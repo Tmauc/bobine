@@ -1,6 +1,7 @@
 ---
 title: "Couverture d'une scène"
-description: "La couverture (coverage) est l'ensemble des plans qui permettent de monter une scène sans trou. On ne sauve pas au montage un plan qui n'existe pas."
+seoTitle: "Quels plans tourner pour monter une scène"
+description: "La recette des cinq plans, les plans qui sauvent un montage et des listes prêtes à l'emploi pour ne rien oublier au tournage."
 slug: "couverture-d-une-scene"
 guide: "editing"
 track: "Tourner"

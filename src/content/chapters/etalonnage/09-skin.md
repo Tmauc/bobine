@@ -1,6 +1,7 @@
 ---
 title: "La peau"
-description: "L'œil humain pardonne un ciel un peu trop bleu ou un mur verdâtre. Il ne pardonne pas un visage malade. Une peau juste commence toujours par une bonne balance des blancs et des…"
+seoTitle: "Étalonner la peau : un teint naturel dans Resolve"
+description: "Lis la ligne de peau, évite le piège orange, respecte la diversité des carnations et corrige un visage sans le découper."
 slug: "la-peau"
 guide: "grading"
 track: "Sculpter"

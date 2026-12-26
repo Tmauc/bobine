@@ -1,6 +1,7 @@
 ---
 title: "Exposition et réglages caméra"
-description: "L'exposition est la quantité de lumière enregistrée. Trois réglages la contrôlent, et chacun change aussi l'aspect de l'image. En vidéo, l'un des trois est presque verrouillé :…"
+seoTitle: "Réglages vidéo : exposition, ISO, vitesse, cadence"
+description: "Règle l'exposition, la cadence d'images et la couleur avant de tourner, et mesure avec la caméra au lieu de deviner."
 slug: "exposition-et-reglages-camera"
 guide: "editing"
 track: "Tourner"

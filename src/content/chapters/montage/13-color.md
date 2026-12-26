@@ -1,6 +1,7 @@
 ---
 title: "La couleur"
-description: "Deux étapes distinctes : la correction (color correction) rend les plans justes et cohérents, l'étalonnage créatif (color grading, look) leur donne une ambiance. Toujours dans…"
+seoTitle: "Correction couleur pour débutant dans DaVinci Resolve"
+description: "La chaîne de nœuds, les outils de mesure, cinq gestes pour corriger un plan, le raccord entre plans et l'export des couleurs."
 slug: "la-couleur"
 guide: "editing"
 track: "Façonner"

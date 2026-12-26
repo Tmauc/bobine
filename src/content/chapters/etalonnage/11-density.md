@@ -1,6 +1,7 @@
 ---
 title: "Densité et saturation soustractive"
-description: "Si tu pousses le curseur Saturation classique et que l'image devient criarde et plate, c'est normal. Tu utilises une saturation additive. Pour retrouver des couleurs profondes…"
+seoTitle: "Saturation soustractive et densité dans Resolve"
+description: "Saturation additive ou soustractive : cinq méthodes dans Resolve pour des couleurs denses, avec leurs limites."
 slug: "densite-et-saturation-soustractive"
 guide: "grading"
 track: "Sculpter"

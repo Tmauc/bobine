@@ -1,6 +1,7 @@
 ---
 title: "Gérer les couleurs"
-description: "La gestion des couleurs (color management) traduit ce que ta caméra a enregistré vers l'espace de ton écran de livraison. Ne commence jamais à étalonner un rush Log directement…"
+seoTitle: "Color management Resolve : RCM, CST ou ACES"
+description: "Trois méthodes pour convertir un rush Log vers ton écran de livraison, avec les pièges fréquents et le cas de macOS."
 slug: "gerer-les-couleurs"
 guide: "grading"
 track: "Comprendre"

@@ -1,5 +1,6 @@
 ---
 title: "Construire l'histoire"
+seoTitle: "Raconter une histoire au montage : la structure"
 description: "Problème, tension, résolution : les outils pour construire une histoire qui tient, même en trente secondes."
 slug: "construire-l-histoire"
 guide: "editing"

@@ -1,6 +1,7 @@
 ---
 title: "Construire un look"
-description: "Un look (look development) donne une direction artistique cohérente à toute une scène. Il se construit toujours après la correction primaire et la conversion d'entrée, en…"
+seoTitle: "Créer un look cinéma dans DaVinci Resolve"
+description: "Pars d'une référence, règle contraste et densité, puis dose split tone, LUT créatives et Film Look Creator."
 slug: "construire-un-look"
 guide: "grading"
 track: "Créer un look"

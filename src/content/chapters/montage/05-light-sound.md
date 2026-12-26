@@ -1,5 +1,6 @@
 ---
 title: "Lumière et prise de son"
+seoTitle: "Éclairage trois points et prise de son en vidéo"
 description: "Lis la lumière avant d'allumer quoi que ce soit, puis enregistre un son propre : micro près de la bouche, ambiance du lieu et copies de tes fichiers."
 slug: "lumiere-et-prise-de-son"
 guide: "editing"

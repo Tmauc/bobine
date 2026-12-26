@@ -1,6 +1,7 @@
 ---
 title: "Transitions, mouvement et effets"
-description: "Une transition doit dire quelque chose : le temps passe, l'idée continue, l'énergie monte. Sinon, garde la coupe franche."
+seoTitle: "Transitions vidéo : lesquelles utiliser, et quand"
+description: "Les transitions du tournage et du montage, le recadrage, la vitesse, et comment savoir quand garder la coupe franche."
 slug: "transitions-mouvement-et-effets"
 guide: "editing"
 track: "Façonner"

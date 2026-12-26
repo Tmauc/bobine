@@ -1,6 +1,7 @@
 ---
 title: "S'entraîner"
-description: "On apprend en faisant et en publiant. Chaque exercice isole une compétence, fais-les courts et termine-les. Ils sont de ma composition, à partir des principes du book."
+seoTitle: "Exercices de montage vidéo sur six semaines"
+description: "Des exercices courts qui isolent une compétence chacun, l'analyse d'une vidéo que tu aimes et un programme de six semaines."
 slug: "s-entrainer"
 guide: "editing"
 track: "Progresser"

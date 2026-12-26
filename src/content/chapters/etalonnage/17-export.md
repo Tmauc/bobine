@@ -1,6 +1,7 @@
 ---
 title: "Exporter sans mauvaise surprise"
-description: "Un export réussi reproduit l'image validée dans DaVinci Resolve sur l'écran du spectateur. Sur Mac, le lecteur QuickTime affiche souvent des ombres trop claires ou trop…"
+seoTitle: "Couleurs délavées à l'export sur Mac : que régler"
+description: "Pourquoi macOS décale l'image, Rec.709-A ou Rec.709 (Scene), les réglages pas à pas et le contrôle avant envoi."
 slug: "exporter-sans-mauvaise-surprise"
 guide: "grading"
 track: "Progresser"

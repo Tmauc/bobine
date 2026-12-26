@@ -1,6 +1,7 @@
 ---
 title: "Lire les scopes"
-description: "Les outils de mesure (scopes) affichent objectivement les niveaux de luminosité et de couleur d'une image. Ils ne remplacent pas un écran calibré, que Chloé juge toujours…"
+seoTitle: "Lire les scopes : waveform, parade, vecteurscope"
+description: "Les quatre scopes essentiels, leurs réglages dans Resolve, des repères utiles et ce qu'ils ne peuvent pas juger."
 slug: "lire-les-scopes"
 guide: "grading"
 track: "Corriger"

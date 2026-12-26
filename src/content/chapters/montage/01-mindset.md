@@ -1,6 +1,7 @@
 ---
 title: "Penser comme un monteur"
-description: "Un montage n'est pas une suite de belles images. C'est une suite de décisions qui font ressentir quelque chose à quelqu'un. Ce chapitre donne les questions à se poser avant de…"
+seoTitle: "Apprendre à penser comme un monteur vidéo"
+description: "Quatre décisions à prendre avant de couper, les principes qui tranchent les hésitations et une méthode de montage par passes."
 slug: "penser-comme-un-monteur"
 guide: "editing"
 track: "Tourner"

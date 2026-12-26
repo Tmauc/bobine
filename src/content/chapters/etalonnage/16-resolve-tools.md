@@ -1,6 +1,7 @@
 ---
 title: "Les outils couleur de Resolve"
-description: "Bien connaître l'outil disponible dans ta licence, ses nouveautés et ses raccourcis fait gagner des heures sur chaque montage."
+seoTitle: "Resolve gratuit ou Studio : les outils couleur"
+description: "Ce que la page Color offre en version gratuite et en Studio, les nouveautés, les raccourcis et les pupitres de commande."
 slug: "les-outils-couleur-de-resolve"
 guide: "grading"
 track: "Créer un look"

@@ -1,6 +1,7 @@
 ---
 title: "L'ouverture"
-description: "L'ouverture (hook, cold open) doit tenir la promesse du titre et donner une raison de rester. On la monte en dernier, quand on connaît les meilleurs moments."
+seoTitle: "Accroche vidéo : réussir le début et le hook"
+description: "Ce qu'une ouverture doit contenir, cinq modèles, la voix et l'image décalées et un contrôle avant de publier."
 slug: "l-ouverture"
 guide: "editing"
 track: "Raconter"

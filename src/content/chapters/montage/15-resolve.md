@@ -1,5 +1,6 @@
 ---
 title: "Recettes DaVinci Resolve"
+seoTitle: "DaVinci Resolve : recettes de montage pour débuter"
 description: "Les pages de Resolve, ce qui est gratuit ou réservé à Studio, les raccourcis de départ et des gestes courants."
 slug: "recettes-davinci-resolve"
 guide: "editing"

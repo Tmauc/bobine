@@ -1,6 +1,7 @@
 ---
 title: "Boîte à outils"
-description: "Trié selon l'utilité. Les outils viennent de Jack et de la sélection Tools, je ne les ai pas essayés. Prix, licences et gratuité peuvent avoir changé."
+seoTitle: "Outils utiles autour du montage vidéo"
+description: "La boîte à outils du monteur, triée par utilité : à garder sous la main, utile parfois, et ce que tu peux ignorer."
 slug: "boite-a-outils"
 guide: "editing"
 track: "Progresser"

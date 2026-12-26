@@ -1,6 +1,7 @@
 ---
 title: "La correction primaire"
-description: "La correction primaire (primary correction) agit sur l'ensemble de l'image pour équilibrer l'exposition, la balance des blancs, le contraste et la saturation. Chloé conseille…"
+seoTitle: "Correction primaire et balance des blancs dans Resolve"
+description: "Les palettes primaires, l'exposition, le contraste, trois méthodes de balance des blancs, la saturation et les courbes."
 slug: "la-correction-primaire"
 guide: "grading"
 track: "Corriger"

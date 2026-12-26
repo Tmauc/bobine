@@ -1,6 +1,7 @@
 ---
 title: "Voir comme un étalonneur"
-description: "La technique s'apprend vite. Ce qui sépare un étalonnage crédible d'une image trafiquée, c'est ton regard et ton jugement. Chloé rappelle que l'étalonnage dépasse largement la…"
+seoTitle: "Étalonnage vidéo pour débutant : par où commencer"
+description: "Pars d'une intention, suis toujours le même ordre, méfie-toi de ton œil qui s'adapte et travaille avec des références."
 slug: "voir-comme-un-etalonneur"
 guide: "grading"
 track: "Comprendre"

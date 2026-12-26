@@ -1,6 +1,7 @@
 ---
 title: "Construire un arbre de nœuds"
-description: "Contrairement aux logiciels en calques empilés, DaVinci Resolve traite l'image en flux continu (node-based) : chaque nœud modifie le signal reçu et le transmet en cascade au…"
+seoTitle: "Nœuds DaVinci Resolve : construire son arbre"
+description: "Pourquoi séparer tes réglages, les types de nœuds, les groupes et la timeline, et un arbre type détaillé nœud par nœud."
 slug: "construire-un-arbre-de-noeuds"
 guide: "grading"
 track: "Corriger"

@@ -1,6 +1,7 @@
 ---
 title: "Looks décortiqués"
-description: "Analyser des films réels aide à comprendre pourquoi une image fonctionne, et surtout à traduire une direction photo en gestes concrets. Les recettes ci-dessous adaptent les…"
+seoTitle: "Looks de films analysés : nuit, horreur, pellicule"
+description: "Cinq images de films et de séries décortiquées, de la nuit bleutée de Nosferatu à Challengers, traduites en gestes dans Resolve."
 slug: "looks-decortiques"
 guide: "grading"
 track: "Créer un look"

@@ -1,6 +1,7 @@
 ---
 title: "La voix off et la parole"
-description: "La voix off (voice-over, VO) relie les scènes et donne accès aux pensées. Elle ajoute à l'image, elle ne la décrit pas."
+seoTitle: "Voix off : écrire, enregistrer et monter"
+description: "Écris une voix off qui ajoute à l'image, fais-la dialoguer avec le terrain, enregistre-la et traite le son."
 slug: "la-voix-off-et-la-parole"
 guide: "editing"
 track: "Raconter"

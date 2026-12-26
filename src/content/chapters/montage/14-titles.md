@@ -1,6 +1,7 @@
 ---
 title: "Textes et habillage"
-description: "L'habillage (graphics, motion design) comprend titres, sous-titres, cartes, bandeaux et animations. Il doit se lire en une fois."
+seoTitle: "Titres et sous-titres lisibles en montage vidéo"
+description: "Des titres, sous-titres et bandeaux qui se lisent en une fois : lisibilité, petite charte graphique et animations sobres."
 slug: "textes-et-habillage"
 guide: "editing"
 track: "Façonner"

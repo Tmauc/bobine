@@ -1,6 +1,7 @@
 ---
 title: "Cadre et composition"
-description: "Le cadre décide de ce que le spectateur sait et de la distance à laquelle il se tient. Une grande partie de ce chapitre est du vocabulaire classique de cinéma, les exemples de…"
+seoTitle: "Valeurs de plan, angles et composition en vidéo"
+description: "Valeurs de plan, angles, composition, focales, mouvements de caméra et règle des 180 degrés, pour cadrer en pensant au montage."
 slug: "cadre-et-composition"
 guide: "editing"
 track: "Tourner"

@@ -1,6 +1,7 @@
 ---
 title: "Harmonies de couleurs"
-description: "L'harmonie des couleurs (color harmony) consiste à organiser les teintes selon la roue chromatique (color wheel) pour obtenir un ensemble lisible et plaisant. Quand le…"
+seoTitle: "Teal and orange et harmonies de couleurs"
+description: "La roue chromatique, quatre schémas d'harmonie, le split tone et un teal and orange qui respecte la peau."
 slug: "harmonies-de-couleurs"
 guide: "grading"
 track: "Sculpter"

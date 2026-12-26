@@ -1,6 +1,7 @@
 ---
 title: "Étude : comment Jack monte vraiment"
-description: "Ce chapitre sépare ce que Jack l'Éditeur enseigne de ce qu'on voit dans ses propres vidéos. Les deux sont utiles."
+seoTitle: "Jack l'Éditeur : analyse de sa façon de monter"
+description: "Ce que Jack l'Éditeur enseigne, ce qu'on voit dans ses vidéos, son rythme mesuré, ses gestes récurrents et trois vidéos à voir."
 slug: "etude-comment-jack-monte-vraiment"
 guide: "editing"
 track: "Progresser"

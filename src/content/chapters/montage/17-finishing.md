@@ -1,5 +1,6 @@
 ---
 title: "Finitions, export et erreurs"
+seoTitle: "Export YouTube et erreurs de montage à éviter"
 description: "Relis ton montage comme un spectateur, exporte pour YouTube avec les bons réglages et repère les erreurs d'un montage pressé."
 slug: "finitions-export-et-erreurs"
 guide: "editing"

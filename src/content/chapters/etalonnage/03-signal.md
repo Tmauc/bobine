@@ -1,6 +1,7 @@
 ---
 title: "Comprendre l'image enregistrée"
-description: "Avant de pousser un curseur, tu dois savoir ce que contient réellement ton fichier. Un rush RAW de cinéma, un fichier Log 10 bits et un MP4 de téléphone 8 bits ne réagissent…"
+seoTitle: "Log, 8 ou 10 bits, codecs : comprendre son image"
+description: "Profil Log, plage dynamique, profondeur de bits, gamut, gamma et codecs : sache ce que contient ton fichier avant d'étalonner."
 slug: "comprendre-l-image-enregistree"
 guide: "grading"
 track: "Comprendre"

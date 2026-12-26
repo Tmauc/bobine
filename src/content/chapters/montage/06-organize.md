@@ -1,6 +1,7 @@
 ---
 title: "Organiser et dérusher"
-description: "Le dérushage (culling, logging) consiste à regarder toute la matière, jeter l'inutile et marquer le reste. C'est la passe la moins amusante et celle qui fait gagner le plus de…"
+seoTitle: "Dérushage : trier et organiser ses rushs"
+description: "Range tes fichiers, dérushe avec méthode, monte en pancake, organise les pistes et synchronise le son avant de monter."
 slug: "organiser-et-derusher"
 guide: "editing"
 track: "Raconter"

@@ -1,6 +1,7 @@
 ---
 title: "Les corrections locales"
-description: "Les corrections locales (secondaries) modifient une zone précise de l'image : visage, ciel, vêtement, arrière-plan. Elles affinent une bonne correction primaire."
+seoTitle: "Power Window, qualifier et Magic Mask dans Resolve"
+description: "Isole un visage, un ciel ou un vêtement avec le qualifier, les Power Windows, le tracking, Magic Mask et Color Warper."
 slug: "les-corrections-locales"
 guide: "grading"
 track: "Sculpter"

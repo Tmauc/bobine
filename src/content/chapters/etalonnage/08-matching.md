@@ -1,6 +1,7 @@
 ---
 title: "Raccorder les plans"
-description: "Le raccord de plans (shot matching) rend une séquence cohérente au montage : deux plans qui se suivent ne doivent pas changer brutalement de luminosité, de température ou de…"
+seoTitle: "Raccorder les couleurs entre deux plans"
+description: "Compare les plans dans Resolve, raccorde une scène pas à pas, décline avec les groupes et ColorTrace."
 slug: "raccorder-les-plans"
 guide: "grading"
 track: "Corriger"

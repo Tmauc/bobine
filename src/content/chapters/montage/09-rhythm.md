@@ -1,6 +1,7 @@
 ---
 title: "Le rythme"
-description: "Le rythme n'est pas la vitesse. C'est l'alternance entre tension et repos. Jack conseille d'écouter la timeline sans la regarder : on entend tout de suite où elle s'essouffle."
+seoTitle: "Rythme au montage : combien de temps garder un plan"
+description: "Choisis la durée de tes plans, varie sans agiter, repère un ventre mou et fais une passe de rythme complète."
 slug: "le-rythme"
 guide: "editing"
 track: "Raconter"

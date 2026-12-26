@@ -1,6 +1,7 @@
 ---
 title: "S'entraîner"
-description: "Regarder des tutoriels ne forme pas l'œil. Ce chapitre propose dix exercices progressifs et un programme de six semaines construits à partir des gestes vérifiés chez Chloé.…"
+seoTitle: "Exercices d'étalonnage sur six semaines"
+description: "Dix exercices progressifs, un programme de six semaines et des critères de réussite pour former ton œil."
 slug: "s-entrainer"
 guide: "grading"
 track: "Progresser"

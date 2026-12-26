@@ -1,6 +1,7 @@
 ---
 title: "Musique et sound design"
-description: "Pour Jack, la musique est « la moitié du job »."
+seoTitle: "Musique et sound design au montage vidéo"
+description: "Choisis et monte la musique, superpose les couches du son, mixe et vérifie les droits avant de publier."
 slug: "musique-et-sound-design"
 guide: "editing"
 track: "Façonner"

@@ -67,6 +67,12 @@
   color: var(--muted);
 }
 
+.features-fold > summary {
+  margin: 0 var(--gut) var(--sp-7);
+}
+.features-fold[open] > summary {
+  margin-bottom: var(--sp-3);
+}
 #feature-filters input[type="search"] {
   position: static;
   width: 100%;

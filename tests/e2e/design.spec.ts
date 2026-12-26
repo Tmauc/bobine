@@ -1,10 +1,20 @@
 import AxeBuilder from "@axe-core/playwright";
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 
+/** The function table starts folded on phones only. */
+async function unfold(page: Page) {
+  const fold = page.locator("#feature-details");
+  await expect(fold).toHaveAttribute("data-ready", "");
+  const phone = (page.viewportSize()?.width ?? 0) < 960;
+  await expect(fold).toHaveJSProperty("open", !phone);
+  if (phone) await fold.locator("summary").click();
+}
+
 for (const route of [
   "/labo",
+  "/parcours",
   "/recherche?q=fondu",
   "/effets/coupe-en-j",
   "/gratuit-ou-studio",
@@ -99,6 +109,7 @@ test("filters the Studio table from the keyboard and redirects the old address",
 }) => {
   await page.goto("/agents/fonctions-resolve");
   await expect(page).toHaveURL(/\/gratuit-ou-studio$/);
+  await unfold(page);
   await page.getByRole("searchbox", { name: /Chercher une fonction/ }).fill("magic mask");
   await expect(page.locator("#feature-count")).toHaveText("1 fonction");
   await page.getByRole("button", { name: "Réinitialiser" }).press("Enter");
@@ -127,6 +138,7 @@ test("keeps route progress only once ticked, and clears it", async ({ page }) =>
 
 test("keeps keyboard focus below the sticky filters of the Studio table", async ({ page }) => {
   await page.goto("/gratuit-ou-studio");
+  await unfold(page);
   await page.locator("#features tbody a").nth(60).focus();
   for (let step = 0; step < 25; step++) {
     await page.keyboard.press("Shift+Tab");

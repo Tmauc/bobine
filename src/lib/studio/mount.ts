@@ -25,6 +25,13 @@ export function mountFeatureTable(): void {
     empty.hidden = shown > 0;
   }
 
+  // Folded on a phone, where the table is very long, unless the address asks for a function.
+  const fold = document.querySelector<HTMLDetailsElement>("#feature-details");
+  if (fold) {
+    fold.open = Boolean(location.search) || matchMedia("(min-width: 60rem)").matches;
+    fold.dataset.ready = "";
+  }
+
   const query = form.querySelector<HTMLInputElement>('input[name="q"]');
   if (query) query.value = new URLSearchParams(location.search).get("q") ?? "";
   form.addEventListener("input", update);

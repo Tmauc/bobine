@@ -54,7 +54,7 @@ Dans chaque lieu, prends le plan où ton visage est le mieux visible. Deux geste
 1. **Exposition**, à la forme d'onde. Protège les hautes lumières.
 2. **Balance des blancs**, sur un mur ou un vêtement blanc. La pipette de balance des blancs donne un départ rapide, à vérifier à l'œil. [Manuel Resolve 21, p. 3181](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Les trois roues et les deux axes de température se manipulent dans le labo, avec la parade à côté :
+Les trois roues, la température et la teinte se manipulent dans le labo, avec la parade à côté :
 
 ::lab{id="grade"}
 

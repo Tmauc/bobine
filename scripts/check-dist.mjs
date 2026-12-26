@@ -14,7 +14,7 @@ const root =
       : "dist"
     : join(output, "workers/default/assets");
 const read = (file) => readFileSync(join(root, file), "utf8");
-const binary = /^\.(avif|jpe?g|png|webp|gif|mp4|m4a|woff2?|wasm|ico)$/;
+const binary = /^\.(avif|jpe?g|png|webp|gif|mp4|m4a|woff2?|wasm|ico|gz)$/;
 // The author signs with a pseudonym: any longer word built on it would be a real name.
 const fullName = new RegExp("\\b\\w*" + SITE_CONFIG.authorName + "[a-zà-ÿ]+", "i");
 // Machine paths, checked in every file.

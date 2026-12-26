@@ -1,0 +1,18 @@
+# Symptômes
+
+| Symptôme                                    | Cause probable                                          | À faire                                                                                                                                |
+| ------------------------------------------- | ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Image grise et plate                        | Log affiché sans conversion                             | Gestion des couleurs (RCM ou CST)                                                                                                      |
+| Image très contrastée ou saturée            | Double conversion : RCM plus CST, ou deux tone mappings | N'en garder qu'une                                                                                                                     |
+| Export délavé sur Mac, correct dans Resolve | Décalage gamma ColorSync avec Gamma 2.4                 | Resolve 20.2.2+ : case « Viewers match QuickTime Player when using Rec.709 Scene », sortie Rec.709 (Scene), auto-tag Rec.709-A décoché |
+| Noirs bouchés hors Mac                      | Tag Rec.709-A                                           | Choisir le gamma selon la destination                                                                                                  |
+| Néons qui virent ou écrêtent                | Gamut hors limites                                      | CST OUT : Saturation Compression. ACES : reference gamut compress                                                                      |
+| Filigrane ou effet bloqué                   | Fonction réservée à Studio                              | Vérifier la table des fonctions                                                                                                        |
+| Écran rouge dans la timeline                | Média hors ligne                                        | Relier le fichier source                                                                                                               |
+| Bandes noires en vertical                   | Mismatched resolution non réglé                         | Scale full frame with crop                                                                                                             |
+| Gabarit de zone sûre visible à l'export     | Clip resté actif                                        | Le désactiver avec D                                                                                                                   |
+| Préréglage TikTok qui sort en 1920 x 1080   | Use Vertical Resolution décoché                         | Le cocher                                                                                                                              |
+| Comparaison de stills fausse en RCM         | Double gestion possible sur les stills                  | Comparer avec Split View > Selected Clips                                                                                              |
+| Clic aux coupes audio                       | Coupe sans fondu                                        | Fondus de 2 à 5 images                                                                                                                 |
+
+Studio, exemples fréquents : réduction de bruit (Motion Effects), Magic Mask, Film Grain, Voice Isolation, sous-titres automatiques, Smart Reframe, fonctions HDR. Liste sourcée : {{site}}/agents/fonctions-resolve.md

@@ -67,6 +67,11 @@
   ! Cross-Origin-Resource-Policy
   Cross-Origin-Resource-Policy: cross-origin
 
+/skills/:name.tar.gz
+  Access-Control-Allow-Origin: *
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin
+
 /.well-known/*
   Cache-Control: public, max-age=3600
   Access-Control-Allow-Origin: *

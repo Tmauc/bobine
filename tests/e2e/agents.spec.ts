@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { SITE_CONFIG } from "../../src/config/site";
@@ -45,5 +46,41 @@ test("serves Markdown twins, llms.txt and the read-only API", async ({ request }
   for (const { url, count } of index.collections) {
     const response = await request.get(url.replace(SITE_CONFIG.defaultSiteUrl, ""));
     expect(((await response.json()) as { items: unknown[] }).items).toHaveLength(count);
+  }
+});
+
+test("answers MCP calls on /mcp and refuses other origins and methods", async ({ request }) => {
+  const rpc = { jsonrpc: "2.0", id: 1, method: "tools/call" };
+  const params = { name: "get_resolve_feature", arguments: { name: "Voice Isolation" } };
+  const response = await request.post("/mcp", { data: { ...rpc, params } });
+  expect(response.status()).toBe(200);
+  expect(await response.text()).toContain("studio");
+  expect((await request.get("/mcp")).status()).toBe(405);
+  const foreign = await request.post("/mcp", {
+    headers: { origin: "https://elsewhere.test" },
+    data: { ...rpc, params },
+  });
+  expect(foreign.status()).toBe(403);
+  for (const path of ["/mcp/server-card", "/.well-known/ai-catalog.json"])
+    expect((await request.get(path)).status(), path).toBe(200);
+});
+
+test("serves the skills, one by one and as archives matching the published digest", async ({
+  request,
+}) => {
+  const index = (await (await request.get("/.well-known/agent-skills/index.json")).json()) as {
+    skills: { name: string; url: string; digest: string }[];
+  };
+  expect(index.skills).toHaveLength(8);
+  for (const { name, url, digest } of index.skills.slice(0, 2)) {
+    const archive = await request.get(url.replace(SITE_CONFIG.defaultSiteUrl, ""));
+    expect(
+      "sha256:" +
+        createHash("sha256")
+          .update(await archive.body())
+          .digest("hex"),
+    ).toBe(digest);
+    for (const path of [`/skills/${name}/SKILL.md`, `/skills/${name}.tar.gz`])
+      expect((await request.get(path)).status(), path).toBe(200);
   }
 });

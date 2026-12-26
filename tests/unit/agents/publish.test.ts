@@ -7,15 +7,18 @@ import { loadLibrary } from "../../../src/lib/agents/library";
 import { llmsFull, llmsIndex } from "../../../src/lib/agents/llms";
 import { renderDoc } from "../../../src/lib/agents/markdown";
 import { openApi } from "../../../src/lib/agents/openapi";
+import { loadSkills } from "../../../src/lib/agents/skills";
 import { absolute, markdownPath, markdownTwin } from "../../../src/lib/agents/urls";
 
 const library = await loadLibrary();
 const docs = buildDocs(library);
 const published = new Set(docs.map((doc) => absolute(markdownPath(doc.path))));
+for (const { name, files } of loadSkills())
+  for (const [file] of files) published.add(absolute(`/skills/${name}/${file}`));
 
 describe("markdown twins", () => {
   it("has one unique file per page", () => {
-    expect(published.size).toBe(docs.length);
+    expect(new Set(docs.map((doc) => markdownPath(doc.path))).size).toBe(docs.length);
     expect(docs.length).toBeGreaterThan(library.effects.length + library.chapters.length);
   });
 

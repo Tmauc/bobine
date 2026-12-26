@@ -34,6 +34,12 @@ export function llmsIndex() {
     section("Comprendre un mot", [`- ${link("Glossaire", "/glossaire")}: français et anglais`]),
     section("Interroger le site depuis un programme", [
       `- ${link("Pour les agents", "/agents")}: mode d'emploi`,
+      `- MCP, lecture seule, Streamable HTTP : ${absolute("/mcp")}`,
+      file(
+        "Skills à installer",
+        "/.well-known/agent-skills/index.json",
+        "méthodes au format SKILL.md",
+      ),
       file("API JSON", "/api/v1/index.json", "données statiques avec schémas"),
       file("OpenAPI", "/api/v1/openapi.json", "description de l'API"),
     ]),

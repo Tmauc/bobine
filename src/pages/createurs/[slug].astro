@@ -1,0 +1,41 @@
+---
+import { getCollection, type CollectionEntry } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import SourceList from "../../components/SourceList.astro";
+export const prerender = true;
+interface Props {
+  data: CollectionEntry<"creators">["data"];
+}
+export async function getStaticPaths() {
+  return (await getCollection("creators")).map(({ data }) => ({
+    params: { slug: data.slug },
+    props: { data },
+  }));
+}
+const { data } = Astro.props;
+const sources = (await getCollection("sources"))
+  .filter((item) => item.data.author === data.name)
+  .map((item) => ({ source: item.data }));
+---
+
+<Layout title={data.name} description={data.bio}>
+  <a href="/createurs">Créateurs</a>
+  <article class="prose">
+    <h1>{data.name}</h1>
+    <p>{data.role}</p>
+    <p class="lead">{data.bio}</p>
+    <h2>Sujets abordés</h2>
+    <ul>
+      {data.teaches.map((topic) => (
+        <li>{topic}</li>
+      ))}
+    </ul>
+    <h2>Pour commencer</h2>
+    {data.platforms.map((url) => (
+      <a href={url}>{new URL(url).hostname}</a>
+    ))}
+    <h2>Vidéos étudiées</h2>
+    <p>{data.sourcesNote}</p>
+    <SourceList items={sources} />
+  </article>
+</Layout>

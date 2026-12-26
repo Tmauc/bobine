@@ -1,0 +1,53 @@
+---
+import { getCollection, type CollectionEntry } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import SourceList from "../../components/SourceList.astro";
+import { getSources } from "../../lib/content/sources";
+export const prerender = true;
+interface Props {
+  data: CollectionEntry<"glossary">["data"];
+  related: CollectionEntry<"glossary">[];
+}
+export async function getStaticPaths() {
+  const entries = await getCollection("glossary");
+  return entries.map(({ data }) => ({
+    params: { slug: data.slug },
+    props: { data, related: entries.filter((item) => data.related.includes(item.id)) },
+  }));
+}
+const { data, related } = Astro.props;
+const lookup = await getSources();
+---
+
+<Layout title={data.term} description={data.definition}>
+  <a href="/glossaire">Glossaire</a>
+  <article class="prose">
+    <h1>{data.term}</h1>
+    <p lang="en">{data.termEn}</p>
+    <p class="lead">{data.definition}</p>
+    {data.example && (
+      <>
+        <h2>Exemple</h2>
+        <p>{data.example}</p>
+      </>
+    )}
+    {related.length > 0 && (
+      <>
+        <h2>Termes liés</h2>
+        <ul>
+          {related.map((item) => (
+            <li>
+              <a href={"/glossaire/" + item.data.slug}>{item.data.term}</a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+    {data.sources.length > 0 && (
+      <>
+        <h2>Sources</h2>
+        <SourceList items={data.sources.map(lookup)} />
+      </>
+    )}
+  </article>
+</Layout>

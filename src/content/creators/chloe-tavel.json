@@ -1,0 +1,9 @@
+{
+  "slug": "chloe-tavel",
+  "name": "Chloé Tavel",
+  "role": "Étalonneuse",
+  "platforms": ["https://youtu.be/G581AnXvIYY"],
+  "bio": "Chloé Tavel montre comment organiser les nœuds de correction, équilibrer les couleurs et contrôler le rendu à l’export dans DaVinci Resolve.",
+  "teaches": ["Gestion des couleurs", "Nœuds", "Étalonnage"],
+  "sourcesNote": "Les valeurs montrées dans ses tutoriels correspondent aux plans qu’elle travaille."
+}

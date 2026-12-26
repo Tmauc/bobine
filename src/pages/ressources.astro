@@ -1,0 +1,35 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../layouts/Layout.astro";
+export const prerender = true;
+const resources = await getCollection("resources");
+---
+
+<Layout
+  title="Ressources"
+  description="Outils et médias pour tes montages, avec leur licence et la date de vérification."
+>
+  <h1>Ressources</h1>
+  {resources.length === 0 && (
+    <p>
+      La vérification des licences est en cours. Tu peux déjà consulter la{" "}
+      <a href="/montage/boite-a-outils">boîte à outils du montage</a>.
+    </p>
+  )}
+  <ul class="directory">
+    {resources.map(({ data }) => (
+      <li>
+        <a href={data.url}>{data.name}</a>
+        <div>
+          <p>
+            {data.category}. {data.summary}
+          </p>
+          <p>
+            {data.pricing}. <a href={data.checkUrl}>{data.license}</a> (vérification du{" "}
+            {data.checked}).
+          </p>
+        </div>
+      </li>
+    ))}
+  </ul>
+</Layout>

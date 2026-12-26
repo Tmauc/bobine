@@ -1,0 +1,23 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+export const prerender = true;
+const entries = (await getCollection("creators")).sort((a, b) =>
+  a.data.name.localeCompare(b.data.name, "fr"),
+);
+---
+
+<Layout
+  title="Créateurs"
+  description="Retrouve les monteurs et les étalonneurs cités dans les guides et consulte leurs vidéos."
+>
+  <h1>Créateurs</h1>
+  <ul class="directory">
+    {entries.map(({ data }) => (
+      <li>
+        <a href={"/createurs/" + data.slug}>{data.name}</a>
+        <p>{data.bio}</p>
+      </li>
+    ))}
+  </ul>
+</Layout>

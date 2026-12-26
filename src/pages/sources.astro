@@ -1,0 +1,39 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../layouts/Layout.astro";
+import SourceList from "../components/SourceList.astro";
+export const prerender = true;
+const entries = (await getCollection("sources")).sort(
+  (a, b) =>
+    a.data.author.localeCompare(b.data.author, "fr") ||
+    a.data.title.localeCompare(b.data.title, "fr"),
+);
+const groups = { youtube: "YouTube", tiktok: "TikTok", web: "Documentation" };
+---
+
+<Layout
+  title="Sources"
+  description="Retrouve les vidéos et la documentation étudiées pour préparer les guides et les fiches d’effets."
+>
+  <h1>Sources</h1>
+  <p class="lead">
+    Les pastilles dans les chapitres renvoient aux passages étudiés. Pour TikTok, les titres
+    décrivent les plans observés. Les dates indiquent la publication quand elle est connue.
+  </p>
+  <nav aria-label="Types de sources">
+    {Object.entries(groups).map(([id, title]) => (
+      <a href={"#" + id}>{title}</a>
+    ))}
+  </nav>
+  {Object.entries(groups).map(([id, title]) => (
+    <section>
+      <h2 id={id}>{title}</h2>
+      <SourceList
+        compact
+        items={entries
+          .filter((item) => item.data.platform === id)
+          .map((item) => ({ source: item.data }))}
+      />
+    </section>
+  ))}
+</Layout>

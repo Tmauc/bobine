@@ -1,0 +1,42 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { credits } from "../data/credits";
+export const prerender = true;
+---
+
+<Layout
+  title="Crédits"
+  description="Auteurs et licences des médias et des polices utilisés sur ce site."
+>
+  <article class="prose">
+    <h1>Crédits</h1>
+    <h2>Polices</h2>
+    <p>
+      <a href="https://github.com/Etcetera-Type-Co/Anybody">Anybody</a>, The Anybody Project
+      Authors, 2020. <a href="/licenses/anybody.txt">Licence SIL Open Font 1.1</a>.
+    </p>
+    <p>
+      <a href="https://github.com/Instrument/instrument-sans">Instrument Sans</a>, The Instrument
+      Sans Project Authors, 2022.{" "}
+      <a href="/licenses/instrument-sans.txt">Licence SIL Open Font 1.1</a>.
+    </p>
+    {credits.length > 0 && (
+      <>
+        <h2>Médias</h2>
+        <ul class="sources">
+          {credits.map((item) => (
+            <li>
+              <h3>
+                <a href={item.sourceUrl}>{item.title}</a>
+              </h3>
+              <p>{item.attribution}</p>
+              <p>
+                {item.author}, <a href={item.licenseUrl}>{item.license}</a>. {item.modifications}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+  </article>
+</Layout>

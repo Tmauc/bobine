@@ -1,0 +1,33 @@
+{
+  "slug": "decor-courbe-derriere-le-sujet",
+  "type": "effet",
+  "name": "Décor qui se redresse derrière le sujet",
+  "nameEn": "3D background bend",
+  "summary": "Le fond arrive tordu comme dans un grand angle puis se redresse, pendant que le sujet ne bouge pas.",
+  "when": "Une accroche mode, sport ou musique qui cherche du relief.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : duplique le plan sur la piste du dessus.",
+    "Ouvre la copie du haut sur la page Fusion et détoure le sujet : un masque Polygon animé sur l'entrée masque de MediaIn1. En Studio, Magic Mask va plus vite.",
+    "Ouvre le plan du bas sur la page Fusion et ajoute un nœud LensDistort en mode Distort. Le créateur utilise l'effet Lens Distortion d'Open FX, réservé à Studio.",
+    "Anime la force de la déformation : forte au début, nulle au milieu du plan (exemple sur son plan avec Lens Distortion : de -0,400 à 0).",
+    "Règle le traitement des bords (Edges, ou un léger zoom) pour ne pas laisser de noir."
+  ],
+  "avoid": "Laisser des bords noirs ou un détourage qui tremble : l'illusion tombe.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7695421041690103061",
+      "start": 0,
+      "end": 41,
+      "observed": "Le sujet détouré reste fixe en haut pendant que Lens Distortion passe de -0,400 à 0 sur le fond.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": ["text-behind-subject"]
+}

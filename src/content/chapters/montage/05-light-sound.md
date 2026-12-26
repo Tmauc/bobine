@@ -42,6 +42,9 @@ Mets le soleil dans le dos ou sur le côté, expose pour le visage si le ciel n'
 ### La nuit
 Rapproche-toi des vitrines et des enseignes. Mieux vaut un visage éclairé par une vitrine dans un cadre sombre qu'une image entière éclaircie et bruitée.
 
+### Faire du soleil un jour gris
+Creavision assombrit la lumière ambiante avec un filtre ND, place dehors un projecteur de 500 W à lentille Fresnel qui traverse les rideaux, et garde une lumière dure du côté de la fenêtre [Creavision 1:35](https://youtu.be/m8_me9QZo7Y?t=95). Une petite lampe en plus pose le reflet dans l'œil [Creavision 4:03](https://youtu.be/m8_me9QZo7Y?t=243).
+
 ## Prise de son
 
 Le spectateur pardonne une image imparfaite, rarement une voix incompréhensible.

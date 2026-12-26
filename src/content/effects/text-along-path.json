@@ -1,0 +1,32 @@
+{
+  "slug": "texte-qui-suit-une-courbe",
+  "type": "texte",
+  "name": "Texte qui suit une courbe",
+  "nameEn": "Text+ along a path",
+  "summary": "Un titre Text+ se plie le long d'un tracé dessiné puis glisse dessus.",
+  "when": "Contourner un produit ou un logo rond, ou accompagner un mouvement dans un titre.",
+  "shooting": "",
+  "steps": [
+    "Page Edit : pose un titre Text+ sur la timeline et ouvre-le sur la page Fusion.",
+    "Sélectionne le nœud Text+, onglet Layout, et mets Type sur Path.",
+    "Dessine la courbe point par point dans le Viewer, autour du sujet.",
+    "Toujours dans Layout, anime Position on Path avec deux images clés. Le créateur anime plutôt Offset X, dans l'onglet Transform au niveau Characters."
+  ],
+  "avoid": "Un virage trop serré : les lettres se chevauchent.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "creatorsergeant",
+      "url": "https://www.tiktok.com/@creatorsergeant/video/7699761480002030868",
+      "start": 0,
+      "end": 25,
+      "observed": "Un Text+ en Layout Path est animé avec Offset X dans les transformations de caractères.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

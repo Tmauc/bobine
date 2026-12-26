@@ -91,6 +91,8 @@ Tu peux les essayer et les apprendre dans [la page Edit](/montage/la-page-edit-e
 - Pour adapter une image à une phrase, une variation légère passe inaperçue : Jack accélère un segment à 118 % puis ralentit le suivant à 91 % pour caler chaque pompe sur l'autre. [Jack 23:40](https://youtu.be/5-OV-f82AQ0?t=1420)
 - Sur un face caméra, il ajoute un élément visuel environ toutes les 7 secondes. [Jack 4:00](https://youtu.be/2hgc2-rulco?t=240) C'est utile en tutoriel, trop agité pour un récit calme.
 
+Thomas Flight appelle *blender cutting* le réflexe inverse : empiler les angles sans jamais laisser vivre un plan [Thomas Flight 1:57](https://youtu.be/kQBWPGYGJkk?t=117).
+
 ## Diagnostiquer un ventre mou
 
 | Symptôme | Cause probable | Remède |

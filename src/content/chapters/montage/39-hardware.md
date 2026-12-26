@@ -107,6 +107,8 @@ Mets sur une clé tes trois rushs les plus lourds. En magasin ou chez quelqu'un 
 
 Tu compares deux chiffres sur **tes** fichiers. Un test fait sur d'autres formats ne te dit rien de sûr.
 
+**Deux écrans** : la disposition **Dual Screen** répartit l'interface en version gratuite. Envoyer l'image seule en plein écran sur le second (**Workspace > Video Clean Feed**) demande Studio. [Manuel Resolve 21, p. 60 et 62](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
 ## Erreurs fréquentes
 
 | Ce que tu observes | Cause probable | Remède |

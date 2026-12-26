@@ -1,0 +1,41 @@
+{
+  "slug": "musique-apres-la-reaction",
+  "type": "structure",
+  "name": "Musique qui attend la réaction",
+  "nameEn": "Delayed music cue",
+  "summary": "La musique n'entre pas sur la coupe mais au moment où le personnage encaisse.",
+  "when": "Une annonce, une révélation ou un dialogue tendu où la musique sur la coupe serait trop prévisible.",
+  "shooting": "Filme des plans d'écoute silencieux et laisse tourner quelques secondes avant et après l'action.",
+  "steps": [
+    "Repère l'image où le visage ou le geste de celui qui écoute change.",
+    "Place le début de la musique à cet endroit plutôt que sur la coupe.",
+    "Quand quelqu'un traverse la pièce, ose garder le cadre vide un instant avant son entrée.",
+    "Ne coupe de nouveau que lorsqu'un élément neuf change l'émotion."
+  ],
+  "avoid": "Caler chaque entrée de musique sur une coupe.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "reconstructed",
+  "tutorials": [
+    {
+      "author": "This Guy Edits",
+      "url": "https://youtu.be/ZzOnMKGzWss?t=569",
+      "start": 569,
+      "end": 592,
+      "observed": "La musique démarre sur le hochement de tête de la sœur qui encaisse l'annonce, pas sur la coupe.",
+      "confident": true
+    }
+  ],
+  "examples": [
+    {
+      "author": "This Guy Edits",
+      "url": "https://youtu.be/ZzOnMKGzWss?t=693",
+      "start": 693,
+      "end": 710,
+      "observed": "Le cadre reste vide avant et pendant la traversée de la pièce.",
+      "confident": true
+    }
+  ],
+  "related": ["audio-swell-sync"]
+}

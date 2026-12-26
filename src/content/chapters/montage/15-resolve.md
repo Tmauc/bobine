@@ -95,7 +95,7 @@ Fairlight, *Sound Library*, télécharger la banque gratuite Blackmagic, cherche
 Égaliseur de la piste musique : baisse les aigus à partir de 1 à 2 kHz. [TikTok @florentinangoston](https://www.tiktok.com/@florentinangoston/video/7437190301845900577) La démonstration va jusqu'à −20 dB, commence plutôt vers −4 dB.
 
 ### Retirer la voix d'une chanson
-Inspecteur, Audio, *Music Remixer*, *Voice* au minimum. **Studio.** [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7448638088999341317)
+Inspecteur, Audio, *Music Remixer*, *Voice* au minimum. **Studio.** [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7448638088999341317) Le réflexe à garder : pas de musique chantée sous quelqu'un qui parle [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7711358977921109266).
 
 ### Effacer un clic
 Fairlight, zoom maximal jusqu'aux échantillons, redessine la pointe. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7447153756212432133)

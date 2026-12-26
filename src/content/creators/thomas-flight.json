@@ -1,0 +1,9 @@
+{
+  "slug": "thomas-flight",
+  "name": "Thomas Flight",
+  "role": "Analyse de films",
+  "platforms": ["https://www.youtube.com/@ThomasFlight"],
+  "bio": "Thomas Flight analyse, en anglais, des choix de montage et de narration dans des films.",
+  "teaches": ["Montage", "Narration"],
+  "sourcesNote": "Les liens renvoient au passage étudié."
+}

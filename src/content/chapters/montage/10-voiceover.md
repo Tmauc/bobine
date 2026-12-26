@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-La voix off (voice-over, VO) relie les scènes et donne accès aux pensées. Elle **ajoute** à l'image, elle ne la décrit pas. Ce chapitre t'aide à l'écrire, à l'enregistrer chez toi et à la mêler aux paroles du terrain.
+La voix off (voice-over, VO) relie les scènes et donne accès aux pensées. Elle **ajoute** à l'image, elle ne la décrit pas. Thomas Flight montre ce que perd un film quand la voix redit ce qu'on voit déjà [Thomas Flight 2:26](https://youtu.be/dluP9Lo5uos?t=146). Ce chapitre t'aide à l'écrire, à l'enregistrer chez toi et à la mêler aux paroles du terrain.
 
 ## Écrire
 
@@ -50,6 +50,8 @@ Alterne les deux avec des coupes en J et en L pour éviter la monotonie. [Jack 6
 - Lis phrase par phrase. [Jack 11:20](https://youtu.be/wfuzaWH3D8Q?t=680)
 - Fais trois versions des phrases importantes : neutre, plus lente, plus intime.
 - Enregistre tout dans la même session, à la même distance.
+
+**Ton micro n'arrive pas sur la piste ?** Page Fairlight, menu **Fairlight > Patch Input/Output**. À gauche choisis **Audio Inputs** et le canal du micro, à droite **Track Input** et ta piste mono, puis **Patch**. Arme la piste avec **R** avant d'enregistrer. C'est faisable en version gratuite. [Jason Yadlovski 7:42](https://youtu.be/yu6vfL8YcZs?t=462) [Manuel Resolve 21, p. 3886](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Il prévient aussi : si tu lis ton texte depuis la transcription d'une piste, ne la mute pas, le texte disparaît [Jason Yadlovski 5:15](https://youtu.be/yu6vfL8YcZs?t=315).
 
 ## Traiter la voix
 

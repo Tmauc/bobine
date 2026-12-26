@@ -83,6 +83,9 @@
 .effect-body h2 {
   margin: 1.4em 0 0.6em;
 }
+.effect-status {
+  font-weight: 700;
+}
 .effect-steps {
   counter-reset: step;
 }

@@ -41,8 +41,8 @@ const demo = effect.demo && (await findDemo(effect.demo));
 const pictured = hasPicture(effect);
 const difficulty = ["Facile", "Difficulté moyenne", "Difficile"][effect.difficulty - 1];
 const status = {
-  tutorial: "Pas encore essayée dans Resolve. Recette tirée d’un tutoriel cité plus bas",
-  reconstructed: "Pas encore essayée dans Resolve. Recette déduite du résultat visible",
+  tutorial: "Recette tirée d’un tutoriel cité plus bas, à essayer",
+  reconstructed: "Recette reconstituée, à essayer",
   verified: "Essayée dans Resolve",
 }[effect.recipeStatus];
 ---
@@ -98,6 +98,7 @@ const status = {
     <div>
       <p class="effect-summary">{typeset(effect.summary)}</p>
       <h2>Dans Resolve</h2>
+      <p class="effect-status">{status}</p>
       <ol class="effect-steps">
         {effect.steps.map((step) => (
           <li>{typeset(step)}</li>
@@ -113,10 +114,8 @@ const status = {
         {mentionsStudio(JSON.stringify(effect)) && (
           <>
             <a href="/gratuit-ou-studio">Ce que Studio ajoute</a>
-            <br />
           </>
         )}
-        <b>{status}</b>
       </p>
       <h2>Quand l’utiliser</h2>
       <p>{typeset(effect.when)}</p>

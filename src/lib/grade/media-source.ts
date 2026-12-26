@@ -82,5 +82,7 @@ export function watchSource(
     signal.addEventListener("abort", stop, { once: true });
     listen();
   }
-  return () => controller.abort();
+  return () => {
+    controller.abort();
+  };
 }

@@ -1,4 +1,5 @@
 import { gradeUniforms, linkGrade } from "./gl-program";
+import { requireGLResource } from "./gl-resource";
 import { createScopeSampler } from "./gl-scopes";
 import type { Viewport } from "./gl-scopes";
 import type { GradeSource, Size } from "./media-source";
@@ -40,10 +41,10 @@ export function resizeOutput(canvas: HTMLCanvasElement, dpr: number): void {
 
 export function createGradeSurface(gl: WebGL2RenderingContext, scopes: boolean) {
   const program = linkGrade(gl);
-  const texture = gl.createTexture();
+  let texture: WebGLTexture | null = null;
   let sampler: ReturnType<typeof createScopeSampler> | undefined;
   try {
-    if (!texture) throw new Error("Cannot allocate grade source texture");
+    texture = requireGLResource(gl.createTexture(), "grade source texture");
     if (scopes) sampler = createScopeSampler(gl);
     gl.bindTexture(gl.TEXTURE_2D, texture);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);

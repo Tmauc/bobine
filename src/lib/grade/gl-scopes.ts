@@ -1,3 +1,4 @@
+import { requireGLResource } from "./gl-resource";
 import { analyzeScopes } from "./scopes";
 import type { ScopeFrame } from "./scopes";
 
@@ -9,12 +10,13 @@ export interface Viewport {
 }
 
 export function createScopeSampler(gl: WebGL2RenderingContext) {
-  const framebuffer = gl.createFramebuffer();
-  const buffer = gl.createRenderbuffer();
-  if (!framebuffer || !buffer) {
+  const framebuffer = requireGLResource(gl.createFramebuffer(), "scope framebuffer");
+  let buffer: WebGLRenderbuffer;
+  try {
+    buffer = requireGLResource(gl.createRenderbuffer(), "scope buffer");
+  } catch (error) {
     gl.deleteFramebuffer(framebuffer);
-    gl.deleteRenderbuffer(buffer);
-    throw new Error("Cannot allocate scope framebuffer");
+    throw error;
   }
   let sampleWidth = 0;
   let sampleHeight = 0;

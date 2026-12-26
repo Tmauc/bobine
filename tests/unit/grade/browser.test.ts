@@ -39,9 +39,16 @@ it.skipIf(!enabled)(
       });
       try {
         const page = await browser.newPage({ deviceScaleFactor: 3, reducedMotion: "reduce" });
-        await page.goto(`http://127.0.0.1:${address.port}`);
+        await page.exposeFunction("allowGradeMotion", () =>
+          page.emulateMedia({ reducedMotion: "no-preference" }),
+        );
+        await page.goto(`http://127.0.0.1:${String(address.port)}`);
         const result = await page.evaluate(async (entry) => {
           const grade = (await import(entry)) as typeof import("../../../src/lib/grade");
+          const stored = grade.writeLook(grade.LOOK_PRESETS.warm);
+          const storedTemperature = grade.readLook().temperature;
+          localStorage.setItem("raccord.look.v1", '{"version":0}');
+          const fallbackTemperature = grade.readLook().temperature;
           const output = document.createElement("canvas");
           output.style.cssText = "width:240px;height:120px";
           document.body.append(output);
@@ -86,10 +93,9 @@ it.skipIf(!enabled)(
           });
           function nextFrame() {
             return new Promise<import("../../../src/lib/grade").ScopeFrame>((resolve, reject) => {
-              const timeout = setTimeout(
-                () => reject(new Error(failures.join(" / ") || "No frame")),
-                3000,
-              );
+              const timeout = setTimeout(() => {
+                reject(new Error(failures.join(" / ") || "No frame"));
+              }, 3000);
               receive = (frame) => {
                 clearTimeout(timeout);
                 receive = undefined;
@@ -134,11 +140,12 @@ it.skipIf(!enabled)(
             const canvasFrame = await nextFrame();
             const extension = output.getContext("webgl2")?.getExtension("WEBGL_lose_context");
             if (!extension) throw new Error("Missing WEBGL_lose_context");
-            const lost = new Promise((resolve) =>
-              output.addEventListener("webglcontextlost", resolve, { once: true }),
-            );
+            const lost = new Promise((resolve) => {
+              output.addEventListener("webglcontextlost", resolve, { once: true });
+            });
             extension.loseContext();
             await lost;
+            await new Promise(requestAnimationFrame);
             const recovery = nextFrame();
             extension.restoreContext();
             const restored = await recovery;
@@ -149,7 +156,9 @@ it.skipIf(!enabled)(
             const stream = source.captureStream(30);
             video.srcObject = stream;
             try {
-              await video.play();
+              const playing = video.play();
+              input.fillRect(0, 0, source.width, source.height);
+              await playing;
               renderer.setSource(video);
               await nextFrame();
               const settled = drawn;
@@ -161,7 +170,14 @@ it.skipIf(!enabled)(
               const framesInReducedMotion = drawn - settled;
               renderer.render();
               const manualFrame = await nextFrame();
+              const mediaWindow = window as Window & { allowGradeMotion: () => Promise<void> };
+              const playback = nextFrame();
+              await mediaWindow.allowGradeMotion();
+              input.fillStyle = "#7a933e";
+              input.fillRect(0, 0, source.width, source.height);
+              const liveFrame = await playback;
               return {
+                savedLook: [stored, storedTemperature, fallbackTemperature],
                 after,
                 before,
                 brightness,
@@ -175,10 +191,13 @@ it.skipIf(!enabled)(
                   canvasFrame.sampleCount,
                   restored.sampleCount,
                   manualFrame.sampleCount,
+                  liveFrame.sampleCount,
                 ],
               };
             } finally {
-              stream.getTracks().forEach((track) => track.stop());
+              stream.getTracks().forEach((track) => {
+                track.stop();
+              });
               video.srcObject = null;
             }
           } finally {
@@ -186,7 +205,8 @@ it.skipIf(!enabled)(
           }
         }, "/index.ts");
         expect(result.failures).toEqual([]);
-        expect(result.counts).toEqual([32768, 32768, 32768, 32768]);
+        expect(result.counts).toEqual([32768, 32768, 32768, 32768, 32768]);
+        expect(result.savedLook).toEqual([true, 0.24, 0]);
         expect(result.before).toEqual([105, 94, 78]);
         expect(result.after).not.toEqual(result.before);
         expect(Math.max(...result.errors)).toBeLessThanOrEqual(1);
@@ -198,7 +218,11 @@ it.skipIf(!enabled)(
         await browser.close();
       }
     } finally {
-      await new Promise<void>((close) => server.close(() => close()));
+      await new Promise<void>((close) => {
+        server.close(() => {
+          close();
+        });
+      });
     }
   },
   20000,

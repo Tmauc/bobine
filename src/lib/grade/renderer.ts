@@ -1,7 +1,6 @@
 import { createFrameRequest } from "./frame-request";
 import { createGradeContext, createGradeSurface, resizeOutput } from "./gl-surface";
 import { LOOK_PRESETS } from "./look";
-import type { Look } from "./look";
 import { sourceSize, watchSource } from "./media-source";
 import type { GradeSource, Size } from "./media-source";
 import { prepareGrade } from "./pipeline";
@@ -21,7 +20,11 @@ export function createGradeRenderer(
   const gl = createGradeContext(canvas);
   const controller = new AbortController();
   const { signal } = controller;
-  const onError = options.onError ?? ((error: unknown) => console.error(error));
+  const onError =
+    options.onError ??
+    ((error: unknown) => {
+      console.error(error);
+    });
   const rawBefore = options.before !== "neutral";
   const withScopes = options.onScopes !== undefined;
   let surface: ReturnType<typeof createGradeSurface> | undefined = createGradeSurface(

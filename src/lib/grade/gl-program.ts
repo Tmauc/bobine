@@ -1,10 +1,10 @@
+import { requireGLResource } from "./gl-resource";
 import { transpose } from "./gamut";
 import type { PreparedGrade } from "./pipeline";
 import { fragmentShader, transferId, vertexShader } from "./shader";
 
 function compile(gl: WebGL2RenderingContext, type: number, code: string): WebGLShader {
-  const shader = gl.createShader(type);
-  if (!shader) throw new Error("Cannot allocate grade shader");
+  const shader = requireGLResource(gl.createShader(type), "grade shader");
   gl.shaderSource(shader, code);
   gl.compileShader(shader);
   if (gl.getShaderParameter(shader, gl.COMPILE_STATUS) === true) return shader;
@@ -14,8 +14,7 @@ function compile(gl: WebGL2RenderingContext, type: number, code: string): WebGLS
 }
 
 export function linkGrade(gl: WebGL2RenderingContext): WebGLProgram {
-  const program = gl.createProgram();
-  if (!program) throw new Error("Cannot allocate grade program");
+  const program = requireGLResource(gl.createProgram(), "grade program");
   const shaders: WebGLShader[] = [];
   try {
     shaders.push(compile(gl, gl.VERTEX_SHADER, vertexShader));

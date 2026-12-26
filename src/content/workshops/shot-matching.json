@@ -122,10 +122,10 @@
     }
   ],
   "criteria": [
-    "La feuille blanche a le même niveau, à peu de chose près, sur les trois plans.",
-    "La parade ne montre pas de dominante sur la feuille.",
-    "La peau reste crédible et semblable d’un plan à l’autre.",
-    "Lue trois fois, la scène ne fait pas cligner à une coupe."
+    "La feuille blanche arrive à la même graduation de la forme d’onde sur les trois plans.",
+    "Sur la feuille, les trois couleurs de la parade arrivent à la même hauteur.",
+    "La joue pointe dans la même direction au vecteurscope sur les trois plans.",
+    "En passant d’un plan à l’autre avec les flèches, le mur et la feuille ne changent pas visiblement de couleur."
   ],
   "harder": {
     "title": "Sans la feuille",

@@ -29,7 +29,7 @@ On apprend en faisant et en publiant. Voici dix exercices courts, un par compét
 
 ### 1. Cinq plans, une action
 Filme quelqu'un qui prépare un café en cinq valeurs de plan. Monte sans musique.
-- **Réussi si** : on comprend l'action et aucune coupe ne surprend.
+- **Réussi si** : à partir des images seules, tu peux écrire la suite des gestes, et à aucune coupe une main ou un objet ne saute de place.
 
 ### 2. Une minute sans mot
 Raconte un petit problème et sa résolution, sans parole ni texte.
@@ -37,15 +37,15 @@ Raconte un petit problème et sa résolution, sans parole ni texte.
 
 ### 3. Le son d'abord
 Prends trente secondes d'images muettes. Construis ambiance, foley et effets, sans musique.
-- **Réussi si** : les yeux fermés, on imagine le lieu.
+- **Réussi si** : une personne qui écoute sans voir les images nomme le lieu.
 
 ### 4. J et L
 Monte un court dialogue : une version où image et son se coupent ensemble, une version décalée.
-- **Réussi si** : tu entends la différence sans regarder.
+- **Réussi si** : dans la version décalée, la forme d'onde du son dépasse la coupe d'image, avant pour un J, après pour un L, et aucun mot n'est coupé.
 
 ### 5. Deux rythmes
 Vingt plans en dix secondes, puis cinq plans en trente secondes. Mêmes rushs.
-- **Réussi si** : la seconde partie repose sans ennuyer.
+- **Réussi si** : dans la seconde partie, tu peux nommer pour chaque plan ce qui bouge ou ce qu'on découvre avant la coupe.
 
 ### 6. Trois ouvertures
 Pour la même vidéo : un teaser de répliques, une phrase tronquée, un plan calme. Les modèles sont dans [l'ouverture](/montage/l-ouverture). Montre-les à trois personnes.
@@ -57,11 +57,11 @@ Mêmes images, trois musiques, trois ordres de plans.
 
 ### 8. Raccord de forme
 Trouve six objets ronds, filme-les au même endroit du cadre, enchaîne-les.
-- **Réussi si** : l'œil reste au même endroit pendant toute la série.
+- **Réussi si** : le doigt posé sur l'écran au centre du premier objet reste sur l'objet à chaque plan.
 
 ### 9. Cinq plans raccordés
 Cinq plans de la même scène, réglages différents. Rends-les cohérents à la forme d'onde avant d'ajouter un look.
-- **Réussi si** : aucun plan ne saute aux yeux en lecture.
+- **Réussi si** : sur un même objet blanc ou gris, la forme d'onde et la parade donnent des hauteurs proches d'un plan à l'autre.
 
 ### 10. Une histoire complète
 Remplis la [fiche histoire](/montage/construire-l-histoire), tourne avec la [liste de couverture](/montage/couverture-d-une-scene), monte par passes, fais une V0 et une V1.

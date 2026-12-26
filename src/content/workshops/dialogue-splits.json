@@ -132,8 +132,8 @@
   "criteria": [
     "Il y a au moins une coupe en J et une coupe en L.",
     "Aucun mot n’est mangé au début ou à la fin.",
-    "Le son de la pièce est continu du début à la fin.",
-    "La dernière réplique est précédée d’un silence net.",
+    "La seconde piste audio, celle du son de la pièce, n’a aucun trou.",
+    "Avant la dernière réplique, la forme d’onde des voix reste vide pendant au moins une seconde.",
     "Les regards se croisent : A regarde d’un côté, B de l’autre."
   ],
   "harder": {

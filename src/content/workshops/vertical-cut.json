@@ -113,9 +113,9 @@
   "criteria": [
     "La vidéo dure 30 secondes au plus.",
     "Aucun visage n’est coupé par le bord.",
-    "Rien d’important dans le bas ni dans la colonne de droite.",
-    "La première image se comprend sans le son.",
-    "L’œil ne saute pas d’un bord à l’autre à chaque coupe."
+    "Avec le gabarit posé, aucun visage ni texte n’est sous une zone couverte.",
+    "Une capture de la première image suffit à dire de quoi parle la vidéo.",
+    "Ton doigt posé sur le visage avant une coupe désigne encore le sujet, ou presque, après elle."
   ],
   "harder": {
     "title": "Deux personnages empilés",

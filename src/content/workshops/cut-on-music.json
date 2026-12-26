@@ -124,9 +124,9 @@
   "criteria": [
     "Dans la version stricte, chaque coupe tombe sur un marqueur.",
     "Dans la version libre, tu peux nommer tes trois écarts et leur raison.",
-    "Aucun plan d’une demi-seconde ne traîne par accident.",
+    "Aucun plan de moins d’une demi-seconde, sauf ceux que tu as voulus et notés.",
     "Aucun trou noir entre deux plans.",
-    "La fin de la musique est nette ou fondue, jamais tronquée."
+    "Le morceau finit sur sa dernière note ou sur un fondu visible sur la piste."
   ],
   "harder": {
     "title": "Une rampe de vitesse sur un temps fort",

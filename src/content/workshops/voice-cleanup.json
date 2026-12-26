@@ -141,9 +141,9 @@
   "criteria": [
     "Aucune syllabe n’est mangée par la réduction de bruit.",
     "Les « s » ne piquent pas au casque.",
-    "Le début et la fin ont le même volume.",
+    "Sur le mètre, les pointes du début et de la fin se suivent à moins de 3 dB.",
     "On comprend tout sur le haut-parleur d’un téléphone, à faible volume.",
-    "La musique ne masque jamais un mot."
+    "En écoutant sans le texte sous les yeux, tu n’as aucun mot à réécouter."
   ],
   "harder": {
     "title": "Raccorder la prise lointaine",

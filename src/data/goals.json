@@ -60,6 +60,10 @@
         "role": "Faire regarder la vidéo et corriger ce qui bloque."
       },
       {
+        "chapter": "editing/44",
+        "role": "Vérifier la musique, les images et les visages avant de publier."
+      },
+      {
         "chapter": "editing/17",
         "role": "Exporter et contrôler avant de publier."
       }

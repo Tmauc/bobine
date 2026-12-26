@@ -82,7 +82,7 @@ const QUESTIONS: [string, string, string[]][] = [
   ],
   ["Export 4K pour YouTube", "export-delivery", ["35 à 45 Mb/s", "AAC"]],
   ["Visages orange", "davinci-color-grading", ["Skin Tone Indicator", "Color Warper"]],
-  ["Raccorder deux caméras", "davinci-color-grading", ["groupe par caméra", "Split View"]],
+  ["Raccorder deux caméras", "davinci-color-grading", ["groupe par caméra", "Split Screen"]],
   ["Voix couverte par la musique", "davinci-editing-coach", ["ducking", "12 à 20 dB"]],
 ];
 

@@ -65,6 +65,9 @@ for (const match of read("sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/g)) {
   routes.add(url.pathname);
 }
 const pageFile = (path) => (path === "/" ? "/index.html" : path + ".html");
+const effects = read(pageFile("/effets"));
+assert(!/<canvas\b[^>]*\bdata-demo\b/.test(effects), "Wall preview canvases must mount on demand");
+assert(Buffer.byteLength(effects) < 225_000, "Effect wall HTML exceeds 225 kB");
 assert(routes.has("/") && read("robots.txt").includes(origin + "/sitemap.xml"));
 // Two indexable pages must never compete with the same search result text.
 const seen = {

@@ -66,11 +66,22 @@ function player(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
 }
 
 export function mountDemos(): void {
-  nearScreen(document.querySelectorAll<HTMLCanvasElement>("canvas[data-demo]"), (canvas) => {
-    const id = canvas.dataset.demo;
-    if (!(canvas instanceof HTMLCanvasElement) || !id) return;
+  const frames = document.querySelectorAll<HTMLElement>(
+    ".effect-frame[data-preview], canvas[data-player]",
+  );
+  nearScreen(frames, (frame) => {
+    const full = frame instanceof HTMLCanvasElement;
+    const id = full ? frame.dataset.demo : frame.dataset.preview;
+    if (!id) return;
     void import("../demos").then(({ mountDemo }) => {
-      (canvas.dataset.player === undefined ? preview : player)(mountDemo, canvas, id);
+      if (full) {
+        player(mountDemo, frame, id);
+        return;
+      }
+      const canvas = document.createElement("canvas");
+      canvas.dataset.demo = id;
+      frame.append(canvas);
+      preview(mountDemo, canvas, id);
     });
   });
 }

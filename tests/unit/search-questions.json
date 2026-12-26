@@ -1,0 +1,93 @@
+[
+  [
+    "ma vidéo est grise",
+    [
+      "/etalonnage/gerer-les-couleurs",
+      "/etalonnage/rcm-ou-cst",
+      "/etalonnage/comprendre-l-image-enregistree"
+    ]
+  ],
+  ["video delavee apres export", ["/etalonnage/exporter-sans-mauvaise-surprise"]],
+  ["peau orange", ["/etalonnage/la-peau"]],
+  [
+    "couper sur la musique",
+    ["/labo/rythme", "/montage/monter-un-clip-musical", "/effets/coupes-calees-sur-le-rythme"]
+  ],
+  [
+    "export flou youtube",
+    ["/montage/finitions-export-et-erreurs", "/etalonnage/livrer-web-client-festival"]
+  ],
+  ["ma vidéo saccade", ["/montage/un-montage-fluide-sur-une-machine-modeste"]],
+  [
+    "mon ordinateur rame",
+    ["/montage/un-montage-fluide-sur-une-machine-modeste", "/montage/choisir-son-materiel"]
+  ],
+  ["enlever le bruit de fond", ["/montage/nettoyer-une-voix-dans-fairlight"]],
+  [
+    "la musique couvre ma voix",
+    ["/montage/musique-et-sound-design", "/montage/la-voix-off-et-la-parole"]
+  ],
+  [
+    "sous titres automatiques",
+    [
+      "/effets/sous-titres-dynamiques-courts",
+      "/gratuit-ou-studio",
+      "/gratuit-ou-studio?q=Sous-titres%20automatiques"
+    ]
+  ],
+  ["faut il payer pour resolve", ["/gratuit-ou-studio"]],
+  ["version gratuite ou studio", ["/gratuit-ou-studio"]],
+  ["ralentir une video", ["/montage/ralentis-et-rampes-propres"]],
+  ["image qui tremble", ["/montage/stabiliser-sans-abimer"]],
+  [
+    "faire un short vertical",
+    ["/montage/monter-pour-l-ecran-vertical", "/parcours/video-verticale"]
+  ],
+  ["recadrer pour tiktok", ["/montage/monter-pour-l-ecran-vertical"]],
+  [
+    "comment commencer un montage",
+    ["/montage/organiser-et-derusher", "/montage/penser-comme-un-monteur", "/parcours/premier-vlog"]
+  ],
+  [
+    "trop de rushs je sais pas quoi garder",
+    ["/montage/organiser-et-derusher", "/montage/monter-un-documentaire"]
+  ],
+  [
+    "ma video est ennuyeuse",
+    ["/montage/le-rythme", "/montage/construire-l-histoire", "/montage/l-ouverture"]
+  ],
+  ["accrocher des le debut", ["/montage/l-ouverture"]],
+  ["racourcis clavier", ["/montage/les-raccourcis-qui-changent-tout"]],
+  ["texte derriere une personne", ["/effets/texte-derriere-le-sujet"]],
+  [
+    "detourer une personne sans fond vert",
+    ["/etalonnage/suivre-isoler-incruster", "/gratuit-ou-studio"]
+  ],
+  ["incruster sur fond vert", ["/etalonnage/suivre-isoler-incruster"]],
+  [
+    "les deux caméras n'ont pas la meme couleur",
+    ["/etalonnage/raccorder-plusieurs-cameras", "/etalonnage/raccorder-les-plans"]
+  ],
+  ["synchroniser deux cameras", ["/montage/monter-a-plusieurs-cameras"]],
+  ["j'ai perdu mon projet", ["/montage/sauvegarder-et-travailler-a-plusieurs"]],
+  ["transition entre deux plans", ["/montage/transitions-mouvement-et-effets"]],
+  ["fondu au noir", ["/effets/fondu-au-noir", "/glossaire/fondu-au-noir"]],
+  ["ajouter du grain", ["/etalonnage/halation-et-grain", "/etalonnage/texture"]],
+  [
+    "look cinéma",
+    [
+      "/etalonnage/construire-un-look",
+      "/etalonnage/ce-qui-fait-un-look-de-film",
+      "/parcours/image-de-cinema"
+    ]
+  ],
+  ["image trop bleue", ["/etalonnage/la-correction-primaire"]],
+  ["video de nuit trop sombre", ["/montage/exposition-et-reglages-camera"]],
+  ["filmer en log avec mon iphone", ["/etalonnage/filmer-et-etalonner-au-telephone"]],
+  ["quelle vitesse d'obturation", ["/montage/exposition-et-reglages-camera"]],
+  ["monter une intervew", ["/montage/monter-une-interview", "/parcours/interview-nette"]],
+  ["c'est quoi un j cut", ["/effets/coupe-en-j", "/glossaire/coupe-en-j", "/labo/son-et-coupe"]],
+  ["lire les scopes", ["/etalonnage/lire-les-scopes"]],
+  ["etaloner un mariage", ["/etalonnage/etalonner-un-mariage"]],
+  ["faire un titre animé", ["/montage/fusion-sans-peur", "/montage/textes-et-habillage"]]
+]

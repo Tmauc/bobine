@@ -54,10 +54,11 @@ describe("site search", () => {
     href: "/",
   });
   const entries = [entry("Fondu au noir", "Fade"), entry("Étalonnage froid", "Un fondu bleu")];
-  it("ignores accents, needs every word and ranks titles first", () => {
+  it("ignores accents, ranks titles first and falls back to partial answers", () => {
     expect(search(entries, "etalonnage")).toEqual([entries[1]]);
     expect(search(entries, "fondu")).toEqual(entries);
-    expect(search(entries, "fondu rouge")).toEqual([]);
+    expect(search(entries, "fondu rouge")).toEqual(entries);
+    expect(search(entries, "rouge")).toEqual([]);
     expect(search(entries, "  ")).toEqual([]);
   });
 });

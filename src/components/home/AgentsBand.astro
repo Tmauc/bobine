@@ -1,0 +1,27 @@
+---
+import { SITE_CONFIG } from "../../config/site";
+import { sections } from "../../config/navigation";
+import "../../styles/agents-band.css";
+const host = new URL(SITE_CONFIG.defaultSiteUrl).host;
+const prompt = `Lis ${host}/llms.txt et aide-moi à étalonner mon plan.`;
+---
+
+<section class="agents-band" data-section="agents" aria-labelledby="agents-title">
+  <div>
+    <h2 id="agents-title">Ton agent apprend ici aussi</h2>
+    <p>
+      Donne-lui cette phrase. Il lit les mêmes guides que toi, en Markdown, avec les sources.
+      {"agents" in sections && <a href="/agents">Voir la page pour les agents</a>}
+    </p>
+  </div>
+  <div class="prompt">
+    <p>{prompt}</p>
+    <button type="button" class="btn" data-copy={prompt}>
+      Copier
+    </button>
+  </div>
+</section>
+<script>
+  import { mountCopy } from "../../lib/dom/copy";
+  mountCopy();
+</script>

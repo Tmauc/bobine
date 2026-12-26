@@ -1,0 +1,34 @@
+---
+import { goals } from "../../data/goals";
+import { listChapters, type Chapter } from "../../lib/content/guides";
+import "../../styles/goals.css";
+const byKey = new Map((await listChapters()).map((item) => [`${item.guide}/${item.order}`, item]));
+const routes = goals.map((goal) => {
+  const clips = goal.chapters
+    .map((key) => byKey.get(key))
+    .filter((clip): clip is Chapter => clip !== undefined);
+  return { ...goal, clips, total: clips.reduce((sum, clip) => sum + clip.minutes, 0) };
+});
+---
+
+<section class="goals pad" aria-labelledby="goals-title">
+  <h2 id="goals-title">Qu’est-ce que tu veux réussir ?</h2>
+  <ul>
+    {routes.map(({ title, text, clips, total }) => (
+      <li>
+        <div class="goal-head">
+          <h3 class="big-link">{title}</h3>
+          <p>{text}</p>
+          <p class="goal-time">{total} min</p>
+        </div>
+        <ol class="track" aria-label={"Parcours " + title}>
+          {clips.map((clip) => (
+            <li style={`--length:${clip.minutes}`} data-section={clip.section}>
+              <a href={clip.href}>{clip.title}</a>
+            </li>
+          ))}
+        </ol>
+      </li>
+    ))}
+  </ul>
+</section>

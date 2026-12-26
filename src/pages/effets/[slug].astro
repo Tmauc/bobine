@@ -1,91 +1,101 @@
 ---
 import { getCollection, type CollectionEntry } from "astro:content";
+import EffectFrame from "../../components/effects/EffectFrame.astro";
+import EffectTile from "../../components/effects/EffectTile.astro";
+import CitedClips from "../../components/effects/CitedClips.astro";
 import Layout from "../../layouts/Layout.astro";
-import SourceLink from "../../components/SourceLink.astro";
-import { getSources } from "../../lib/content/sources";
+import { typeset } from "../../lib/content/typeset";
+import "../../styles/effect-page.css";
 export const prerender = true;
+type Effect = CollectionEntry<"effects">["data"];
 interface Props {
-  data: CollectionEntry<"effects">["data"];
-  related: CollectionEntry<"effects">[];
+  effect: Effect;
+  related: Effect[];
 }
 export async function getStaticPaths() {
   const all = await getCollection("effects");
-  return all.map(({ data }) => ({
-    params: { slug: data.slug },
-    props: { data, related: all.filter((item) => data.related.includes(item.id)) },
-  }));
+  return all.map(({ id, data }) => {
+    const linked = all.filter((item) => data.related.includes(item.id));
+    const siblings = all.filter((item) => item.id !== id && item.data.type === data.type);
+    const related = [...new Set([...linked, ...siblings])].slice(0, 4).map((item) => item.data);
+    return { params: { slug: data.slug }, props: { effect: data, related } };
+  });
 }
-const { data, related } = Astro.props;
-const lookup = await getSources();
+const { effect, related } = Astro.props;
+const longest = Math.max(...effect.name.split(/[\s-]/).map((word) => word.length));
+const difficulty = ["Facile", "Difficulté moyenne", "Difficile"][effect.difficulty - 1];
 const status = {
-  tutorial: "Recette issue d’un tutoriel",
-  reconstructed: "Recette reconstituée à partir du résultat visible",
+  tutorial: "Recette tirée d’un tutoriel cité plus bas",
+  reconstructed: "Recette reconstituée d’après le résultat visible",
   verified: "Recette vérifiée",
-};
-const groups = [
-  { title: "Tutoriels", clips: data.tutorials },
-  { title: "Exemples", clips: data.examples },
-];
+}[effect.recipeStatus];
 ---
 
-<Layout title={data.name} description={data.summary}>
-  <a href="/effets">Tous les effets</a>
-  <article class="prose">
-    <h1>{data.name}</h1>
-    <p lang="en">{data.nameEn}</p>
-    <p class="lead">{data.summary}</p>
-    <p>
-      Difficulté {data.difficulty} sur 3.{" "}
-      {data.studioOnly ? "Studio uniquement." : "Version gratuite."} {status[data.recipeStatus]}.
-    </p>
-    <h2>Quand l’utiliser</h2>
-    <p>{data.when}</p>
-    {data.shooting && (
-      <>
-        <h2>Au tournage</h2>
-        <p>{data.shooting}</p>
-      </>
-    )}
-    <h2>Dans Resolve</h2>
-    <ol>
-      {data.steps.map((step) => (
-        <li>{step}</li>
+<Layout title={effect.name} description={effect.summary}>
+  <header class="effect-head" style={`--chars:${longest}`}>
+    <div>
+      <p>
+        <a href="/effets">Effets</a>
+      </p>
+      <h1>{typeset(effect.name)}</h1>
+      <p lang="en">{effect.nameEn}</p>
+    </div>
+    <div class="effect-player">
+      <div class="effect-screen">
+        <EffectFrame effect={effect} player sizes="(max-width: 60rem) 100vw, 66vw" />
+      </div>
+      {effect.demo ? (
+        <div class="effect-transport">
+          <button type="button" class="btn">
+            Lire
+          </button>
+          <input type="range" min="0" max="1" step="0.001" value="0" aria-label="Position" />
+        </div>
+      ) : (
+        <p class="effect-transport">
+          Pas encore de démo pour cet effet. Les étapes sont complètes.
+        </p>
+      )}
+    </div>
+  </header>
+  <div class="effect-body prose">
+    <div>
+      <p class="effect-summary">{typeset(effect.summary)}</p>
+      <h2>Dans Resolve</h2>
+      <ol class="effect-steps">
+        {effect.steps.map((step) => (
+          <li>{typeset(step)}</li>
+        ))}
+      </ol>
+    </div>
+    <aside class="effect-facts" aria-label="À savoir">
+      <p>
+        {difficulty}
+        <br />
+        {effect.studioOnly ? "Studio uniquement" : "Fonctionne en version gratuite"}
+        <br />
+        {status}
+      </p>
+      <h2>Quand l’utiliser</h2>
+      <p>{typeset(effect.when)}</p>
+      {effect.shooting && (
+        <>
+          <h2>Au tournage</h2>
+          <p>{typeset(effect.shooting)}</p>
+        </>
+      )}
+      <h2>À éviter</h2>
+      <p>{typeset(effect.avoid)}</p>
+    </aside>
+  </div>
+  <CitedClips title="Tutoriels" clips={effect.tutorials} />
+  <CitedClips title="Vu chez" clips={effect.examples} />
+  <section class="effect-related" aria-labelledby="related-title">
+    <h2 id="related-title">À essayer ensuite</h2>
+    <ul>
+      {related.map((item) => (
+        <EffectTile effect={item} />
       ))}
-    </ol>
-    <h2>À éviter</h2>
-    <p>{data.avoid}</p>
-    {related.length > 0 && (
-      <>
-        <h2>Effets liés</h2>
-        <ul>
-          {related.map((item) => (
-            <li>
-              <a href={"/effets/" + item.data.slug}>{item.data.name}</a>
-            </li>
-          ))}
-        </ul>
-      </>
-    )}
-    {groups.map(
-      ({ title, clips }) =>
-        clips.length > 0 && (
-          <section>
-            <h2>{title}</h2>
-            <ul class="sources">
-              {clips.map((clip) => (
-                <li>
-                  {clip.observed && (
-                    <p>
-                      {clip.confident === false ? "Interprétation à confirmer. " : ""}
-                      {clip.observed}
-                    </p>
-                  )}
-                  <SourceLink {...lookup(clip.url)} start={clip.start} end={clip.end} />
-                </li>
-              ))}
-            </ul>
-          </section>
-        ),
-    )}
-  </article>
+    </ul>
+  </section>
 </Layout>

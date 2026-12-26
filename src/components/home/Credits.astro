@@ -1,0 +1,37 @@
+---
+import { getCollection } from "astro:content";
+import "../../styles/credits-roll.css";
+const creators = (await getCollection("creators")).map((item) => item.data);
+const known = new Set(creators.map((item) => item.name));
+const cited = new Map<string, string>();
+for (const { data } of await getCollection("sources")) {
+  if (data.platform !== "web" && !known.has(data.author) && !cited.has(data.author))
+    cited.set(data.author, data.url);
+}
+const others = Array.from(cited).sort(([a], [b]) => a.localeCompare(b, "fr"));
+---
+
+<section class="credits-roll pad" aria-labelledby="credits-title">
+  <h2 id="credits-title">Ils savent, on les cite</h2>
+  <p class="lead">
+    Chaque conseil renvoie à la vidéo d’où il vient, à la seconde près quand on la connaît.
+  </p>
+  <ul class="credits-main">
+    {creators.map(({ slug, name, role }) => (
+      <li>
+        <a href={"/createurs/" + slug}>
+          <span class="big-link">{name}</span>
+          <span>{role}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <h3>Et leurs plans étudiés</h3>
+  <ul class="credits-others">
+    {others.map(([author, url]) => (
+      <li>
+        <a href={url}>{author}</a>
+      </li>
+    ))}
+  </ul>
+</section>

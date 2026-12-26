@@ -1,0 +1,78 @@
+---
+import { still } from "../../data/stills";
+import "../../styles/hero.css";
+const log = still("houseLog");
+const graded = still("house");
+const panels = [
+  {
+    href: "/montage",
+    section: "montage",
+    word: "Monter",
+    text: "Choisir, couper, rythmer. Le guide complet, du premier rush à l’export.",
+  },
+  {
+    href: "/etalonnage",
+    section: "etalonnage",
+    word: "Étalonner",
+    text: "Lire une image, la corriger, puis lui donner un look.",
+  },
+];
+---
+
+<section class="hero" id="hero" aria-label="Montage et étalonnage">
+  <div class="hero-pic">
+    <div class="hero-stage">
+      {[log, graded].map(({ src, avif, jpg, height, alt }, index) => (
+        <picture>
+          <source type="image/avif" srcset={avif} sizes="(max-aspect-ratio: 1) 300vw, 100vw" />
+          <img
+            class:list={index ? "hero-after" : "hero-before"}
+            src={src}
+            srcset={jpg}
+            sizes="(max-aspect-ratio: 1) 300vw, 100vw"
+            width="1280"
+            height={height}
+            alt={index ? "" : alt + ", avant et après étalonnage"}
+            fetchpriority="high"
+          />
+        </picture>
+      ))}
+      <canvas
+        class="hero-live"
+        aria-hidden="true"
+        data-plate={log.src.replace("1280", "1920")}
+      ></canvas>
+    </div>
+    <div class="hero-wave" aria-hidden="true">
+      <canvas></canvas>
+      <canvas class="hero-after"></canvas>
+    </div>
+    <canvas class="hero-vector" width="300" height="300" aria-hidden="true"></canvas>
+    <a class="hero-credit" href="/credits">
+      Tears of Steel, (CC) Blender Foundation
+    </a>
+    <span class="tag hero-tag-log">Log</span>
+    <span class="tag hero-tag-graded">Étalonné</span>
+  </div>
+  <div class="hero-words">
+    {panels.map(({ href, section, word, text }) => (
+      <a href={href} data-section={section}>
+        <b>{word}</b>
+        <span>{text}</span>
+      </a>
+    ))}
+  </div>
+  <div
+    class="hero-cut"
+    role="slider"
+    tabindex="0"
+    aria-label="Déplacer la coupe entre l’image log et l’image étalonnée"
+    aria-valuemin="24"
+    aria-valuemax="72"
+    aria-valuenow="46"
+  ></div>
+</section>
+<script>
+  import { mountHero } from "../../lib/home/hero";
+  mountHero();
+</script>

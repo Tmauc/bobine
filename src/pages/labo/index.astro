@@ -1,0 +1,28 @@
+---
+import GradeLab from "../../components/lab/GradeLab.astro";
+import PageBand from "../../components/site/PageBand.astro";
+import Layout from "../../layouts/Layout.astro";
+export const prerender = true;
+const description =
+  "Étalonne une image dans ton navigateur, lis les scopes en direct et récupère ton look en LUT.";
+---
+
+<Layout title="Labo" description={description}>
+  <PageBand title="Labo" text={description} />
+  <GradeLab plates={["trio", "house", "city", "thom", "cliffs"]} />
+  <div class="pad lab-notes">
+    <h2>Ce que fait chaque roue</h2>
+    <p>
+      Le point part du centre et pousse une couleur, dans la même direction que sur le vecteurscope.
+      Le curseur sous la roue règle le niveau. Un double-clic remet la couleur au centre.
+    </p>
+    <p>
+      Les calculs sont simplifiés pour apprendre. Resolve n’utilise pas exactement les mêmes
+      formules, donc regarde toujours l’image et les scopes avant de livrer. La LUT attend une image
+      déjà convertie en sRGB.
+    </p>
+    <p>
+      Pour la suite, lis <a href="/etalonnage/lire-les-scopes">Lire les scopes</a>.
+    </p>
+  </div>
+</Layout>

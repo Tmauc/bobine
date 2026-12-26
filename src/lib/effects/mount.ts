@@ -1,0 +1,66 @@
+import type { mountDemo } from "../demos";
+
+type Mount = typeof mountDemo;
+
+function nearScreen(nodes: Iterable<HTMLElement>, start: (node: HTMLElement) => void): void {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting || !(target instanceof HTMLElement)) continue;
+        observer.unobserve(target);
+        start(target);
+      }
+    },
+    { rootMargin: "200px" },
+  );
+  for (const node of nodes) observer.observe(node);
+}
+
+function preview(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
+  mount(canvas, id, {
+    target: canvas.closest("a") ?? canvas,
+    onReady() {
+      canvas.dataset.ready = "";
+    },
+    onError() {
+      canvas.remove();
+    },
+  });
+}
+
+/** Full player: the scrubber follows the demo and drives it frame by frame. */
+function player(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
+  const root = canvas.closest(".effect-player");
+  const range = root?.querySelector<HTMLInputElement>("input[type=range]");
+  const button = root?.querySelector<HTMLButtonElement>("button");
+  const demo = mount(canvas, id, {
+    mode: "player",
+    onReady() {
+      canvas.dataset.ready = "";
+    },
+    onFrame(position, playing) {
+      if (range) range.value = String(position);
+      if (button) button.textContent = playing ? "Pause" : "Lire";
+    },
+    onError() {
+      canvas.remove();
+    },
+  });
+  range?.addEventListener("input", () => {
+    demo.seek(range.valueAsNumber);
+  });
+  button?.addEventListener("click", () => {
+    if (demo.playing) demo.pause();
+    else demo.play();
+  });
+}
+
+export function mountDemos(): void {
+  nearScreen(document.querySelectorAll<HTMLCanvasElement>("canvas[data-demo]"), (canvas) => {
+    const id = canvas.dataset.demo;
+    if (!(canvas instanceof HTMLCanvasElement) || !id) return;
+    void import("../demos").then(({ mountDemo }) => {
+      (canvas.dataset.player === undefined ? preview : player)(mountDemo, canvas, id);
+    });
+  });
+}

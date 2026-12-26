@@ -1,0 +1,31 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { getSources } from "../../lib/content/sources";
+import { typeset } from "../../lib/content/typeset";
+import SourceLink from "../SourceLink.astro";
+interface Props {
+  title: string;
+  clips: CollectionEntry<"effects">["data"]["examples"];
+}
+const { title, clips } = Astro.props;
+const lookup = await getSources();
+---
+
+{clips.length > 0 && (
+  <section class="effect-clips">
+    <h2>{title}</h2>
+    <ul class="sources">
+      {clips.map((clip) => (
+        <li>
+          {clip.observed && (
+            <p>
+              {clip.confident === false && "À confirmer. "}
+              {typeset(clip.observed)}
+            </p>
+          )}
+          <SourceLink {...lookup(clip.url)} start={clip.start} end={clip.end} />
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

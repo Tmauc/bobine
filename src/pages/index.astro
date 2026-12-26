@@ -1,31 +1,27 @@
 ---
-import Layout from "../layouts/Layout.astro";
+import AgentsBand from "../components/home/AgentsBand.astro";
+import Credits from "../components/home/Credits.astro";
+import EffectsShowcase from "../components/home/EffectsShowcase.astro";
+import Goals from "../components/home/Goals.astro";
+import Hero from "../components/home/Hero.astro";
+import LabSection from "../components/home/LabSection.astro";
 import { SITE_CONFIG } from "../config/site";
 import { t } from "../i18n/translator";
+import Layout from "../layouts/Layout.astro";
 import { loadPublicPageData } from "../lib/server/pageData";
-import { sections } from "../config/navigation";
 export const prerender = true;
 const { messages } = await loadPublicPageData("fr");
-const description = t(messages, "meta.description");
-const summaries = {
-  montage: "Choisir les plans, construire une scène et trouver le rythme.",
-  etalonnage: "Lire les scopes, équilibrer la lumière et raccorder deux plans.",
-  effets: "Trouver un effet et le reproduire étape par étape.",
-  glossaire: "Passer du terme anglais à son usage en français.",
-  createurs: "Retrouver les personnes citées dans les guides.",
-  ressources: "Vérifier les conditions d’utilisation des outils et des médias.",
-};
 ---
 
-<Layout title={t(messages, "meta.title", { siteName: SITE_CONFIG.name })} description={description}>
-  <h1>{t(messages, "hero.title")}</h1>
-  <p class="lead">{description}</p>
-  <ul class="directory">
-    {Object.entries(sections).map(([key, label]) => (
-      <li data-section={key}>
-        <a href={"/" + key}>{label}</a>
-        <p>{summaries[key as keyof typeof summaries]}</p>
-      </li>
-    ))}
-  </ul>
+<Layout
+  title={t(messages, "meta.title", { siteName: SITE_CONFIG.name })}
+  description={t(messages, "meta.description")}
+>
+  <h1 class="sr-only">{t(messages, "hero.title")}</h1>
+  <Hero />
+  <Goals />
+  <EffectsShowcase />
+  <LabSection />
+  <AgentsBand />
+  <Credits />
 </Layout>

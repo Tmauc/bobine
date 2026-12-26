@@ -29,7 +29,7 @@
     "sourceUrl": "https://media.xiph.org/tearsofsteel/tearsofsteel-frames-exr/04_2b/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Graded with the Raccord engine from the LogC3 plate (exposure, contrast, balance, highlight shoulder), encoded to AVIF and JPEG at 1920px and 1280px",
+    "modifications": "Graded from the LogC3 plate with the grading engine of this site (exposure, contrast, balance, highlight shoulder), encoded to AVIF and JPEG at 1920px and 1280px",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },

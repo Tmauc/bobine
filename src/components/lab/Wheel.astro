@@ -1,0 +1,46 @@
+---
+interface Props {
+  tone: "lift" | "gamma" | "gain";
+  label: string;
+  english: string;
+  min: number;
+  max: number;
+  value: number;
+}
+const { tone, label, english, min, max, value } = Astro.props;
+const axes = { x: "du jaune au bleu", y: "du vert au rouge" };
+const targets = ["red", "magenta", "blue", "cyan", "green", "yellow"];
+---
+
+<fieldset class="wheel" data-wheel={tone}>
+  <legend>
+    {label} <span lang="en">({english})</span>
+  </legend>
+  <div class="wheel-pad">
+    {targets.map((name) => (
+      <i class={"wheel-" + name} aria-hidden="true" />
+    ))}
+    <b class="wheel-puck" aria-hidden="true"></b>
+    {Object.entries(axes).map(([name, text]) => (
+      <input
+        class="sr-only"
+        type="range"
+        name={name}
+        min="-1"
+        max="1"
+        step="0.01"
+        value="0"
+        aria-label={`${label}, ${text}`}
+      />
+    ))}
+  </div>
+  <input
+    type="range"
+    name="level"
+    min={min}
+    max={max}
+    step="0.005"
+    value={value}
+    aria-label={`${label}, niveau`}
+  />
+</fieldset>

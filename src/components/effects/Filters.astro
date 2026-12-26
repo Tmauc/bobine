@@ -1,0 +1,47 @@
+---
+import "../../styles/filters.css";
+interface Props {
+  types: string[];
+  total: number;
+}
+const { types, total } = Astro.props;
+---
+
+<form class="filters" id="filters" aria-label="Filtrer les effets">
+  <fieldset class="filter-types">
+    <legend class="sr-only">Type d’effet</legend>
+    {["", ...types].map((type) => (
+      <label class="btn">
+        <input type="radio" name="type" value={type} checked={type === ""} />
+        {type ? type.charAt(0).toUpperCase() + type.slice(1) : "Tous"}
+      </label>
+    ))}
+  </fieldset>
+  <div class="filter-more">
+    <select name="difficulty" aria-label="Difficulté">
+      <option value="">Toute difficulté</option>
+      <option value="1">Facile</option>
+      <option value="2">Moyen</option>
+      <option value="3">Difficile</option>
+    </select>
+    <select name="studio" aria-label="Version de Resolve">
+      <option value="">Gratuit et Studio</option>
+      <option value="false">Version gratuite</option>
+      <option value="true">Studio uniquement</option>
+    </select>
+    <label class="btn">
+      <input type="checkbox" name="essential" value="3" />
+      Indispensables
+    </label>
+    <button type="reset" class="btn">
+      Réinitialiser
+    </button>
+    <p id="count" aria-live="polite">
+      {total} effets
+    </p>
+  </div>
+</form>
+<script>
+  import { mountEffectFilters } from "../../lib/effects/filter";
+  mountEffectFilters();
+</script>

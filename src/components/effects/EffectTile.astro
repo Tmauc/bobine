@@ -1,0 +1,22 @@
+---
+import type { CollectionEntry } from "astro:content";
+import EffectFrame from "./EffectFrame.astro";
+import "../../styles/effect-tile.css";
+interface Props {
+  effect: CollectionEntry<"effects">["data"];
+}
+const { effect } = Astro.props;
+---
+
+<li
+  class="effect-tile"
+  data-type={effect.type}
+  data-difficulty={effect.difficulty}
+  data-studio={String(effect.studioOnly)}
+  data-essential={effect.mustHave}
+>
+  <a href={"/effets/" + effect.slug}>
+    <EffectFrame effect={effect} sizes="(max-width: 45rem) 100vw, 34vw" />
+    <span class="effect-name">{effect.name}</span>
+  </a>
+</li>

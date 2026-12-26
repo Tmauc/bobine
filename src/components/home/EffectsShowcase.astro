@@ -1,0 +1,37 @@
+---
+import { getCollection } from "astro:content";
+import EffectFrame from "../effects/EffectFrame.astro";
+import "../../styles/showcase.css";
+const effects = (await getCollection("effects")).map((item) => item.data);
+const picks = [
+  "raccord-dans-l-action",
+  "halo-lumineux-sur-hautes-lumieres",
+  "etalonnage-chaud-contraste",
+  "decoupage-multi-angles-sur-dialogue",
+  "etalonnage-froid-desature",
+].flatMap((slug) => effects.find((item) => item.slug === slug) ?? []);
+---
+
+<section class="showcase" data-section="effets" aria-labelledby="effects-title">
+  <div class="showcase-head">
+    <h2 id="effects-title">{effects.length} effets, décomposés geste par geste</h2>
+    <div>
+      <p class="lead">
+        Chaque fiche dit ce que l’effet raconte, comment le faire dans Resolve et quand s’en passer.
+      </p>
+      <a class="btn btn-main" href="/effets">
+        Voir tous les effets
+      </a>
+    </div>
+  </div>
+  <ul class="showcase-wall">
+    {picks.map((effect) => (
+      <li>
+        <a href={"/effets/" + effect.slug}>
+          <EffectFrame effect={effect} sizes="(max-width: 45rem) 100vw, 60vw" />
+          <span class="corner-label">{effect.name}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>

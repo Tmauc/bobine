@@ -1,0 +1,30 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { effectStills } from "../../data/effect-stills";
+import Still from "../site/Still.astro";
+import "../../styles/effect-frame.css";
+interface Props {
+  effect: CollectionEntry<"effects">["data"];
+  sizes?: string;
+  player?: boolean;
+}
+const { effect, sizes, player = false } = Astro.props;
+const shots = effect.demo ? [] : (effectStills[effect.slug] ?? []);
+const longest = Math.max(...effect.name.split(/[\s-]/).map((word) => word.length));
+---
+
+<span class:list={["effect-frame", shots.length > 1 && "effect-cut"]} style={`--chars:${longest}`}>
+  {shots.map((id) => (
+    <Still id={id} sizes={sizes} />
+  ))}
+  {effect.demo && <canvas data-demo={effect.demo} data-player={player ? "" : undefined} />}
+  {!effect.demo && shots.length === 0 && (
+    <span class="effect-word" aria-hidden="true">
+      {effect.name}
+    </span>
+  )}
+</span>
+<script>
+  import { mountDemos } from "../../lib/effects/mount";
+  mountDemos();
+</script>

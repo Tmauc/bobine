@@ -3,6 +3,7 @@
   "term": "Filtre passe-haut",
   "termEn": "High-pass filter",
   "definition": "Filtre qui laisse passer les fréquences au-dessus d'un seuil et atténue celles en dessous. Sur une voix, un réglage vers 80 Hz supprime les grondements de manipulation, de vent ou de circulation sans changer le timbre.",
+  "example": "Ta voix enregistrée dans la rue porte un grondement de circulation: un filtre passe-haut vers 80 Hz le supprime sans changer le timbre.",
   "related": ["eq", "low-pass-filter"],
   "sources": []
 }

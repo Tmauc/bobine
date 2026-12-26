@@ -3,6 +3,7 @@
   "term": "Cache",
   "termEn": "Matte",
   "definition": "Image en niveaux de gris qui définit quelles zones d'un plan sont visibles ou affectées : blanc pour garder, noir pour exclure, gris pour une transparence partielle. Un masque, une incrustation ou un détourage produisent tous un cache.",
+  "example": "Pour cacher le fond d'un plan, ton cache est blanc sur le sujet et noir partout ailleurs.",
   "related": ["alpha-channel", "chroma-key", "rotoscoping"],
   "sources": []
 }

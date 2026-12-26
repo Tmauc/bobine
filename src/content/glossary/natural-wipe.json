@@ -3,6 +3,7 @@
   "term": "Volet naturel",
   "termEn": "Natural wipe, occlusion wipe",
   "definition": "Transition obtenue au tournage quand quelque chose bouche l'objectif : un passant, un pilier, un véhicule, une main. On coupe au moment où l'écran est le plus plein ou le plus sombre, et le plan suivant commence par le même passage. Aucune transition numérique n'est nécessaire.",
+  "example": "Un camion passe devant l'objectif, tu coupes quand l'écran est le plus plein, et le plan suivant commence par un autre camion.",
   "related": ["wipe", "whip-pan", "match-cut"],
   "sources": []
 }

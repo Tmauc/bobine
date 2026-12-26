@@ -3,6 +3,7 @@
   "term": "Étiquettes NCLC",
   "termEn": "NCLC tags",
   "definition": "Trois codes enregistrés dans le fichier vidéo qui indiquent au lecteur les primaires, la courbe de transfert et la matrice de couleur à utiliser, par exemple 1-1-1 pour Rec.709. Une étiquette absente ou fausse change le contraste à l'affichage.",
+  "example": "Ton fichier a perdu ses étiquettes en route et le navigateur l'affiche avec un autre contraste.",
   "related": ["gamma-shift", "rec709-a", "data-levels"],
   "sources": ["web-aaa247fc824f"]
 }

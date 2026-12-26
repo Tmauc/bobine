@@ -3,6 +3,7 @@
   "term": "Boucle ouverte",
   "termEn": "Open loop",
   "definition": "Question posée au spectateur sans réponse immédiate : que contient la boîte, va-t-il arriver à temps ? Elle maintient l'attention tant qu'elle reste ouverte. Chaque boucle ouverte doit être refermée avant la fin, sinon le spectateur se sent trompé.",
+  "example": "Tu montres une boîte fermée au début et tu ne l'ouvres qu'à la fin.",
   "related": ["hook", "setup-payoff", "retention"],
   "sources": []
 }

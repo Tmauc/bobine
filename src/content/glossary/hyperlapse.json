@@ -3,6 +3,7 @@
   "term": "Hyperlapse",
   "termEn": "Hyperlapse",
   "definition": "Accéléré où la caméra se déplace entre chaque image. On prend une photo ou un court plan à chaque pas en visant toujours le même repère, puis on stabilise au montage. Le résultat montre un trajet fluide et très rapide dans un lieu.",
+  "example": "Tu marches dans la rue en visant toujours la même enseigne et en prenant une photo à chaque pas, puis tu stabilises au montage.",
   "related": ["timelapse", "stabilization"],
   "sources": []
 }

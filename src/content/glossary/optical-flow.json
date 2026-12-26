@@ -3,6 +3,7 @@
   "term": "Flux optique",
   "termEn": "Optical flow",
   "definition": "Méthode d'interpolation qui calcule de nouvelles images à partir du mouvement des pixels entre deux images réelles. Elle rend un ralenti plus fluide quand le plan n'a pas été filmé à cadence élevée. Elle se trompe souvent sur les mains, l'eau, les grillages et les objets qui se croisent.",
+  "example": "Tu ralentis un plan filmé à cadence normale: le flux optique invente les images manquantes, mais la main de ton invité se tord.",
   "related": ["slow-motion", "speed-warp", "frame-rate"],
   "sources": []
 }

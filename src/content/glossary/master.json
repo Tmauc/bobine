@@ -3,6 +3,7 @@
   "term": "Master",
   "termEn": "Master",
   "definition": "Fichier final de la plus haute qualité, exporté dans un codec intermédiaire comme le ProRes 422 HQ ou le DNxHR HQX, à partir duquel on fabrique toutes les versions de diffusion. On l'archive avec le projet pour refaire un export sans réétalonner.",
+  "example": "Quand le client réclame une autre version plus tard, tu repars du master en ProRes 422 HQ sans réétalonner.",
   "related": ["deliverables", "prores", "render-queue"],
   "sources": []
 }

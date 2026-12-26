@@ -3,6 +3,7 @@
   "term": "Montage multicaméra",
   "termEn": "Multicam editing",
   "definition": "Montage d'une scène filmée par plusieurs caméras en même temps. Les sources sont synchronisées dans un clip multicaméra, puis tu choisis l'angle pendant la lecture, comme en régie. Les coupes restent modifiables après coup.",
+  "example": "Tu choisis l'angle en direct pendant que le groupe joue, puis tu corriges quelques coupes après coup.",
   "related": ["audio-sync", "timecode", "shot-reverse-shot"],
   "sources": []
 }

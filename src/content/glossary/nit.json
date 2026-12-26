@@ -3,6 +3,7 @@
   "term": "Nit",
   "termEn": "Nit, cd/m²",
   "definition": "Unité de luminance d'un écran, égale à une candela par mètre carré. La référence SDR place le blanc à 100 nits. Les écrans HDR montent à 1000 nits et au-delà. La luminosité d'un téléphone varie selon son réglage et l'éclairage ambiant.",
+  "example": "Ton téléphone est réglé au maximum en plein soleil et ne montre pas la même image que ton écran à 100 nits.",
   "related": ["sdr", "hdr", "bias-lighting"],
   "sources": ["web-023d287db969"]
 }

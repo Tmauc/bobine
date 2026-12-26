@@ -3,6 +3,7 @@
   "term": "IRE",
   "termEn": "IRE",
   "definition": "Unité relative du niveau d'un signal vidéo, où 0 correspond au noir et 100 au blanc de référence en SDR. Les scopes de Resolve peuvent afficher cette échelle à la place des valeurs de 0 à 1023 en 10 bits. Le sigle vient de l'Institute of Radio Engineers.",
+  "example": "La forme d'onde montre que le ciel dépasse 100 IRE: il sort du blanc de référence.",
   "related": ["waveform", "sdr"],
   "sources": []
 }

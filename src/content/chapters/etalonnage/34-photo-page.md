@@ -81,7 +81,7 @@ Avant de publier, décoche *Include Metadata* : les métadonnées peuvent conten
 - L'aperçu réduit à la 4K les photos plus grandes. L'export, lui, part de la taille d'origine. [Manuel Resolve 21, p. 621](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - La version gratuite limite ses sorties à l'Ultra HD selon les [notes de version 21.0](https://www.blackmagicdesign.com/support/content/readme/6aefbffe870f4ba686e61ecb83b19ec0). Elles ne disent pas si cela vaut pour une photo. Exporte une grande photo et vérifie sa taille avant de compter dessus.
 - Le manuel parle de Canon et Sony pour la prise de vue reliée. Les notes de la [21.1](https://www.blackmagicdesign.com/support/content/readme/baf7c071c0524fbf8ccc961925c9f443) ajoutent Fujifilm et Leica. Linux et iPad n'en ont pas, d'après le manuel. (Notes lues le 26 décembre 2026.)
-- Le manuel date de la 21.0 : tes menus peuvent différer un peu dans une version plus récente.
+- Le manuel ne couvre pas les toutes dernières versions : un menu peut différer un peu chez toi.
 
 ## Erreurs fréquentes
 

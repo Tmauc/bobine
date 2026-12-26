@@ -1,6 +1,6 @@
 ---
 title: "Harmonies de couleurs"
-description: "L'harmonie des couleurs (color harmony) consiste à organiser les teintes selon la roue chromatique (color wheel) pour obtenir un ensemble lisible et plaisant  . Quand le…"
+description: "L'harmonie des couleurs (color harmony) consiste à organiser les teintes selon la roue chromatique (color wheel) pour obtenir un ensemble lisible et plaisant. Quand le…"
 slug: "harmonies-de-couleurs"
 guide: "grading"
 track: "Sculpter"

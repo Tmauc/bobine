@@ -9,7 +9,7 @@ export async function withGradeServer(run: (url: string) => Promise<void>): Prom
     if (path === "/") {
       response.setHeader("content-type", "text/html");
       response.end(`<!doctype html><meta charset=utf-8><title>Grade</title>
-          <script type="module">import * as grade from "/index.ts"; window.grade = grade;</script>`);
+          <script type="module">import * as grade from "/index.ts"; import * as storage from "/storage.ts"; window.grade = { ...grade, ...storage };</script>`);
     } else if (/^\/[a-z-]+(?:\.ts)?$/.test(path)) {
       const file = new URL(path.slice(1).replace(/(?:\.ts)?$/, ".ts"), root);
       void readFile(file, "utf8")

@@ -30,7 +30,6 @@ export { createScopePainter } from "./scope-painter";
 export type { ScopeCanvases } from "./scope-painter";
 export { analyzeScopes, VECTORSCOPE_SKIN_LINE, VECTORSCOPE_TARGETS } from "./scopes";
 export type { DensityPlot, ScopeFrame } from "./scopes";
-export { readLook, writeLook } from "./storage";
 export { decodeTransfer, encodeTransfer } from "./transfer";
 export type { DisplayTransfer, Transfer } from "./transfer";
 export type { Matrix3, RGB } from "./vector";

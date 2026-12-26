@@ -18,7 +18,9 @@ it.skipIf(!enabled)(
         );
         await page.goto(url);
         const result = await page.evaluate(async () => {
-          const { grade } = window as Window & { grade?: typeof import("../../../src/lib/grade") };
+          type Grade = typeof import("../../../src/lib/grade") &
+            typeof import("../../../src/lib/grade/storage");
+          const { grade } = window as Window & { grade?: Grade };
           if (!grade) throw new Error("Missing browser grade module");
           const stored = grade.writeLook(grade.LOOK_PRESETS.warm);
           const storedTemperature = grade.readLook().temperature;

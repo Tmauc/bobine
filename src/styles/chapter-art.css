@@ -1,0 +1,77 @@
+/* The picture of a chapter: film frames, its own diagram, or its number on a flat. */
+.art {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: var(--playhead);
+  min-width: 0;
+  overflow: hidden;
+  background: var(--ink);
+}
+.art .still {
+  height: 100%;
+  aspect-ratio: auto;
+}
+.art-diagram {
+  place-items: center;
+  padding: var(--sp-3);
+  background: var(--well);
+}
+.art-diagram svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  font-family: var(--text);
+}
+.art-flat {
+  container-type: size;
+  background: var(--well);
+  color: var(--section);
+}
+.art-flat b {
+  align-self: end;
+  justify-self: end;
+  margin: 0 0.04em -0.13em 0;
+  font-family: var(--display);
+  font-size: min(115cqh, 60cqw);
+  font-weight: 800;
+  font-stretch: var(--wd-title);
+  line-height: 0.88;
+  letter-spacing: var(--track-wide);
+}
+
+/* The playhead crosses the diagram once and leaves it on screen. */
+.art-opening {
+  padding: clamp(1rem, 3vw, 3rem);
+}
+.art-opening svg {
+  max-height: 34rem;
+  animation: art-roll 900ms var(--ease) both;
+}
+.art-opening::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: var(--playhead);
+  background: var(--ink);
+  animation: art-head 900ms var(--ease) both;
+}
+@keyframes art-roll {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes art-head {
+  from {
+    left: 0;
+  }
+  to {
+    left: 100%;
+  }
+}

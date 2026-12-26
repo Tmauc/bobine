@@ -38,7 +38,7 @@
   flex-direction: column;
   height: 100%;
 }
-.guide-clip .still {
+.guide-clip .art {
   height: clamp(8rem, 13vw, 16rem);
 }
 .guide-clip-text {
@@ -100,7 +100,7 @@
     grid-template-columns: 34vw minmax(0, 1fr);
     min-height: 6rem;
   }
-  .guide-clip .still {
+  .guide-clip .art {
     height: 100%;
   }
 }

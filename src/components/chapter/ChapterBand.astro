@@ -1,6 +1,6 @@
 ---
 import type { Chapter } from "../../lib/content/guides";
-import Still from "../site/Still.astro";
+import ChapterArt from "./ChapterArt.astro";
 import "../../styles/chapter-band.css";
 interface Props {
   chapter: Chapter;
@@ -27,5 +27,5 @@ const updated = new Date(chapter.updated).toLocaleDateString("fr-FR", { dateStyl
       </li>
     </ul>
   </div>
-  <Still id={chapter.still} eager sizes="(max-width: 60rem) 100vw, 50vw" />
+  <ChapterArt chapter={chapter} opening sizes="(max-width: 60rem) 100vw, 50vw" />
 </header>

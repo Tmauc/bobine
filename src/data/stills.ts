@@ -35,56 +35,18 @@ export function still(id: StillId) {
   return { src: base + "-1280.jpg", avif: srcset("avif"), jpg: srcset("jpg"), height, alt, focus };
 }
 
-/**
- * Opening picture of each chapter, by order. The list repeats after a full turn, so two uses of
- * one picture stay several rows apart on the guide pages.
- */
-const reels: Record<"editing" | "grading", readonly [StillId, ...StillId[]]> = {
-  editing: [
-    "bridge",
-    "rope",
-    "robot",
-    "celia",
-    "trio",
-    "junkyard",
-    "reverse",
-    "factory",
-    "descent",
-    "scream",
-    "landing",
-    "walk",
-    "city",
-    "forest",
-    "house",
-    "thom",
-    "cliffs",
-    "thomClose",
-    "desert",
-  ],
-  grading: [
-    "cliffs",
-    "forest",
-    "houseLog",
-    "city",
-    "rope",
-    "factory",
-    "trio",
-    "thom",
-    "celia",
-    "robot",
-    "junkyard",
-    "desert",
-    "scream",
-    "descent",
-    "reverse",
-    "walk",
-    "bridge",
-    "thomClose",
-    "landing",
-  ],
-};
+/** One picture per workshop, so that no two share the same one. */
+const reel: readonly [StillId, ...StillId[]] = [
+  "bridge",
+  "rope",
+  "robot",
+  "celia",
+  "trio",
+  "junkyard",
+  "reverse",
+  "factory",
+];
 
-export function chapterStill(guide: "editing" | "grading", order: number): StillId {
-  const reel = reels[guide];
+export function workshopStill(order: number): StillId {
   return reel[(order - 1) % reel.length] ?? reel[0];
 }

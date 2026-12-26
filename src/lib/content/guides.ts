@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import { chapterSection } from "../../config/navigation";
-import { chapterStill } from "../../data/stills";
+import { chapterArt } from "../../data/chapter-art";
 import { byReadingOrder } from "./tracks";
 import { typeset } from "./typeset";
 
@@ -19,7 +19,7 @@ function describe({ data, body }: CollectionEntry<"chapters">) {
     section,
     href: `/${section}/${data.slug}`,
     minutes: minutes(body),
-    still: chapterStill(data.guide, data.order),
+    art: chapterArt(`${data.guide}/${data.order}`, body),
   };
 }
 export type Chapter = ReturnType<typeof describe> & { number: number };

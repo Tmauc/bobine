@@ -1,6 +1,6 @@
 ---
 import type { Chapter } from "../../lib/content/guides";
-import Still from "../site/Still.astro";
+import ChapterArt from "../chapter/ChapterArt.astro";
 interface Props {
   title: string;
   chapters: Chapter[];
@@ -26,7 +26,7 @@ const total = chapters.reduce((sum, item) => sum + item.minutes, 0);
         {row.map((chapter) => (
           <li style={`--length:${chapter.minutes}`}>
             <a class="guide-clip" href={chapter.href}>
-              <Still id={chapter.still} sizes="(max-width: 60rem) 35vw, 30vw" />
+              <ChapterArt chapter={chapter} sizes="(max-width: 60rem) 35vw, 30vw" />
               <span class="guide-clip-text">
                 <b>{chapter.title}</b>
                 <span class="guide-clip-about">{chapter.description}</span>

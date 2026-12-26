@@ -1,0 +1,38 @@
+---
+import { diagram } from "../../lib/content/diagrams";
+import type { Chapter } from "../../lib/content/guides";
+import Still from "../site/Still.astro";
+import "../../styles/chapter-art.css";
+interface Props {
+  chapter: Chapter;
+  sizes: string;
+  /** The opening of the chapter: the diagram keeps its words and rolls in once. */
+  opening?: boolean;
+}
+const { chapter, sizes, opening = false } = Astro.props;
+const { stills, diagram: name } = chapter.art;
+const lesson = chapter.section === "etalonnage" ? "" : undefined;
+// Small copies drop the words, too small to read: the caption beside them says it all.
+const drawing =
+  name && diagram(name).replace(opening ? /<title>.*?<\/title>/gs : /<(title|text)\b.*?<\/\1>/gs, "");
+---
+
+{stills && (
+  <span class="art" data-lesson={lesson}>
+    {stills.map((id) => (
+      <Still id={id} eager={opening} sizes={sizes} />
+    ))}
+  </span>
+)}
+{drawing && (
+  <span
+    class:list={["art art-diagram diagram-inks", opening && "art-opening"]}
+    aria-hidden="true"
+    set:html={drawing}
+  />
+)}
+{!stills && !drawing && (
+  <span class="art art-flat" aria-hidden="true">
+    <b>{chapter.number}</b>
+  </span>
+)}

@@ -1,12 +1,8 @@
 import { Parser, Renderer, type Token, type Tokens } from "marked";
 import { isLabTool, type LabToolId } from "../../config/navigation";
+import { diagram } from "./diagrams";
 import type { Reference } from "./sources";
 
-const diagrams = import.meta.glob<string>("../../diagrams/*.svg", {
-  eager: true,
-  query: "?raw",
-  import: "default",
-});
 function escapeHtml(text: string) {
   return text
     .replaceAll("&", "&amp;")
@@ -17,9 +13,8 @@ function escapeHtml(text: string) {
 
 function drawDiagram({ href, text }: Tokens.Image) {
   const name = /^diagram:([\w-]+)$/.exec(href)?.[1];
-  const svg = diagrams["../../diagrams/" + String(name) + ".svg"];
-  if (!svg) throw Error("Unknown diagram: " + href);
-  return `<figure class="diagram">${svg}<figcaption>${escapeHtml(text)}</figcaption></figure>`;
+  if (!name) throw Error("Not a diagram: " + href);
+  return `<figure class="diagram diagram-inks">${diagram(name)}<figcaption>${escapeHtml(text)}</figcaption></figure>`;
 }
 
 /** Tables keep explicit roles because small screens lay each row out as a labelled block. */

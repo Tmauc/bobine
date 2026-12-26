@@ -1,5 +1,5 @@
 import { getCollection } from "astro:content";
-import { chapterStill } from "../../data/stills";
+import { workshopStill } from "../../data/stills";
 import { listChapters, type Chapter } from "./guides";
 
 export const LEVELS = ["Pour débuter", "Niveau intermédiaire", "Niveau avancé"];
@@ -24,8 +24,7 @@ export async function listWorkshops() {
         ...data,
         steps,
         href: "/ateliers/" + data.slug,
-        // One reel for all eight, so that no two workshops share a picture.
-        still: chapterStill("editing", data.order),
+        still: workshopStill(data.order),
         chapters: [...new Set(steps.flatMap((step) => step.chapter?.href ?? []))],
       };
     })

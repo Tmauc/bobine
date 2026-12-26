@@ -25,7 +25,7 @@
 }
 
 /* Diagrams were drawn for paper: every ink and ground moves to the dark tokens. */
-.diagram {
+.diagram-inks {
   --surface: var(--well);
   --panel: var(--raised);
   --line: var(--line-strong);
@@ -35,6 +35,8 @@
   --c-green: var(--agents);
   --c-violet: var(--grading);
   --ok: var(--agents);
+}
+.diagram {
   padding: clamp(1rem, 3vw, 2.5rem);
   background: var(--well);
 }
@@ -49,10 +51,10 @@
   height: auto;
   font-family: var(--text);
 }
-.diagram text[fill="#fff"] {
+.diagram-inks text[fill="#fff"] {
   fill: var(--on-flat);
 }
-.diagram [fill="#51656b"] {
+.diagram-inks [fill="#51656b"] {
   fill: var(--muted);
 }
 .diagram figcaption {

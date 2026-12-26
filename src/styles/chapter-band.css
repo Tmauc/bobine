@@ -45,7 +45,7 @@
   .chapter-band h1 {
     font-size: clamp(2.4rem, calc(88vw / (var(--chars) * 0.45)), 5rem);
   }
-  .chapter-band .still {
+  .chapter-band > :is(.still, .art:not(.art-diagram)) {
     aspect-ratio: 2;
   }
 }

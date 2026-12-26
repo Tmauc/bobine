@@ -1,0 +1,152 @@
+{
+  "slug": "nettoyer-et-mixer-une-voix",
+  "title": "Nettoie et mixe une voix",
+  "description": "Enregistre-toi chez toi avec ton téléphone, puis retire le souffle, égalise le volume et pose la voix sur une musique dans Fairlight.",
+  "result": "Trente secondes de voix claire sur une musique discrète, mesurées à la bonne sonie.",
+  "order": 5,
+  "section": "montage",
+  "level": 2,
+  "duration": "1 h à 1 h 30, dont 10 min d’enregistrement",
+  "updated": "2026-12-26",
+  "routes": ["premier-vlog", "interview-nette"],
+  "gear": [
+    "Un téléphone avec un dictaphone",
+    "Un casque",
+    "DaVinci Resolve, version gratuite",
+    "Une pièce ordinaire, avec ses défauts"
+  ],
+  "downloads": [
+    {
+      "name": "Electronic Music Loop (fichier game.wav)",
+      "author": "Rami99",
+      "use": "La musique",
+      "file": "https://opengameart.org/sites/default/files/game.wav",
+      "page": "https://opengameart.org/content/electronic-music-loop",
+      "format": "WAV, PCM 16 bits, 44,1 kHz, stéréo, 57 s",
+      "size": "10 Mo",
+      "license": "CC0",
+      "terms": "Domaine public : tu peux la monter, la publier et la couper comme tu veux.",
+      "checked": "2026-12-26"
+    }
+  ],
+  "shooting": {
+    "intro": "Enregistre en WAV ou en M4A. Tiens le téléphone à la même place d’une prise à l’autre. Le texte : « Bonjour. Aujourd’hui je vous montre comment je range ma cuisine. Ça prend six minutes et ça change mes soirées. D’abord les ustensiles, ensuite les épices, et enfin le plan de travail. »",
+    "shots": [
+      {
+        "name": "Silence",
+        "action": "Ne dis rien : on entendra le bruit de la pièce.",
+        "seconds": 10
+      },
+      {
+        "name": "Voix proche",
+        "action": "Le texte, à une main du téléphone.",
+        "seconds": 30
+      },
+      {
+        "name": "Voix lointaine",
+        "action": "Le même texte, à un mètre.",
+        "seconds": 30
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Monter la voix",
+      "actions": [
+        "Importe tes prises et le morceau, puis crée une timeline.",
+        "Sur la page *Edit*, pose la voix proche sur la première piste audio.",
+        "Retire les hésitations et les longs blancs avec l’outil *Trim* et la suppression avant."
+      ],
+      "see": "Le texte s’enchaîne sans accroc, souffle compris.",
+      "pages": [933, 1087],
+      "chapter": "editing/10"
+    },
+    {
+      "title": "Aligner les niveaux",
+      "actions": [
+        "Ouvre la page *Fairlight* (Maj + 7).",
+        "Sélectionne les clips de voix, clic droit, *Normalize Audio Levels*, mode *True Peak*, référence −6 dBFS."
+      ],
+      "see": "Les sommets des formes d’onde sont à la même hauteur.",
+      "pages": [1141, 3997],
+      "chapter": "editing/24"
+    },
+    {
+      "title": "Lisser puis débruiter",
+      "actions": [
+        "Clique sur l’en-tête de la piste voix, ouvre l’*Inspector*, onglet *Audio*, et active *Dialogue Leveler*.",
+        "Dans la tranche du mixeur, sous *Effects*, ajoute *Fairlight FX > Noise Reduction*, préréglage *De-Hiss*.",
+        "Coche *Listen to Noise Only* : tu ne dois reconnaître aucune syllabe. Décoche ensuite."
+      ],
+      "see": "Le souffle recule entre les phrases sans que la voix change de couleur.",
+      "pages": [3985, 4014, 4122],
+      "chapter": "editing/24"
+    },
+    {
+      "title": "Calmer les « s »",
+      "actions": [
+        "Ajoute *De-Esser* après la réduction de bruit.",
+        "Coche *Listen to Ess Only* et tourne *Target Frequency* jusqu’à entendre surtout les sifflantes, souvent entre 5 et 8 kHz.",
+        "Monte *Amount* peu à peu, puis décoche l’écoute isolée."
+      ],
+      "see": "« Six minutes » et « épices » ne piquent plus, sans zozotement.",
+      "pages": [4101],
+      "chapter": "editing/24"
+    },
+    {
+      "title": "Compresser et égaliser",
+      "actions": [
+        "Double-clique sur le graphe *Dynamics*, active *Compressor*, ratio entre 2,5:1 et 3:1, puis baisse *Threshold* jusqu’à réduire les seuls pics.",
+        "Double-clique sur le graphe *EQ*, active la bande 1 en *High Pass* vers 80 Hz.",
+        "Ces valeurs sont des points de départ : juge à l’oreille."
+      ],
+      "see": "La voix reste au même niveau et le grondement grave a disparu.",
+      "pages": [4020, 4024],
+      "chapter": "editing/24"
+    },
+    {
+      "title": "Poser la musique et mesurer",
+      "actions": [
+        "Ajoute le morceau sur une seconde piste et baisse son fader jusqu’à comprendre chaque mot sans effort.",
+        "Dans *Project Settings*, *General Options*, règle *Target Loudness level* sur −14 LUFS, un usage courant pour le web.",
+        "Lis toute la vidéo et regarde la valeur *Integrated* du mètre de sonie, puis ajuste les faders."
+      ],
+      "see": "La valeur *Integrated* finit près de −14 et la voix passe devant la musique.",
+      "pages": [4135, 4136],
+      "chapter": "editing/11"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "problem": "La voix sonne métallique ou sous l’eau",
+      "fix": "La réduction de bruit est trop forte : baisse *Dry/Wet*."
+    },
+    {
+      "problem": "Le souffle enfle entre les phrases",
+      "fix": "Le compresseur ou le Leveler remonte le bruit. Réduis-les, ou décoche *Lift Soft Dialogue*."
+    },
+    {
+      "problem": "La pièce résonne",
+      "fix": "L’écho ne se retire pas proprement avec ces outils. Réenregistre sous une couette."
+    },
+    {
+      "problem": "Le mixeur n’apparaît pas",
+      "fix": "Affiche-le avec le bouton *Mixer* de la barre du haut."
+    },
+    {
+      "problem": "Le fichier du dictaphone ne s’importe pas",
+      "fix": "Convertis-le en WAV. Resolve lit le WAV en PCM, le M4A et le MP3 à débit constant."
+    }
+  ],
+  "criteria": [
+    "Aucune syllabe n’est mangée par la réduction de bruit.",
+    "Les « s » ne piquent pas au casque.",
+    "Le début et la fin ont le même volume.",
+    "On comprend tout sur le haut-parleur d’un téléphone, à faible volume.",
+    "La musique ne masque jamais un mot."
+  ],
+  "harder": {
+    "title": "Raccorder la prise lointaine",
+    "text": "Remplace la deuxième phrase par la même phrase de la prise à un mètre. Avec l’égaliseur, le niveau et un peu de son de pièce, rends le changement aussi discret que possible."
+  }
+}

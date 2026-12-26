@@ -1,0 +1,143 @@
+{
+  "slug": "scene-de-dialogue-coupes-j-et-l",
+  "title": "Monte un dialogue avec des coupes en J et en L",
+  "description": "Filme six répliques en champ-contrechamp, puis décale le son et l’image aux coupes pour que la conversation coule.",
+  "result": "Une conversation d’une trentaine de secondes, avec au moins une coupe en J et une coupe en L.",
+  "order": 3,
+  "section": "montage",
+  "level": 2,
+  "duration": "1 h 30 environ, dont 15 min de tournage",
+  "updated": "2026-12-26",
+  "routes": ["interview-nette"],
+  "gear": [
+    "Un téléphone qui filme",
+    "Un appui stable",
+    "Une personne pour jouer avec toi, ou toi dans les deux rôles en changeant de chaise",
+    "Une assiette avec des miettes",
+    "DaVinci Resolve, version gratuite"
+  ],
+  "downloads": [],
+  "shooting": {
+    "intro": "Filme à l’horizontale, téléphone posé sur un appui stable. Le texte : A « Il ne reste plus de gâteau ? » B « Non. » A « Il en restait une part ce matin. » B « Ce matin, oui. » A « Tu as quelque chose à me dire ? » B « Elle était très bonne. » Sur chaque plan, joue tout le texte, et laisse une seconde de silence entre les répliques.",
+    "shots": [
+      {
+        "name": "Plan large des deux",
+        "action": "Tout le dialogue.",
+        "seconds": 30
+      },
+      {
+        "name": "Gros plan de A",
+        "action": "Tout le dialogue, A regarde vers B.",
+        "seconds": 30
+      },
+      {
+        "name": "Gros plan de B",
+        "action": "Tout le dialogue, B regarde vers A. La caméra reste du même côté de la table.",
+        "seconds": 30
+      },
+      {
+        "name": "Gros plan de l’assiette",
+        "action": "Les miettes, sans bouger.",
+        "seconds": 5
+      },
+      {
+        "name": "Silence",
+        "action": "Personne ne parle ni ne bouge : c’est le son de la pièce.",
+        "seconds": 15
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Monter le champ-contrechamp",
+      "actions": [
+        "Importe et crée une timeline.",
+        "Pour chaque réplique, ouvre le gros plan de la personne qui parle, marque *I* et *O*, puis Maj + F12.",
+        "Commence par le plan large, à couper dès la première réplique."
+      ],
+      "see": "La conversation est correcte mais mécanique : image et son changent au même instant.",
+      "pages": [904, 1014],
+      "chapter": "editing/4"
+    },
+    {
+      "title": "Poser le son de la pièce",
+      "actions": [
+        "Ouvre le plan du silence, marque-le, et pose seulement son audio sur une seconde piste, sous toute la scène.",
+        "Cliquer sur la commande bleue de l’image, à gauche des pistes, évite de poser la vidéo."
+      ],
+      "see": "Entre les répliques, le son ne tombe plus à zéro.",
+      "pages": [1014],
+      "chapter": "editing/11"
+    },
+    {
+      "title": "Faire une coupe en J",
+      "actions": [
+        "Coupe la sélection liée : bouton *Link Audio/Video*, ou Cmd + Maj + L (Ctrl + Maj + L sous Windows).",
+        "Choisis l’outil *Trim* (*T*), attrape la coupe d’image par son milieu (les deux bords bougent ensemble) et tire-la vers la droite d’une douzaine d’images."
+      ],
+      "see": "Sous l’image de A, la forme d’onde de B a déjà commencé : on entend avant de voir.",
+      "pages": [937, 1087],
+      "chapter": "editing/22"
+    },
+    {
+      "title": "Faire une coupe en L",
+      "actions": [
+        "Sur une autre coupe, tire de la même façon l’image vers la gauche.",
+        "On découvre la personne qui écoute pendant que l’autre finit sa phrase."
+      ],
+      "see": "La réaction apparaît avant la fin de la phrase.",
+      "pages": [937],
+      "chapter": "editing/22"
+    },
+    {
+      "title": "Régler les silences",
+      "actions": [
+        "Réactive la sélection liée.",
+        "Raccourcis les silences ordinaires avec l’outil *Trim*.",
+        "Garde un silence plus long avant la dernière réplique et place l’assiette à cet endroit."
+      ],
+      "see": "La dernière réplique arrive après un temps, et la chute fonctionne.",
+      "pages": [937, 1087],
+      "chapter": "editing/9"
+    },
+    {
+      "title": "Adoucir les coupes son",
+      "actions": [
+        "Tire de quelques images les poignées de fondu aux coupes audio des voix.",
+        "Écoute toute la scène les yeux fermés."
+      ],
+      "see": "On entend une seule conversation, pas des morceaux collés.",
+      "pages": [1144],
+      "chapter": "editing/11"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "problem": "L’image et le son bougent ensemble",
+      "fix": "La sélection liée est encore active. Coupe-la, ou maintiens Option (Alt) en cliquant."
+    },
+    {
+      "problem": "Les lèvres ne sont plus synchrones",
+      "fix": "Tu as déplacé un clip au lieu d’une coupe. Annule, puis ne tire que le point de coupe."
+    },
+    {
+      "problem": "La coupe refuse de bouger",
+      "fix": "Il n’y a plus d’image en réserve. Raccourcis moins le clip voisin au départ, ou refais la pose avec une plage plus large."
+    },
+    {
+      "problem": "Les deux voix n’ont pas le même volume",
+      "fix": "Sélectionne les clips d’une voix et règle leur volume dans l’Inspector, ou normalise-les."
+    }
+  ],
+  "criteria": [
+    "Il y a au moins une coupe en J et une coupe en L.",
+    "Aucun mot n’est mangé au début ou à la fin.",
+    "Le son de la pièce est continu du début à la fin.",
+    "La dernière réplique est précédée d’un silence net.",
+    "Les regards se croisent : A regarde d’un côté, B de l’autre."
+  ],
+  "harder": {
+    "title": "La chute sur l’assiette",
+    "text": "Fais entendre « Elle était très bonne » sur le gros plan des miettes, puis coupe sur le visage de B après la phrase. Compare avec ta première version."
+  }
+}

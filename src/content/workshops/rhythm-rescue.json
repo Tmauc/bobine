@@ -1,0 +1,158 @@
+{
+  "slug": "sauver-une-scene-plate-par-le-rythme",
+  "title": "Sauve une scène plate par le rythme",
+  "description": "Monte une attente sans intérêt, puis transforme-la en changeant seulement la durée et la place des plans.",
+  "result": "Deux versions de la même scène : la version plate, puis une version courte où la tension monte jusqu’à un message.",
+  "order": 2,
+  "section": "montage",
+  "level": 2,
+  "duration": "1 h 30 environ, dont 10 min de tournage",
+  "updated": "2026-12-26",
+  "routes": ["premier-vlog", "clip-qui-frappe"],
+  "gear": [
+    "Un téléphone qui filme, un second pour t’envoyer un message",
+    "Un appui stable",
+    "Une table et une chaise",
+    "DaVinci Resolve, version gratuite"
+  ],
+  "downloads": [],
+  "shooting": {
+    "intro": "Filme à l’horizontale, téléphone posé sur un appui stable. Joue lentement, sans rien commenter. L’ennui des rushs est voulu.",
+    "shots": [
+      {
+        "name": "Plan large",
+        "action": "Tu attends à table, le téléphone devant toi.",
+        "seconds": 40
+      },
+      {
+        "name": "Gros plan du téléphone",
+        "action": "Posé, écran éteint.",
+        "seconds": 20
+      },
+      {
+        "name": "Gros plan du visage",
+        "action": "Tu regardes le téléphone, puis ailleurs, plusieurs fois.",
+        "seconds": 30
+      },
+      {
+        "name": "Très gros plan",
+        "action": "Tes doigts tapotent la table.",
+        "seconds": 15
+      },
+      {
+        "name": "Gros plan d’une horloge ou d’une montre",
+        "action": "Ne bouge pas la caméra.",
+        "seconds": 10
+      },
+      {
+        "name": "Gros plan du téléphone",
+        "action": "Il vibre et s’allume : fais-toi envoyer un message.",
+        "seconds": 10
+      },
+      {
+        "name": "Gros plan du visage",
+        "action": "Tu lis et tu réagis.",
+        "seconds": 20
+      },
+      {
+        "name": "Plan large",
+        "action": "Tu te lèves et tu sors.",
+        "seconds": 10
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Monter la version plate",
+      "actions": [
+        "Importe les clips et crée une timeline (Cmd + N, Ctrl + N sous Windows).",
+        "Pose chaque clip en entier, dans l’ordre, avec Maj + F12 (*Append to End of Timeline*).",
+        "Clic droit sur la timeline dans le *Media Pool*, *Duplicate Timeline* : tu travailleras sur la copie."
+      ],
+      "see": "Environ deux minutes et demie, et l’ennui se sent.",
+      "pages": [697, 1014],
+      "chapter": "editing/22"
+    },
+    {
+      "title": "Repérer les longueurs",
+      "actions": [
+        "Écris en une phrase ce que la personne qui regarde doit ressentir : l’attente qui monte, puis la surprise.",
+        "Lance la lecture de la copie, clique dans le vide de la timeline pour ne sélectionner aucun clip.",
+        "Chaque fois que ton attention décroche, appuie sur *M* : un marqueur se pose sans arrêter la lecture."
+      ],
+      "see": "Des marqueurs aux endroits où ton regard est parti.",
+      "pages": [885, 1039],
+      "chapter": "editing/7"
+    },
+    {
+      "title": "Couper chaque plan à son information",
+      "actions": [
+        "Appuie sur *T* et raccourcis le début et la fin de chaque plan : la timeline se referme.",
+        "Supprime avec la touche de suppression avant les plans qui répètent ce qu’on sait."
+      ],
+      "see": "La scène a perdu au moins la moitié de sa durée.",
+      "pages": [933, 1087],
+      "chapter": "editing/9"
+    },
+    {
+      "title": "Accélérer vers le message",
+      "actions": [
+        "Avant la vibration, alterne visage, téléphone, doigts et horloge. Reprends plusieurs passages d’un même rush.",
+        "Donne des durées qui raccourcissent : par exemple 4 s, puis 3, 2, 1. Ces valeurs sont un point de départ.",
+        "Place la vibration juste après le plan le plus court."
+      ],
+      "see": "Sur la timeline, les clips rétrécissent à l’approche du message.",
+      "pages": [1087],
+      "chapter": "editing/9"
+    },
+    {
+      "title": "Laisser respirer la réaction",
+      "actions": [
+        "Après la vibration, garde le visage plus longtemps que tous les plans précédents.",
+        "Juste avant la vibration, coupe le son de la pièce pendant une demi-seconde.",
+        "Compare avec la version plate en passant d’une timeline à l’autre."
+      ],
+      "see": "La vibration surprend, puis on a le temps de lire le visage.",
+      "pages": [1139],
+      "chapter": "editing/11"
+    },
+    {
+      "title": "Faire regarder",
+      "actions": [
+        "Montre la version courte à une personne sans rien lui dire.",
+        "Demande-lui à quel moment elle a senti que quelque chose allait arriver."
+      ],
+      "see": "Sa réponse tombe dans la montée, pas au début.",
+      "pages": [],
+      "chapter": "editing/38"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "problem": "La scène devient agitée sans monter",
+      "fix": "Tout est court dès le début. Rallonge les premiers plans : l’accélération a besoin d’un point de départ lent."
+    },
+    {
+      "problem": "Le fond sonore saute à chaque coupe",
+      "fix": "Prends un long morceau calme du plan large, pose-le sur une seconde piste audio et baisse le son des autres clips."
+    },
+    {
+      "problem": "La même grimace revient deux fois",
+      "fix": "Fais glisser le contenu du clip avec l’outil *Trim* : il montre un autre moment du rush, à la même place."
+    },
+    {
+      "problem": "Le message arrive sans effet",
+      "fix": "Il manque un silence ou un plan immobile juste avant."
+    }
+  ],
+  "criteria": [
+    "La version courte dure au plus la moitié de la version plate.",
+    "On peut dire à quelle seconde la tension commence à monter.",
+    "Le plan de la réaction est le plus lisible et ne part pas trop tôt.",
+    "Tu ne peux plus retirer un plan sans perdre une information ou une émotion."
+  ],
+  "harder": {
+    "title": "Change de genre avec les mêmes rushs",
+    "text": "Monte une troisième version qui fait sourire : la tension monte pareil, puis le message déçoit. Joue sur la durée de la réaction et sur le dernier plan, sans filmer une image de plus."
+  }
+}

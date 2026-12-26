@@ -1,0 +1,163 @@
+{
+  "slug": "monter-sa-premiere-scene",
+  "title": "Monte ta première scène",
+  "description": "Huit plans filmés chez toi avec ton téléphone, montés dans DaVinci Resolve : une scène d’une minute, du tri à l’export.",
+  "result": "Une scène de 30 à 60 secondes où l’on te voit préparer un café ou un thé, sans un mot d’explication.",
+  "order": 1,
+  "section": "montage",
+  "level": 1,
+  "duration": "1 h à 1 h 30, dont 10 min de tournage",
+  "updated": "2026-12-26",
+  "routes": ["premier-vlog"],
+  "gear": [
+    "Un téléphone qui filme",
+    "Un appui : trépied ou pile de livres",
+    "Une fenêtre, de jour",
+    "DaVinci Resolve, version gratuite"
+  ],
+  "downloads": [],
+  "shooting": {
+    "intro": "Filme à l’horizontale, téléphone posé sur un appui stable. Lance l’enregistrement deux secondes avant le geste. Au début de chaque plan, refais la fin du geste précédent : tu auras de quoi raccorder.",
+    "shots": [
+      {
+        "name": "Plan large",
+        "action": "Tu entres dans la cuisine et tu poses la bouilloire.",
+        "seconds": 10
+      },
+      {
+        "name": "Gros plan du robinet",
+        "action": "La bouilloire se remplit.",
+        "seconds": 8
+      },
+      {
+        "name": "Plan à la taille",
+        "action": "Tu poses la bouilloire sur son socle et tu appuies.",
+        "seconds": 8
+      },
+      {
+        "name": "Très gros plan",
+        "action": "Le bouton ou le voyant s’allume.",
+        "seconds": 5
+      },
+      {
+        "name": "Gros plan de la tasse",
+        "action": "Le sachet ou la dosette tombe en place.",
+        "seconds": 6
+      },
+      {
+        "name": "Par-dessus ton épaule",
+        "action": "L’eau coule dans la tasse.",
+        "seconds": 10
+      },
+      {
+        "name": "Gros plan du visage",
+        "action": "Tu attends en regardant la tasse.",
+        "seconds": 8
+      },
+      {
+        "name": "Plan large",
+        "action": "Tu prends la tasse et tu sors du cadre.",
+        "seconds": 10
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Créer le projet et importer",
+      "actions": [
+        "Dans le *Project Manager*, clique sur *New Project* et nomme-le.",
+        "Ouvre la page *Edit*. Clic droit dans le *Media Pool*, *Import Media*, choisis tes huit fichiers. Si Resolve propose d’adopter la cadence de tes images, accepte.",
+        "*File > New Timeline*, ou Cmd + N (Ctrl + N sous Windows)."
+      ],
+      "see": "Huit vignettes dans le Media Pool et une timeline vide.",
+      "pages": [77, 384, 697]
+    },
+    {
+      "title": "Poser les plans dans l’ordre",
+      "actions": [
+        "Double-clique un clip : il s’ouvre dans le viewer de gauche.",
+        "Appuie sur *I* juste avant le geste, sur *O* juste après.",
+        "Maj + F12 (*Append to End of Timeline*) l’ajoute à la fin.",
+        "Recommence pour les huit, dans l’ordre de la liste."
+      ],
+      "see": "Huit plans à la suite, sans les secondes où tu lances ou arrêtes la caméra.",
+      "pages": [904, 1014],
+      "chapter": "editing/22"
+    },
+    {
+      "title": "Raccorder dans le mouvement",
+      "actions": [
+        "Choisis deux plans qui montrent le même geste.",
+        "Appuie sur *T* (outil *Trim*) et tire la fin du premier jusqu’à une position précise de ta main.",
+        "Tire le début du suivant jusqu’à la même position.",
+        "Pour affiner, appuie sur *V* pour sélectionner la coupe, puis virgule ou point : une image à la fois."
+      ],
+      "see": "Aux coupes, ta main continue son geste au lieu de sauter ou de recommencer.",
+      "pages": [1087, 1095],
+      "chapter": "editing/4"
+    },
+    {
+      "title": "Enlever le trop",
+      "actions": [
+        "Relis toute la scène sans t’arrêter.",
+        "Raccourcis chaque plan où tu attends que quelque chose arrive.",
+        "Un plan entier ne sert à rien ? Sélectionne-le et appuie sur la touche de suppression avant (*Forward Delete*, Fn + Retour arrière sur un portable Mac) : le trou se referme."
+      ],
+      "see": "Une scène entre 30 et 60 secondes, sans temps mort.",
+      "pages": [933],
+      "chapter": "editing/9"
+    },
+    {
+      "title": "Soigner le son",
+      "actions": [
+        "Écoute au casque, les yeux fermés.",
+        "Survole le premier clip audio et tire la petite poignée de son début vers la droite : c’est un fondu d’entrée.",
+        "Fais de même à la fin du dernier.",
+        "À une coupe qui claque, tire les deux poignées de quelques images."
+      ],
+      "see": "Plus aucun clic ni coupure brutale à l’oreille.",
+      "pages": [1144],
+      "chapter": "editing/11"
+    },
+    {
+      "title": "Exporter",
+      "actions": [
+        "*File > Quick Export*.",
+        "Choisis le préréglage *H.264*, puis *Export*.",
+        "Ouvre le fichier dans ton lecteur habituel et regarde-le en entier."
+      ],
+      "see": "Un fichier vidéo qui se lit hors de Resolve, identique à ta timeline.",
+      "pages": [811],
+      "chapter": "editing/17"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "problem": "Un clip reste noir ou refuse de s’importer",
+      "fix": "Il est sans doute en H.265 ou en HDR. Règle le téléphone sur H.264, HDR désactivé, et refilme. Sous Windows, la version gratuite ne lit que les profils pris en charge par le système."
+    },
+    {
+      "problem": "Les touches F font autre chose",
+      "fix": "Ton système les garde pour la luminosité ou le volume. Ajoute la touche Fn, ou passe par le menu *Edit*."
+    },
+    {
+      "problem": "La lecture saccade",
+      "fix": "La machine peine. Ferme les autres logiciels et suis le chapitre sur le montage fluide avec des proxies."
+    },
+    {
+      "problem": "Le raccord est impossible",
+      "fix": "Il te manque le recouvrement du geste. Refilme ce plan en commençant plus tôt, ou glisse un gros plan entre les deux."
+    }
+  ],
+  "criteria": [
+    "Quelqu’un qui ne t’a pas vu comprend ce que tu fais sans que tu parles.",
+    "Aucune coupe où la main saute, recule ou change de côté.",
+    "Aucun plan où il ne se passe rien pendant plus de deux secondes.",
+    "Le son ne claque à aucune coupe.",
+    "La scène dure entre 30 et 60 secondes."
+  ],
+  "harder": {
+    "title": "La même scène en 20 secondes",
+    "text": "Duplique la timeline et garde cinq plans au plus. Chaque plan doit apporter une information que les autres ne donnent pas. Montre les deux versions à une personne et demande laquelle elle préfère."
+  }
+}

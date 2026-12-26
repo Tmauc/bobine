@@ -1,9 +1,6 @@
 import { z } from "astro/zod";
-const text = z.string().trim().min(1);
-const slug = text.regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
-const date = z.iso.date();
-const url = z.url({ protocol: /^https$/ });
-const rank = z.int().min(1).max(3);
+import { date, rank, slug, text, url } from "./fields.ts";
+import { workshopSchema } from "./workshop-schema.ts";
 const related = z.array(slug);
 const clip = z
   .strictObject({
@@ -48,6 +45,7 @@ export const schemas = {
     demo: slug.optional(),
     related,
   }),
+  workshops: workshopSchema,
   glossary: z.strictObject({
     slug,
     term: text,

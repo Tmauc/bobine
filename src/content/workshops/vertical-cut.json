@@ -1,0 +1,124 @@
+{
+  "slug": "version-verticale-de-30-secondes",
+  "title": "Fais une version verticale de 30 secondes",
+  "description": "Transforme des plans larges de Tears of Steel en une vidéo debout : recadrage, images clés, zones sûres et export.",
+  "result": "Une vidéo de 30 secondes en 1080 × 1920, où chaque visage reste dans le cadre.",
+  "order": 8,
+  "section": "montage",
+  "level": 2,
+  "duration": "1 h à 1 h 30, plus le téléchargement de 372 Mo",
+  "updated": "2026-12-26",
+  "routes": ["video-verticale"],
+  "gear": [
+    "DaVinci Resolve, version gratuite",
+    "Un téléphone pour regarder le résultat",
+    "372 Mo libres"
+  ],
+  "downloads": [
+    {
+      "name": "Tears of Steel, le film complet en 720p",
+      "author": "Blender Foundation",
+      "use": "Les plans à monter",
+      "file": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+      "page": "https://mango.blender.org/sharing/",
+      "format": "MOV, H.264 8 bits, 1280 × 534, 24 images par seconde, son MP3 192 kbit/s, 12 min",
+      "size": "372 Mo",
+      "license": "CC BY 3.0",
+      "terms": "Si tu publies, écris « (CC) Blender Foundation | mango.blender.org » et coupe tout le son du film : sa musique interdit les versions modifiées.",
+      "checked": "2026-12-26"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choisir trente secondes",
+      "actions": [
+        "Importe le film et crée une timeline.",
+        "Cherche une petite histoire : le couple sur le pont vers 25 s, la marche vers 4 min 20, les visages vers 6 min 20, le robot vers 8 min 30.",
+        "Marque *I* et *O*, pose chaque passage avec Maj + F12."
+      ],
+      "see": "Un montage horizontal d’environ 30 secondes qui se comprend.",
+      "pages": [904, 1014],
+      "chapter": "editing/31"
+    },
+    {
+      "title": "Passer en vertical",
+      "actions": [
+        "Duplique la timeline.",
+        "Clic droit sur la copie, *Timelines > Timeline Settings*, active *Use Custom Settings*.",
+        "Résolution 1080 × 1920, et *Mismatched resolution files* sur *Scale full frame with crop*."
+      ],
+      "see": "L’image remplit un cadre debout. Les côtés sont sortis. Elle est un peu floue : le fichier est petit.",
+      "pages": [302, 978],
+      "chapter": "editing/31"
+    },
+    {
+      "title": "Recadrer chaque plan",
+      "actions": [
+        "Sélectionne un plan et règle *Position* dans l’*Inspector* pour garder le sujet.",
+        "Le sujet se déplace ? Au début du plan, clique sur le losange à côté de *Position*, puis recadre à la fin : une seconde image clé se pose."
+      ],
+      "see": "Le sujet reste dans le cadre du début à la fin de chaque plan.",
+      "pages": [944, 1291],
+      "chapter": "editing/31"
+    },
+    {
+      "title": "Soigner la première seconde",
+      "actions": [
+        "Fais commencer la vidéo sur une action ou un visage.",
+        "Si tu ajoutes un titre, prends *Text+* dans l’*Effects Library* et garde-le loin du bas et du bord droit."
+      ],
+      "see": "La première image dit quelque chose, même sans le son.",
+      "pages": [1223],
+      "chapter": "editing/8"
+    },
+    {
+      "title": "Vérifier les zones sûres",
+      "actions": [
+        "Garde visages et textes à 288 px du haut, 672 du bas, 120 de la gauche et 300 de la droite : une marge prudente tirée des gabarits publicitaires de YouTube et TikTok.",
+        "Tu peux poser le gabarit de YouTube sur la piste du haut, puis le désactiver avec *D* avant l’export."
+      ],
+      "see": "Rien d’important sous l’emplacement des boutons et de la légende.",
+      "pages": [973],
+      "chapter": "editing/14"
+    },
+    {
+      "title": "Exporter et regarder au téléphone",
+      "actions": [
+        "Page *Deliver*, préréglage *TikTok*, coche *Use Vertical Resolution*.",
+        "Ajoute à la file, lance le rendu, puis envoie le fichier sur ton téléphone."
+      ],
+      "see": "Une vidéo debout de 30 secondes, sans bandes noires.",
+      "pages": [4188],
+      "chapter": "editing/17"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "problem": "Des bandes noires en haut et en bas",
+      "fix": "Le réglage *Mismatched resolution files* n’a pas changé : choisis *Scale full frame with crop*."
+    },
+    {
+      "problem": "Le fichier sort en 1920 × 1080",
+      "fix": "La case *Use Vertical Resolution* n’était pas cochée."
+    },
+    {
+      "problem": "Deux personnes ne tiennent pas ensemble",
+      "fix": "Montre-les l’une après l’autre, en dupliquant le plan et en recadrant chaque copie."
+    },
+    {
+      "problem": "Je ne trouve pas Smart Reframe",
+      "fix": "Il demande Studio. Cet atelier recadre à la main."
+    }
+  ],
+  "criteria": [
+    "La vidéo dure 30 secondes au plus.",
+    "Aucun visage n’est coupé par le bord.",
+    "Rien d’important dans le bas ni dans la colonne de droite.",
+    "La première image se comprend sans le son.",
+    "L’œil ne saute pas d’un bord à l’autre à chaque coupe."
+  ],
+  "harder": {
+    "title": "Deux personnages empilés",
+    "text": "Sur un plan à deux, place une copie sur la piste du dessus. Cadre un visage en haut et l’autre en bas, puis ajuste le rognage pour une limite nette."
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "corriger-un-plan-log",
+  "title": "Corrige un plan log de bout en bout",
+  "description": "Convertis un plan de caméra ARRI en Rec.709, règle exposition, balance et contraste aux scopes, puis compare au rendu de la caméra.",
+  "result": "Un plan gris transformé en image propre, que tu compares au rendu Rec.709 de la même scène.",
+  "order": 6,
+  "section": "etalonnage",
+  "level": 2,
+  "duration": "1 h environ, plus le téléchargement de 746 Mo",
+  "updated": "2026-12-26",
+  "routes": ["image-de-cinema"],
+  "gear": [
+    "DaVinci Resolve, version gratuite",
+    "750 Mo libres",
+    "Un écran réglé sans mode « vif »"
+  ],
+  "downloads": [
+    {
+      "name": "Plan log : B001C003_140702_R3VJ.mov (AMIRA, dossier 24p)",
+      "author": "ARRI",
+      "use": "Le plan à corriger",
+      "file": "https://f.io/SNEXr27k",
+      "page": "https://www.arri.com/en/learn/camera-systems/camera-sample-footage-reference-image",
+      "format": "MOV, Apple ProRes 4444, 1920 × 1080, 24 images par seconde, Log C, 10 s",
+      "size": "349 Mo",
+      "license": "Usage d’essai, pas de licence libre",
+      "terms": "ARRI indique « sample footage was created for workflow evaluation purposes ». Ce n’est pas une licence libre : entraîne-toi, ne republie rien.",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Référence : B001C005_140702_R3VJ.mov (même dossier)",
+      "author": "ARRI",
+      "use": "La même scène en Rec.709, pour comparer",
+      "file": "https://f.io/SNEXr27k",
+      "page": "https://www.arri.com/en/learn/camera-systems/camera-sample-footage-reference-image",
+      "format": "MOV, Apple ProRes 4444, 2048 × 1152, 24 images par seconde, 10 s",
+      "size": "397 Mo",
+      "license": "Usage d’essai, pas de licence libre",
+      "terms": "ARRI indique « sample footage was created for workflow evaluation purposes ». Ce n’est pas une licence libre : entraîne-toi, ne republie rien.",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "LUT de référence LogC3 vers Rec.709",
+      "author": "Bobine",
+      "use": "Facultatif, pour vérifier ta conversion",
+      "file": "/ateliers/logc3-vers-rec709.cube",
+      "page": "/labo/etalonneur",
+      "format": "Fichier .cube, 33 points, ARRI Wide Gamut 3 et LogC3 EI 800 vers Rec.709 gamma 2.4",
+      "size": "1 Mo",
+      "license": "Calculée par le moteur du labo",
+      "terms": "Essayée sur ce plan hors de Resolve : elle rend l’image un peu plus claire et contrastée que la caméra.",
+      "checked": "2026-12-26"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Importer et mesurer",
+      "actions": [
+        "Depuis le lien, ouvre le dossier AMIRA, puis les clips 24p. Si le partage ne répond pas, ARRI propose aussi un serveur FTP, décrit dans le document technique de sa page.",
+        "Importe les deux plans, crée une timeline avec le plan log, puis ouvre la page *Color* (Maj + 6).",
+        "*Workspace > Video Scopes > On* pour afficher les scopes."
+      ],
+      "see": "L’image est grise et la forme d’onde reste tassée au milieu, loin du noir et du blanc.",
+      "pages": [852],
+      "chapter": "grading/3"
+    },
+    {
+      "title": "Convertir en Rec.709",
+      "actions": [
+        "Ajoute un nœud série : Option + S (Alt + S). Nomme-le `CST`.",
+        "Dépose dessus l’effet *Color Space Transform* (*Resolve FX Color*).",
+        "En entrée, choisis les entrées ARRI et Log C3. En sortie, *Rec.709* et *Gamma 2.4*. *Tone Mapping* sur *DaVinci*.",
+        "Vérifie que la gestion de couleur du projet n’est pas déjà activée."
+      ],
+      "see": "Les noirs descendent, les blancs montent, les couleurs de l’aile reviennent.",
+      "pages": [2192, 3457, 3610],
+      "chapter": "grading/21"
+    },
+    {
+      "title": "Régler l’exposition avant la conversion",
+      "actions": [
+        "Sélectionne le premier nœud, avant `CST`.",
+        "Avec la roue principale de *Gain* ou *Offset*, place les zones claires sous le haut de la forme d’onde."
+      ],
+      "see": "Les fenêtres sont très claires mais gardent du détail, et le sol n’est pas laiteux.",
+      "pages": [],
+      "chapter": "grading/5"
+    },
+    {
+      "title": "Équilibrer le blanc",
+      "actions": [
+        "Affiche la parade RVB.",
+        "Regarde le mur blanc entre les fenêtres : les trois couleurs doivent arriver à la même hauteur.",
+        "Corrige avec *Temp* et *Tint*."
+      ],
+      "see": "Le mur est blanc, sans voile bleu, vert ni orangé.",
+      "pages": [],
+      "chapter": "grading/7"
+    },
+    {
+      "title": "Poser contraste et saturation",
+      "actions": [
+        "Ajoute un nœud après `CST`.",
+        "Règle *Contrast* et *Pivot* par petites touches, puis la saturation.",
+        "Active et désactive le nœud avec Cmd + D (Ctrl + D) pour juger."
+      ],
+      "see": "L’avion se détache du fond et la pancarte « Rumpler » reste lisible.",
+      "pages": [3454],
+      "chapter": "grading/7"
+    },
+    {
+      "title": "Comparer au rendu de la caméra",
+      "actions": [
+        "Place le plan de référence dans la timeline, clic droit sur le viewer, *Grab Still*.",
+        "Reviens au plan log, double-clique l’image dans la *Gallery* : un volet les sépare.",
+        "Pour la LUT : *Project Settings*, *Color Management*, *Open LUT Folder*, copie le fichier, puis *Update Lists*."
+      ],
+      "see": "Les deux côtés du volet sont proches en exposition et en couleur. Des écarts restent normaux : la caméra a son propre rendu.",
+      "pages": [157, 3393, 3396],
+      "chapter": "grading/8"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "problem": "L’image est brûlée ou très saturée après le CST",
+      "fix": "Le plan est converti deux fois : coupe la gestion de couleur du projet, ou retire l’effet."
+    },
+    {
+      "problem": "L’image reste délavée",
+      "fix": "L’entrée du CST n’est pas la bonne. Choisis bien Log C3, pas Log C4."
+    },
+    {
+      "problem": "La LUT n’apparaît pas",
+      "fix": "Clique sur *Update Lists* après avoir copié le fichier."
+    },
+    {
+      "problem": "La lecture rame",
+      "fix": "Le ProRes 4444 pèse lourd. Réglage *Timeline Resolution* plus bas, ou proxies."
+    }
+  ],
+  "criteria": [
+    "Le mur blanc donne trois traces au même niveau dans la parade.",
+    "Aucune grande zone blanche sans détail hors du vitrage.",
+    "Les noirs du moteur gardent du détail.",
+    "Les losanges de couleur sur l’aile restent distincts.",
+    "À côté du rendu de la caméra, ton image ne paraît ni voilée ni criarde."
+  ],
+  "harder": {
+    "title": "La même conversion sans CST",
+    "text": "Sur une nouvelle version du plan, retrouve l’image à la main avec les roues et les courbes. Compare les deux versions avec le volet, et regarde ce que la conversion faisait pour toi."
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "raccorder-trois-plans",
+  "title": "Raccorde trois plans d’une même scène",
+  "description": "Filme exprès trois plans qui ne se ressemblent pas, puis accorde leur exposition, leurs blancs et la peau avec les scopes.",
+  "result": "Trois plans qui se suivent sans saut de lumière ni de couleur.",
+  "order": 7,
+  "section": "etalonnage",
+  "level": 2,
+  "duration": "1 h environ, dont 10 min de tournage",
+  "updated": "2026-12-26",
+  "routes": ["image-de-cinema", "interview-nette"],
+  "gear": [
+    "Un téléphone qui filme",
+    "Une personne, ou toi devant la caméra",
+    "Une feuille blanche",
+    "Une lampe à lumière chaude",
+    "DaVinci Resolve, version gratuite"
+  ],
+  "downloads": [],
+  "shooting": {
+    "intro": "Filme à l’horizontale, téléphone posé sur un appui stable. La feuille blanche reste visible sur la table dans les trois plans : elle servira de repère neutre.",
+    "shots": [
+      {
+        "name": "Plan moyen",
+        "action": "Une personne assise à une table près d’une fenêtre, de jour.",
+        "seconds": 10
+      },
+      {
+        "name": "Gros plan",
+        "action": "Même place, lampe chaude allumée.",
+        "seconds": 10
+      },
+      {
+        "name": "Plan large",
+        "action": "Baisse l’exposition à la main avant de filmer, avec le curseur du téléphone.",
+        "seconds": 10
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Poser les trois plans",
+      "actions": [
+        "Importe les clips, crée une timeline, pose-les à la suite.",
+        "Ouvre la page *Color* (Maj + 6) et les scopes (*Workspace > Video Scopes > On*).",
+        "Lis la scène : note ce qui saute à chaque coupe."
+      ],
+      "see": "Trois images nettement différentes, surtout à la lecture.",
+      "pages": [852],
+      "chapter": "grading/8"
+    },
+    {
+      "title": "Corriger le plan de référence",
+      "actions": [
+        "Choisis le plan où le visage se lit le mieux.",
+        "Règle son exposition, son blanc sur la feuille, puis son contraste.",
+        "Clic droit sur le viewer, *Grab Still*."
+      ],
+      "see": "Une image juste dans la *Gallery*, qui sera ton modèle.",
+      "pages": [3393],
+      "chapter": "grading/7"
+    },
+    {
+      "title": "Comparer au volet",
+      "actions": [
+        "Passe au deuxième plan et double-clique l’image fixe dans la *Gallery*.",
+        "Déplace le volet pour mettre la feuille ou la peau des deux côtés."
+      ],
+      "see": "Les écarts sautent aux yeux à la frontière du volet.",
+      "pages": [3396],
+      "chapter": "grading/8"
+    },
+    {
+      "title": "Accorder exposition, puis balance",
+      "actions": [
+        "Avec *Gain* et *Offset*, mets la feuille à la même hauteur dans la forme d’onde.",
+        "Avec *Temp* et *Tint*, réaligne les trois couleurs de la parade sur la feuille.",
+        "Termine par le contraste et les noirs."
+      ],
+      "see": "La feuille a le même niveau et la même neutralité d’un plan à l’autre.",
+      "pages": [],
+      "chapter": "grading/5"
+    },
+    {
+      "title": "Vérifier la peau",
+      "actions": [
+        "Ajoute un nœud et dessine une petite fenêtre sur la joue, ou zoome sur le visage.",
+        "Au vecteurscope, compare la direction de la trace avec celle du plan de référence.",
+        "Retire la fenêtre ou le nœud de mesure."
+      ],
+      "see": "La peau pointe dans la même direction sur les trois plans.",
+      "pages": [],
+      "chapter": "grading/9"
+    },
+    {
+      "title": "Juger en lecture",
+      "actions": [
+        "Sélectionne les trois vignettes, puis ouvre *Split Screen > Selected Clips* dans le viewer.",
+        "Repasse en vue simple et lis la scène trois fois."
+      ],
+      "see": "À la lecture, les coupes ne se remarquent plus par la couleur.",
+      "pages": [3140],
+      "chapter": "grading/8"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "problem": "La feuille est juste mais la peau non",
+      "fix": "La lampe n’éclaire qu’un côté : deux lumières de couleurs différentes ne se corrigent pas avec un seul réglage global. Isole la zone, ou refilme."
+    },
+    {
+      "problem": "La feuille n’a plus de détail",
+      "fix": "Elle a été brûlée au tournage. Prends un mur clair comme repère."
+    },
+    {
+      "problem": "Une image fixe paraît fausse",
+      "fix": "Avec la gestion de couleur du projet, compare plutôt avec *Split Screen*."
+    },
+    {
+      "problem": "Le plan sombre devient grumeleux",
+      "fix": "Tu remontes une image trop sous-exposée. Remonte moins, et assombris un peu les deux autres."
+    }
+  ],
+  "criteria": [
+    "La feuille blanche a le même niveau, à peu de chose près, sur les trois plans.",
+    "La parade ne montre pas de dominante sur la feuille.",
+    "La peau reste crédible et semblable d’un plan à l’autre.",
+    "Lue trois fois, la scène ne fait pas cligner à une coupe."
+  ],
+  "harder": {
+    "title": "Sans la feuille",
+    "text": "Refais une version en cachant la feuille avec le zoom ou le recadrage. Accorde à l’œil, la peau et les murs pour seuls repères, puis vérifie sur la feuille."
+  }
+}

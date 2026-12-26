@@ -41,7 +41,12 @@ for (const [name, schema] of Object.entries(schemas)) {
     if (data.slug) {
       const section = article
         ? chapterSection(data.guide)
-        : { effects: "effets", creators: "createurs", glossary: "glossaire" }[name];
+        : {
+            effects: "effets",
+            workshops: "ateliers",
+            creators: "createurs",
+            glossary: "glossaire",
+          }[name];
       insert(routes, "/" + section + "/" + data.slug);
     }
     if (name === "sources") {

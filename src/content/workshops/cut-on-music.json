@@ -1,0 +1,135 @@
+{
+  "slug": "couper-sur-la-musique",
+  "title": "Coupe sur la musique, puis casse la règle",
+  "description": "Pose tes coupes sur les temps d’un morceau libre avec les plans de Tears of Steel, puis désobéis trois fois exprès.",
+  "result": "Deux montages de moins d’une minute sur le même morceau : un strict, un qui respire.",
+  "order": 4,
+  "section": "montage",
+  "level": 2,
+  "duration": "1 h 30 environ, plus le téléchargement de 382 Mo",
+  "updated": "2026-12-26",
+  "routes": ["clip-qui-frappe"],
+  "gear": ["DaVinci Resolve, version gratuite", "Un casque", "382 Mo libres pour les fichiers"],
+  "downloads": [
+    {
+      "name": "Tears of Steel, le film complet en 720p",
+      "author": "Blender Foundation",
+      "use": "Les plans à monter",
+      "file": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+      "page": "https://mango.blender.org/sharing/",
+      "format": "MOV, H.264 8 bits, 1280 × 534, 24 images par seconde, son MP3 192 kbit/s, 12 min",
+      "size": "372 Mo",
+      "license": "CC BY 3.0",
+      "terms": "Si tu publies, écris « (CC) Blender Foundation | mango.blender.org » et coupe tout le son du film : sa musique interdit les versions modifiées.",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Electronic Music Loop (fichier game.wav)",
+      "author": "Rami99",
+      "use": "La musique",
+      "file": "https://opengameart.org/sites/default/files/game.wav",
+      "page": "https://opengameart.org/content/electronic-music-loop",
+      "format": "WAV, PCM 16 bits, 44,1 kHz, stéréo, 57 s",
+      "size": "10 Mo",
+      "license": "CC0",
+      "terms": "Domaine public : tu peux la monter, la publier et la couper comme tu veux.",
+      "checked": "2026-12-26"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Préparer la timeline",
+      "actions": [
+        "Importe le film et le morceau (*Import Media*). Si Resolve propose de passer à 24 images par seconde, accepte.",
+        "Crée une timeline, puis glisse le morceau sur la première piste audio.",
+        "Des bandes noires en haut et en bas sont normales : le film est plus large que la timeline."
+      ],
+      "see": "La forme d’onde du morceau occupe la piste, pendant 57 secondes.",
+      "pages": [384, 697],
+      "chapter": "editing/30"
+    },
+    {
+      "title": "Poser les temps",
+      "actions": [
+        "Clique dans le vide de la timeline pour ne sélectionner aucun clip.",
+        "Lance la lecture et tape *M* sur chaque temps fort, comme si tu battais du pied.",
+        "Trop serré ? Recommence en tapant un temps sur deux."
+      ],
+      "see": "Des marqueurs à intervalles à peu près réguliers sur la règle de la timeline.",
+      "pages": [885, 1039],
+      "chapter": "editing/30"
+    },
+    {
+      "title": "Choisir les plans",
+      "actions": [
+        "Ouvre le film dans le viewer source et cherche une douzaine de plans : la maison vers 3 min, la marche sur le pont vers 4 min 20, l’action vers 7 min 50.",
+        "Marque *I* et *O* autour de chacun.",
+        "Ne pose que l’image : clique sur la commande bleue du son, à gauche des pistes, ou tire le plan par son icône de pellicule."
+      ],
+      "see": "Aucun son du film sur les pistes, seulement ta musique.",
+      "pages": [904],
+      "chapter": "editing/6"
+    },
+    {
+      "title": "La version stricte",
+      "actions": [
+        "Appuie sur *N* pour activer l’aimantation si elle est coupée.",
+        "Fais tomber chaque coupe exactement sur un marqueur, tous les plans ayant la même durée."
+      ],
+      "see": "Le montage bat comme un métronome. Au bout de dix secondes, tu devines la coupe suivante.",
+      "pages": [874],
+      "chapter": "editing/9"
+    },
+    {
+      "title": "Casser la règle trois fois",
+      "actions": [
+        "Duplique la timeline.",
+        "Tiens un plan calme sur quatre temps ou plus.",
+        "Avance une coupe de deux ou trois images avant un temps fort : *V*, puis virgule.",
+        "Coupe une fois sur un geste, entre deux temps."
+      ],
+      "see": "L’œil ne devine plus la coupe, mais le morceau reste lisible.",
+      "pages": [1095],
+      "chapter": "editing/9"
+    },
+    {
+      "title": "Finir et comparer",
+      "actions": [
+        "Tire la poignée de fondu à la fin du morceau.",
+        "Regarde les deux versions à la suite, puis exporte celle que tu préfères avec *File > Quick Export*."
+      ],
+      "see": "La musique s’éteint proprement et tu sais dire pourquoi l’une des deux te retient.",
+      "pages": [811, 1144],
+      "chapter": "editing/12"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "problem": "Le marqueur se pose sur un clip",
+      "fix": "Un clip était sélectionné. Annule, clique dans le vide de la timeline, puis recommence."
+    },
+    {
+      "problem": "Le son du film s’est invité",
+      "fix": "Coupe la sélection liée, sélectionne l’audio du film et supprime-le."
+    },
+    {
+      "problem": "La coupe ne colle pas au marqueur",
+      "fix": "L’aimantation est désactivée : appuie sur *N*."
+    },
+    {
+      "problem": "Le film n’a pas de son",
+      "fix": "Tu n’en as pas besoin ici. La liste des codecs de Blackmagic n’accepte le MP3 qu’à débit constant."
+    }
+  ],
+  "criteria": [
+    "Dans la version stricte, chaque coupe tombe sur un marqueur.",
+    "Dans la version libre, tu peux nommer tes trois écarts et leur raison.",
+    "Aucun plan d’une demi-seconde ne traîne par accident.",
+    "Aucun trou noir entre deux plans.",
+    "La fin de la musique est nette ou fondue, jamais tronquée."
+  ],
+  "harder": {
+    "title": "Une rampe de vitesse sur un temps fort",
+    "text": "Choisis un plan de mouvement, ralentis-le puis fais repartir sa vitesse normale sur un marqueur. La méthode est dans le chapitre sur les ralentis et les rampes."
+  }
+}

@@ -13,6 +13,7 @@ function files(name: string, pattern = "**/*.json") {
 
 export const collections = {
   chapters: defineCollection({ loader: files("chapters", "**/*.md"), schema: schemas.chapters }),
+  workshops: defineCollection({ loader: files("workshops"), schema: schemas.workshops }),
   effects: defineCollection({ loader: files("effects"), schema: schemas.effects }),
   glossary: defineCollection({ loader: files("glossary"), schema: schemas.glossary }),
   creators: defineCollection({ loader: files("creators"), schema: schemas.creators }),

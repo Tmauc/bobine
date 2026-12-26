@@ -1,4 +1,4 @@
-import { loadDemo } from "../../src/lib/demos";
+import { loadDemo } from "../../src/lib/demos/load";
 import { allDemos } from "../../src/lib/demos/catalog";
 import { shots } from "../../src/lib/demos/media";
 import { createFlashCounter } from "./flashes";

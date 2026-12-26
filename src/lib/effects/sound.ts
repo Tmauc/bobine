@@ -1,4 +1,5 @@
-import type { Demo, mountDemo } from "../demos";
+import type { mountDemo } from "../demos";
+import type { Demo } from "../demos/load";
 
 /** Seconds the sound may drift from the picture before it starts again from the picture. */
 const drift = 0.12;

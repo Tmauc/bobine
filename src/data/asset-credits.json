@@ -267,13 +267,17 @@
   },
   {
     "id": "match-cut-house-wide",
-    "files": ["/media/clips/match-cut-house-wide.mp4", "/media/clips/match-cut-house-wide.webm"],
+    "files": [
+      "/media/clips/match-cut-house-wide.mp4",
+      "/media/clips/match-cut-house-wide.webm",
+      "/media/images/clip-match-cut-house-wide-1280.jpg"
+    ],
     "title": "Tears of Steel, match-on-action pair 1A (wide walk toward house threshold)",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Extrait de 03:05,00 à 03:09,40 (4,4 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9",
+    "modifications": "Extrait de 03:05,00 à 03:09,40 (4,4 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },
@@ -374,13 +378,17 @@
   },
   {
     "id": "scene-wide-bridge",
-    "files": ["/media/clips/scene-wide-bridge.mp4", "/media/clips/scene-wide-bridge.webm"],
+    "files": [
+      "/media/clips/scene-wide-bridge.mp4",
+      "/media/clips/scene-wide-bridge.webm",
+      "/media/images/clip-scene-wide-bridge-1280.jpg"
+    ],
     "title": "Tears of Steel, same-scene wide shot (Amsterdam bridge dialogue)",
     "author": "Blender Foundation (Mango Open Movie Project)",
     "sourceUrl": "https://mango.blender.org/sharing/",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "modifications": "Extrait de 00:30,50 à 00:35,50 (5,0 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9",
+    "modifications": "Extrait de 00:30,50 à 00:35,50 (5,0 s) de tears_of_steel_1080p.mov, son retiré, mise à l’échelle en 1280 × 534, encodage en MP4 H.264 et WebM VP9, image fixe extraite en JPEG",
     "accessed": "2026-12-26",
     "attribution": "(CC) Blender Foundation | mango.blender.org"
   },

@@ -1,28 +1,7 @@
-import { findDemo } from "./catalog";
 import { playerControls, previewControls } from "./controls";
-import { loadFonts } from "./lettering";
-import { loadFilm, releaseFilm } from "./media";
-import { createDemo, type Settings } from "./model";
+import { loadDemo, loadPosterDemo, type Demo } from "./load";
+import type { Settings } from "./model";
 import { createPlayback } from "./playback";
-
-export type Demo = ReturnType<typeof createDemo>;
-
-/** Aborting the signal gives back the clips, loaded or not: the demo must not paint anymore. */
-export async function loadDemo(
-  id: string,
-  settings: Settings = {},
-  signal?: AbortSignal,
-): Promise<Demo> {
-  const definition = await findDemo(id);
-  if (!definition) throw new RangeError(`Unknown demo: ${id}`);
-  signal?.throwIfAborted();
-  const films = definition.sources.map(async (name) => [name, await loadFilm(name)] as const);
-  signal?.addEventListener("abort", () => {
-    definition.sources.forEach(releaseFilm);
-  });
-  const [reel] = await Promise.all([Promise.all(films), loadFonts()]);
-  return createDemo(definition, new Map(reel), settings);
-}
 
 export interface MountOptions extends Settings {
   /** preview: plays on hover, focus or touch, for lists. player: click, space and arrow keys. */
@@ -58,17 +37,30 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
     resting = true;
     clock.seek(demo?.poster ?? 0);
   }
+  function describe({ description }: Demo) {
+    const density = Math.min(2, window.devicePixelRatio || 1);
+    const width = Math.min(1280, Math.max(320, Math.round(canvas.clientWidth * density)));
+    canvas.width = width;
+    canvas.height = Math.round((width * 9) / 16);
+    canvas.setAttribute("role", "img");
+    canvas.setAttribute("aria-label", description);
+  }
+  async function showPoster(own: AbortController) {
+    const still = await loadPosterDemo(id);
+    const context = canvas.getContext("2d");
+    if (!still || !context || demo || own.signal.aborted) return;
+    describe(still);
+    still.draw(context, still.poster);
+    canvas.dataset.poster = "";
+  }
   async function prepare() {
     const own = (stay = new AbortController());
+    // Its own failure is silent: the demo itself reports what is missing.
+    const poster = "ready" in canvas.dataset ? undefined : showPoster(own).catch(() => undefined);
     try {
       const loaded = await loadDemo(id, options, own.signal);
       if (own.signal.aborted) return;
-      const density = Math.min(2, window.devicePixelRatio || 1);
-      const width = Math.min(1280, Math.max(320, Math.round(canvas.clientWidth * density)));
-      canvas.width = width;
-      canvas.height = Math.round((width * 9) / 16);
-      canvas.setAttribute("role", "img");
-      canvas.setAttribute("aria-label", loaded.description);
+      describe(loaded);
       canvas.dataset.ready = "";
       demo = loaded;
       usesClips = loaded.media.some((source) => typeof source !== "string");
@@ -77,7 +69,13 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
       refresh();
       options.onReady?.(loaded);
     } catch (error) {
+      await poster;
       if (own.signal.aborted) return;
+      // On a list, the poster is worth keeping when the clips cannot be read.
+      if (options.mode !== "player" && "poster" in canvas.dataset) {
+        console.error(`Demo ${id} keeps its poster`, error);
+        return;
+      }
       release();
       options.onError?.(error);
     }
@@ -90,6 +88,7 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
     if (usesClips) return;
     canvas.width = 0;
     delete canvas.dataset.ready;
+    delete canvas.dataset.poster;
   }
 
   /** Away from the screen, the demo gives back its memory, its own picture included when it is quick to repaint. */

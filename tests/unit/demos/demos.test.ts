@@ -1,7 +1,8 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { beforeAll, describe, expect, it } from "vitest";
-import { loadDemo, mountDemo } from "../../../src/lib/demos";
+import { mountDemo } from "../../../src/lib/demos";
 import { allDemos, findDemo } from "../../../src/lib/demos/catalog";
+import { loadDemo } from "../../../src/lib/demos/load";
 import { shots } from "../../../src/lib/demos/media";
 import type { Definition } from "../../../src/lib/demos/model";
 import { frameAt, frameRate } from "../../../src/lib/demos/playback";

@@ -1,5 +1,6 @@
 ---
 title: "Les raccourcis qui changent tout"
+seoTitle: "Raccourcis clavier DaVinci Resolve (Mac et Windows)"
 description: "Vingt raccourcis de Resolve, Mac et Windows, classés par geste, avec un entraînement de sept jours sur un vrai montage."
 slug: "les-raccourcis-qui-changent-tout"
 guide: "editing"

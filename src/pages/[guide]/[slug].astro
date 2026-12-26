@@ -37,7 +37,10 @@ const { chapter, body, next } = Astro.props;
 const { parts, references } = await renderChapter(body);
 ---
 
-<Layout title={`${chapter.title}, ${guides[chapter.section]}`} description={chapter.description}>
+<Layout
+  title={chapter.seoTitle ?? `${chapter.title}, ${guides[chapter.section]}`}
+  description={chapter.description}
+>
   <ChapterBand chapter={chapter} />
   <article class="reading prose">
     {parts.map(({ id, title, html, notes }, index) => (

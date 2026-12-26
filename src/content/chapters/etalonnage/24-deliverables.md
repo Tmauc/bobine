@@ -1,5 +1,6 @@
 ---
 title: "Livrer : web, client, festival"
+seoTitle: "Exporter pour YouTube, un client, la télé, un festival"
 description: "Prépare le bon fichier pour YouTube, un client, la télévision ou un festival : image, son, sous-titres et contrôle avant l'envoi, avec les exigences publiées."
 slug: "livrer-web-client-festival"
 guide: "grading"

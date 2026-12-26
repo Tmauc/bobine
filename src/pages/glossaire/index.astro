@@ -16,7 +16,10 @@ const description =
   "Le mot français, le mot anglais que tu lis dans Resolve, et ce qu’il veut dire.";
 ---
 
-<Layout title="Glossaire" description={description}>
+<Layout
+  title="Glossaire du montage vidéo et de l'étalonnage"
+  description={`${entries.length} termes de montage et d'étalonnage, avec le mot anglais affiché dans Resolve et une explication simple.`}
+>
   <PageBand title="Glossaire" text={description}>
     <p>{entries.length} termes</p>
   </PageBand>

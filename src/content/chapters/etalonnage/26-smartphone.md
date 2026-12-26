@@ -1,5 +1,6 @@
 ---
 title: "Filmer et étalonner au téléphone"
+seoTitle: "Étalonner une vidéo de téléphone : SDR, HDR, Log"
 description: "Choisis entre SDR, HDR et Log sur ton téléphone, convertis chaque profil dans la version gratuite de Resolve et calme la netteté trop numérique."
 slug: "filmer-et-etalonner-au-telephone"
 guide: "grading"

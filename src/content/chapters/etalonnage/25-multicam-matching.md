@@ -1,5 +1,6 @@
 ---
 title: "Raccorder plusieurs caméras"
+seoTitle: "Raccorder plusieurs caméras à l'étalonnage"
 description: "Prépare le tournage, ramène trois caméras dans un même espace de couleur, puis fais-les se ressembler avec une charte, Shot Match ou à la main."
 slug: "raccorder-plusieurs-cameras"
 guide: "grading"

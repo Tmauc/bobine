@@ -1,5 +1,6 @@
 ---
 title: "La page Edit en profondeur"
+seoTitle: "Page Edit de Resolve : couper et ajuster les plans"
 description: "Pose un plan de sept façons, puis raccourcis, prolonge et décale sans abîmer le reste, avec un schéma de ce qui bouge."
 slug: "la-page-edit-en-profondeur"
 guide: "editing"

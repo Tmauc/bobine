@@ -1,5 +1,6 @@
 ---
 title: "Monter un clip musical"
+seoTitle: "Monter un clip musical : synchroniser et couper"
 description: "Synchronise les prises sur le morceau, pose les temps, alterne interprétation et récit, et coupe selon la forme de la chanson."
 slug: "monter-un-clip-musical"
 guide: "editing"

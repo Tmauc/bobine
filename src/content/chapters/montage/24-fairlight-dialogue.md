@@ -1,5 +1,6 @@
 ---
 title: "Nettoyer une voix dans Fairlight"
+seoTitle: "Nettoyer une voix dans Fairlight, version gratuite"
 description: "Une chaîne pas à pas, dans l'ordre où le son la traverse, avec des repères à l'oreille et aux mesures, en version gratuite."
 slug: "nettoyer-une-voix-dans-fairlight"
 guide: "editing"

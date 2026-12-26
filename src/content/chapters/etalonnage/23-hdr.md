@@ -1,5 +1,6 @@
 ---
 title: "HDR : comprendre avant de livrer"
+seoTitle: "HDR dans DaVinci Resolve : PQ, HLG et YouTube"
 description: "Comprends PQ, HLG et les métadonnées, vérifie que ton matériel permet de livrer en HDR, puis exporte pour YouTube sans image grise ni couleurs fausses."
 slug: "hdr-comprendre-avant-de-livrer"
 guide: "grading"

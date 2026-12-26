@@ -14,14 +14,22 @@ const { title } = Astro.props;
 const chapters = (await listChapters()).filter(({ section }) => section === guide);
 const tracks = Map.groupBy(chapters, ({ track }) => track);
 const hours = Math.round(chapters.reduce((sum, item) => sum + item.minutes, 0) / 60);
-const description =
+const meta =
   guide === "montage"
-    ? "Prépare ton tournage, construis une histoire et affine le rythme du montage."
-    : "Apprends à lire une image, à la corriger et à créer un rendu cohérent entre les plans.";
+    ? {
+        search: "Cours de montage vidéo avec DaVinci Resolve",
+        summary:
+          "Prépare ton tournage, raconte une histoire, prends Resolve en main et affine le rythme de ton montage.",
+      }
+    : {
+        search: "Cours d'étalonnage DaVinci Resolve en français",
+        summary:
+          "Apprends à lire une image, à la corriger, à créer un look et à garder la couleur juste jusqu'à l'export.",
+      };
 ---
 
-<Layout title={title} description={description}>
-  <PageBand title={title} text={description}>
+<Layout title={meta.search} description={meta.summary}>
+  <PageBand title={title} text={meta.summary}>
     <p>
       {chapters.length} chapitres, environ {hours} h de lecture
     </p>

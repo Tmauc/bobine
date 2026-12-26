@@ -1,5 +1,6 @@
 ---
 title: "ACES expliqué simplement"
+seoTitle: "ACES dans DaVinci Resolve, expliqué simplement"
 description: "Comprends ce qu'ACES ajoute, décide si ton projet en a besoin, règle un projet ACEScct dans Resolve et prépare les images à envoyer aux effets visuels."
 slug: "aces-explique-simplement"
 guide: "grading"

@@ -10,9 +10,7 @@ async function entries<K extends CollectionKey>(name: K) {
 
 async function chapters() {
   const list = await getCollection("chapters");
-  return list
-    .map(({ id, data, body }) => ({ ...data, id, body: body ?? "" }))
-    .sort(byReadingOrder);
+  return list.map(({ id, data, body }) => ({ ...data, id, body: body ?? "" })).sort(byReadingOrder);
 }
 
 /** Everything the machine side publishes, read from the content collections. */

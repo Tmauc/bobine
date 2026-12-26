@@ -66,8 +66,21 @@ for (const match of read("sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/g)) {
 }
 const pageFile = (path) => (path === "/" ? "/index.html" : path + ".html");
 assert(routes.has("/") && read("robots.txt").includes(origin + "/sitemap.xml"));
+// Two indexable pages must never compete with the same search result text.
+const seen = {
+  title: /<title>(.*?)<\/title>/s,
+  description: /<meta name="description" content="([^"]*)"/,
+};
+const taken = new Map();
 for (const path of routes) {
   const html = read(pageFile(path));
+  for (const [label, pattern] of Object.entries(seen)) {
+    const value = pattern.exec(html)?.[1];
+    assert(value, "Missing " + label + ": " + path);
+    const key = label + " " + value;
+    assert(!taken.has(key), `Same ${label} on ${taken.get(key)} and ${path}: ${value}`);
+    taken.set(key, path);
+  }
   assert(
     html.includes('rel="canonical" href="' + origin + path + '"'),
     "Canonical mismatch: " + path,

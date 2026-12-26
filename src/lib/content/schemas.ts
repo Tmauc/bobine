@@ -19,6 +19,8 @@ const clip = z
 export const schemas = {
   chapters: z.strictObject({
     title: text,
+    /** Search result title, when the on-page heading alone does not say enough. */
+    seoTitle: text.optional(),
     description: text,
     slug,
     guide: z.enum(["editing", "grading"]),

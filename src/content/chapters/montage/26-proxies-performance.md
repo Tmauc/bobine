@@ -1,5 +1,6 @@
 ---
 title: "Un montage fluide sur une machine modeste"
+seoTitle: "DaVinci Resolve saccade : proxy, cache et réglages"
 description: "Trouve ce qui saccade, puis applique le bon remède : résolution proxy, fichiers proxy, cache de rendu et réglages de timeline."
 slug: "un-montage-fluide-sur-une-machine-modeste"
 guide: "editing"

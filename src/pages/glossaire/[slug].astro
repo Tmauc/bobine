@@ -5,6 +5,7 @@ import PageBand from "../../components/site/PageBand.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getSources } from "../../lib/content/sources";
 import { typeset } from "../../lib/content/typeset";
+import { termMeta } from "../../lib/seo/meta";
 export const prerender = true;
 type Term = CollectionEntry<"glossary">["data"];
 interface Props {
@@ -25,7 +26,7 @@ const { entry, related } = Astro.props;
 const lookup = await getSources();
 ---
 
-<Layout title={entry.term} description={entry.definition}>
+<Layout {...termMeta(entry)}>
   <PageBand title={entry.term} size="h1">
     {entry.termEn !== entry.term && (
       <p>

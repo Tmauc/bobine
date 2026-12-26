@@ -1,5 +1,6 @@
 ---
 title: "Monter une interview"
+seoTitle: "Monter une interview, méthode pas à pas"
 description: "Transforme un long entretien en quelques minutes claires : écoute, structure sur papier, coupes cachées, images d'illustration et sous-titres."
 slug: "monter-une-interview"
 guide: "editing"

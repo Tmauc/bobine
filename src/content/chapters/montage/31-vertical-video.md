@@ -1,5 +1,6 @@
 ---
 title: "Monter pour l'écran vertical"
+seoTitle: "Montage vidéo vertical 9:16 : zones sûres et cadrage"
 description: "Passe en 1080 par 1920, garde l'essentiel dans les zones sûres publiées par YouTube et TikTok, recadre et soigne la première seconde."
 slug: "monter-pour-l-ecran-vertical"
 guide: "editing"

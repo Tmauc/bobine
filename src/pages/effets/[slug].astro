@@ -7,6 +7,7 @@ import demoNotes from "../../data/demo-notes.json" with { type: "json" };
 import { hasPicture } from "../../data/effect-stills";
 import Layout from "../../layouts/Layout.astro";
 import { typeset } from "../../lib/content/typeset";
+import { effectMeta } from "../../lib/seo/meta";
 import "../../styles/effect-page.css";
 export const prerender = true;
 type Effect = CollectionEntry<"effects">["data"];
@@ -36,7 +37,7 @@ const status = {
 }[effect.recipeStatus];
 ---
 
-<Layout title={effect.name} description={effect.summary}>
+<Layout {...effectMeta(effect)}>
   <header
     class:list={["effect-head", !pictured && "effect-head-plain"]}
     style={`--chars:${longest}`}

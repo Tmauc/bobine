@@ -1,5 +1,6 @@
 ---
 title: "Fusion sans peur"
+seoTitle: "Fusion pour débuter : un premier titre animé"
 description: "Comprends les nœuds, crée un premier titre animé, fais-le passer derrière un objet avec un masque, et sache quand rester sur la page Edit."
 slug: "fusion-sans-peur"
 guide: "editing"

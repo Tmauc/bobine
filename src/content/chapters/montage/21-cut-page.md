@@ -1,5 +1,6 @@
 ---
 title: "La page Cut, pour aller vite"
+seoTitle: "Page Cut de DaVinci Resolve : monter vite"
 description: "Importe, feuillette tous tes rushs d'un coup, pose les plans avec quatre boutons, puis passe à la page Edit sans rien perdre."
 slug: "la-page-cut-pour-aller-vite"
 guide: "editing"

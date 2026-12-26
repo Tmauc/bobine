@@ -1,5 +1,6 @@
 ---
 title: "RCM ou CST : choisir ta gestion de couleur"
+seoTitle: "RCM ou CST : choisir sa gestion de couleur"
 description: "Choisis en quatre questions entre la gestion de couleur du projet (RCM) et le nœud Color Space Transform (CST), règle la méthode retenue et vérifie qu'aucun plan n'est converti deux fois."
 slug: "rcm-ou-cst"
 guide: "grading"

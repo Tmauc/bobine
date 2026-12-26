@@ -1,5 +1,6 @@
 ---
 title: "Monter une publicité courte"
+seoTitle: "Monter une publicité vidéo de 30, 15 et 6 secondes"
 description: "Une idée, un produit, une action demandée : construis un film de trente secondes, décline-le en quinze et six, et mets le produit en valeur."
 slug: "monter-une-publicite-courte"
 guide: "editing"

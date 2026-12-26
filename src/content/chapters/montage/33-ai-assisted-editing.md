@@ -1,5 +1,6 @@
 ---
 title: "Monter avec un assistant IA"
+seoTitle: "Montage vidéo avec un assistant IA dans Resolve"
 description: "Ce qu'un assistant IA peut faire dans Resolve Studio, comment le lui demander, comment vérifier son travail et ce que tu gardes pour toi."
 slug: "monter-avec-un-assistant-ia"
 guide: "editing"

@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from "astro:content";
 import SourceList from "../../components/SourceList.astro";
 import PageBand from "../../components/site/PageBand.astro";
 import Layout from "../../layouts/Layout.astro";
+import { creatorMeta } from "../../lib/seo/meta";
 export const prerender = true;
 interface Props {
   creator: CollectionEntry<"creators">["data"];
@@ -19,7 +20,7 @@ const sources = (await getCollection("sources"))
   .map(({ data }) => ({ source: data }));
 ---
 
-<Layout title={creator.name} description={creator.bio}>
+<Layout {...creatorMeta(creator)}>
   <PageBand title={creator.name} text={creator.role}>
     <p>
       <a href="/createurs">Toutes les personnes citées</a>

@@ -1,5 +1,6 @@
 ---
 title: "Monter un documentaire"
+seoTitle: "Monter un documentaire : trouver le fil des rushs"
 description: "Trouve le fil dans des heures de rushes, range-les, construis en blocs déplaçables et raconte le passé sans le maquiller."
 slug: "monter-un-documentaire"
 guide: "editing"

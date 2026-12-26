@@ -20,6 +20,8 @@ Nora fabrique des guitares. Tu as 40 minutes d'entretien avec elle, deux caméra
 
 Trois choix faciliteront tout le montage. Maxime, de Pile et Face, commence par dix à quinze minutes de souvenirs heureux, qu'il sait ne pas utiliser. [Pile et Face 18:37](https://youtu.be/nBbnRv9wECI?t=1117) La personne le regarde lui, pas l'objectif. [Pile et Face 19:03](https://youtu.be/nBbnRv9wECI?t=1143) Et il pose une seconde caméra plus serrée, qui servira à cacher les coupes. [Pile et Face 9:58](https://youtu.be/a1wrk4YsmTU?t=598)
 
+Avant de commencer, Maxime rappelle que ce n'est pas du direct : on peut reprendre ou faire retirer un passage. [Pile et Face 22:33](https://youtu.be/9caRoYQ7HMo?t=1353) En documentaire, il laisserait aujourd'hui un micro caché sur la personne pendant l'action, pour garder les échanges que la caméra capte mal. [Pile et Face 18:27](https://youtu.be/HChJ25qIsMY?t=1107) Préviens-la.
+
 Pour le reste, vois la [couverture d'un entretien](/montage/couverture-d-une-scene) et la [prise de son](/montage/lumiere-et-prise-de-son).
 
 ## 1. Réunir les angles et le son

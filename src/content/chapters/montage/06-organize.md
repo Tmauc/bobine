@@ -37,7 +37,7 @@ Des copies légères des rushs, pour monter sans saccades. L'export repart des o
 1. **Tout regarder une fois**, en vitesse accélérée si besoin, sans monter.
 2. **Couper le superflu**. Jack dit enlever 90 % du superflu dès ce premier passage. [Jack 3:24](https://youtu.be/S9OYXrZ69rU?t=204)
 3. **Colorer** ce qui reste selon sa fonction.
-4. **Mettre de côté les phrases fortes**, cinq à dix, pour écrire l'ouverture. [Jack 21:40](https://youtu.be/kdEo0YxzmD8?t=1300)
+4. **Mettre de côté les phrases fortes**, cinq à dix, pour écrire l'ouverture. [Jack 21:40](https://youtu.be/kdEo0YxzmD8?t=1300) Et celles qui serviront mieux ailleurs qu'à leur place d'origine. [Jack 0:36](https://youtu.be/NXCVRBdNyVk?t=36)
 5. **Noter les manques** : quelle image, quelle phrase faudra-t-il trouver ?
 
 ### Code couleur

@@ -65,7 +65,7 @@ Montrer discrètement un élément au début, l'utiliser à la fin. Jack parle a
 Après une séquence positive, montrer la contrainte correspondante : le travail avance, le frigo ne marche plus. Le vlog en van de Jack repose sur ce balancement. [Jack 4:40](https://youtu.be/u7qOHhde060?t=280)
 
 ### Métaphore visuelle
-Une image qui traduit une idée. Elle remplace une explication, elle ne la répète pas. [Jack 4:27](https://youtu.be/YDOmFWMfZ4E?t=267)
+Une image qui traduit une idée. Elle remplace une explication, elle ne la répète pas. [Jack 4:27](https://youtu.be/YDOmFWMfZ4E?t=267) Elle peut aussi se tourner après coup, comme la scène du tableau dans une vidéo que Jack commente. [Jack 2:26](https://youtu.be/DJPS7m7O0-M?t=146)
 
 ## Garder l'attention au milieu
 
@@ -83,7 +83,7 @@ Une image qui traduit une idée. Elle remplace une explication, elle ne la rép�
 
 ## Quand l'histoire manque
 
-Tes rushs sont bruts et il n'y a pas de fil ? Jack ajoute après coup une couche de narration, voix off ou face caméra, pour créer l'arc. [Jack 0:53](https://youtu.be/pttknI7MowU?t=53)
+Tes rushs sont bruts et il n'y a pas de fil ? Jack ajoute après coup une couche de narration, voix off ou face caméra, pour créer l'arc. [Jack 0:53](https://youtu.be/pttknI7MowU?t=53) Pour une cliente, il a dérushé, proposé des arcs, puis écrit un squelette à cases qu'elle a rempli face caméra. [Jack 1:00](https://youtu.be/v0ZCTerPRNY?t=60)
 
 1. Écris ce que tu as **ressenti**, pas ce que tu as fait.
 2. Repère le moment le plus inconfortable : c'est souvent le cœur.

@@ -64,7 +64,7 @@ les sons que tu n'as pas pu synchroniser, avec leur nom de fichier.
 - **Il ne voit pas le mouvement.** Il regarde des captures d'écran. Sur un essai, deux images par plan ne suffisaient pas : Maxime conseille d'exiger une capture par seconde pour les plans longs. [Pile et Face 14:13](https://youtu.be/Qkd-ptRpqhc?t=853) Même ainsi, une secousse entre deux captures peut lui échapper.
 - **Certains réglages résistent.** Pour le style des sous-titres, l'assistant a dû prendre la souris, plus lentement. [Pile et Face 12:59](https://youtu.be/Qkd-ptRpqhc?t=779)
 - **Un seul projet ouvert** : pendant qu'il travaille, tu ne montes pas un autre film dans Resolve. [Pile et Face 13:57](https://youtu.be/Qkd-ptRpqhc?t=837)
-- **La créativité** reste son point faible selon Maxime. [Pile et Face 15:18](https://youtu.be/Qkd-ptRpqhc?t=918) Choisir ce que dit le film, c'est ton travail.
+- **La créativité** reste son point faible selon Maxime. [Pile et Face 15:18](https://youtu.be/Qkd-ptRpqhc?t=918) Choisir ce que dit le film, c'est ton travail. Jack cite le plan d'illustration placé au bon moment, l'ironie et la micro-expression qui contredit les mots. [Jack 0:53](https://youtu.be/M3oH5gITmsI?t=53)
 
 ## Ce qui sort de ta machine
 

@@ -26,6 +26,8 @@ Le temps de lire l'information, plus une respiration si l'émotion compte. Un pl
 
 Ce sont des repères relevés dans les vidéos analysées, à ajuster à l'oreille.
 
+Un trucage fragile, comme un faux ventre ? Montre-le par éclairs, avant qu'on l'examine. [Jack 1:41](https://youtu.be/CiDKyhiV20k?t=101)
+
 ## Deux rythmes à connaître
 
 ![Deux rythmes : quelques plans longs, ou beaucoup de plans courts](diagram:two-rhythms)

@@ -18,7 +18,7 @@ On suivra une boulangerie de village qui cherche quelqu'un pour la reprendre. Tu
 
 ## 1. Écrire le fil avant d'ouvrir le logiciel
 
-Une phrase : « Jean veut transmettre son four avant l'été. » Elle contient une personne, un désir et une échéance. Tout bloc qui ne la touche pas devra se défendre.
+Une phrase : « Jean veut transmettre son four avant l'été. » Elle contient une personne, un désir et une échéance. Tout bloc qui ne la touche pas devra se défendre. Si l'échéance peut mal tourner, filme l'entretien avant : après un échec, la personne n'aura peut-être plus envie de parler. [Pile et Face 13:50](https://youtu.be/HChJ25qIsMY?t=830)
 
 Avant de monter, Maxime, de Pile et Face, regarde d'autres documentaires en les analysant : rythme, façon de raconter, plans filmés ou non. [Pile et Face 14:47](https://youtu.be/nBbnRv9wECI?t=887) Choisis un film proche du tien et note la durée de ses dix premiers passages.
 
@@ -39,6 +39,8 @@ Tiens un journal, une ligne par moment utile.
 | J2, 14:02 | Jean compte les fournées | Le métier l'use | Présent |
 | Entretien, 22:40 | « Mon père a fait pareil. » | Trois générations | Passé |
 | J5, 06:15 | La candidate rate sa pâte | Rien n'est gagné | Obstacle |
+
+Un moment vrai passe avant un plan parfait : garde-le même si le point pompe un peu. [Pile et Face 18:43](https://youtu.be/HChJ25qIsMY?t=1123)
 
 ## 4. Accepter de changer de sujet
 

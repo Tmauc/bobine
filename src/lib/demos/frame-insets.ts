@@ -1,4 +1,4 @@
-import { type Area, black, rect, white, yellow } from "./drawing";
+import { type Area, black, rect, white } from "./drawing";
 import { write } from "./lettering";
 import { define, type Definition } from "./model";
 import { index, out } from "./timing";
@@ -45,7 +45,7 @@ export const insets: Record<string, Definition> = {
       f.fx({ grain: 0.12, seed, tear: 0.02, fringe: 0.4, lift: [0.05, 0.04, 0.07] });
       rect(f.c, black, 0, 0, 120, 540);
       rect(f.c, black, 840, 0, 120, 540);
-      const style = { size: 30, face: "text", weight: 700, align: "left", color: yellow } as const;
+      const style = { size: 30, face: "text", weight: 700, align: "left" } as const;
       write(f.c, "PLAY  0:14", 150, 58, style);
     },
     { duration: 3.6, poster: 0.5 },
@@ -54,10 +54,11 @@ export const insets: Record<string, Definition> = {
     "L’image se courbe et se referme en un disque, seul au milieu d’un écran noir.",
     ["junkyard"],
     (f) => {
-      const zoom = 1.15 + 0.1 * f.t;
+      const closing = out(f.t, 0.1, 0.4);
+      const zoom = 1.02 + 0.2 * closing;
       f.shot("junkyard", { zoom: 1.02 });
-      f.fx({ bulge: 1.5 * f.strength, zoom, angle: 0.06 * (f.t - 0.5) });
-      const radius = 600 - 338 * out(f.t, 0.1, 0.4);
+      f.fx({ bulge: 1.5 * closing * f.strength, zoom, angle: 0.06 * (f.t - 0.5) });
+      const radius = 600 - 338 * closing;
       f.c.fillStyle = black;
       f.c.beginPath();
       f.c.rect(0, 0, 960, 540);

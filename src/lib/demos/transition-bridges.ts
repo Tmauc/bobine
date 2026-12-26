@@ -16,7 +16,7 @@ export const bridges: Record<string, Definition> = {
       const rush = 1 - out(f.t, 0, 0.24);
       if (rush > 0.004) f.fx({ motion: [0.8 * rush, 0], offset: [-0.7 * rush, 0] });
     },
-    { duration: 2.2, poster: 0.07 },
+    { duration: 2.2, poster: 0.11 },
   ),
   "transition-blur-bridge": define(
     "Un très court plan filmé en vitesse, tout en traînées, sert de passerelle entre deux plans nets.",
@@ -92,6 +92,6 @@ export const bridges: Record<string, Definition> = {
         circle(c, "#d8f6f8", x - r * 0.4, 580 - rise * 640 - r * 0.4, r * 0.16);
       }
     },
-    { duration: 3, poster: 0.44 },
+    { duration: 3, poster: 0.3 },
   ),
 };

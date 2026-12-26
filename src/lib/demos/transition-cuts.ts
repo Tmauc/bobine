@@ -35,8 +35,8 @@ export const cuts: Record<string, Definition> = {
     {
       length: 3.6,
       cuts: [
-        { shot: "close", start: 0, look: [0.34, 0.47], zoom: 1.42, ...landed },
-        { shot: "celia", start: 1.2, look: [0.64, 0.5], zoom: 1.5, ...landed },
+        { shot: "close", start: 0, look: [0.42, 0.47], zoom: 1.42, ...landed },
+        { shot: "celia", start: 1.2, look: [0.57, 0.5], zoom: 1.5, ...landed },
         { shot: "portrait", start: 2.4, look: [0.5, 0.42], zoom: 1.04, ...landed },
       ],
       overlay: (f, [, , w, h]) => {

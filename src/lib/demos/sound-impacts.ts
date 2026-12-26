@@ -30,7 +30,7 @@ export const impacts: Record<string, Definition> = {
       cuts: [take("junkyard", 0), { start: 1.5 }, take("rocket", 2.6)],
       sounds: [effect("impact", 1.5, 2.6), music(2.6, 4.6)],
       notes: [{ from: 1.5, to: 2.6, text: "Noir" }],
-      poster: 0.34,
+      poster: 0.3,
     },
   ),
   "sound-riser": edit(

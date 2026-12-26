@@ -47,7 +47,7 @@ export const cameraMoves: Record<string, Definition> = {
       const blur = 1 - snap(f.t, 0.15, 0.7);
       if (blur > 0.004) f.fx({ defocus: 0.075 * blur * f.strength });
     },
-    { duration: 3, poster: 0.35 },
+    { duration: 3, poster: 0.45 },
   ),
   "image-focus-hit": define(
     "L’image est floue et immobile, puis devient nette d’un coup sur l’impact, avec un léger rebond.",
@@ -58,7 +58,7 @@ export const cameraMoves: Record<string, Definition> = {
       const blur = f.t < 0.42 ? 1 : decay(f.t, 0.42, 0.5);
       if (blur > 0.01) f.fx({ defocus: 0.06 * blur * f.strength });
     },
-    { duration: 2.6, poster: 0.3 },
+    { duration: 2.6, poster: 0.45 },
   ),
   "image-exposure": define(
     "Le plan démarre presque noir, puis s’éclaire en une seconde et demie jusqu’à son exposition normale.",

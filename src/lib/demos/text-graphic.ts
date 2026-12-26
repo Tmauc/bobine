@@ -13,7 +13,7 @@ export const graphic: Record<string, Definition> = {
     (f) => {
       rect(f.c, magenta);
       const fold = snap(f.t, 0.42, 0.72);
-      const shown = Math.floor(between(f.t, 0, 0.3) * 8 + 1);
+      const shown = Math.min(8, Math.floor(between(f.t, 0, 0.3) * 8 + 1));
       for (let i = 0; i < shown; i++) {
         const y = 72 + i * 63;
         for (const side of [-1, 1])

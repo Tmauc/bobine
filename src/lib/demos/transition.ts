@@ -50,6 +50,7 @@ export const demos: Record<string, Definition> = {
       offset: [travel(t, side) * 1.7, 0],
       motion: [pulse(t, 0.5, 0.16) * 0.62 * strength, 0],
     }),
+    0.41,
   ),
   "transition-zoom-blur": through(
     "L’image fonce vers le centre avec un flou étiré en rayons, coupe, puis le plan suivant finit le même mouvement et se pose.",
@@ -113,7 +114,7 @@ export const demos: Record<string, Definition> = {
       const burn = decay(t, 0.5, 0.8) * strength;
       return { exposure: 1 + burn * 1.6, lift: [burn * 0.5, burn * 0.47, burn * 0.42], glow: burn };
     },
-    0.56,
+    0.63,
   ),
   "transition-flash": define(
     "La fin du plan s’éclaire jusqu’au blanc en quelques images. Le blanc tombe sur la coupe et le plan suivant apparaît aussitôt.",
@@ -128,7 +129,7 @@ export const demos: Record<string, Definition> = {
       c.globalAlpha = Math.min(1, burn ** 1.6);
       rect(c, white);
     },
-    { duration: 2.4, poster: 0.47 },
+    { duration: 2.4, poster: 0.45 },
   ),
   ...bridges,
   ...covers,

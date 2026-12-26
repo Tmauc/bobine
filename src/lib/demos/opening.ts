@@ -59,7 +59,7 @@ export const demos: Record<string, Definition> = {
         if (f.time < 2.6)
           write(f.c, "Orage", w / 2, h / 2 + 44, { size: 140, stretch: "expanded" });
       },
-      poster: 0.3,
+      poster: 0.25,
     },
   ),
   "opening-place-cards": edit(
@@ -85,7 +85,7 @@ export const demos: Record<string, Definition> = {
       cuts: [
         take("portrait", 0, { zoom: 1.05 }),
         take("rope", 0.45, { look: [0.585, 0.33], zoom: 2.3 }),
-        take("celia", 0.9, { look: [0.64, 0.5], zoom: 1.4, push: 0 }),
+        take("celia", 0.9, { look: [0.57, 0.5], zoom: 1.4, push: 0 }),
         take("close", 1.35, { look: [0.34, 0.47], zoom: 1.35, push: 0 }),
         take("bridge", 1.8),
       ],

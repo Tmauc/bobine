@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : pose un titre Text+ sur la timeline.",
     "Depuis la bibliothèque Effects, glisse le Resolve FX Fast Noise sur ce titre.",
-    "Choisis le Preset Water Surface et vérifie que Output est sur Use to Warp Image.",
+    "Choisis le Preset Water Surface, vérifie que Output est sur Use to Warp Image et mets Input Alpha sur Gets Warped as Well, pour que la transparence du titre se déforme aussi.",
     "Règle la forme (exemple sur son plan : Scale 1,116, H/V Ratio 0,000, Detail Level 5,000, Contrast 0,800).",
     "Dans Auto-Animation, baisse Seethe (exemple : 0,140) pour un mouvement lent."
   ],

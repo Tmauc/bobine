@@ -10,7 +10,7 @@
     "Page Edit : pose un titre Text+ sur la timeline et ouvre-le sur la page Fusion.",
     "Sélectionne le nœud Text+, onglet Layout, et mets Type sur Path.",
     "Dessine la courbe point par point dans le Viewer, autour du sujet.",
-    "Toujours dans Layout, anime Position on Path avec deux images clés. Le créateur anime plutôt Offset X, dans l'onglet Transform au niveau Characters."
+    "Toujours dans Layout, anime Position on Path avec deux images clés. Le créateur anime plutôt un Offset X, que le manuel ne décrit pas parmi les transformations de caractères : reste sur Position on Path."
   ],
   "avoid": "Un virage trop serré : les lettres se chevauchent.",
   "difficulty": 2,

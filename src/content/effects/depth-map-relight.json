@@ -8,7 +8,7 @@
   "shooting": "",
   "steps": [
     "Page Color : avant ton look, sur un nœud, pose Resolve FX > Relight (réservé à Studio), choisis Spotlight et place la lumière dans le Viewer.",
-    "Monte Gain sur ce nœud : Relight n'éclaire pas tout seul, il dirige tes réglages.",
+    "Décoche Relighting Map Preview, puis monte Gain sur ce nœud : Relight n'éclaire pas tout seul, il dirige tes réglages.",
     "Crée un second nœud branché sur la même image et pose-lui Depth Map (Studio aussi).",
     "Coche Adjust Map Levels et règle Far Limit et Near Limit : sujet en blanc, fond en noir.",
     "Décoche Depth Map Preview, puis clic droit sur ce nœud > Use OFX Alpha.",

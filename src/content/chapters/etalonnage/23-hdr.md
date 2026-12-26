@@ -10,21 +10,19 @@ level: 3
 updated: "2026-12-26"
 ---
 
-À la fin, tu sauras dire si tu peux livrer en HDR, choisir entre PQ et HLG, et contrôler le fichier avant de le mettre en ligne.
+Le **HDR** (*High Dynamic Range*) donne plus de marge aux hautes lumières et aux couleurs vives. Les ombres et les tons moyens restent proches de ceux d'une image classique, dite **SDR**. [Manuel Resolve 21, p. 261](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Tu vas voir si tu peux livrer en HDR, choisir entre PQ et HLG, et contrôler ton fichier avant la mise en ligne.
 
-**HDR** (*High Dynamic Range*) veut dire : plus de marge pour les hautes lumières et les couleurs vives. Les ombres et les tons moyens restent proches de ceux d'une image classique, dite **SDR**. [Manuel Resolve 21, p. 261](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-
-L'exemple est inventé : le film d'un concert, avec des projecteurs de scène, pour YouTube.
+Prenons le film d'un concert, avec des projecteurs de scène, pour YouTube.
 
 ## D'abord, peux-tu le faire ?
 
 Réponds oui aux trois, sinon livre en SDR.
 
-1. **DaVinci Resolve Studio.** Les fonctions HDR sont réservées à la version payante. [Manuel Resolve 21, p. 261](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+1. **DaVinci Resolve Studio.** Livrer en HDR et afficher les scopes en nits demande la version payante. [Manuel Resolve 21, p. 261](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les roues *HDR*, elles, sont gratuites et servent aussi en SDR.
 2. **Un écran de contrôle HDR.** On n'étalonne pas ce qu'on ne voit pas. Le manuel décrit un moniteur relié par une carte *DeckLink* ou un boîtier *UltraStudio*. [Manuel Resolve 21, p. 283](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 3. **Du temps pour la version SDR**, que beaucoup de spectateurs verront.
 
-Les viseurs de Resolve savent aussi afficher le HDR sur un écran d'ordinateur compatible, HDR activé dans le système, avec l'option *Use 10-bit precision in viewers if available*. [Manuel Resolve 21, p. 264](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) C'est utile pour voir, pas pour certifier un rendu.
+Les viewers de Resolve savent aussi afficher le HDR sur un écran d'ordinateur compatible, HDR activé dans le système, avec l'option *Use 10-bit precision in viewers if available*. [Manuel Resolve 21, p. 264](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Utile pour te faire une idée, pas pour valider un rendu.
 
 ## Les nits
 
@@ -97,7 +95,7 @@ Si le client attend un fichier SDR, refais une passe SDR sur une copie de la tim
 | Hautes lumières plates chez un spectateur | Écran plus faible que ton mastering | Garde les détails importants plus bas |
 | Image fatigante, tout brille | Toute l'image poussée vers le haut | Réserve la marge aux éclats |
 
-## Avant de livrer
+## Contrôle
 
 - [ ] Studio et un écran HDR, sinon je livre en SDR
 - [ ] Sortie en PQ ou HLG, gamut Rec.2020

@@ -3,6 +3,7 @@
   "term": "Plan de coupe",
   "termEn": "Cutaway",
   "definition": "Plan d'autre chose que l'action principale, placé entre deux morceaux d'une même prise pour cacher la coupe : un auditeur qui écoute, un détail du lieu, un objet dont on parle. Il permet de raccourcir une interview sans saut visible.",
+  "example": "Pendant que l'invité parle, tu montres deux secondes ses mains sur la table pour cacher une coupe.",
   "related": ["insert", "jump-cut", "b-roll"],
   "sources": []
 }

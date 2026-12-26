@@ -3,6 +3,7 @@
   "term": "Ouverture à froid",
   "termEn": "Cold open",
   "definition": "Début qui lance directement une scène, souvent un moment fort ou intrigant, avant le titre ou le générique. Le spectateur entre dans l'action sans introduction. Elle doit rester compréhensible sans contexte.",
+  "example": "La vidéo commence sur le gâteau qui s'effondre, puis le titre arrive.",
   "related": ["hook", "flash-forward"],
   "sources": []
 }

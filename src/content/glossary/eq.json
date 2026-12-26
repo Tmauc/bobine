@@ -3,6 +3,7 @@
   "term": "Égalisation",
   "termEn": "Equalization, EQ",
   "definition": "Réglage du niveau de chaque zone de fréquences : graves, médiums, aigus. Sur une voix, on retire souvent un peu entre 200 et 400 Hz si elle sonne sourde et on ajoute légèrement entre 3 et 5 kHz pour la clarté. Ces valeurs sont des points de départ, écoute toujours avec et sans.",
+  "example": "Ta voix résonne comme dans un carton : tu baisses un peu vers 300 Hz en écoutant.",
   "related": ["high-pass-filter", "low-pass-filter", "audio-compression"],
   "sources": []
 }

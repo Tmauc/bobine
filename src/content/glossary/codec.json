@@ -3,6 +3,7 @@
   "term": "Codec",
   "termEn": "Codec",
   "definition": "Procédé qui compresse et décompresse la vidéo ou le son d'un fichier, comme H.264, H.265, ProRes ou DNxHR. Certains servent à diffuser léger, d'autres à monter et étalonner sans perte visible. Le codec est indépendant du conteneur qui l'enveloppe.",
+  "example": "Deux fichiers .mp4 : l'un en H.264, l'autre en H.265 qu'un vieil ordinateur lit mal.",
   "related": ["container", "h264", "prores", "bitrate"],
   "sources": []
 }

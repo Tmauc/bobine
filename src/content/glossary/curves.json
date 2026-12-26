@@ -3,6 +3,7 @@
   "term": "Courbes",
   "termEn": "Curves",
   "definition": "Graphique qui relie les valeurs d'entrée, à l'horizontale, aux valeurs de sortie, à la verticale, pour la luminance ou pour chaque canal rouge, vert, bleu. Une courbe en S augmente le contraste. Sur un fichier 8 bits, des courbes très tirées font apparaître des cassures dans les dégradés.",
+  "example": "Tu montes un peu le haut de la courbe et tu baisses le bas : c'est la courbe en S.",
   "related": ["hue-curves", "contrast", "banding"],
   "sources": []
 }

@@ -3,6 +3,7 @@
   "term": "Étalonnage",
   "termEn": "Color grading",
   "definition": "Travail de la couleur et de la lumière d'un film après le tournage. Au sens large, il englobe la correction technique et la création d'un look. Au sens étroit, il désigne la partie créative qui donne une ambiance à une séquence. Dans Resolve, il se fait sur la page Color.",
+  "example": "Après la correction, tu réchauffes la scène du soir et tu refroidis celle du matin.",
   "related": ["color-correction", "look", "color-page"],
   "sources": []
 }

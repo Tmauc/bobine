@@ -3,6 +3,7 @@
   "term": "Accélération douce",
   "termEn": "Ease in, ease out",
   "definition": "Variation progressive de la vitesse d'une animation au départ ou à l'arrivée, au lieu d'un mouvement à vitesse constante. Un zoom qui démarre doucement et ralentit avant de s'arrêter paraît naturel. Dans Resolve, un clic droit sur une image clé de l'Inspecteur propose Ease In et Ease Out.",
+  "example": "Ton zoom démarre doucement et freine à la fin au lieu de s'arrêter net.",
   "related": ["keyframe", "inspector"],
   "sources": []
 }

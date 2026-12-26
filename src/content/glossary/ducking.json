@@ -3,6 +3,7 @@
   "term": "Atténuation automatique",
   "termEn": "Ducking",
   "definition": "Baisse automatique du niveau d'une piste, souvent la musique, quand une autre piste, souvent la voix, devient active. Elle évite de dessiner des courbes de volume à la main. Les réglages d'attaque et de relâchement décident de la douceur du mouvement.",
+  "example": "La musique baisse dès que ta voix off commence et remonte quand tu te tais.",
   "related": ["voice-over", "audio-compression", "fairlight-page"],
   "sources": []
 }

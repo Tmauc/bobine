@@ -3,6 +3,7 @@
   "term": "Clip composé",
   "termEn": "Compound clip",
   "definition": "Groupe de plusieurs clips réunis en un seul objet sur la timeline. On le déplace, on le coupe et on lui applique un effet comme un clip unique, et on peut l'ouvrir pour modifier son contenu. Pratique pour un titre animé en plusieurs couches ou un segment à déplacer d'un bloc.",
+  "example": "Tu réunis un titre et ses deux calques en un clip, puis tu le fonds au noir d'un geste.",
   "related": ["nested-timeline", "timeline", "adjustment-clip"],
   "sources": []
 }

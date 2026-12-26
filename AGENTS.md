@@ -1,10 +1,19 @@
-# Engineering Rules (mauc-starter)
+# Raccord
 
 Every contributor and coding agent working in this repository MUST follow these non-negotiable standards. Most of them are enforced statically by ESLint, TypeScript, Knip, Vitest, and Playwright.
 
+## Contenu et publication
+
+- Lis `docs/content-model.md`. Les fichiers de `src/content` font foi. Ne remplace jamais une fiche existante pendant un import.
+- Pré-rends les pages publiques avec `export const prerender = true`. Inscris les rubriques dans `src/config/navigation.ts` et les routes dans `src/lib/content/paths.ts`. Garde la mesure d’audience limitée à ces chemins.
+- Les citations renvoient à une source enregistrée, avec auteur et repère temporel lorsqu’il existe. N’invente aucun repère. Distingue les recettes reconstituées des tutoriels.
+- Aucun extrait, transcription, visuel ou son repris des plateformes. Charge les lecteurs officiels uniquement après activation explicite. Pour chaque média sous licence libre, vérifie les droits et complète `src/data/asset-credits.json`. Les licences des polices locales sont dans `public/licenses`.
+- N’ajoute aucune donnée personnelle. Pas de publication, de déploiement ou de push sans autorisation explicite.
+- Respecte les budgets de 150 Mo pour le dépôt et 200 Mo pour la sortie, avec moins de 20 000 fichiers et 25 Mo par fichier au maximum.
+
 ## 1. Architecture & Code Discipline
 
-- **English only in code**: all identifiers, comments, commit messages, and documentation must be in English. User-facing copy lives in `src/i18n/locales/*.json` (and D1 overrides via `/admin`).
+- **English only in code**: all identifiers, comments, commit messages, and code must be in English. Documentation and public copy are in French. Public pages use French without a language prefix.
 - **Functional, small, modular files**: keep files <= 140 non-blank/non-comment lines in `src/**` and cyclomatic complexity <= 14. Extract helpers early instead of growing monolithic components.
 - **Zero React effect hooks in `src/**`**: `useEffect`, `useLayoutEffect`, and `useInsertionEffect` are banned by ESLint. Use React 19 ref cleanup callbacks, `useSyncExternalStore`, event handlers, or pure DOM controllers.
 - **Strict TypeScript**: zero `any`, zero double type assertions (`as unknown as`). Validate untrusted inputs at boundaries with Effect `Schema` (`{ onExcessProperty: "error" }`).

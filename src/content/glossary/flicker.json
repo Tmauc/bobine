@@ -1,0 +1,11 @@
+{
+  "slug": "scintillement",
+  "term": "Scintillement",
+  "termEn": "Flicker",
+  "definition": "Variation rapide de luminosité visible dans l'image sous un éclairage artificiel. Elle vient d'un décalage entre la fréquence du courant et la vitesse d'obturation. En Europe, le courant est à 50 Hz : 1/50 ou 1/100 de seconde évitent le défaut. Sur un réseau à 60 Hz, ce sont 1/60 ou 1/120.",
+  "related": [
+    "shutter-speed",
+    "frame-rate"
+  ],
+  "sources": []
+}

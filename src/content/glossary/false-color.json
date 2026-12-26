@@ -1,0 +1,12 @@
+{
+  "slug": "fausses-couleurs",
+  "term": "Fausses couleurs",
+  "termEn": "False color",
+  "definition": "Mode d'affichage qui remplace l'image par des couleurs correspondant chacune à un niveau d'exposition. On voit d'un coup d'œil si la peau, le ciel ou les ombres sont à la bonne hauteur. Les codes de couleur varient selon les fabricants, il faut lire la légende de son appareil.",
+  "related": [
+    "zebra",
+    "waveform",
+    "histogram"
+  ],
+  "sources": []
+}

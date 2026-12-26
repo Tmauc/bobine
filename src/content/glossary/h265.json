@@ -1,0 +1,12 @@
+{
+  "slug": "h265",
+  "term": "H.265",
+  "termEn": "H.265, HEVC",
+  "definition": "Successeur du H.264, présenté comme offrant une qualité comparable avec un débit environ deux fois plus faible. Il est courant sur les téléphones et les caméras récentes. Son décodage demande beaucoup de calcul, d'où l'intérêt des proxys ou d'un matériel qui le décode.",
+  "related": [
+    "h264",
+    "proxy",
+    "codec"
+  ],
+  "sources": []
+}

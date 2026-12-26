@@ -1,0 +1,12 @@
+{
+  "slug": "deplacement-de-coupe",
+  "term": "Déplacement de coupe",
+  "termEn": "Roll edit",
+  "definition": "Ajustement qui avance ou recule le point de coupe entre deux clips voisins sans changer la durée totale. Le premier plan s'allonge pendant que le second raccourcit d'autant. Utile pour caler une coupe sur un geste ou une syllabe.",
+  "related": [
+    "slip-edit",
+    "slide-edit",
+    "trim-edit"
+  ],
+  "sources": []
+}

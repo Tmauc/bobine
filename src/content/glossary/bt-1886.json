@@ -1,0 +1,14 @@
+{
+  "slug": "bt-1886",
+  "term": "BT.1886",
+  "termEn": "ITU-R BT.1886",
+  "definition": "Recommandation de l'UIT qui définit la courbe d'affichage de référence des écrans SDR utilisés en production télévisée. Sur un écran au noir parfait, elle correspond à un gamma de 2,4. On l'associe à Rec.709 pour l'étalonnage destiné à la télévision.",
+  "related": [
+    "rec-709",
+    "gamma",
+    "eotf"
+  ],
+  "sources": [
+    "web-78a2324d36ef"
+  ]
+}

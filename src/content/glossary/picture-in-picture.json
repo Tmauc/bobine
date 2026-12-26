@@ -1,0 +1,11 @@
+{
+  "slug": "image-dans-l-image",
+  "term": "Image dans l'image",
+  "termEn": "Picture-in-picture (PiP)",
+  "definition": "Petite image placée par-dessus l'image principale, souvent dans un coin. Elle montre une preuve, un écran ou une réaction pendant qu'on raconte. Une bordure ou une ombre légère l'intègre mieux qu'un simple rectangle collé.",
+  "related": [
+    "split-screen",
+    "inspector"
+  ],
+  "sources": []
+}

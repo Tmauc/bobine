@@ -1,0 +1,11 @@
+{
+  "slug": "carton",
+  "term": "Carton",
+  "termEn": "Title card",
+  "definition": "Écran de texte, souvent sur fond uni, inséré entre deux plans. Il sépare des chapitres, annonce une date ou donne une information que les images ne montrent pas. Son texte doit pouvoir se lire deux fois à voix haute avant de disparaître.",
+  "related": [
+    "lower-third",
+    "fade-to-black"
+  ],
+  "sources": []
+}

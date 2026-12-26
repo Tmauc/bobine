@@ -1,0 +1,13 @@
+{
+  "slug": "bruit",
+  "term": "Bruit",
+  "termEn": "Noise",
+  "definition": "Grain parasite d'origine électronique qui apparaît surtout dans les ombres. Il augmente quand on monte la sensibilité ou quand on éclaircit une image sous-exposée. Il se distingue du grain pellicule, souvent ajouté volontairement pour sa texture.",
+  "example": "Une rue de nuit filmée à très haute sensibilité puis éclaircie au montage montre des taches colorées qui fourmillent dans le ciel.",
+  "related": [
+    "iso",
+    "noise-reduction",
+    "film-grain"
+  ],
+  "sources": []
+}

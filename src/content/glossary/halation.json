@@ -1,0 +1,12 @@
+{
+  "slug": "halation",
+  "term": "Halation",
+  "termEn": "Halation",
+  "definition": "Halo rougeâtre ou orangé autour des sources de lumière et des contours très clairs, propre à la pellicule. La lumière traverse l'émulsion, se réfléchit sur le support et revient exposer la couche sensible au rouge. On l'imite en étalonnage pour un rendu argentique, avec parcimonie.",
+  "related": [
+    "bloom",
+    "film-grain",
+    "look"
+  ],
+  "sources": []
+}

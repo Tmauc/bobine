@@ -1,0 +1,12 @@
+{
+  "slug": "mise-au-point",
+  "term": "Mise au point",
+  "termEn": "Focus",
+  "definition": "Réglage qui place la zone nette à une distance donnée. En vidéo, on la fait souvent à la main pour éviter que l'autofocus hésite pendant le plan. Sur un portrait, les yeux sont la cible habituelle.",
+  "related": [
+    "depth-of-field",
+    "focus-peaking",
+    "rack-focus"
+  ],
+  "sources": []
+}

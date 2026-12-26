@@ -1,0 +1,12 @@
+{
+  "slug": "livrables",
+  "term": "Livrables",
+  "termEn": "Deliverables",
+  "definition": "Liste de tous les fichiers à fournir à la fin d'un projet : master, versions web, formats verticaux, sous-titres, stems audio, miniatures. Elle se fixe avant de commencer, car elle change les réglages du projet comme la cadence, le format ou l'espace colorimétrique.",
+  "related": [
+    "master",
+    "stem",
+    "render-queue"
+  ],
+  "sources": []
+}

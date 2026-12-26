@@ -1,0 +1,13 @@
+{
+  "slug": "profondeur-de-champ",
+  "term": "Profondeur de champ",
+  "termEn": "Depth of field",
+  "definition": "Étendue de la zone qui paraît nette devant et derrière le point de mise au point. Elle diminue quand on ouvre le diaphragme, quand on s'approche du sujet ou quand on allonge la focale. Faible, elle isole un visage. Grande, elle garde le décor lisible.",
+  "related": [
+    "aperture",
+    "focal-length",
+    "bokeh",
+    "focus"
+  ],
+  "sources": []
+}

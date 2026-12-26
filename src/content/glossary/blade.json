@@ -1,0 +1,12 @@
+{
+  "slug": "lame",
+  "term": "Lame",
+  "termEn": "Blade, razor",
+  "definition": "Outil qui coupe un clip en deux à l'endroit où l'on clique. Dans Resolve, la touche B l'active, un autre raccourci coupe directement à la tête de lecture, et la touche A ramène à l'outil de sélection.",
+  "related": [
+    "trim-edit",
+    "timeline",
+    "ripple-delete"
+  ],
+  "sources": []
+}

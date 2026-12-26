@@ -1,0 +1,14 @@
+{
+  "slug": "h264",
+  "term": "H.264",
+  "termEn": "H.264, AVC",
+  "definition": "Codec très répandu pour la diffusion et le web, lu par presque tous les appareils. Il compresse fortement en s'appuyant sur les ressemblances entre images, ce qui rend la lecture en montage plus lourde qu'avec un codec intermédiaire. YouTube le recommande dans un conteneur MP4 pour l'envoi.",
+  "related": [
+    "h265",
+    "codec",
+    "bitrate"
+  ],
+  "sources": [
+    "web-c260299222a9"
+  ]
+}

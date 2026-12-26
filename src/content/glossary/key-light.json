@@ -1,0 +1,12 @@
+{
+  "slug": "lumiere-principale",
+  "term": "Lumière principale",
+  "termEn": "Key light",
+  "definition": "Source la plus forte d'un éclairage, souvent placée à environ 45 degrés du sujet et un peu au-dessus. Elle définit la direction des ombres et le modelé du visage. Une fenêtre peut tenir ce rôle.",
+  "related": [
+    "three-point-lighting",
+    "fill-light",
+    "hard-light"
+  ],
+  "sources": []
+}

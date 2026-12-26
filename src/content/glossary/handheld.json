@@ -1,0 +1,11 @@
+{
+  "slug": "camera-portee",
+  "term": "Caméra portée",
+  "termEn": "Handheld",
+  "definition": "Prise de vue à la main ou à l'épaule, sans support. Les légers mouvements donnent une impression de présence et d'urgence, utile en documentaire. Pour qu'ils restent agréables, garde les coudes au corps et évite les grands balayages brusques.",
+  "related": [
+    "gimbal",
+    "stabilization"
+  ],
+  "sources": []
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "arret-sur-image",
+  "term": "Arrêt sur image",
+  "termEn": "Freeze frame",
+  "definition": "Image unique d'un plan prolongée pendant plusieurs secondes. Elle isole un instant, laisse le temps d'annoter un détail ou ponctue une fin. Dans Resolve, elle se crée depuis les options de vitesse du clip.",
+  "related": [
+    "speed-ramp",
+    "title-card"
+  ],
+  "sources": []
+}

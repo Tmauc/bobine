@@ -1,0 +1,11 @@
+{
+  "slug": "suivi-planaire",
+  "term": "Suivi planaire",
+  "termEn": "Planar tracking",
+  "definition": "Suivi qui analyse une surface plane entière, un mur, un écran, une affiche, plutôt qu'un point. Il restitue la position, la rotation et la perspective, ce qui permet de coller un texte ou une image sur cette surface. Dans Resolve, l'outil Planar Tracker se trouve dans Fusion.",
+  "related": [
+    "tracking",
+    "fusion-page"
+  ],
+  "sources": []
+}

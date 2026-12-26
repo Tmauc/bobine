@@ -1,0 +1,12 @@
+{
+  "slug": "rushs",
+  "term": "Rushs",
+  "termEn": "Rushes, footage",
+  "definition": "Fichiers bruts sortis de la caméra ou de l'enregistreur, avant tout montage. On les copie et on les sauvegarde avant de formater la carte. Le dérushage consiste à les regarder pour trier ce qui servira.",
+  "related": [
+    "culling",
+    "proxy",
+    "backup-3-2-1"
+  ],
+  "sources": []
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "niveau-sonore-percu",
+  "term": "Niveau sonore perçu",
+  "termEn": "Loudness, LUFS",
+  "definition": "Mesure du volume tel que l'oreille le perçoit, exprimée en LUFS et moyennée sur tout le programme. Les diffuseurs européens visent -23 LUFS selon la recommandation EBU R 128. Pour le web, -14 LUFS est un usage courant, mais YouTube ne publie pas de cible officielle dans son aide.",
+  "related": [
+    "dbfs",
+    "true-peak",
+    "limiter",
+    "audio-compression"
+  ],
+  "sources": []
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "raccord-colorimetrique",
+  "term": "Raccord colorimétrique",
+  "termEn": "Shot matching",
+  "definition": "Travail qui rend cohérents les plans d'une même scène : luminosité des visages, température, contraste. Le but n'est pas d'obtenir des chiffres identiques sur les scopes mais une continuité crédible à la lecture. On part d'un plan de référence étalonné en premier.",
+  "related": [
+    "hero-shot",
+    "still",
+    "clip-group"
+  ],
+  "sources": []
+}

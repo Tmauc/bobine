@@ -1,0 +1,12 @@
+{
+  "slug": "enregistreur-audio",
+  "term": "Enregistreur audio",
+  "termEn": "Field recorder",
+  "definition": "Appareil qui enregistre le son séparément de la caméra, avec de meilleurs préamplificateurs et souvent plusieurs pistes. Il sert pour les ambiances, les bruitages ou en secours d'un micro sans fil. Ses fichiers se synchronisent ensuite avec l'image.",
+  "related": [
+    "double-system-sound",
+    "clap",
+    "audio-sync"
+  ],
+  "sources": []
+}

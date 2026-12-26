@@ -1,0 +1,14 @@
+{
+  "slug": "gamma",
+  "term": "Gamma",
+  "termEn": "Gamma",
+  "definition": "Exposant d'une courbe de puissance qui relie la valeur codée à la luminosité affichée. Plus il est élevé, plus les tons moyens paraissent sombres et contrastés. On vise 2,4 pour la télévision regardée dans une pièce sombre, 2,2 pour les écrans d'ordinateur et 2,6 pour le cinéma numérique.",
+  "related": [
+    "transfer-function",
+    "bt-1886",
+    "gamma-shift"
+  ],
+  "sources": [
+    "web-78a2324d36ef"
+  ]
+}

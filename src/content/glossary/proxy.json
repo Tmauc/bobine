@@ -1,0 +1,12 @@
+{
+  "slug": "proxy",
+  "term": "Proxy",
+  "termEn": "Proxy media",
+  "definition": "Copie légère d'un rush, en définition réduite ou dans un codec facile à lire, qui sert à monter sans saccades. Le logiciel bascule sur les fichiers d'origine pour l'étalonnage et l'export. Dans Resolve, la génération se lance par un clic droit sur les clips du Media Pool.",
+  "related": [
+    "optimized-media",
+    "offline-edit",
+    "h265"
+  ],
+  "sources": []
+}

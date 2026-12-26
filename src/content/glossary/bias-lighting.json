@@ -1,0 +1,14 @@
+{
+  "slug": "eclairage-de-fond",
+  "term": "Éclairage de fond",
+  "termEn": "Bias lighting",
+  "definition": "Lumière neutre placée derrière l'écran d'étalonnage. Elle repose les yeux et stabilise la perception des noirs. La recommandation BT.2035 de l'UIT prévoit pour l'étalonnage SDR un fond éclairé en D65 autour de 5 cd/m².",
+  "related": [
+    "white-point",
+    "nit",
+    "chromatic-adaptation"
+  ],
+  "sources": [
+    "web-023d287db969"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "clap",
+  "term": "Clap",
+  "termEn": "Slate, clapperboard",
+  "definition": "Signal sonore et visuel bref donné au début d'une prise pour synchroniser l'image et le son enregistrés séparément. On aligne l'image où les deux branches se ferment avec le pic sonore. Un claquement de mains bien visible devant l'objectif fait le même travail.",
+  "related": [
+    "double-system-sound",
+    "audio-sync"
+  ],
+  "sources": []
+}

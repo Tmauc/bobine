@@ -1,0 +1,14 @@
+{
+  "slug": "speed-warp",
+  "term": "Speed Warp",
+  "termEn": "Speed Warp",
+  "definition": "Mode d'interpolation de Resolve fondé sur l'intelligence artificielle, plus précis que le flux optique classique pour inventer des images intermédiaires. La page officielle de Blackmagic le range dans la version Studio. Il demande beaucoup de calcul et son résultat se vérifie image par image.",
+  "related": [
+    "optical-flow",
+    "slow-motion",
+    "davinci-resolve-studio"
+  ],
+  "sources": [
+    "web-645892c01dd6"
+  ]
+}

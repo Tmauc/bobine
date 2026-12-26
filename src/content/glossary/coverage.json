@@ -1,0 +1,13 @@
+{
+  "slug": "couverture",
+  "term": "Couverture",
+  "termEn": "Coverage",
+  "definition": "Ensemble des plans tournés pour une même scène : plan large, valeurs plus serrées, détails, réactions. Une bonne couverture laisse au montage le choix du rythme et permet de cacher une erreur. On ne sauve pas au montage un plan qui n'a pas été filmé.",
+  "example": "Pour une personne qui prépare un café, tu filmes le lieu, la personne, les mains, son visage et un angle inattendu.",
+  "related": [
+    "shot-size",
+    "cutaway",
+    "b-roll"
+  ],
+  "sources": []
+}

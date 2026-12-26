@@ -1,0 +1,12 @@
+{
+  "slug": "gestion-des-couleurs",
+  "term": "Gestion des couleurs",
+  "termEn": "Color management",
+  "definition": "Ensemble des conversions qui amènent l'image de l'espace de la caméra vers un espace de travail, puis vers l'espace de diffusion. Bien réglée, elle garantit que les outils réagissent pareil sur tous les plans et que l'export ressemble à ce que tu as vu. Resolve propose RCM, les CST et ACES.",
+  "related": [
+    "rcm",
+    "color-space-transform",
+    "aces"
+  ],
+  "sources": []
+}

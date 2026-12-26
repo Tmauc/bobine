@@ -1,0 +1,12 @@
+{
+  "slug": "fondu-audio",
+  "term": "Fondu audio",
+  "termEn": "Audio fade",
+  "definition": "Montée ou baisse progressive du volume au début ou à la fin d'un clip son. Quelques images suffisent aux extrémités de chaque coupe pour éviter les clics. Un fondu croisé fait se chevaucher deux sons pour passer de l'un à l'autre sans trou.",
+  "related": [
+    "cross-dissolve",
+    "room-tone",
+    "sound-bridge"
+  ],
+  "sources": []
+}

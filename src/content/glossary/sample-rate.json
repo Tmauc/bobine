@@ -1,0 +1,11 @@
+{
+  "slug": "frequence-d-echantillonnage",
+  "term": "Fréquence d'échantillonnage",
+  "termEn": "Sample rate",
+  "definition": "Nombre de mesures du signal audio prises chaque seconde, exprimé en kilohertz. La vidéo utilise presque toujours 48 kHz, la musique du CD 44,1 kHz. Les logiciels convertissent automatiquement, mais garder tout le projet en 48 kHz évite une étape de calcul.",
+  "related": [
+    "dbfs",
+    "field-recorder"
+  ],
+  "sources": []
+}

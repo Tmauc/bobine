@@ -1,0 +1,12 @@
+{
+  "slug": "image-orpheline",
+  "term": "Image orpheline",
+  "termEn": "Flash frame",
+  "definition": "Bout de clip de quelques images seulement, resté entre deux plans après des ajustements. À la lecture, il crée un flash ou une saccade. On le repère en parcourant la timeline zoomée et on prolonge le clip voisin pour le couvrir.",
+  "related": [
+    "snapping",
+    "timeline",
+    "trim-edit"
+  ],
+  "sources": []
+}

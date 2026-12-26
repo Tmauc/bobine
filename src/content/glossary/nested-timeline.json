@@ -1,0 +1,11 @@
+{
+  "slug": "imbrication",
+  "term": "Imbrication",
+  "termEn": "Nesting, nested timeline",
+  "definition": "Placement d'une timeline entière à l'intérieur d'une autre, où elle se comporte comme un seul clip. Une modification faite dans la timeline source se répercute partout où elle est utilisée. Pratique pour un générique ou un segment repris dans plusieurs versions.",
+  "related": [
+    "compound-clip",
+    "timeline"
+  ],
+  "sources": []
+}

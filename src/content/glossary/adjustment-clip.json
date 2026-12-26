@@ -1,0 +1,12 @@
+{
+  "slug": "clip-d-ajustement",
+  "term": "Clip d'ajustement",
+  "termEn": "Adjustment clip",
+  "definition": "Clip vide placé sur une piste au-dessus des autres, dont les effets et l'étalonnage s'appliquent à tout ce qui se trouve dessous. Il permet de régler une séquence entière en un seul endroit. Dans Resolve, il se trouve dans la bibliothèque d'effets de la page Edit.",
+  "related": [
+    "timeline",
+    "track",
+    "edit-page"
+  ],
+  "sources": []
+}

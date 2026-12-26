@@ -1,0 +1,12 @@
+{
+  "slug": "limiteur",
+  "term": "Limiteur",
+  "termEn": "Limiter",
+  "definition": "Compresseur extrême qui empêche le signal de dépasser un plafond fixé, par exemple -1 dBTP. Placé en fin de chaîne, il protège de la saturation. Poussé fort pour gagner du volume, il aplatit le son et fatigue l'oreille.",
+  "related": [
+    "audio-compression",
+    "true-peak",
+    "clipping"
+  ],
+  "sources": []
+}

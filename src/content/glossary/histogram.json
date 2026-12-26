@@ -1,0 +1,12 @@
+{
+  "slug": "histogramme",
+  "term": "Histogramme",
+  "termEn": "Histogram",
+  "definition": "Graphique qui montre la répartition des pixels, du plus sombre à gauche au plus clair à droite. Un pic collé au bord droit signale des hautes lumières perdues, collé à gauche des noirs bouchés. Il ne dit pas où se trouvent ces zones dans l'image, contrairement à la forme d'onde.",
+  "related": [
+    "waveform",
+    "zebra",
+    "clipping"
+  ],
+  "sources": []
+}

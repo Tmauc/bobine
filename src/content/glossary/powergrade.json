@@ -1,0 +1,12 @@
+{
+  "slug": "powergrade",
+  "term": "PowerGrade",
+  "termEn": "PowerGrade",
+  "definition": "Étalonnage enregistré dans un album spécial de la galerie, disponible dans tous les projets de la même bibliothèque. On y garde ses arbres de nœuds favoris, une conversion caméra ou un look de départ, pour les appliquer en un clic.",
+  "related": [
+    "gallery",
+    "still",
+    "node-tree"
+  ],
+  "sources": []
+}

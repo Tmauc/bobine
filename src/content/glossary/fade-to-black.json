@@ -1,0 +1,11 @@
+{
+  "slug": "fondu-au-noir",
+  "term": "Fondu au noir",
+  "termEn": "Fade to black",
+  "definition": "Transition où l'image s'assombrit jusqu'au noir complet. Elle marque une fin de séquence, de chapitre ou de vidéo. Son inverse, le fondu depuis le noir, ouvre un récit en douceur. Associée à un silence, elle donne un vrai point final.",
+  "related": [
+    "cross-dissolve",
+    "title-card"
+  ],
+  "sources": []
+}

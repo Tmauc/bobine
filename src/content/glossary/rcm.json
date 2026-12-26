@@ -1,0 +1,12 @@
+{
+  "slug": "rcm",
+  "term": "RCM",
+  "termEn": "Resolve Color Management",
+  "definition": "Mode de gestion des couleurs réglé dans les paramètres du projet, sous le nom DaVinci YRGB Color Managed. Resolve convertit chaque clip de son espace d'entrée vers l'espace de la timeline, puis vers la sortie. Les clips RAW sont reconnus automatiquement, les autres se vérifient un par un.",
+  "related": [
+    "color-management",
+    "color-space-transform",
+    "aces"
+  ],
+  "sources": []
+}

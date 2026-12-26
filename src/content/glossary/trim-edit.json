@@ -1,0 +1,13 @@
+{
+  "slug": "ajustement-trim",
+  "term": "Ajustement (trim)",
+  "termEn": "Trim",
+  "definition": "Modification fine du début ou de la fin d'un clip, image par image. Dans Resolve, le mode Trim, touche T, change d'action selon l'endroit où tu cliques : bord d'un clip pour décaler la suite, point de coupe pour un roll, corps du clip pour un slip ou un slide.",
+  "related": [
+    "roll-edit",
+    "slip-edit",
+    "slide-edit",
+    "ripple-delete"
+  ],
+  "sources": []
+}

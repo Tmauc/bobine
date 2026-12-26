@@ -1,0 +1,12 @@
+{
+  "slug": "aimantation",
+  "term": "Aimantation",
+  "termEn": "Snapping",
+  "definition": "Option qui colle les clips, la tête de lecture et les marqueurs les uns aux autres quand ils se rapprochent sur la timeline. Elle évite les trous d'une image entre deux clips. Dans Resolve, la touche N l'active ou la désactive.",
+  "related": [
+    "timeline",
+    "playhead",
+    "flash-frame"
+  ],
+  "sources": []
+}

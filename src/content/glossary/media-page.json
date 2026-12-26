@@ -1,0 +1,12 @@
+{
+  "slug": "page-media",
+  "term": "Page Media",
+  "termEn": "Media page",
+  "definition": "Page de Resolve consacrée à l'import et à l'organisation des médias. On y parcourt les disques, on copie les cartes en vérifiant les fichiers, on synchronise le son et on remplit les métadonnées avant de monter.",
+  "related": [
+    "media-pool",
+    "bin",
+    "audio-sync"
+  ],
+  "sources": []
+}

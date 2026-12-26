@@ -1,0 +1,13 @@
+{
+  "slug": "b-roll",
+  "term": "Plan d'illustration",
+  "termEn": "B-roll",
+  "definition": "Images qui illustrent ce qu'on entend : le lieu, les gestes, les objets dont parle une interview ou une voix off. Elles donnent à voir et cachent les coupes dans la parole. Un plan d'illustration choisi au hasard affaiblit le propos, il doit montrer ou contredire ce qui est dit.",
+  "example": "Quand la personne interviewée parle de son atelier, tu poses ses mains au travail et l'établi par-dessus sa voix.",
+  "related": [
+    "a-roll",
+    "cutaway",
+    "voice-over"
+  ],
+  "sources": []
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "teinte",
+  "term": "Teinte",
+  "termEn": "Hue",
+  "definition": "Propriété qui distingue une couleur d'une autre : rouge, vert, bleu et toutes les nuances entre elles. Sur le vecteurscope, elle correspond à l'angle autour du centre. Changer la teinte d'un objet sans toucher à sa saturation ni à sa luminosité est le rôle de la courbe Hue vs Hue.",
+  "related": [
+    "saturation",
+    "luminance",
+    "color-wheel"
+  ],
+  "sources": []
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "accelere",
+  "term": "Accéléré",
+  "termEn": "Time-lapse",
+  "definition": "Suite d'images prises à intervalle régulier, par exemple une toutes les deux secondes, puis lues à cadence normale. Des heures deviennent quelques secondes : nuages, foule, coucher de soleil. Un trépied et des réglages manuels évitent que l'exposition saute d'une image à l'autre.",
+  "related": [
+    "hyperlapse",
+    "frame-rate"
+  ],
+  "sources": []
+}

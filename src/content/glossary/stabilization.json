@@ -1,0 +1,12 @@
+{
+  "slug": "stabilisation",
+  "term": "Stabilisation",
+  "termEn": "Stabilization",
+  "definition": "Traitement qui analyse les mouvements parasites d'un plan et les compense en déplaçant et en agrandissant légèrement l'image. Plus la correction est forte, plus on recadre, et le flou de mouvement d'origine peut trahir le tremblement. Dans Resolve, elle se règle dans l'Inspecteur ou sur la page Color.",
+  "related": [
+    "gimbal",
+    "handheld",
+    "motion-blur"
+  ],
+  "sources": []
+}

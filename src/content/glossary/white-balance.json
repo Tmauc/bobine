@@ -1,0 +1,13 @@
+{
+  "slug": "balance-des-blancs",
+  "term": "Balance des blancs",
+  "termEn": "White balance",
+  "definition": "Réglage qui indique à la caméra quelle lumière doit paraître blanche. Il s'exprime en kelvins : environ 3200 K pour une ampoule chaude, 5600 K pour la lumière du jour. En automatique, la teinte peut dériver pendant le plan, d'où l'intérêt de la verrouiller.",
+  "example": "Dans une cuisine éclairée par des ampoules chaudes, tu fixes 3200 K pour que le plan de travail blanc ne vire pas à l'orange.",
+  "related": [
+    "color-temperature",
+    "color-correction",
+    "rgb-parade"
+  ],
+  "sources": []
+}

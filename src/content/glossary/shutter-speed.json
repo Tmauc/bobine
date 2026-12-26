@@ -1,0 +1,13 @@
+{
+  "slug": "vitesse-d-obturation",
+  "term": "Vitesse d'obturation",
+  "termEn": "Shutter speed",
+  "definition": "Durée pendant laquelle chaque image capte la lumière, par exemple 1/50 de seconde. Elle règle l'exposition mais surtout le flou de mouvement. Une obturation rapide fige le geste et peut saccader, une obturation lente étire les mouvements en traînées.",
+  "related": [
+    "shutter-180-rule",
+    "motion-blur",
+    "frame-rate",
+    "flicker"
+  ],
+  "sources": []
+}

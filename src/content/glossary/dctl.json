@@ -1,0 +1,11 @@
+{
+  "slug": "dctl",
+  "term": "DCTL",
+  "termEn": "DaVinci Color Transform Language",
+  "definition": "Langage de script de Resolve qui permet d'écrire ses propres transformations de couleur, exécutées par la carte graphique. Des développeurs en publient, gratuits ou payants, pour des courbes, des conversions ou des effets. Vérifie la compatibilité avec ta version et ta licence avant d'en installer un.",
+  "related": [
+    "lut",
+    "color-page"
+  ],
+  "sources": []
+}

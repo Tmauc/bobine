@@ -1,0 +1,13 @@
+{
+  "slug": "derushage",
+  "term": "Dérushage",
+  "termEn": "Culling, logging",
+  "definition": "Visionnage complet de la matière tournée pour trier ce qui servira. On supprime l'inutile, on marque les meilleurs moments avec des couleurs ou des notes et on isole les phrases fortes. C'est l'étape la moins amusante et celle qui fait gagner le plus de temps ensuite.",
+  "related": [
+    "rushes",
+    "selects",
+    "clip-color",
+    "marker"
+  ],
+  "sources": []
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "fondu-enchaine",
+  "term": "Fondu enchaîné",
+  "termEn": "Cross dissolve",
+  "definition": "Transition où la fin d'un plan se mélange progressivement au début du suivant. Elle évoque le temps qui passe ou un changement doux. Entre deux morceaux d'un même face caméra, elle laisse voir la coupe à travers, et une coupe franche ou un plan d'illustration y fonctionnent mieux.",
+  "related": [
+    "fade-to-black",
+    "hard-cut",
+    "audio-fade"
+  ],
+  "sources": []
+}

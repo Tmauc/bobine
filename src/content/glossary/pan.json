@@ -1,0 +1,11 @@
+{
+  "slug": "panoramique",
+  "term": "Panoramique",
+  "termEn": "Pan, tilt",
+  "definition": "Rotation de la caméra sur son axe, sans déplacement : horizontale pour le panoramique, verticale pour la bascule, appelée tilt en anglais. Il sert à révéler un espace ou à relier deux éléments du décor. Commence et finis par deux secondes fixes pour garder des points de coupe.",
+  "related": [
+    "whip-pan",
+    "tracking-shot"
+  ],
+  "sources": []
+}

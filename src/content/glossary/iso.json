@@ -1,0 +1,13 @@
+{
+  "slug": "sensibilite-iso",
+  "term": "Sensibilité ISO",
+  "termEn": "ISO, gain",
+  "definition": "Amplification du signal du capteur. Monter l'ISO éclaircit l'image mais augmente le bruit, surtout dans les ombres. Chaque caméra a une ou deux valeurs natives où sa plage dynamique est la meilleure, indiquées dans son manuel et parfois différentes selon le profil d'image.",
+  "example": "Sous-exposer pour garder ISO 100, puis éclaircir au montage, révèle souvent plus de bruit que de filmer directement à l'ISO natif.",
+  "related": [
+    "noise",
+    "stop",
+    "gain"
+  ],
+  "sources": []
+}

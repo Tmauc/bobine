@@ -1,0 +1,13 @@
+{
+  "slug": "temperature-de-couleur",
+  "term": "Température de couleur",
+  "termEn": "Color temperature",
+  "definition": "Couleur d'une source lumineuse exprimée en kelvins. Plus le chiffre est bas, plus la lumière est orangée, comme une bougie ou une ampoule à incandescence. Plus il est haut, plus elle tire vers le bleu, comme le ciel à l'ombre. Mélanger deux températures dans un plan doit être un choix.",
+  "example": "Une lampe de chevet à côté d'une fenêtre en plein jour donne un visage orange d'un côté et bleuté de l'autre.",
+  "related": [
+    "white-balance",
+    "golden-hour",
+    "blue-hour"
+  ],
+  "sources": []
+}

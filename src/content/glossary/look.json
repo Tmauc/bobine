@@ -1,0 +1,13 @@
+{
+  "slug": "look",
+  "term": "Look",
+  "termEn": "Look",
+  "definition": "Signature visuelle d'une séquence ou d'un film : palette, contraste, densité, texture. Il se construit après une correction propre, à partir d'une intention et souvent d'images de référence. Un même look plaqué sans adaptation sur des plans différents donne rarement un résultat cohérent.",
+  "related": [
+    "color-grading",
+    "lut",
+    "split-toning",
+    "film-print-emulation"
+  ],
+  "sources": []
+}

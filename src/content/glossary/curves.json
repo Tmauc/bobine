@@ -1,0 +1,12 @@
+{
+  "slug": "courbes",
+  "term": "Courbes",
+  "termEn": "Curves",
+  "definition": "Graphique qui relie les valeurs d'entrée, à l'horizontale, aux valeurs de sortie, à la verticale, pour la luminance ou pour chaque canal rouge, vert, bleu. Une courbe en S augmente le contraste. Sur un fichier 8 bits, des courbes très tirées font apparaître des cassures dans les dégradés.",
+  "related": [
+    "hue-curves",
+    "contrast",
+    "banding"
+  ],
+  "sources": []
+}

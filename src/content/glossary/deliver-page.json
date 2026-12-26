@@ -1,0 +1,14 @@
+{
+  "slug": "page-deliver",
+  "term": "Page Deliver",
+  "termEn": "Deliver page",
+  "definition": "Page d'export de Resolve. On choisit un préréglage ou un format, un codec, une définition et un débit, puis on ajoute le travail à la file de rendu. Plusieurs versions d'une même timeline peuvent partir en une seule fois.",
+  "related": [
+    "render-queue",
+    "master",
+    "deliverables"
+  ],
+  "sources": [
+    "web-0ba1074a19f2"
+  ]
+}

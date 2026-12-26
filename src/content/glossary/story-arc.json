@@ -1,0 +1,13 @@
+{
+  "slug": "arc-narratif",
+  "term": "Arc narratif",
+  "termEn": "Story arc",
+  "definition": "Évolution d'une histoire ou d'un personnage du début à la fin : situation de départ, déclencheur, obstacles, moment décisif, résolution. Même une vidéo de trente secondes gagne à montrer un changement entre l'état du début et celui de la fin.",
+  "example": "Je n'ai jamais cuisiné, vingt invités arrivent samedi, le four tombe en panne, le plat est servi quand même.",
+  "related": [
+    "stakes",
+    "climax",
+    "setup-payoff"
+  ],
+  "sources": []
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "ambiance",
+  "term": "Ambiance",
+  "termEn": "Ambience, atmos",
+  "definition": "Son général d'un lieu : vent, circulation, foule, ronronnement d'une pièce. Posée sous une scène, elle installe l'espace et lie les plans entre eux. On la remarque rarement quand elle est là, mais son absence rend le montage artificiel.",
+  "related": [
+    "room-tone",
+    "foley",
+    "sound-bridge"
+  ],
+  "sources": []
+}

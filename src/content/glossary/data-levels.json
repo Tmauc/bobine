@@ -1,0 +1,14 @@
+{
+  "slug": "plage-video-et-plage-complete",
+  "term": "Plage vidéo et plage complète",
+  "termEn": "Video levels, full levels",
+  "definition": "Deux façons de coder le noir et le blanc d'un fichier. En plage vidéo, le 8 bits va de 16 à 235, en plage complète de 0 à 255. Si un lecteur se trompe d'interprétation, l'image paraît délavée ou écrasée. Dans Resolve, le réglage Data Levels reste sur Auto pour un export standard.",
+  "related": [
+    "nclc-tags",
+    "gamma-shift",
+    "rec-709"
+  ],
+  "sources": [
+    "web-88805fce3999"
+  ]
+}

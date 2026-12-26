@@ -1,0 +1,13 @@
+{
+  "slug": "fichier-srt",
+  "term": "Fichier SRT",
+  "termEn": "SubRip (SRT)",
+  "definition": "Format texte simple de sous-titres : chaque bloc contient un numéro, un timecode de début et de fin, puis le texte. YouTube l'accepte en téléversement. Le spectateur peut activer ou couper ces sous-titres, contrairement à ceux incrustés dans l'image.",
+  "related": [
+    "subtitles",
+    "timecode"
+  ],
+  "sources": [
+    "web-41933df04752"
+  ]
+}

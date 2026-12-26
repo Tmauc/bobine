@@ -1,0 +1,15 @@
+{
+  "slug": "davinci-wide-gamut",
+  "term": "DaVinci Wide Gamut",
+  "termEn": "DaVinci Wide Gamut, DaVinci Intermediate",
+  "definition": "Espace de travail créé par Blackmagic, conçu pour contenir les gamuts des caméras courantes, associé à la courbe logarithmique DaVinci Intermediate. On y convertit tous les plans pour étalonner avec de la marge, puis on sort vers Rec.709 ou vers un espace HDR.",
+  "related": [
+    "color-space-transform",
+    "rcm",
+    "pivot",
+    "gamut"
+  ],
+  "sources": [
+    "web-c27e9da3db25"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "adaptation-chromatique",
+  "term": "Adaptation chromatique",
+  "termEn": "Chromatic adaptation",
+  "definition": "Capacité de l'œil à rééquilibrer ce qu'il voit selon la lumière ambiante. Après plusieurs minutes sur une image trop jaune, tu finis par la trouver neutre. C'est pourquoi on fait des pauses, on garde une pièce neutre et on s'appuie aussi sur les scopes.",
+  "related": [
+    "simultaneous-contrast",
+    "bias-lighting",
+    "vectorscope"
+  ],
+  "sources": []
+}

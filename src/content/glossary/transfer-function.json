@@ -1,0 +1,12 @@
+{
+  "slug": "fonction-de-transfert",
+  "term": "Fonction de transfert",
+  "termEn": "Transfer function",
+  "definition": "Courbe qui décrit comment les niveaux de lumière sont répartis entre le noir et le blanc dans un signal. Les courbes log des caméras décrivent la scène, celles des écrans comme BT.1886 ou PQ décrivent l'affichage. Le mot gamma sert souvent à la désigner.",
+  "related": [
+    "gamma",
+    "eotf",
+    "log-profile"
+  ],
+  "sources": []
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "regle-des-180-degres",
+  "term": "Règle des 180 degrés",
+  "termEn": "180-degree rule",
+  "definition": "Principe qui consiste à rester du même côté d'une ligne imaginaire tracée entre deux personnes ou le long d'un déplacement. Les regards et les directions restent alors cohérents d'un plan à l'autre. Pour franchir l'axe, montre la caméra qui traverse ou passe par un plan tourné dans l'axe.",
+  "example": "Si Léa regarde vers la droite dans son plan, Hugo doit regarder vers la gauche dans le sien pour qu'ils semblent se faire face.",
+  "related": [
+    "shot-reverse-shot",
+    "thirty-degree-rule",
+    "continuity"
+  ],
+  "sources": []
+}

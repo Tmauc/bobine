@@ -1,0 +1,14 @@
+{
+  "slug": "page-color",
+  "term": "Page Color",
+  "termEn": "Color page",
+  "definition": "Page d'étalonnage de Resolve. On y règle chaque plan avec des nœuds, des roues, des courbes, des masques et des scopes, et on y gère les groupes et la galerie. Les réglages s'appliquent au plan sélectionné dans la timeline.",
+  "related": [
+    "node-tree",
+    "gallery",
+    "waveform"
+  ],
+  "sources": [
+    "web-0ba1074a19f2"
+  ]
+}

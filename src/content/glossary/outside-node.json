@@ -1,0 +1,12 @@
+{
+  "slug": "noeud-exterieur",
+  "term": "Nœud extérieur",
+  "termEn": "Outside node",
+  "definition": "Nœud qui reprend automatiquement l'inverse du masque du nœud précédent. Après avoir éclairci un visage dans un cercle, il permet d'assombrir tout le reste sans redessiner la forme. Dans Resolve, Alt+O sur Windows ou Option+O sur Mac l'ajoute.",
+  "related": [
+    "power-window",
+    "serial-node",
+    "vignette"
+  ],
+  "sources": []
+}

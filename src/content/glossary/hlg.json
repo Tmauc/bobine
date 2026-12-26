@@ -1,0 +1,12 @@
+{
+  "slug": "hlg",
+  "term": "HLG",
+  "termEn": "Hybrid log-gamma",
+  "definition": "Courbe de transfert HDR conçue par la BBC et la NHK pour la diffusion télévisée. Le signal est relatif et ne demande pas de métadonnées. Un écran SDR compatible Rec.2020 l'affiche correctement, un écran HDR en tire plus de dynamique. Elle est définie dans la recommandation BT.2100.",
+  "related": [
+    "hdr",
+    "pq",
+    "rec-2020"
+  ],
+  "sources": []
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "rotoscopie",
+  "term": "Rotoscopie",
+  "termEn": "Rotoscoping",
+  "definition": "Détourage d'un sujet par un masque dessiné et animé image par image ou par images clés. Longue mais précise, elle sert quand une incrustation est impossible. Les masques calculés par IA font une partie du travail, mais demandent souvent des retouches sur les cheveux et les mains.",
+  "related": [
+    "matte",
+    "magic-mask",
+    "tracking"
+  ],
+  "sources": []
+}

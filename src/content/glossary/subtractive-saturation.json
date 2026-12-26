@@ -1,0 +1,12 @@
+{
+  "slug": "saturation-soustractive",
+  "term": "Saturation soustractive",
+  "termEn": "Subtractive saturation",
+  "definition": "Manière de saturer où les couleurs s'assombrissent en devenant plus vives, comme sur une pellicule où les colorants absorbent la lumière. Le rendu paraît plus dense et plus riche qu'une saturation classique. Dans Resolve, ColorSlice ou un nœud en mode HSV permettent de l'imiter.",
+  "related": [
+    "density",
+    "saturation",
+    "colorslice"
+  ],
+  "sources": []
+}

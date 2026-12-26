@@ -1,0 +1,12 @@
+{
+  "slug": "marqueur",
+  "term": "Marqueur",
+  "termEn": "Marker",
+  "definition": "Repère posé sur la timeline ou sur un clip pour signaler un moment : un temps fort de la musique, une erreur à corriger, le début d'un bloc. On peut lui donner un nom, une couleur et une note. Dans Resolve, la touche M en ajoute un.",
+  "related": [
+    "clip-color",
+    "timeline",
+    "music-edit"
+  ],
+  "sources": []
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "espace-colorimetrique",
+  "term": "Espace colorimétrique",
+  "termEn": "Color space",
+  "definition": "Description complète d'une manière de coder la couleur : un gamut, qui fixe les couleurs possibles, un point blanc et une fonction de transfert. Rec.709, DCI-P3 ou Rec.2020 en sont des exemples. Un fichier mal interprété paraît délavé ou trop contrasté.",
+  "related": [
+    "gamut",
+    "white-point",
+    "transfer-function",
+    "color-management"
+  ],
+  "sources": []
+}

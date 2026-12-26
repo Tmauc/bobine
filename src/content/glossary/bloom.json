@@ -1,0 +1,12 @@
+{
+  "slug": "bloom",
+  "term": "Bloom",
+  "termEn": "Bloom",
+  "definition": "Halo doux et plutôt neutre qui diffuse les hautes lumières autour des lampes et des fenêtres. Il évoque un filtre de diffusion placé devant l'objectif. Il adoucit l'aspect numérique mais éclaircit aussi l'image, ce qui ne convient pas à toutes les ambiances.",
+  "related": [
+    "halation",
+    "film-grain",
+    "look"
+  ],
+  "sources": []
+}

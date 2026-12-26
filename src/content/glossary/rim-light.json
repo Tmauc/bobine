@@ -1,0 +1,12 @@
+{
+  "slug": "contre",
+  "term": "Contre",
+  "termEn": "Back light, rim light",
+  "definition": "Lumière placée derrière le sujet, dirigée vers la caméra, qui dessine un liseré sur les cheveux et les épaules. Elle détache la personne du fond, surtout quand les deux ont des tons proches. Trop forte, elle attire l'œil plus que le visage.",
+  "related": [
+    "three-point-lighting",
+    "backlight",
+    "key-light"
+  ],
+  "sources": []
+}

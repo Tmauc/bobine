@@ -1,0 +1,12 @@
+{
+  "slug": "glissement-interne",
+  "term": "Glissement interne",
+  "termEn": "Slip edit",
+  "definition": "Ajustement qui change la portion du rush montrée dans un clip sans bouger sa position ni sa durée sur la timeline. Le contenu glisse à l'intérieur de la fenêtre. Pratique pour choisir un meilleur moment dans un plan déjà bien placé.",
+  "related": [
+    "roll-edit",
+    "slide-edit",
+    "trim-edit"
+  ],
+  "sources": []
+}

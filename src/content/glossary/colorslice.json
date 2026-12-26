@@ -1,0 +1,12 @@
+{
+  "slug": "colorslice",
+  "term": "ColorSlice",
+  "termEn": "ColorSlice",
+  "definition": "Palette de la page Color apparue dans Resolve 19, qui découpe l'image en sept secteurs de teinte, dont un dédié à la peau. Pour chacun, on règle teinte, saturation et densité. Poussée fort sur un secteur étroit, elle fait apparaître du bruit sur les bords de la sélection.",
+  "related": [
+    "density",
+    "subtractive-saturation",
+    "color-warper"
+  ],
+  "sources": []
+}

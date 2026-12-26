@@ -1,0 +1,11 @@
+{
+  "slug": "debordement-de-couleur",
+  "term": "Débordement de couleur",
+  "termEn": "Spill",
+  "definition": "Reflet coloré du fond qui teinte les bords du sujet lors d'une incrustation, par exemple un liseré vert dans les cheveux. On le limite en éloignant le sujet du fond au tournage, puis avec un outil qui neutralise cette couleur sur les contours.",
+  "related": [
+    "chroma-key",
+    "matte"
+  ],
+  "sources": []
+}

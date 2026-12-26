@@ -1,0 +1,12 @@
+{
+  "slug": "carnation",
+  "term": "Carnation",
+  "termEn": "Skin tone",
+  "definition": "Teinte et luminosité de la peau dans l'image. Le spectateur pardonne un ciel un peu faux mais remarque tout de suite un visage trop orange, verdâtre ou gris. On la juge sur le vecteurscope, à l'œil, et toujours après une balance des blancs propre.",
+  "related": [
+    "skin-tone-indicator",
+    "secondary-correction",
+    "color-warper"
+  ],
+  "sources": []
+}

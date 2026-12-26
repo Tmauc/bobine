@@ -7,8 +7,8 @@
   "when": "Afficher une idée ou un mot directement dans un reflet.",
   "shooting": "Filme un gros plan net sur les verres avec assez de contraste pour le suivi.",
   "steps": [
-    "Page Fusion : ajoute un Planar Tracker sur ton plan pour suivre le verre de lunettes.",
-    "Crée ton Text+ ou ton graphique et relie-le au MediaIn via un nœud Merge.",
+    "Page Fusion : ajoute un Planar Tracker, suis le verre de lunettes, puis clique sur Create Planar Transform.",
+    "Fais passer ton Text+ ou ton graphique par le Planar Transform, puis pose-le sur MediaIn avec un Merge.",
     "Masque le texte avec un nœud Polygon épousant la forme du verre et ajoute un léger Soft Edge.",
     "Passe le Merge sur Screen ou Multiply, baisse Blend et ajoute un léger flou."
   ],

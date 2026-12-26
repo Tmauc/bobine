@@ -10,7 +10,7 @@
     "Page Edit, zoome sur la piste audio et pose un marqueur (M) sur chaque coup de percussion.",
     "Ouvre le clip dans Fusion (ou utilise Inspector > Cropping sur Edit) et anime l'ouverture du masque.",
     "Ajoute une keyframe par palier d'ouverture exactement au temps de chaque marqueur.",
-    "Dans l'éditeur Spline de Fusion, sélectionne tes keyframes et active le mode Step pour supprimer l'interpolation."
+    "Dans Fusion, sélectionne tes keyframes et applique Step In pour supprimer l'interpolation."
   ],
   "avoid": "Laisser l'interpolation linéaire par défaut, qui rend la révélation molle.",
   "difficulty": 2,

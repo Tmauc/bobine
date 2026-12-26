@@ -9,7 +9,7 @@
   "steps": [
     "Page Color : crée un nœud et baisse Lift et Shadows dans Primaries > Color Wheels pour noircir le sujet.",
     "Monte Contrast vers 1.20 à 1.35 et règle Pivot pour garder un bord lumineux fin autour de la silhouette.",
-    "Pousse Gain et Highlights vers l'orange ou l'ambre chaud pour colorer le fond.",
+    "Pousse Gain vers l'orange ou l'ambre chaud pour colorer le fond.",
     "Si le ciel manque de densité, utilise Curves > Hue vs Sat pour renforcer l'orange."
   ],
   "avoid": "Écraser les ombres sur une prise éclairée de face.",

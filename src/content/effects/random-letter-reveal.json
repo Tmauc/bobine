@@ -8,8 +8,8 @@
   "shooting": "",
   "steps": [
     "Ouvre un clip Text+ dans la page Fusion et saisis le titre.",
-    "Fais un clic droit dans la zone Text puis choisis Follower.",
-    "Dans l'onglet Modifiers, règle Timing > Order sur Random et Delay entre 2 et 4 images.",
+    "Fais un clic droit dans la zone Styled Text puis choisis Follower.",
+    "Dans l'onglet Modifiers, partie Timing, règle Order sur Random but one by one et Delay entre 2 et 4 images.",
     "Dans Shading de Follower, anime Opacity de 0 à 1 sur quelques images puis ajoute un fondu de sortie sur Edit."
   ],
   "avoid": "Choisir un délai trop long qui retarde la lecture du titre.",

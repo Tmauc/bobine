@@ -9,7 +9,7 @@
   "steps": [
     "Sur la page Fusion, crée un nœud Background coloré ou importe une texture papier par bande ou par lettre.",
     "Découpe chaque forme avec un nœud Polygon irrégulier pour imiter un bout de papier déchiré.",
-    "Relie un nœud Text+ devant chaque papier, en mode Multiply si le papier est clair.",
+    "Pose un Text+ sur chaque papier avec un Merge, Apply Mode Multiply si le papier est clair.",
     "Anime l'apparition via des keyframes sur Opacity ou Blend, décalées de 2 à 4 images sur le son."
   ],
   "avoid": "Multiplier les polices illisibles ou laisser trop d'éléments s'afficher en même temps.",

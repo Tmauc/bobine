@@ -8,9 +8,9 @@
   "shooting": "",
   "steps": [
     "Page Edit : place le clip étalonné sur V1 et duplique-le exactement au-dessus sur V2 (Alt+glisser).",
-    "Page Color : sélectionne V2 et désactive ses nœuds (Shift+D) pour garder la version plate.",
+    "Page Color : sélectionne V2, fais un clic droit dans le fond du Node Editor, Reset All Grades and Nodes, pour garder la version plate.",
     "De retour en Edit, sélectionne V2 et ouvre Inspector > Cropping.",
-    "Monte Crop Left ou Crop Right vers 50% (en pixels, la moitié de la largeur) pour le volet fixe.",
+    "Monte Crop Left ou Crop Right jusqu'à la moitié de la largeur de l'image pour le volet fixe.",
     "Pour une révélation progressive, anime Crop Right avec deux keyframes ou pose un Cross Dissolve sur V2."
   ],
   "avoid": "Décaler les deux plans d'une image, ce qui casse l'alignement.",

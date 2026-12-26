@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : superpose le plan entrant sur V2 au-dessus du plan sortant sur V1.",
     "Ouvre la page Fusion sur V2 et ajoute 3 à 5 nœuds Rectangle (ou Polygon inclinés).",
-    "Relie les masques en chaîne avec le mode Paint Mode sur Add.",
+    "Branche les masques en chaîne avec Paint Mode sur Add, puis le dernier sur l'entrée masque de MediaIn1.",
     "Anime Width (de 0 à 0,25) ou Blend (de 0 à 1) de chaque bande en décalant leurs keyframes."
   ],
   "avoid": "Laisser de fines fentes non couvertes entre les bandes à la fin de l'animation.",

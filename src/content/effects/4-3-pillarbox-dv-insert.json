@@ -9,13 +9,13 @@
   "steps": [
     "Page Edit : règle Crop Left et Crop Right (environ 240 px en 1080p) dans Inspector > Cropping.",
     "Page Color : baisse Midtone Detail pour adoucir la netteté numérique.",
-    "Ajoute le Resolve FX Film Grain (Studio) pour texturer l'image.",
+    "Ajoute du grain avec un nœud Film Grain dans la page Fusion, ou une vidéo de grain en overlay. Le Resolve FX Film Grain, lui, demande Studio.",
     "Réduis légèrement Saturation et relève un peu les hautes lumières."
   ],
   "avoid": "Pousser le grain à l'excès ou garder l'effet sur des plans informatifs.",
   "difficulty": 2,
   "mustHave": 1,
-  "studioOnly": true,
+  "studioOnly": false,
   "recipeStatus": "reconstructed",
   "tutorials": [],
   "examples": [

@@ -8,7 +8,7 @@
   "shooting": "Filme un gros plan net de l'œil bien éclairé et l'objet bien de face.",
   "steps": [
     "Page Fusion : ajoute un Tracker sur l'œil pour suivre les micro-mouvements du regard.",
-    "Importe ton objet ou clip de diaphragme et relie-le par Merge au plan de l'œil.",
+    "Importe ton objet, relie-le par Merge au plan de l'œil et fais suivre sa position au Tracker.",
     "Découpe l'incrustation avec un masque Ellipse adouci (Soft Edge) calé sur l'iris.",
     "Passe le Merge en Screen ou Overlay, règle Blend et anime Scale/Rotation si besoin."
   ],

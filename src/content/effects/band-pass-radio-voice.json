@@ -9,7 +9,7 @@
   "steps": [
     "Page Fairlight, isole la voix à filtrer sur sa propre piste audio (A2) pour ne pas toucher aux autres.",
     "Double-clique sur l'EQ de cette piste dans le Mixer pour ouvrir la fenêtre Equalizer.",
-    "Active le filtre Low Cut (coupe-bas) vers 300 à 400 Hz et le High Cut (coupe-haut) vers 3 à 3,5 kHz.",
+    "Active la bande 1 en High Pass (coupe-bas) vers 300 à 400 Hz et la bande 6 en Low Pass (coupe-haut) vers 3 à 3,5 kHz.",
     "Ajoute éventuellement une légère bosse dans les médiums (vers 1 kHz) pour accentuer le timbre étroit.",
     "Ajuste le volume sous ou au-dessus de la musique selon l'effet recherché."
   ],

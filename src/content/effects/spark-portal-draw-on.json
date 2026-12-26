@@ -7,8 +7,8 @@
   "when": "Annoncer un portail, une transformation ou une montée de tension.",
   "shooting": "Prévois un fond plutôt sombre ou contrasté pour que les étincelles ressortent.",
   "steps": [
-    "Page Fusion : crée un masque Ellipse (Border Width fin) et anime son paramètre Length de 0 à 1.",
-    "Utilise ce cercle comme source d'un nœud pEmitter relié à pTurbulence puis pRender.",
+    "Page Fusion : dessine un cercle avec un nœud Paint (Polyline Stroke) et anime Write On de 0 à 1.",
+    "Utilise ce tracé comme source d'un nœud pEmitter (Region sur Bitmap), relié à pTurbulence puis pRender.",
     "Ajoute un SoftGlow jaune-orange sur le rendu de particules.",
     "Détoure le sujet avec un masque Polygon animé pour le replacer devant l'anneau."
   ],

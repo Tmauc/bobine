@@ -9,8 +9,8 @@
   "steps": [
     "Page Edit : place ton fond et ton titre central sur V1 et V2.",
     "Ajoute deux clips Text+ plus petits sur V3 et V4 pour les deux blocs de crédits.",
-    "Active View > Show Safe Area pour garder une marge égale à gauche, à droite et en bas.",
-    "Aligne les deux blocs avec Inspector > Video > Transform > Position (même valeur Y, valeurs X symétriques)."
+    "Affiche View > Safe Area pour garder une marge égale à gauche, à droite et en bas.",
+    "Aligne les deux blocs avec Position dans l'Inspector, onglet Settings (même Y, X symétriques)."
   ],
   "avoid": "Coller les crédits aux bords de l'écran sans marge de sécurité.",
   "difficulty": 1,

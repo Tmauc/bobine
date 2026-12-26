@@ -8,7 +8,7 @@
   "shooting": "Repère les décors ou lumières franchement colorés (néons, ciel bleu, coucher de soleil).",
   "steps": [
     "Page Media ou Edit, clique droit sur chaque clip puis assigne une étiquette via Clip Color selon sa teinte.",
-    "Active l'affichage de la couleur des clips dans la timeline pour visualiser ta structure.",
+    "La couleur choisie s'affiche sur les clips de la timeline et t'aide à voir ta structure.",
     "Regroupe les clips par séries monochromatiques ou alterne strictement une teinte froide et une chaude.",
     "Cale les bascules de couleur sur les temps forts de la musique."
   ],

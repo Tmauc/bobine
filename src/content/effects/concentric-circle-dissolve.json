@@ -10,7 +10,7 @@
     "Page Edit : empile les clips ronds successifs sur V1 et V2 avec un chevauchement de 6 à 10 images.",
     "Aligne le diamètre et le centre de chaque objet avec Inspector > Transform.",
     "En page Fusion, ajoute un masque Ellipse avec Soft Edge élevé sur chaque clip entrant.",
-    "Anime Opacity (Blend) et un léger Scale pour enchaîner les cercles en douceur."
+    "Anime Blend et un léger Size pour enchaîner les cercles en douceur."
   ],
   "avoid": "Mélanger des cercles trop décalés, ce qui rend le fondu confus.",
   "difficulty": 3,

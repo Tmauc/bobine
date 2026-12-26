@@ -8,15 +8,15 @@
   "shooting": "Filme le sujet de profil devant un fond uni ou bien contrasté pour faciliter le détourage.",
   "steps": [
     "Page Edit : place le clip de fond coloré (flammes, ciel chaud) sur V1 et le plan du sujet sur V2.",
-    "Sélectionne V1, ouvre Effects > OpenFX > Blur > Gaussian Blur et monte Strength vers 0.40 à 0.60.",
-    "Sélectionne V2 dans la page Color, ouvre Magic Mask, trace un trait sur le sujet et clique Track Forward and Backward.",
-    "Relie la sortie alpha (triangle bleu) de Magic Mask à une Alpha Output ajoutée par clic droit dans le graphe.",
+    "Sélectionne V1, ajoute le Resolve FX Gaussian Blur et monte ses curseurs Strength jusqu'au flou voulu.",
+    "Sur V2 en page Color, détoure le sujet avec une Power Window courbe et le Tracker. En Studio, Magic Mask le fait en quelques clics sur le sujet.",
+    "Fais un clic droit dans le Node Editor, Add Alpha Output, et relie la sortie clé (triangle bleu) à cette sortie.",
     "Sur un second nœud de V2, baisse Lift et Gamma pour assombrir le sujet en silhouette."
   ],
   "avoid": "Négliger le bord du masque qui trahit aussitôt le détourage.",
   "difficulty": 3,
   "mustHave": 1,
-  "studioOnly": true,
+  "studioOnly": false,
   "recipeStatus": "reconstructed",
   "tutorials": [],
   "examples": [

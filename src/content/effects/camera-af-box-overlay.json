@@ -7,7 +7,7 @@
   "when": "Attirer l'œil sur un visage ou imiter le viseur d'une caméra.",
   "shooting": "",
   "steps": [
-    "Page Fusion : crée un Rectangle vert (désactive Solid, règle Border Width autour de 0,005).",
+    "Page Fusion : crée un Background vert avec un masque Rectangle, décoche Solid et règle Border Width vers 0,005, puis pose-le avec un Merge.",
     "Ajoute une croix fine ou importe un PNG transparent d'interface autofocus.",
     "Place un Tracker sur le visage et relie la position du cadre au suivi (ou utilise des keyframes).",
     "Limite la durée à environ 0,3 s et ajoute un bip ou clic d'obturateur sur l'audio."

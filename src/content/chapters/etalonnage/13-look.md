@@ -33,7 +33,7 @@ Pour structurer un cadre sans tout saturer, elle utilise la règle **60-30-10** 
 
 Un bon contraste ancre l'image dans un espace de travail large comme DaVinci Wide Gamut / Intermediate, conçu par [Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf) pour encaisser ombres et hautes lumières sans écrêtage.
 
-- Dans `Primaries - Color Wheels`, Chloé place le **Pivot** à `0.336`, repère du gris moyen en DaVinci Wide Gamut. [Chloé 6:00](https://youtu.be/vvzI6IIMD0g?t=360) *(Valeur liée à cet espace précis, pas universelle.)*
+- Dans `Primaries - Color Wheels`, Chloé place le **Pivot** à `0.336`, le gris à 18 % tel que l'encode **DaVinci Intermediate** [Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf). [Chloé 6:00](https://youtu.be/vvzI6IIMD0g?t=360) *(Valeur liée à cette courbe, pas universelle.)*
 - Pour un contraste dense et naturel sans durcir artificiellement, elle ajoute un nœud vide en bout d'arbre, clique droit > `Composite Mode` > `Overlay`, puis baisse `Key` > `Key Output` > `Gain` entre **15 % et 20 %** (`0.150` à `0.200`). [Chloé 13:00](https://youtu.be/IwDWgUJqHCU?t=780) [Chloé 1:20](https://youtu.be/_bCYuwk5gfM?t=80)
 - Pour la **saturation soustractive** (*subtractive saturation*, inspirée des colorants pellicule qui absorbent la lumière : plus c'est saturé, plus c'est sombre), elle privilégie `ColorSlice` avec `Sat.Balance` à `-1.00` [Chloé 6:40](https://youtu.be/IwDWgUJqHCU?t=400) [Chloé 2:00](https://youtu.be/srq8RDbZVs8?t=120) ou un nœud en `HSV` (canal 2 seul). [Chloé 5:00](https://youtu.be/IwDWgUJqHCU?t=300)
 
@@ -62,7 +62,7 @@ Deux voies gratuites existent dans Resolve :
 
 ## Film Look Creator et dosage
 
-**Film Look Creator** (introduit en Resolve 19, **Studio uniquement** selon les retours utilisateurs cités dans la documentation) regroupe contraste, `Fade`, `White Balance`, `Subtractive Sat`, `Bleach Bypass`, `Split Tone`, halation, bloom et grain. [Chloé 7:00](https://youtu.be/VCj_XEcEQWQ?t=420) Chloé le choisit en partant du preset `Clean Slate` et précise qu'il s'inspire du film sans copier une pellicule précise, contrairement à un plugin tiers payant comme Dehancer *(code affilié `FRENCHIE10`)* qui associe toujours un négatif à un papier de tirage (*Print* : `Kodak 2383`, `Fujifilm 3513`, `Kodak Endura`). [Chloé 2:20](https://youtu.be/NaqraebIQFU?t=140) [Chloé 14:40](https://youtu.be/NaqraebIQFU?t=880)
+**Film Look Creator** (introduit en Resolve 19, réservé à **Studio** [Manuel Resolve 21, p. 3630](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)) regroupe contraste, `Fade`, `White Balance`, `Subtractive Sat`, `Bleach Bypass`, `Split Tone`, halation, bloom et grain. [Chloé 7:00](https://youtu.be/VCj_XEcEQWQ?t=420) Chloé le choisit en partant du preset `Clean Slate` et précise qu'il s'inspire du film sans copier une pellicule précise, contrairement à un plugin tiers payant comme Dehancer *(code affilié `FRENCHIE10`)* qui associe toujours un négatif à un papier de tirage (*Print* : `Kodak 2383`, `Fujifilm 3513`, `Kodak Endura`). [Chloé 2:20](https://youtu.be/NaqraebIQFU?t=140) [Chloé 14:40](https://youtu.be/NaqraebIQFU?t=880)
 
 Pour doser n'importe quel look sans casser le gamma :
 

@@ -56,7 +56,7 @@ Ce mode superpose l'image à elle-même pour densifier les noirs et renforcer le
 | Piège | Conséquence | Parade |
 |---|---|---|
 | Pousser **ColorSlice** trop fort | Bruit chromatique décuplé sur les bords de sélection [Chloé 6:40](https://youtu.be/Me3PD5wElAs?t=400) | Rester modéré [Chloé 8:00](https://youtu.be/vvzI6IIMD0g?t=480) |
-| Masquer ce bruit au **Spatial NR** | Lisse l'image sans corriger la cause (« cacher la misère sous le tapis ») [Chloé 7:00](https://youtu.be/Me3PD5wElAs?t=420) [Chloé 7:20](https://youtu.be/Me3PD5wElAs?t=440) | Baisser la densité ou élargir la sélection |
+| Masquer ce bruit au **Spatial NR** (Studio) | Lisse l'image sans corriger la cause (« cacher la misère sous le tapis ») [Chloé 7:00](https://youtu.be/Me3PD5wElAs?t=420) [Chloé 7:20](https://youtu.be/Me3PD5wElAs?t=440) | Baisser la densité ou élargir la sélection |
 | Laisser **Overlay** à 100 % | Ombres bouchées, contraste dur (« on est pas en 2010 ») [Chloé 18:40](https://youtu.be/YyjhW5eXYa8?t=1120) | Limiter **Key Output Gain** vers 0.150, 0.200 |
 | Ignorer les sous-tons voisins | Cassure entre peau et lèvres ou oreilles | Ajuster **Skin** et **Red** ensemble [Chloé 5:40](https://youtu.be/Me3PD5wElAs?t=340) |
 

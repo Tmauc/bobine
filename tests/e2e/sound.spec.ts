@@ -51,7 +51,9 @@ test("sound stops with the picture and when the demo leaves the screen", async (
   await expect(tab.getByRole("button", { name: "Lire", exact: true })).toBeAttached();
 });
 
-test("demos with sound are heard, never too loud, and silent where the timeline is empty", async ({ page: tab }, { project }) => {
+test("demos with sound are heard, never too loud, and silent where the timeline is empty", async ({
+  page: tab,
+}, { project }) => {
   test.skip(project.name !== "desktop", "The mix does not depend on the screen");
   const demos = await tab.evaluate(async () => {
     const path = "/tests/support/render-sound.ts";

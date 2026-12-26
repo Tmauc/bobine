@@ -19,6 +19,7 @@ describe("Rebrand guardrail", () => {
     const { default: config } = await import("../../cloudflare.config");
     const { worker } = config();
     expect(worker.name).toBe(SITE_CONFIG.id);
+    expect(worker.domains).toEqual([new URL(SITE_CONFIG.defaultSiteUrl).hostname]);
     expect(worker.env.DB.name).toBe(`${SITE_CONFIG.id}-db`);
   });
 

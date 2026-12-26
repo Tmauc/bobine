@@ -1,0 +1,62 @@
+---
+import ScreenMap from "../components/screen/ScreenMap.astro";
+import ZoneList from "../components/screen/ZoneList.astro";
+import PageBand from "../components/site/PageBand.astro";
+import Layout from "../layouts/Layout.astro";
+import { MAP_NOTICE, screenMaps } from "../lib/screen/maps";
+import "../styles/screen-page.css";
+export const prerender = true;
+---
+
+<Layout
+  title="Se repérer dans DaVinci Resolve : le plan de chaque page"
+  description="Media, Cut, Edit, Fusion, Color, Fairlight, Deliver : où sont les zones, comment elles s’appellent, à quoi elles servent, avec un exercice."
+>
+  <PageBand title="Se repérer dans Resolve" size="h1">
+    <p>
+      Touche une zone du plan pour savoir à quoi elle sert. Puis lance l’exercice : on te donne un
+      nom, tu montres l’endroit.
+    </p>
+    <p>{MAP_NOTICE}</p>
+  </PageBand>
+  <nav class="screen-nav" aria-label="Plans">
+    <ul>
+      {screenMaps.map(({ id, name }) => (
+        <li>
+          <a href={"#" + id}>{name}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+  {screenMaps.map((map) => (
+    <section
+      class="screen"
+      id={map.id}
+      data-section={map.section}
+      aria-labelledby={map.id + "-title"}
+    >
+      <header>
+        <h2 id={map.id + "-title"}>{map.title}</h2>
+        <p>{map.summary}</p>
+        {map.keys && <p class="screen-keys">Pour y aller : {map.keys}, ou son nom tout en bas.</p>}
+      </header>
+      <div class="screen-stage">
+        <ScreenMap map={map} zones={map.zones} links />
+        <div class="screen-exercise" hidden>
+          <button type="button" class="btn btn-main" data-action="start">
+            Où est… ? M’exercer
+          </button>
+          <div aria-live="polite">
+            <p class="screen-verdict"></p>
+            <p class="screen-ask"></p>
+          </div>
+        </div>
+      </div>
+      <ZoneList map={map} zones={map.zones} links />
+    </section>
+  ))}
+</Layout>
+<script>
+  import { mountScreens } from "../lib/screen/mount";
+  mountScreens();
+</script>

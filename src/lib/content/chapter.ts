@@ -1,6 +1,7 @@
 import { Marked, type Token } from "marked";
 import type { LabToolId } from "../../config/navigation";
 import { createChapterParser, labMarker } from "./markdown";
+import { mapMarker, type MapView } from "../screen/maps";
 import { getSources, type Reference } from "./sources";
 import { typeset } from "./typeset";
 
@@ -31,9 +32,9 @@ function split(tokens: Token[]): Part[] {
   return parts.filter(({ tokens: content }) => content.some(({ type }) => type !== "space"));
 }
 
-type Block = { html: string } | { lab: LabToolId };
+type Block = { html: string } | { lab: LabToolId } | { screen: MapView };
 
-/** Text runs and lab modules in reading order: modules are components, not HTML strings. */
+/** Text runs, lab modules and screen maps in reading order: modules are components, not HTML strings. */
 function toBlocks(tokens: Token[], parse: (tokens: Token[]) => string): Block[] {
   const blocks: Block[] = [];
   let run: Token[] = [];
@@ -43,12 +44,14 @@ function toBlocks(tokens: Token[], parse: (tokens: Token[]) => string): Block[] 
   };
   for (const token of tokens) {
     const lab = labMarker(token);
-    if (!lab) {
+    const screen = token.type === "paragraph" ? mapMarker(token.raw) : undefined;
+    if (!lab && !screen) {
       run.push(token);
       continue;
     }
     flush();
-    blocks.push({ lab });
+    if (lab) blocks.push({ lab });
+    if (screen) blocks.push({ screen });
   }
   flush();
   return blocks;

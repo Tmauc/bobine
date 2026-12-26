@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "media",
+    "section": "montage",
+    "name": "Media",
+    "title": "Page Media",
+    "keys": "Maj + 2",
+    "page": 353,
+    "summary": "Tu trouves tes fichiers sur le disque et tu les fais entrer dans le projet.",
+    "zones": [
+      {
+        "id": "toolbar",
+        "en": "Interface toolbar",
+        "fr": "Barre du haut",
+        "use": "À gauche, les boutons Media Storage et Clone Tool. À droite, Audio, Metadata, Inspector et Capture. Chacun ouvre ou ferme un panneau.",
+        "box": [0, 0, 100, 7],
+        "page": 353
+      },
+      {
+        "id": "storage",
+        "en": "Media Storage",
+        "fr": "Tes disques",
+        "use": "Montre les dossiers de ton ordinateur. Rien n’est encore dans le projet.",
+        "box": [0, 7, 42, 25],
+        "page": 354,
+        "sketch": "grid"
+      },
+      {
+        "id": "viewer",
+        "en": "Viewer",
+        "fr": "Écran de lecture",
+        "use": "Lit le clip sélectionné, même avant de l’importer. Cmd + F, ou Ctrl + F sous Windows, l’affiche en plein écran.",
+        "box": [42, 7, 42, 25],
+        "page": 358,
+        "sketch": "frame"
+      },
+      {
+        "id": "audio",
+        "en": "Audio Panel",
+        "fr": "Niveaux sonores",
+        "use": "Montre si le clip a du son et à quel niveau.",
+        "box": [84, 7, 16, 25],
+        "page": 366,
+        "sketch": "faders"
+      },
+      {
+        "id": "pool",
+        "en": "Media Pool",
+        "fr": "Réserve de clips",
+        "use": "Contient tout ce qui est importé, rangé dans des chutiers. Tire tes fichiers ici.",
+        "box": [0, 32, 84, 25],
+        "page": 360,
+        "sketch": "grid"
+      },
+      {
+        "id": "metadata",
+        "en": "Metadata Editor",
+        "fr": "Fiche du clip",
+        "use": "Affiche la cadence, la définition et le codec, et reçoit tes notes.",
+        "box": [84, 32, 16, 25],
+        "page": 365,
+        "sketch": "list"
+      },
+      {
+        "id": "pages",
+        "en": "Page bar",
+        "fr": "Barre des pages",
+        "use": "Un clic change de page. Tu retrouves le même projet et la même timeline sur chacune.",
+        "box": [0, 57, 100, 7],
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "cut",
+    "section": "montage",
+    "name": "Cut",
+    "title": "Page Cut",
+    "keys": "Maj + 3",
+    "page": 655,
+    "summary": "Tu assembles vite, avec un seul écran et deux timelines : tout le film en haut, le détail en bas.",
+    "zones": [
+      {
+        "id": "toolbar",
+        "en": "Interface toolbar",
+        "fr": "Barre du haut",
+        "use": "À gauche, Media Pool, Sync Bin, Transitions, Titles, Effects et Keyframes. À droite, Quick Export, Full Screen, Mixer et Inspector.",
+        "box": [0, 0, 100, 7],
+        "page": 655
+      },
+      {
+        "id": "import",
+        "en": "Import Media",
+        "fr": "Boutons d’import",
+        "use": "En haut de la réserve : un bouton importe des fichiers, un autre un dossier entier.",
+        "box": [0, 7, 50, 7],
+        "page": 673
+      },
+      {
+        "id": "modes",
+        "en": "Viewer modes",
+        "fr": "Choix de l’écran",
+        "use": "Quatre boutons en haut à gauche du viewer : un clip, la bande source (Source Tape), la timeline, ou plusieurs caméras.",
+        "box": [50, 7, 43, 7],
+        "page": 659
+      },
+      {
+        "id": "meter",
+        "en": "Meter",
+        "fr": "Niveau sonore",
+        "use": "Monte avec le son. Le haut-parleur au-dessus coupe ou rend l’écoute.",
+        "box": [93, 7, 7, 29],
+        "page": 661,
+        "sketch": "faders"
+      },
+      {
+        "id": "pool",
+        "en": "Media Pool",
+        "fr": "Réserve de clips",
+        "use": "Contient tes rushs importés. Un double-clic ouvre un clip dans le viewer.",
+        "box": [0, 14, 50, 15],
+        "page": 657,
+        "sketch": "grid"
+      },
+      {
+        "id": "viewer",
+        "en": "Viewer",
+        "fr": "Écran de lecture",
+        "use": "Montre soit le rush, soit ton montage. La touche Q passe de l’un à l’autre.",
+        "box": [50, 14, 43, 15],
+        "page": 658,
+        "sketch": "frame"
+      },
+      {
+        "id": "edits",
+        "en": "Edit buttons",
+        "fr": "Boutons de pose",
+        "use": "Sous la réserve, dans l’ordre : Smart Insert, Append, Ripple Overwrite, Close Up, Place On Top, Source Overwrite.",
+        "box": [0, 29, 50, 7],
+        "page": 716
+      },
+      {
+        "id": "transport",
+        "en": "Transport controls",
+        "fr": "Commandes de lecture",
+        "use": "Sous l’image : lecture, arrêt, saut au début et à la fin. Le bouton Tools est à gauche de cette rangée.",
+        "box": [50, 29, 43, 7],
+        "page": 659,
+        "keys": "Espace"
+      },
+      {
+        "id": "options",
+        "en": "Timeline tools",
+        "fr": "Outils de la timeline",
+        "use": "Trois icônes ouvrent les options de la timeline, les ajouts de pistes et les gestes de coupe.",
+        "box": [0, 36, 12, 21],
+        "page": 663,
+        "sketch": "list"
+      },
+      {
+        "id": "upper",
+        "en": "Upper Timeline",
+        "fr": "Timeline entière",
+        "use": "Tout le film dans la largeur de l’écran. Clique dessus pour te déplacer.",
+        "box": [12, 36, 88, 8],
+        "page": 662
+      },
+      {
+        "id": "lower",
+        "en": "Lower Timeline",
+        "fr": "Timeline de travail",
+        "use": "Un gros plan autour de la tête de lecture. C’est ici que tu coupes.",
+        "box": [12, 44, 88, 13],
+        "page": 663,
+        "sketch": "clips"
+      },
+      {
+        "id": "pages",
+        "en": "Page bar",
+        "fr": "Barre des pages",
+        "use": "Un clic change de page. Tu retrouves le même projet et la même timeline sur chacune.",
+        "box": [0, 57, 100, 7],
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "edit",
+    "section": "montage",
+    "name": "Edit",
+    "title": "Page Edit",
+    "keys": "Maj + 4",
+    "page": 816,
+    "summary": "Tu montes avec précision : le rush à gauche, le film à droite, les pistes en dessous.",
+    "zones": [
+      {
+        "id": "toolbar",
+        "en": "Interface toolbar",
+        "fr": "Barre du haut",
+        "use": "À gauche, Media Pool, Effects, Index, Sound Library et Keyframes. À droite, Quick Export, Mixer, Metadata et Inspector. Un panneau absent se rouvre ici.",
+        "box": [0, 0, 100, 7],
+        "page": 816
+      },
+      {
+        "id": "pool",
+        "en": "Media Pool",
+        "fr": "Réserve de clips",
+        "use": "Contient tes rushs, tes sons et tes timelines, rangés dans des chutiers.",
+        "box": [0, 7, 22, 28],
+        "page": 818,
+        "sketch": "grid",
+        "keys": "Cmd + 1"
+      },
+      {
+        "id": "source",
+        "en": "Source Viewer",
+        "fr": "Écran du rush",
+        "use": "Affiche le clip ouvert d’un double-clic. Tu y marques l’entrée et la sortie.",
+        "box": [22, 7, 30, 20],
+        "page": 832,
+        "sketch": "frame",
+        "keys": "Cmd + 3"
+      },
+      {
+        "id": "program",
+        "en": "Timeline Viewer",
+        "fr": "Écran du montage",
+        "use": "Montre l’image de la timeline sous la tête de lecture.",
+        "box": [52, 7, 30, 20],
+        "page": 833,
+        "sketch": "frame",
+        "keys": "Cmd + 5"
+      },
+      {
+        "id": "inspector",
+        "en": "Inspector",
+        "fr": "Réglages du clip",
+        "use": "Zoom, position, volume, vitesse : tout ce qui se règle sur le clip sélectionné.",
+        "box": [82, 7, 18, 27],
+        "page": 843,
+        "sketch": "list",
+        "keys": "Cmd + 9"
+      },
+      {
+        "id": "tools",
+        "en": "Toolbar",
+        "fr": "Barre d’outils",
+        "use": "Flèche, outil Trim, lame, aimant, marqueurs et zoom de la timeline. À droite, le volume d’écoute.",
+        "box": [22, 27, 60, 7],
+        "page": 849
+      },
+      {
+        "id": "effects",
+        "en": "Effects",
+        "fr": "Effets et titres",
+        "use": "Transitions, titres et effets à tirer sur un clip. S’ouvre avec le bouton Effects de la barre du haut.",
+        "box": [0, 35, 22, 22],
+        "page": 824,
+        "sketch": "list",
+        "keys": "Cmd + 6"
+      },
+      {
+        "id": "headers",
+        "en": "Track header",
+        "fr": "En-têtes de pistes",
+        "use": "À gauche de chaque piste : cadenas, muet (M), solo (S) et choix de la piste d’arrivée.",
+        "box": [22, 34, 12, 23],
+        "page": 845,
+        "sketch": "list"
+      },
+      {
+        "id": "timeline",
+        "en": "Timeline",
+        "fr": "Timeline",
+        "use": "Ton film, de gauche à droite. Les pistes vidéo sont en haut, les pistes son en bas.",
+        "box": [34, 34, 48, 23],
+        "page": 844,
+        "sketch": "clips",
+        "keys": "Cmd + 4"
+      },
+      {
+        "id": "mixer",
+        "en": "Mixer",
+        "fr": "Mixeur",
+        "use": "Une tranche de volume par piste son. S’ouvre avec le bouton Mixer de la barre du haut.",
+        "box": [82, 34, 18, 23],
+        "page": 851,
+        "sketch": "faders"
+      },
+      {
+        "id": "pages",
+        "en": "Page bar",
+        "fr": "Barre des pages",
+        "use": "Un clic change de page. Tu retrouves le même projet et la même timeline sur chacune.",
+        "box": [0, 57, 100, 7],
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "fusion",
+    "section": "effets",
+    "name": "Fusion",
+    "title": "Page Fusion",
+    "keys": "Maj + 5",
+    "page": 1326,
+    "summary": "Tu fabriques un trucage ou un titre en reliant des boîtes. Rien ne se passe sur des pistes ici.",
+    "zones": [
+      {
+        "id": "toolbar",
+        "en": "Interface toolbar",
+        "fr": "Barre du haut",
+        "use": "À gauche, Media Pool, Effects, Clips et Nodes. À droite, Spline, Keyframes, Metadata et Inspector.",
+        "box": [0, 0, 100, 7],
+        "page": 1327
+      },
+      {
+        "id": "effects",
+        "en": "Effects",
+        "fr": "Bibliothèque de nœuds",
+        "use": "Tous les outils à ajouter. Le Media Pool s’ouvre au même endroit.",
+        "box": [0, 7, 17, 23],
+        "page": 1353,
+        "sketch": "list"
+      },
+      {
+        "id": "left",
+        "en": "Left viewer",
+        "fr": "Écran de gauche",
+        "use": "Affiche le nœud de ton choix : sélectionne-le, puis appuie sur 1.",
+        "box": [17, 7, 33, 16],
+        "page": 1329,
+        "sketch": "frame"
+      },
+      {
+        "id": "right",
+        "en": "Right viewer",
+        "fr": "Écran de droite",
+        "use": "Affiche d’habitude le résultat, MediaOut1 : sélectionne-le, puis appuie sur 2.",
+        "box": [50, 7, 33, 16],
+        "page": 1329,
+        "sketch": "frame"
+      },
+      {
+        "id": "inspector",
+        "en": "Inspector",
+        "fr": "Réglages du nœud",
+        "use": "Montre les réglages du nœud sélectionné, et le losange qui pose une image clé.",
+        "box": [83, 7, 17, 50],
+        "page": 1354,
+        "sketch": "list"
+      },
+      {
+        "id": "ruler",
+        "en": "Time Ruler",
+        "fr": "Règle de temps",
+        "use": "La tête de lecture du plan et les commandes de lecture, sous les écrans.",
+        "box": [17, 23, 66, 7],
+        "page": 1333,
+        "keys": "Espace"
+      },
+      {
+        "id": "tools",
+        "en": "Toolbar",
+        "fr": "Barre d’outils",
+        "use": "Un clic ajoute un nœud courant : fond, Text+, Merge, masque.",
+        "box": [0, 30, 83, 7],
+        "page": 1345
+      },
+      {
+        "id": "nodes",
+        "en": "Node Editor",
+        "fr": "Éditeur de nœuds",
+        "use": "Tes boîtes et les traits qui les relient, de MediaIn à MediaOut.",
+        "box": [0, 37, 83, 20],
+        "page": 1347,
+        "sketch": "nodes"
+      },
+      {
+        "id": "pages",
+        "en": "Page bar",
+        "fr": "Barre des pages",
+        "use": "Un clic change de page. Tu retrouves le même projet et la même timeline sur chacune.",
+        "box": [0, 57, 100, 7],
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "color",
+    "section": "etalonnage",
+    "name": "Color",
+    "title": "Page Color",
+    "keys": "Maj + 6",
+    "page": 3098,
+    "summary": "Tu choisis un plan au milieu, tu règles en bas, tu ranges tes réglages dans les nœuds en haut à droite.",
+    "zones": [
+      {
+        "id": "toolbar",
+        "en": "Interface toolbar",
+        "fr": "Barre du haut",
+        "use": "À gauche, Gallery, LUTs, Media Pool et Clips. À droite, Quick Export, Timeline, Nodes, Effects et Lightbox.",
+        "box": [0, 0, 100, 7],
+        "page": 3098
+      },
+      {
+        "id": "gallery",
+        "en": "Gallery",
+        "fr": "Images de référence",
+        "use": "Garde des images fixes avec leur étalonnage, pour comparer ou copier. LUTs et Media Pool s’ouvrent ici aussi.",
+        "box": [0, 7, 32, 15],
+        "page": 3102,
+        "sketch": "grid"
+      },
+      {
+        "id": "viewer",
+        "en": "Viewer",
+        "fr": "Écran",
+        "use": "Montre le plan étalonné. Maj + F l’agrandit. Un clic droit dessus, puis Grab Still, garde une image de référence.",
+        "box": [32, 7, 36, 15],
+        "page": 3099,
+        "sketch": "frame"
+      },
+      {
+        "id": "nodes",
+        "en": "Node Editor",
+        "fr": "Éditeur de nœuds",
+        "use": "Chaque boîte porte un réglage. Le menu du haut passe du plan au groupe et à la timeline.",
+        "box": [68, 7, 32, 15],
+        "page": 3105,
+        "sketch": "nodes"
+      },
+      {
+        "id": "clips",
+        "en": "Clips",
+        "fr": "Vignettes des plans",
+        "use": "Une image par plan, dans l’ordre du film. Clique pour choisir celui que tu règles.",
+        "box": [0, 22, 100, 7],
+        "page": 3105
+      },
+      {
+        "id": "mini",
+        "en": "Mini-Timeline",
+        "fr": "Petite timeline",
+        "use": "Les mêmes plans, avec leur durée et leurs pistes. S’affiche avec le bouton Timeline.",
+        "box": [0, 29, 100, 7],
+        "page": 3106
+      },
+      {
+        "id": "palettes",
+        "en": "Palette bar",
+        "fr": "Rangée des palettes",
+        "use": "Une ligne de petites icônes. Chacune change l’outil affiché juste en dessous.",
+        "box": [0, 36, 100, 7],
+        "page": 3107
+      },
+      {
+        "id": "primaries",
+        "en": "Primaries",
+        "fr": "Palettes de gauche",
+        "use": "Les roues Lift, Gamma, Gain et Offset, ou une autre palette de gauche.",
+        "box": [0, 43, 37, 14],
+        "page": 3107,
+        "sketch": "wheels"
+      },
+      {
+        "id": "curves",
+        "en": "Curves",
+        "fr": "Palettes du centre",
+        "use": "Les courbes, le qualifier, les fenêtres ou le suivi, selon l’icône choisie.",
+        "box": [37, 43, 38, 14],
+        "page": 3108,
+        "sketch": "curve"
+      },
+      {
+        "id": "scopes",
+        "en": "Scopes",
+        "fr": "Outils de mesure",
+        "use": "Forme d’onde, parade ou vecteurscope. La même case montre aussi les images clés ou les infos du plan.",
+        "box": [75, 43, 25, 14],
+        "page": 3109,
+        "sketch": "wave"
+      },
+      {
+        "id": "pages",
+        "en": "Page bar",
+        "fr": "Barre des pages",
+        "use": "Un clic change de page. Tu retrouves le même projet et la même timeline sur chacune.",
+        "box": [0, 57, 100, 7],
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "fairlight",
+    "section": "labo",
+    "name": "Fairlight",
+    "title": "Page Fairlight",
+    "keys": "Maj + 7",
+    "page": 3817,
+    "summary": "Tu mixes le son : les pistes au centre, les volumes à droite, les mesures en haut.",
+    "zones": [
+      {
+        "id": "toolbar",
+        "en": "Interface toolbar",
+        "fr": "Barre du haut",
+        "use": "À gauche, Media Pool, Effects, Index, Sound Library et ADR. À droite, Mixer, Meters, Metadata et Inspector.",
+        "box": [0, 0, 100, 7],
+        "page": 3817
+      },
+      {
+        "id": "meters",
+        "en": "Meters",
+        "fr": "Niveaux des pistes",
+        "use": "Une barre par piste, puis celles des bus. Le bouton Meters affiche ou cache toute cette rangée.",
+        "box": [0, 7, 62, 13],
+        "page": 3840,
+        "sketch": "faders"
+      },
+      {
+        "id": "loudness",
+        "en": "Loudness",
+        "fr": "Volume perçu",
+        "use": "Mesure le volume du mixage entier, en LUFS.",
+        "box": [62, 7, 20, 13],
+        "page": 3840,
+        "sketch": "faders"
+      },
+      {
+        "id": "viewer",
+        "en": "Viewer",
+        "fr": "Petit écran",
+        "use": "Montre l’image pendant que tu travailles le son.",
+        "box": [82, 7, 18, 13],
+        "page": 3818,
+        "sketch": "frame"
+      },
+      {
+        "id": "transport",
+        "en": "Transport controls",
+        "fr": "Commandes de lecture",
+        "use": "Lecture, arrêt, enregistrement et boucle. À droite, le volume d’écoute.",
+        "box": [0, 20, 100, 7],
+        "page": 3819,
+        "keys": "Espace"
+      },
+      {
+        "id": "tools",
+        "en": "Toolbar",
+        "fr": "Barre d’outils",
+        "use": "Les outils de sélection et de coupe, l’aimant, les marqueurs et le zoom.",
+        "box": [0, 27, 78, 7],
+        "page": 3826
+      },
+      {
+        "id": "mixer",
+        "en": "Mixer",
+        "fr": "Mixeur",
+        "use": "Une tranche par piste : effets, égaliseur, dynamique, et le curseur de volume tout en bas.",
+        "box": [78, 27, 22, 30],
+        "page": 3818,
+        "sketch": "faders"
+      },
+      {
+        "id": "headers",
+        "en": "Track header",
+        "fr": "En-têtes de pistes",
+        "use": "Nom de la piste, cadenas, armement (R), solo (S) et muet (M).",
+        "box": [0, 34, 13, 23],
+        "page": 3821,
+        "sketch": "list"
+      },
+      {
+        "id": "timeline",
+        "en": "Audio Timeline",
+        "fr": "Pistes son",
+        "use": "Tes clips audio, avec leur forme d’onde. Les pistes vidéo n’y sont pas au départ.",
+        "box": [13, 34, 65, 23],
+        "page": 3818,
+        "sketch": "clips"
+      },
+      {
+        "id": "pages",
+        "en": "Page bar",
+        "fr": "Barre des pages",
+        "use": "Un clic change de page. Tu retrouves le même projet et la même timeline sur chacune.",
+        "box": [0, 57, 100, 7],
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "deliver",
+    "section": "montage",
+    "name": "Deliver",
+    "title": "Page Deliver",
+    "keys": "Maj + 8",
+    "page": 4179,
+    "summary": "Tu règles à gauche, tu envoies dans la file à droite, puis tu lances.",
+    "zones": [
+      {
+        "id": "toolbar",
+        "en": "Interface toolbar",
+        "fr": "Barre du haut",
+        "use": "À gauche, Render Settings, Tape et Clips. À droite, Render Queue.",
+        "box": [0, 0, 100, 7],
+        "page": 4179
+      },
+      {
+        "id": "settings",
+        "en": "Render Settings",
+        "fr": "Réglages d’export",
+        "use": "De haut en bas : le préréglage, le nom et le dossier, puis les onglets Video, Audio et File.",
+        "box": [0, 7, 21, 43],
+        "page": 4180,
+        "sketch": "list"
+      },
+      {
+        "id": "viewer",
+        "en": "Viewer",
+        "fr": "Écran de lecture",
+        "use": "Montre l’image telle qu’elle sera exportée.",
+        "box": [21, 7, 58, 23],
+        "page": 4182,
+        "sketch": "frame"
+      },
+      {
+        "id": "queue",
+        "en": "Render Queue",
+        "fr": "File d’attente",
+        "use": "Liste les exports prêts à partir. Vide tant que tu n’as rien ajouté.",
+        "box": [79, 7, 21, 16],
+        "page": 4183,
+        "sketch": "list"
+      },
+      {
+        "id": "start",
+        "en": "Render All",
+        "fr": "Bouton de départ",
+        "use": "Lance l’export, sous la file d’attente. Le manuel l’appelle aussi Start Render.",
+        "box": [79, 23, 21, 7],
+        "page": 4213
+      },
+      {
+        "id": "clips",
+        "en": "Clips",
+        "fr": "Vignettes des plans",
+        "use": "Une image par plan. S’affiche avec le bouton Clips.",
+        "box": [21, 30, 79, 7],
+        "page": 4181
+      },
+      {
+        "id": "timeline",
+        "en": "Timeline",
+        "fr": "Timeline",
+        "use": "Choisis ici ce qui sort : toute la timeline ou une plage entre deux points.",
+        "box": [21, 37, 79, 20],
+        "page": 4181,
+        "sketch": "clips"
+      },
+      {
+        "id": "add",
+        "en": "Add to Render Queue",
+        "fr": "Ajouter à la file",
+        "use": "Tout en bas des réglages. Sans ce clic, rien ne part.",
+        "box": [0, 50, 21, 7],
+        "page": 4212
+      },
+      {
+        "id": "pages",
+        "en": "Page bar",
+        "fr": "Barre des pages",
+        "use": "Un clic change de page. Tu retrouves le même projet et la même timeline sur chacune.",
+        "box": [0, 57, 100, 7],
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "inspector",
+    "section": "montage",
+    "name": "Inspector",
+    "title": "Gros plan : l’Inspector",
+    "page": 942,
+    "summary": "Il s’ouvre avec le bouton Inspector, en haut à droite. Sélectionne d’abord un clip : les onglets inutiles pour lui restent gris.",
+    "zones": [
+      {
+        "id": "video",
+        "en": "Video",
+        "fr": "Image",
+        "use": "Taille, position, recadrage, vitesse et opacité du clip.",
+        "box": [0.0, 0, 16.67, 12],
+        "page": 942,
+        "spot": "en haut, premier onglet"
+      },
+      {
+        "id": "audio",
+        "en": "Audio",
+        "fr": "Son",
+        "use": "Volume du clip et égaliseur.",
+        "box": [16.67, 0, 16.67, 12],
+        "page": 950,
+        "spot": "en haut, deuxième onglet"
+      },
+      {
+        "id": "effects",
+        "en": "Effects",
+        "fr": "Effets",
+        "use": "Les réglages des effets que tu as posés sur le clip.",
+        "box": [33.33, 0, 16.67, 12],
+        "page": 955,
+        "spot": "en haut, troisième onglet"
+      },
+      {
+        "id": "transition",
+        "en": "Transition",
+        "fr": "Transition",
+        "use": "La durée et le style de la transition sélectionnée.",
+        "box": [50.0, 0, 16.67, 12],
+        "page": 956,
+        "spot": "en haut, quatrième onglet"
+      },
+      {
+        "id": "image",
+        "en": "Image",
+        "fr": "Fichier RAW",
+        "use": "Les réglages de développement des fichiers RAW.",
+        "box": [66.67, 0, 16.67, 12],
+        "page": 957,
+        "spot": "en haut, cinquième onglet"
+      },
+      {
+        "id": "file",
+        "en": "File",
+        "fr": "Fiche du fichier",
+        "use": "Le nom, le format et les notes du clip.",
+        "box": [83.33, 0, 16.67, 12],
+        "page": 958,
+        "spot": "en haut, dernier onglet"
+      },
+      {
+        "id": "toggle",
+        "en": "On / Off",
+        "fr": "Interrupteur",
+        "use": "Active ou coupe un groupe de réglages sans perdre les valeurs.",
+        "box": [0, 12, 12, 12],
+        "page": 942,
+        "spot": "à gauche du nom de chaque groupe"
+      },
+      {
+        "id": "transform",
+        "en": "Transform",
+        "fr": "Taille et position",
+        "use": "Zoom, position, rotation et retournement. Double-clique sur le nom d’un groupe pour l’ouvrir.",
+        "box": [12, 12, 52, 12],
+        "page": 942
+      },
+      {
+        "id": "keyframe",
+        "en": "Keyframe",
+        "fr": "Image clé",
+        "use": "Un losange. Clique dessus pour animer le réglage dans le temps.",
+        "box": [64, 12, 18, 12],
+        "page": 942,
+        "spot": "un losange à droite du réglage"
+      },
+      {
+        "id": "reset",
+        "en": "Reset",
+        "fr": "Remise à zéro",
+        "use": "Une flèche qui tourne. Elle rend sa valeur de départ au réglage.",
+        "box": [82, 12, 18, 12],
+        "page": 942,
+        "spot": "tout à droite du réglage"
+      },
+      {
+        "id": "crop",
+        "en": "Cropping",
+        "fr": "Rogner",
+        "use": "Coupe les bords de l’image, avec un flou possible.",
+        "box": [0, 24, 100, 8],
+        "page": 944
+      },
+      {
+        "id": "zoom",
+        "en": "Dynamic Zoom",
+        "fr": "Zoom dynamique",
+        "use": "Un zoom lent entre deux cadres. Il est éteint au départ.",
+        "box": [0, 32, 100, 8],
+        "page": 944
+      },
+      {
+        "id": "composite",
+        "en": "Composite",
+        "fr": "Mélange",
+        "use": "L’opacité et le mode de fusion avec la piste du dessous.",
+        "box": [0, 40, 100, 8],
+        "page": 945
+      },
+      {
+        "id": "speed",
+        "en": "Speed Change",
+        "fr": "Vitesse",
+        "use": "Ralentit, accélère, inverse ou fige le clip.",
+        "box": [0, 48, 100, 8],
+        "page": 945
+      },
+      {
+        "id": "stabilization",
+        "en": "Stabilization",
+        "fr": "Stabilisation",
+        "use": "Calme une image qui tremble.",
+        "box": [0, 56, 100, 8],
+        "page": 946
+      }
+    ]
+  },
+  {
+    "id": "palettes",
+    "section": "etalonnage",
+    "name": "Palettes",
+    "title": "Gros plan : la rangée des palettes",
+    "page": 3107,
+    "summary": "Dans Resolve, ces icônes tiennent sur une seule ligne, au milieu de la page Color. On l’a pliée : le groupe de gauche en premier, celui du centre sur deux lignes, celui de droite en dernier. Passe la souris sur une icône de Resolve pour lire son nom.",
+    "zones": [
+      {
+        "id": "raw",
+        "en": "Camera Raw",
+        "fr": "Fichiers RAW",
+        "use": "Règle le développement des fichiers RAW.",
+        "box": [0.0, 0, 16.67, 16],
+        "page": 3107,
+        "spot": "groupe de gauche, première icône"
+      },
+      {
+        "id": "match",
+        "en": "Color Match",
+        "fr": "Mire de couleur",
+        "use": "Aligne les couleurs d’après une charte filmée.",
+        "box": [16.67, 0, 16.67, 16],
+        "page": 3107,
+        "spot": "groupe de gauche, deuxième icône"
+      },
+      {
+        "id": "primaries",
+        "en": "Primaries",
+        "fr": "Roues primaires",
+        "use": "Lift, Gamma, Gain et Offset : la correction de base.",
+        "box": [33.33, 0, 16.67, 16],
+        "page": 3107,
+        "spot": "groupe de gauche, troisième icône"
+      },
+      {
+        "id": "hdr",
+        "en": "HDR palette",
+        "fr": "Roues HDR",
+        "use": "Des zones de lumière plus fines. Sert aussi en SDR.",
+        "box": [50.0, 0, 16.67, 16],
+        "page": 3107,
+        "spot": "groupe de gauche, quatrième icône"
+      },
+      {
+        "id": "rgb",
+        "en": "RGB Mixer",
+        "fr": "Mélange des canaux",
+        "use": "Dose le rouge, le vert et le bleu l’un dans l’autre.",
+        "box": [66.67, 0, 16.67, 16],
+        "page": 3107,
+        "spot": "groupe de gauche, cinquième icône"
+      },
+      {
+        "id": "motion",
+        "en": "Motion Effects",
+        "fr": "Bruit et flou",
+        "use": "Réduction du bruit et flou de mouvement.",
+        "box": [83.33, 0, 16.67, 16],
+        "page": 3107,
+        "spot": "groupe de gauche, sixième icône"
+      },
+      {
+        "id": "curves",
+        "en": "Curves",
+        "fr": "Courbes",
+        "use": "Contraste sur mesure et courbes de teinte.",
+        "box": [0.0, 16, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, première icône"
+      },
+      {
+        "id": "slice",
+        "en": "ColorSlice",
+        "fr": "Tranches de couleur",
+        "use": "Règle une famille de couleurs à la fois, dont la peau.",
+        "box": [16.67, 16, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, deuxième icône"
+      },
+      {
+        "id": "warper",
+        "en": "Color Warper",
+        "fr": "Grille de couleurs",
+        "use": "Déplace une couleur vers une autre sur une toile.",
+        "box": [33.33, 16, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, troisième icône"
+      },
+      {
+        "id": "qualifier",
+        "en": "Qualifier",
+        "fr": "Sélection par couleur",
+        "use": "Isole une zone par sa teinte, sa saturation ou sa lumière.",
+        "box": [50.0, 16, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, quatrième icône"
+      },
+      {
+        "id": "window",
+        "en": "Window",
+        "fr": "Fenêtres",
+        "use": "Isole une zone avec une forme : cercle, polygone, dégradé.",
+        "box": [66.67, 16, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, cinquième icône"
+      },
+      {
+        "id": "tracker",
+        "en": "Tracker",
+        "fr": "Suivi",
+        "use": "Fait suivre un sujet par ta fenêtre.",
+        "box": [83.33, 16, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, sixième icône"
+      },
+      {
+        "id": "mask",
+        "en": "Magic Mask",
+        "fr": "Masque automatique",
+        "use": "Détoure une personne ou un objet. Réservé à Studio.",
+        "box": [0.0, 32, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, septième icône"
+      },
+      {
+        "id": "blur",
+        "en": "Blur",
+        "fr": "Flou et netteté",
+        "use": "Adoucit ou renforce les détails.",
+        "box": [16.67, 32, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, huitième icône"
+      },
+      {
+        "id": "key",
+        "en": "Key",
+        "fr": "Force du nœud",
+        "use": "Dose l’effet du nœud et de son masque.",
+        "box": [33.33, 32, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, neuvième icône"
+      },
+      {
+        "id": "sizing",
+        "en": "Sizing",
+        "fr": "Cadrage",
+        "use": "Zoom, position et rotation du plan.",
+        "box": [50.0, 32, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, dixième icône"
+      },
+      {
+        "id": "stereo",
+        "en": "Stereoscopic 3D",
+        "fr": "Images 3D",
+        "use": "Ne sert que pour des images en relief.",
+        "box": [66.67, 32, 16.67, 16],
+        "page": 3108,
+        "spot": "groupe du centre, onzième icône"
+      },
+      {
+        "id": "keyframes",
+        "en": "Keyframes",
+        "fr": "Images clés",
+        "use": "Anime un réglage de couleur dans le temps.",
+        "box": [0.0, 48, 16.67, 16],
+        "page": 3109,
+        "spot": "groupe de droite, première icône"
+      },
+      {
+        "id": "scopes",
+        "en": "Scopes",
+        "fr": "Outils de mesure",
+        "use": "Affiche la forme d’onde, la parade, le vecteurscope ou l’histogramme.",
+        "box": [16.67, 48, 16.67, 16],
+        "page": 3109,
+        "keys": "Cmd + Maj + W",
+        "spot": "groupe de droite, deuxième icône"
+      },
+      {
+        "id": "info",
+        "en": "Information",
+        "fr": "Infos du plan",
+        "use": "Décrit le plan et l’état de la machine.",
+        "box": [33.33, 48, 16.67, 16],
+        "page": 3109,
+        "spot": "groupe de droite, troisième icône"
+      }
+    ]
+  }
+]

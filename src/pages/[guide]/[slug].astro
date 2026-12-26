@@ -7,6 +7,7 @@ import RouteBar from "../../components/chapter/RouteBar.astro";
 import RouteEnd from "../../components/chapter/RouteEnd.astro";
 import Timeline from "../../components/chapter/Timeline.astro";
 import LabEmbed from "../../components/lab/LabEmbed.astro";
+import ScreenGuide from "../../components/screen/ScreenGuide.astro";
 import LinkGroups from "../../components/site/LinkGroups.astro";
 import SourceList from "../../components/SourceList.astro";
 import { guides } from "../../config/navigation";
@@ -72,7 +73,13 @@ const workshops = (await listWorkshops())
         <div class="part-text">
           {index > 0 && <h2>{title}</h2>}
           {blocks.map((block) =>
-            "lab" in block ? <LabEmbed id={block.lab} /> : <Fragment set:html={block.html} />,
+            "lab" in block ? (
+              <LabEmbed id={block.lab} />
+            ) : "screen" in block ? (
+              <ScreenGuide {...block.screen} />
+            ) : (
+              <Fragment set:html={block.html} />
+            ),
           )}
         </div>
         <MarginNotes notes={notes} />

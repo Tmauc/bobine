@@ -1,4 +1,6 @@
 import { isLabTool, labPath } from "../../config/navigation";
+import { MAP_MARKER, mapMarker } from "../screen/maps";
+import { describeZones } from "../screen/place";
 import { absolute, markdownPath, markdownTwin } from "./urls";
 
 export interface Doc {
@@ -40,7 +42,14 @@ export function renderDoc(doc: Doc) {
   return `---\n${head.join("\n")}\n---\n\n# ${doc.title}\n\n${doc.body.trim()}\n`;
 }
 
-/** Site-only syntax (diagrams, lab markers, relative links) turned into plain Markdown. */
+/** A screen map becomes the list of its zones, each with its position in words. */
+function plainMap(marker: string) {
+  const view = mapMarker(marker);
+  if (!view) throw Error("Invalid map marker: " + marker);
+  return `Où regarder, ${view.map.title} de Resolve 21 (disposition habituelle) :\n\n${describeZones(view)}`;
+}
+
+/** Site-only syntax (diagrams, lab and map markers, relative links) turned into plain Markdown. */
 export function plainMarkdown(body: string) {
   return body
     .replace(/!\[([^\]]*)\]\(diagram:[\w-]+\)/g, "> Schéma, visible sur la page web : $1")
@@ -50,6 +59,7 @@ export function plainMarkdown(body: string) {
         "Module interactif, à ouvrir dans un navigateur : " +
         absolute(isLabTool(id) ? labPath(id) : "/labo"),
     )
+    .replace(MAP_MARKER, plainMap)
     .replace(/\]\((\/[^)#\s]*)(#[^)\s]*)?\)/g, (_, path: string, hash = "") => {
       return `](${absolute(markdownTwin(path) ?? path)}${String(hash)})`;
     });

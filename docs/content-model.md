@@ -23,6 +23,8 @@ Commence par préciser ton intention. [Jack 0:00](https://youtu.be/pttknI7MowU?t
 
 Dossiers montage (editing) et etalonnage (grading). Niveau de 1 à 3. Une barre oblique inverse s’affiche telle quelle : elle n’échappe aucun signe. Un module s’insère seul sur sa ligne avec `::lab{id="nom-du-module"}`.
 
+Un plan de Resolve s’insère de la même façon, avec `::map{page="color" zones="scopes,nodes"}`. Seules les zones citées sont mises en lumière. Les identifiants des plans et des zones sont dans `src/data/screen-maps.json`. Chaque zone y donne son nom anglais, son nom français, son usage, sa page du manuel et sa boîte (x, y, largeur, hauteur) sur une grille de 100 sur 64. Ces plans sont dessinés par nous : jamais de capture, d’icône ni de couleur du logiciel.
+
 ## effects/sound-bridge.json
 
 Difficulté et importance vont de 1 à 3. Les références des deux tableaux utilisent le même format, en secondes. Indique null pour les informations absentes. Une recette peut être tutorial, reconstructed ou verified. Le champ demo est facultatif. related contient les identifiants des fiches de la même collection.
@@ -142,7 +144,7 @@ Une fonction de Resolve par fichier. availability vaut studio, free ou unknown. 
 
 ## troubleshooting/orange-faces.json
 
-Un problème de la page /depannage, dit comme le dirait le lecteur. slug est l’ancre dans la page. order est unique. words sert à la recherche seulement. Écris les noms de menus _entre astérisques_. chapter vaut "editing/ordre" ou "grading/ordre", pages liste les pages du manuel.
+Un problème de la page /depannage, dit comme le dirait le lecteur. slug est l’ancre dans la page. order est unique. words sert à la recherche seulement. Écris les noms de menus _entre astérisques_. chapter vaut "editing/ordre" ou "grading/ordre", pages liste les pages du manuel. map est facultatif et montre un plan : `{ "page": "edit", "zones": ["headers"] }`.
 
 ```json
 {

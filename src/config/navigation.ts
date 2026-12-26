@@ -8,6 +8,7 @@ export const sections = {
   agents: "Agents",
 };
 export const references = {
+  ecran: "Se repérer dans Resolve",
   depannage: "Dépannage",
   "gratuit-ou-studio": "Gratuit ou Studio",
   glossaire: "Glossaire",

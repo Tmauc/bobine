@@ -29,6 +29,7 @@ export function indexDocs(library: Library, entries: Doc[]): Doc[] {
     link("Guide montage", "/montage"),
     link("Guide étalonnage", "/etalonnage"),
     link("Dépannage", "/depannage"),
+    link("Se repérer dans Resolve", "/ecran"),
     link("Ateliers", "/ateliers"),
     link("Effets", "/effets"),
     link("Glossaire", "/glossaire"),

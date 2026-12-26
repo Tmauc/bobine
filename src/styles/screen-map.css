@@ -1,0 +1,165 @@
+/* Our own plans of the software: flat blocks, numbers, and the names to look for. */
+.screen-guide,
+.screen-stage {
+  container-type: inline-size;
+}
+.screen-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--well);
+  font-family: var(--text);
+}
+.map-zone {
+  color: var(--ink);
+}
+.map-zone > g > rect {
+  fill: var(--surface);
+  stroke: var(--well);
+  stroke-width: 5;
+}
+.map-zone > g > path {
+  fill: currentColor;
+  opacity: 0.07;
+}
+.map-zone text {
+  fill: currentColor;
+  font-size: 20px;
+}
+.map-zone .map-name {
+  font-size: 22px;
+  font-weight: 650;
+}
+.map-zone .map-french {
+  font-size: 20px;
+  font-weight: 400;
+}
+.map-zone .map-number {
+  fill: var(--section);
+  font-size: 24px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.map-page > rect {
+  fill: none;
+}
+.map-page text {
+  text-anchor: middle;
+  fill: var(--muted);
+}
+.map-page-on text {
+  fill: var(--ink);
+  font-weight: 700;
+}
+
+.map-zone .map-spoken {
+  font-size: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Lit zones: every zone of a full plan is readable, only the chosen one takes the flat. */
+.screen-map-links .map-zone > g > rect {
+  fill: var(--raised);
+}
+.screen-map:not(.screen-map-links) [data-lit],
+.map-zone:is([data-on], [data-found], :hover) {
+  color: var(--on-flat);
+}
+.screen-map:not(.screen-map-links) [data-lit] > g > rect,
+.screen-map-links .map-zone:is([data-on], [data-found], :hover) > g > rect {
+  fill: var(--section);
+}
+.screen-map:not(.screen-map-links) [data-lit] > g > path,
+.map-zone:is([data-on], [data-found], :hover) > g > path {
+  opacity: 0.2;
+}
+.screen-map:not(.screen-map-links) [data-lit] :is(.map-number, .map-page text),
+.map-zone:is([data-on], [data-found], :hover) :is(.map-number, .map-page text) {
+  fill: currentColor;
+}
+@container (min-width: 40rem) {
+  .map-page-on > rect {
+    fill: var(--on-flat);
+  }
+  .screen-map .map-zone:is([data-lit], [data-on], [data-found], :hover) .map-page-on text {
+    fill: var(--ink);
+  }
+}
+.map-zone:focus-visible {
+  outline: none;
+}
+.map-zone:focus-visible > g > rect {
+  stroke: var(--ink);
+  stroke-width: 8;
+}
+
+.screen-guide {
+  margin-block: 2.5em;
+}
+.site .screen-guide figcaption {
+  margin-top: var(--sp-4);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.site .zone-list {
+  display: grid;
+  gap: var(--sp-4);
+  max-width: none;
+  margin: var(--sp-4) 0 0;
+  padding: 0;
+  font-size: var(--fs-body);
+  line-height: 1.45;
+  list-style: none;
+}
+.site .zone-list li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0 var(--sp-2);
+  margin: 0;
+  padding: 0;
+}
+.zone-list b {
+  grid-row: span 3;
+  color: var(--section);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.site .zone-list p {
+  grid-column: 2;
+  margin: 0;
+  font-weight: 400;
+}
+.site .zone-list p:first-of-type {
+  font-weight: 650;
+}
+.zone-list p:first-of-type span {
+  margin-left: 0.4em;
+  color: var(--muted);
+  font-weight: 400;
+}
+.site .zone-list .zone-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--sp-4);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+/* Too small for names: large numbers, and the list right below says the rest. */
+@container (max-width: 40rem) {
+  .map-zone .map-name {
+    display: none;
+  }
+  .map-zone .map-number {
+    font-size: 44px;
+    transform: translateY(20px);
+  }
+  .map-page:not(.map-page-on) {
+    display: none;
+  }
+  .map-zone .map-page-on text {
+    font-size: 40px;
+    transform: translateY(8px);
+  }
+}

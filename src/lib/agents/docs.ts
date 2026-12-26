@@ -4,6 +4,7 @@ import { creatorDocs, termDocs } from "./docs-entries";
 import { featuresDoc } from "./docs-features";
 import { indexDocs } from "./docs-indexes";
 import { agentsDoc } from "./guide";
+import { screenDoc } from "./docs-screen";
 import type { Library } from "./library";
 import type { Doc } from "./markdown";
 import { troubleshootingDoc } from "./docs-troubleshooting";
@@ -18,6 +19,6 @@ export function buildDocs(library: Library): Doc[] {
     ...termDocs(library),
     ...creatorDocs(library),
   ];
-  const pages = [agentsDoc(), featuresDoc(library), troubleshootingDoc(library)];
+  const pages = [agentsDoc(), featuresDoc(library), troubleshootingDoc(library), screenDoc()];
   return [...indexDocs(library, entries), ...pages, ...entries];
 }

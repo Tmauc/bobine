@@ -1,0 +1,15 @@
+---
+import { MAP_NOTICE, type MapView } from "../../lib/screen/maps";
+import ScreenMap from "./ScreenMap.astro";
+import ZoneList from "./ZoneList.astro";
+type Props = MapView;
+const { map, zones } = Astro.props;
+---
+
+<figure class="screen-guide">
+  <ScreenMap map={map} zones={zones} />
+  <ZoneList map={map} zones={zones} />
+  <figcaption>
+    {MAP_NOTICE} <a href={"/ecran#" + map.id}>{map.title}, toutes les zones</a>
+  </figcaption>
+</figure>

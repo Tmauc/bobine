@@ -5,6 +5,7 @@ import { marked } from "marked";
 import { schemas } from "../src/lib/content/schemas.ts";
 import { credits } from "../src/data/credits.ts";
 import { chapterSection, rootPages } from "../src/config/navigation.ts";
+import { mapMarker, mapView } from "../src/lib/screen/maps.ts";
 import { trackRank } from "../src/lib/content/tracks.ts";
 
 const routes = new Set(["/", ...rootPages]);
@@ -65,6 +66,7 @@ function lookup(url) {
 }
 for (const { file, body } of chapters) {
   assert(!/<(?:iframe|video|audio|img|script|source|object|embed)\b/i.test(body), file);
+  for (const [line] of body.matchAll(/^.*::map.*$/gm)) assert(mapMarker(line), file + " " + line);
   marked.walkTokens(marked.lexer(body), (token) => {
     if (token.type === "image") {
       const name = /^diagram:([\w-]+)$/.exec(token.href)?.[1];
@@ -82,6 +84,7 @@ for (const [id, item] of indexes.troubleshooting) {
   insert(anchors, item.slug);
   insert(problemOrders, item.order);
   assert(keys.has(item.chapter), "Unknown chapter: " + id);
+  if (item.map) mapView(item.map.page, item.map.zones);
   for (const [, href] of JSON.stringify(item).matchAll(/\]\(([^)]+)\)/g))
     assert(routes.has(href), "Unknown link: " + id + " " + href);
 }

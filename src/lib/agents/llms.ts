@@ -28,6 +28,9 @@ export function llmsIndex() {
     section("Réparer un problème", [
       `- ${link("Dépannage", "/depannage")}: 30 symptômes, une cause et un geste chacun`,
     ]),
+    section("Trouver un bouton ou un panneau", [
+      `- ${link("Se repérer dans Resolve", "/ecran")}: position et rôle des zones de chaque page du logiciel`,
+    ]),
     section("Pratiquer", [
       `- ${link("Ateliers", "/ateliers")}: projets avec fichiers libres, étapes et critères`,
     ]),

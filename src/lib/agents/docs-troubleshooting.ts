@@ -1,6 +1,13 @@
 import { chapterSection } from "../../config/navigation";
 import type { Library } from "./library";
+import { mapView } from "../screen/maps";
+import { place } from "../screen/place";
 import { link, plainMarkdown, type Doc } from "./markdown";
+
+function whereToLook(page: string, ids: string[]) {
+  const { map, zones } = mapView(page, ids);
+  return `${map.title}, ${zones.map((zone) => `${zone.en} (${place(zone)})`).join(", ")}`;
+}
 
 export function troubleshootingDoc({ troubleshooting, chapters }: Library): Doc {
   const byKey = new Map(chapters.map((item) => [`${item.guide}/${String(item.order)}`, item]));
@@ -12,6 +19,7 @@ export function troubleshootingDoc({ troubleshooting, chapters }: Library): Doc 
       `## ${item.problem}`,
       `- Cause la plus probable : ${item.cause}`,
       `- Le geste : ${item.action}`,
+      ...(item.map ? [`- Où regarder : ${whereToLook(item.map.page, item.map.zones)}`] : []),
       `- Pour vérifier : ${item.check}`,
       `- Sinon : ${item.next}`,
       `- Chapitre : ${link(chapter.title, path)}`,

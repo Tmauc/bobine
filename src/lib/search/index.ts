@@ -4,6 +4,7 @@ import hints from "../../data/search-hints.json" with { type: "json" };
 import { listChapters } from "../content/guides";
 import { listProblems } from "../content/troubleshooting";
 import { listWorkshops } from "../content/workshops";
+import { screenMaps } from "../screen/maps";
 import { listRoutes } from "../path/routes";
 import type { SearchEntry } from "./match";
 
@@ -90,6 +91,15 @@ async function pageEntries(): Promise<SearchEntry[]> {
     more: words,
     href,
   }));
+  const screens = screenMaps.map((map) => ({
+    section: "ecran",
+    kind: "Se repérer",
+    title: map.title,
+    text: map.summary,
+    more: map.zones.map(({ en, fr }) => `${en}, ${fr}`).join(". "),
+    href: "/ecran#" + map.id,
+    boost: 0.6,
+  }));
   const studio = {
     section: "gratuit-ou-studio",
     kind: "Page",
@@ -97,7 +107,7 @@ async function pageEntries(): Promise<SearchEntry[]> {
     text: "Ai-je besoin de DaVinci Resolve Studio, la version payante ?",
     href: "/gratuit-ou-studio",
   };
-  return [...routes, ...workshops, ...tools, ...problems, studio];
+  return [...routes, ...workshops, ...tools, ...problems, ...screens, studio];
 }
 
 /** Everything the site search looks into. */

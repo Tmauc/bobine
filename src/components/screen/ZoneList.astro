@@ -1,0 +1,26 @@
+---
+import { shortcut, type MapView } from "../../lib/screen/maps";
+import { typeset } from "../../lib/content/typeset";
+interface Props extends MapView {
+  links?: boolean;
+}
+const { map, zones, links = false } = Astro.props;
+const id = (zone: string) => `${map.id}-${zone}`;
+---
+
+<ul class="zone-list">
+  {zones.map((zone) => (
+    <li id={links ? id(zone.id) : undefined}>
+      <b>{map.zones.indexOf(zone) + 1}</b>
+      <p>
+        {links ? <a href={"#" + id(zone.id)}>{zone.en}</a> : <strong>{zone.en}</strong>}{" "}
+        <span>{zone.fr}</span>
+      </p>
+      <p>{typeset(zone.use)}</p>
+      <p class="zone-facts">
+        {zone.keys && <span>{shortcut(zone.keys)}</span>}
+        <span>Manuel, p. {zone.page}</span>
+      </p>
+    </li>
+  ))}
+</ul>

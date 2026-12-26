@@ -63,6 +63,8 @@ export const schemas = {
     chapter: z.string().regex(/^(editing|grading)\/\d+$/),
     /** Pages of the Resolve 21 reference manual. */
     pages: z.array(z.int().positive()),
+    /** Where to look: zones of one screen map. */
+    map: z.strictObject({ page: slug, zones: z.array(slug).min(1) }).optional(),
   }),
   glossary: z.strictObject({
     slug,

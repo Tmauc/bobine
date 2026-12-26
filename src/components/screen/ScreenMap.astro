@@ -1,0 +1,67 @@
+---
+import { layLabel } from "../../lib/screen/label";
+import { PAGE_NAMES, type MapView } from "../../lib/screen/maps";
+import { place } from "../../lib/screen/place";
+import { sketch } from "../../lib/screen/sketch";
+import "../../styles/screen-map.css";
+interface Props extends MapView {
+  /** Every zone is then a link to its entry in the list of the page. */
+  links?: boolean;
+}
+const { map, zones, links = false } = Astro.props;
+const Zone = links ? "a" : "g";
+const all = map.zones.map((zone, index) => ({
+  ...zone,
+  ...layLabel(zone),
+  number: index + 1,
+  lit: zones.includes(zone),
+}));
+const title = links
+  ? `${map.title}, schéma cliquable`
+  : `${map.title}, schéma. ${zones.map((zone) => `${zone.en} : ${place(zone)}`).join(". ")}.`;
+---
+
+<svg
+  class:list={["screen-map", links && "screen-map-links"]}
+  viewBox="0 0 1000 640"
+  role={links ? "group" : "img"}
+  aria-label={title}
+>
+  {all.map(({ id, en, fr, x, y, w, h, lit, lines, rest, number, sketch: kind, ...zone }) => (
+    <Zone
+      class="map-zone"
+      data-lit={lit ? "" : undefined}
+      {...(links && {
+        href: `#${map.id}-${id}`,
+        "data-place": `Zone ${number}, ${place({ id, ...zone })}`,
+      })}
+    >
+      {/* Drawn texts change with the width: the link is named by this one alone. */}
+      {links && <text class="map-spoken" x={x + 14} y={y + 20}>{`${number}. ${en}, ${fr}`}</text>}
+      <g aria-hidden="true">
+        <rect x={x} y={y} width={w} height={h} />
+        {id !== "pages" && <path d={sketch(kind, rest)} />}
+        {lit && (
+          <text class="map-number" x={x + 14} y={y + 31}>
+            {number}
+          </text>
+        )}
+        {id === "pages"
+          ? PAGE_NAMES.map((name, index) => (
+              <g class:list={["map-page", name === map.name && "map-page-on"]}>
+                <rect x={150 + index * 90} y={y + 10} width="88" height="50" />
+                <text x={194 + index * 90} y={y + 42}>
+                  {name}
+                </text>
+              </g>
+            ))
+          : lit &&
+            lines.map((line) => (
+              <text class:list={["map-name", !line.main && "map-french"]} x={line.x} y={line.y}>
+                {line.text}
+              </text>
+            ))}
+      </g>
+    </Zone>
+  ))}
+</svg>

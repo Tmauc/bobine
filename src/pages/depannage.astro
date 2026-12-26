@@ -1,7 +1,9 @@
 ---
+import ScreenGuide from "../components/screen/ScreenGuide.astro";
 import PageBand from "../components/site/PageBand.astro";
 import Layout from "../layouts/Layout.astro";
 import { listProblems } from "../lib/content/troubleshooting";
+import { mapView } from "../lib/screen/maps";
 import "../styles/troubleshooting.css";
 export const prerender = true;
 const groups = Map.groupBy(await listProblems(), ({ group }) => group);
@@ -25,7 +27,7 @@ const groups = Map.groupBy(await listProblems(), ({ group }) => group);
       <section aria-label={group}>
         <h2>{group}</h2>
         <div>
-          {problems.map(({ slug, problem, cause, action, check, next, chapter, pages }) => (
+          {problems.map(({ slug, problem, cause, action, check, next, chapter, pages, map }) => (
             <details>
               <summary>
                 <h3>{problem}</h3>
@@ -37,7 +39,14 @@ const groups = Map.groupBy(await listProblems(), ({ group }) => group);
                 </div>
                 <div class="trouble-action">
                   <dt>Le geste</dt>
-                  <dd set:html={action} />
+                  <dd>
+                    <p set:html={action} />
+                    {map && (
+                      <div data-section={mapView(map.page, map.zones).map.section}>
+                        <ScreenGuide {...mapView(map.page, map.zones)} />
+                      </div>
+                    )}
+                  </dd>
                 </div>
                 <div>
                   <dt>Pour vérifier</dt>

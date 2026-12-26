@@ -35,7 +35,7 @@
     "text": "Lire l’exposition sur les scopes",
     "href": "/etalonnage/lire-les-scopes"
   },
-  "film-grain": { "text": "Un scan de grain posé en incrustation", "href": "/etalonnage/texture" },
+  "film-grain": { "text": "Une vidéo de grain posée par-dessus", "href": "/etalonnage/halation-et-grain" },
   "film-look-creator": {
     "text": "Courbes et LUT fournies avec Resolve",
     "href": "/etalonnage/construire-un-look"

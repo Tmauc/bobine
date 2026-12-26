@@ -1,4 +1,5 @@
 import { chapterSection, guides } from "../../config/navigation";
+import { introducePeople } from "../content/mentions";
 import type { Library } from "./library";
 import { outsideLinks, plainMarkdown, type Doc } from "./markdown";
 
@@ -20,7 +21,7 @@ export function chapterDocs({ chapters }: Library): Doc[] {
         chapter.track,
         ...Array.from(chapter.body.matchAll(/^## (.+)$/gm), (match) => match[1] ?? ""),
       ],
-      body: plainMarkdown(chapter.body),
+      body: plainMarkdown(introducePeople(chapter.body)),
     };
   });
 }

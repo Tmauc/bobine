@@ -1,6 +1,7 @@
 import { Marked, type Token } from "marked";
 import type { LabToolId } from "../../config/navigation";
 import { createChapterParser, labMarker } from "./markdown";
+import { introducePeople } from "./mentions";
 import { mapMarker, type MapView } from "../screen/maps";
 import { getSources, type Reference } from "./sources";
 import { typeset } from "./typeset";
@@ -68,7 +69,7 @@ export async function renderChapter(body: string) {
     return reference;
   });
   // Authors write a backslash to show the key: doubled, Markdown no longer reads it as an escape.
-  const source = typeset(body).replaceAll("\\", "\\\\");
+  const source = typeset(introducePeople(body)).replaceAll("\\", "\\\\");
   const parts = split(new Marked().lexer(source)).map(({ id, title, tokens }) => {
     cited = [];
     const blocks = toBlocks(tokens, parse);

@@ -35,7 +35,7 @@ Chloé insiste pour maîtriser d'abord les corrections primaires [Chloé 15:40](
 
 ## Ton œil s'adapte et te trompe
 
-Ton cerveau rééquilibre en permanence ce que tu regardes. C'est l'adaptation chromatique (*chromatic adaptation*) : au bout de vingt minutes sur une image trop jaune, elle te paraît neutre. La perception dépend aussi du voisinage, un phénomène appelé relativité des couleurs (*color relativity*).
+Ton cerveau rééquilibre en permanence ce que tu regardes. C'est l'adaptation chromatique (*chromatic adaptation*) : au bout d'un moment sur une image trop jaune, elle te paraît plus neutre. La perception dépend aussi du voisinage, un phénomène appelé relativité des couleurs (*color relativity*).
 
 ![Relativité : le voisinage change ce que ton œil croit voir](diagram:relativity)
 
@@ -44,7 +44,7 @@ Chloé le montre en caméra : sa main paraît sombre et peu contrastée devant u
 Pour garder un regard frais :
 1. Fais une pause de 5 à 10 minutes toutes les deux heures pour reposer et « recalibrer » tes yeux. Chloé conseille cette règle même si elle reconnaît peiner à la tenir sur des sessions publicitaires de quinze jours. [Chloé 63:20](https://youtu.be/ITwIkrQQC7c?t=3800)
 2. Quitte régulièrement la couleur en affichant un plan neutre ou une référence connue.
-3. Utilise le raccourci de comparaison avant/après dans DaVinci Resolve plutôt que d'annuler tes réglages.
+3. Pour comparer avant/après, coupe tout l'étalonnage avec `Shift+D` plutôt que d'annuler tes réglages. [Manuel Resolve 21, p. 621](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 4. En cas de doute sur une scène longue, reviens le lendemain avant l'export final.
 
 ## Travailler avec des références

@@ -3,6 +3,7 @@
   "term": "Heure bleue",
   "termEn": "Blue hour",
   "definition": "Moment juste avant le lever ou juste après le coucher du soleil, quand le ciel reste bleu profond sans soleil direct. Les enseignes et les fenêtres éclairées ressortent nettement sur le ciel. Pratique pour des plans urbains de nuit qui gardent du détail en haut de l'image.",
+  "example": "Vingt minutes après le coucher du soleil, les vitrines ressortent sur un ciel encore bleu.",
   "related": ["golden-hour", "color-temperature"],
   "sources": []
 }

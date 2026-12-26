@@ -3,6 +3,7 @@
   "term": "Diaphragme",
   "termEn": "Aperture",
   "definition": "Ouverture réglable de l'objectif qui laisse passer plus ou moins de lumière. Elle se note en nombre f : f/1.8 est une grande ouverture, lumineuse, avec peu de profondeur de champ. f/11 est une petite ouverture, plus sombre, où presque tout est net.",
+  "example": "Passe de f/4 à f/2 : le visage reste net et les lampes du fond deviennent des disques flous.",
   "related": ["stop", "depth-of-field", "nd-filter"],
   "sources": []
 }

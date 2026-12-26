@@ -3,6 +3,7 @@
   "term": "Profondeur de bits",
   "termEn": "Bit depth",
   "definition": "Nombre de niveaux disponibles par canal de couleur : 256 en 8 bits, 1024 en 10 bits, 4096 en 12 bits. Plus il y en a, mieux l'image supporte un étalonnage poussé sans faire apparaître de marches dans les dégradés.",
+  "example": "Le même ciel tient un gros étalonnage en 10 bits et se casse en bandes en 8 bits.",
   "related": ["banding", "log-profile", "chroma-subsampling"],
   "sources": []
 }

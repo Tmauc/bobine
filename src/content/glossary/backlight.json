@@ -3,6 +3,7 @@
   "term": "Contre-jour",
   "termEn": "Backlight",
   "definition": "Situation où la source principale de lumière se trouve derrière le sujet, face à la caméra. Le sujet se détache avec un liseré lumineux, ou devient une silhouette si on expose pour le ciel. Pour garder un visage lisible, on ajoute du débouchage ou on expose pour la peau.",
+  "example": "Ton amie devant le coucher de soleil : ses cheveux s'allument, son visage s'assombrit.",
   "related": ["rim-light", "fill-light", "dynamic-range"],
   "sources": []
 }

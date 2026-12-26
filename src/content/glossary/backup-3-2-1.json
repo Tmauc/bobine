@@ -3,6 +3,7 @@
   "term": "Règle 3-2-1",
   "termEn": "3-2-1 backup rule",
   "definition": "Principe de sauvegarde : trois copies des données, sur deux supports différents, dont une conservée dans un autre lieu. Sur un tournage, on ne formate une carte qu'après avoir vérifié que plusieurs fichiers copiés s'ouvrent correctement.",
+  "example": "Les rushs sur ton ordinateur, sur un disque externe, et sur un second disque chez un proche.",
   "related": ["rushes", "project-backup"],
   "sources": []
 }

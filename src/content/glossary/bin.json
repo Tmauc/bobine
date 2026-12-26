@@ -3,6 +3,7 @@
   "term": "Chutier",
   "termEn": "Bin",
   "definition": "Dossier du logiciel de montage qui range les médias : rushs par jour, sons, musiques, graphismes. Importer des dossiers déjà nommés recrée la même organisation. Dans Resolve, les chutiers se trouvent dans le Media Pool.",
+  "example": "Un chutier « Interview », un « Atelier » et un « Musiques » avant de poser le premier clip.",
   "related": ["media-pool", "smart-bin", "culling"],
   "sources": []
 }

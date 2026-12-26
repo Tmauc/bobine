@@ -3,6 +3,7 @@
   "term": "Ambiance",
   "termEn": "Ambience, atmos",
   "definition": "Son général d'un lieu : vent, circulation, foule, ronronnement d'une pièce. Posée sous une scène, elle installe l'espace et lie les plans entre eux. On la remarque rarement quand elle est là, mais son absence rend le montage artificiel.",
+  "example": "Sous une scène de café, tu laisses courir le brouhaha d'un bout à l'autre.",
   "related": ["room-tone", "foley", "sound-bridge"],
   "sources": []
 }

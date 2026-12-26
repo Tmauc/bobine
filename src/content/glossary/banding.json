@@ -3,6 +3,7 @@
   "term": "Effet d'escalier",
   "termEn": "Banding",
   "definition": "Marches visibles dans un dégradé qui devrait être continu, comme un ciel ou un mur éclairé. Il apparaît quand un fichier n'a pas assez de niveaux, souvent en 8 bits compressé, ou après un étalonnage trop poussé. Un léger grain aide parfois à le masquer.",
+  "example": "Un ciel de soir très étalonné montre des bandes au lieu d'un dégradé lisse.",
   "related": ["bit-depth", "film-grain", "curves"],
   "sources": []
 }

@@ -3,6 +3,7 @@
   "term": "Mode de fusion",
   "termEn": "Blend mode, composite mode",
   "definition": "Règle de calcul qui décide comment une image se mélange à celle du dessous : Overlay, Screen, Multiply, Difference. Dans Resolve, il se règle sur un clip de la timeline ou dans un mélangeur de calques. Il sert pour le grain, les fuites de lumière, les doubles expositions ou un contraste plus dense.",
+  "example": "Une fuite de lumière sur fond noir passée en Screen : le noir disparaît, la lumière reste.",
   "related": ["layer-mixer", "film-grain", "alpha-channel"],
   "sources": []
 }

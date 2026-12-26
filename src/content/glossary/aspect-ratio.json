@@ -3,6 +3,7 @@
   "term": "Format d'image",
   "termEn": "Aspect ratio",
   "definition": "Rapport entre la largeur et la hauteur de l'image : 16:9 pour la télévision et YouTube, 9:16 pour le vertical, 1:1 pour le carré, 2,39:1 pour le cinéma large. Changer de format en cours de vidéo est un procédé narratif fort, à utiliser avec intention.",
+  "example": "Une interview en 16:9 devient un Short en 9:16 : tu recadres chaque plan sur le visage.",
   "related": ["letterbox", "vertical-video", "smart-reframe"],
   "sources": []
 }

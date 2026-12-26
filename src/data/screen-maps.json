@@ -71,6 +71,125 @@
     ]
   },
   {
+    "id": "photo",
+    "section": "etalonnage",
+    "name": "Photo",
+    "title": "Page Photo",
+    "page": 591,
+    "summary": "Tu ranges tes photos dans des albums, tu les règles à droite, tu les exportes.",
+    "zones": [
+      {
+        "id": "toolbar",
+        "en": "Interface toolbar",
+        "fr": "Barre du haut",
+        "use": "Les boutons qui ouvrent ou ferment les panneaux : Media Pool, Effects Library, Photo Album, Quick Export, Metadata, Capture et Inspector.",
+        "box": [
+          0,
+          0,
+          100,
+          7
+        ],
+        "page": 591
+      },
+      {
+        "id": "pool",
+        "en": "Media Pool",
+        "fr": "Tes photos",
+        "use": "Uniquement les images fixes du projet et leurs albums. Vidéos, sons et timelines sont cachés.",
+        "box": [
+          0,
+          7,
+          26,
+          19
+        ],
+        "page": 601,
+        "sketch": "grid"
+      },
+      {
+        "id": "effects",
+        "en": "Effects Library",
+        "fr": "Effets",
+        "use": "La bibliothèque des effets. Survole une vignette pour la voir sur la photo, double-clique pour l’appliquer.",
+        "box": [
+          0,
+          26,
+          26,
+          18
+        ],
+        "page": 639,
+        "sketch": "list"
+      },
+      {
+        "id": "viewer",
+        "en": "Viewer",
+        "fr": "La photo",
+        "use": "La photo en grand, seule ou en planche avec Lightbox.",
+        "box": [
+          26,
+          7,
+          48,
+          30
+        ],
+        "page": 615,
+        "sketch": "frame"
+      },
+      {
+        "id": "tools",
+        "en": "Viewer toolbar",
+        "fr": "Outils sous l’image",
+        "use": "Recadrer et transformer à la main, appliquer un look, noter, marquer en favori ou rejeter, changer de version.",
+        "box": [
+          26,
+          37,
+          48,
+          7
+        ],
+        "page": 621
+      },
+      {
+        "id": "inspector",
+        "en": "Inspector",
+        "fr": "Les réglages",
+        "use": "Onglets RAW, Photo, Effects et File, avec l’histogramme. Le réglage de ta photo se fait ici.",
+        "box": [
+          74,
+          7,
+          26,
+          37
+        ],
+        "page": 626,
+        "sketch": "list"
+      },
+      {
+        "id": "album",
+        "en": "Photo Album",
+        "fr": "L’album",
+        "use": "La bande des photos de l’album ouvert. Clic droit : version, LUT, attributs à copier.",
+        "box": [
+          0,
+          44,
+          100,
+          13
+        ],
+        "page": 607,
+        "sketch": "grid"
+      },
+      {
+        "id": "pages",
+        "en": "Page bar",
+        "fr": "Les pages",
+        "use": "Passe d’une page à l’autre. Photo est la deuxième.",
+        "box": [
+          0,
+          57,
+          100,
+          7
+        ],
+        "page": 20
+      }
+    ]
+  },
+  {
     "id": "cut",
     "section": "montage",
     "name": "Cut",

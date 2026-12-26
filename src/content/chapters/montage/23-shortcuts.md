@@ -26,7 +26,7 @@ Le manuel n'imprime que les touches du Mac. Pour Windows, il donne la règle : C
 
 ## Changer de page
 
-Clique sur la page dans la barre du bas. Nous ne donnons pas les raccourcis de page : le manuel 21 parle de Maj + 2 à Maj + 8, soit sept touches, alors que Resolve 21 compte huit pages avec Photo. Il ne dit pas quelle touche ouvre laquelle, et les notes de version, jusqu'à la 21.2.2, n'en disent rien (vérifié le 26 décembre 2026). Les tiens sont écrits dans *Workspace > Switch to Page*, en face de chaque page. [Manuel Resolve 21, p. 20 et 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Clique sur la page dans la barre du bas. Nous ne donnons pas les raccourcis de page : le manuel 21 parle de Maj + 2 à Maj + 8, soit sept touches, alors que Resolve 21 compte huit pages avec [Photo](/etalonnage/la-page-photo). Il ne dit pas quelle touche ouvre laquelle, et les notes de version, jusqu'à la 21.2.2, n'en disent rien (vérifié le 26 décembre 2026). Les tiens sont écrits dans *Workspace > Switch to Page*, en face de chaque page. [Manuel Resolve 21, p. 20 et 21](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## Lire et se déplacer
 

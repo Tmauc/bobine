@@ -102,6 +102,11 @@ test.describe(`${SITE_CONFIG.name} E2E, i18n, security & WCAG 2.2 AA`, () => {
     expect(await rows.count()).toBeLessThan(count);
     await page.getByRole("button", { name: "Réinitialiser" }).click();
     await expect(rows).toHaveCount(count);
+    await page.locator('select[name="studio"]').selectOption("true");
+    expect(await rows.count()).toBeGreaterThan(0);
+    await expect(page.locator('#effects li[data-studio="false"]:visible')).toHaveCount(0);
+    await page.locator('select[name="studio"]').selectOption("false");
+    await expect(page.locator('#effects li[data-studio="true"]:visible')).toHaveCount(0);
   });
 
   test("renders /admin/login with 0 WCAG 2.2 AA violations", async ({ page }) => {

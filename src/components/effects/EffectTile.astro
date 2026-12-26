@@ -12,6 +12,7 @@ const { effect } = Astro.props;
   class="effect-tile"
   data-type={effect.type}
   data-difficulty={effect.difficulty}
+  data-studio={String(effect.studioOnly)}
   data-essential={effect.mustHave}
 >
   <a href={"/effets/" + effect.slug}>

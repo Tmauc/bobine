@@ -24,6 +24,11 @@ const { types, total } = Astro.props;
       <option value="2">Moyen</option>
       <option value="3">Difficile</option>
     </select>
+    <select name="studio" aria-label="Version de Resolve">
+      <option value="">Gratuit et Studio</option>
+      <option value="false">Version gratuite</option>
+      <option value="true">Studio uniquement</option>
+    </select>
     <label class="btn">
       <input type="checkbox" name="essential" value="3" />
       Indispensables

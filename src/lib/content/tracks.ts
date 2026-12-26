@@ -1,6 +1,7 @@
 /** Reading order of each guide, track by track. A chapter's `order` only ranks it inside its track. */
 const TRACKS = {
   editing: [
+    "Démarrer",
     "Tourner",
     "Raconter",
     "Resolve pas à pas",

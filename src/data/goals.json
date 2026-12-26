@@ -12,6 +12,10 @@
     ],
     "steps": [
       {
+        "chapter": "editing/40",
+        "role": "Installer Resolve et sortir un premier fichier, même moche."
+      },
+      {
         "chapter": "editing/4",
         "role": "Les cinq plans à rapporter pour ne pas être coincé au montage."
       },
@@ -49,7 +53,7 @@
       },
       {
         "chapter": "grading/29",
-        "role": "Une couleur propre en vingt minutes."
+        "role": "Trois gestes de couleur pour des plans de téléphone."
       },
       {
         "chapter": "editing/38",

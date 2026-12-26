@@ -12,7 +12,7 @@
 | Bandes noires en vertical                   | Mismatched resolution non réglé                         | Scale full frame with crop                                                                                                             |
 | Gabarit de zone sûre visible à l'export     | Clip resté actif                                        | Le désactiver avec D                                                                                                                   |
 | Préréglage TikTok qui sort en 1920 x 1080   | Use Vertical Resolution décoché                         | Le cocher                                                                                                                              |
-| Comparaison de stills fausse en RCM         | Double gestion possible sur les stills                  | Comparer avec Split View > Selected Clips                                                                                              |
+| Comparaison de stills fausse en RCM         | Double gestion possible sur les stills                  | Comparer avec Split Screen > Selected Clips                                                                                              |
 | Clic aux coupes audio                       | Coupe sans fondu                                        | Fondus de 2 à 5 images                                                                                                                 |
 
 Studio, exemples fréquents : réduction de bruit (Motion Effects), Magic Mask, Film Grain, Voice Isolation, sous-titres automatiques, Smart Reframe, fonctions HDR. Liste sourcée : {{site}}/agents/fonctions-resolve.md

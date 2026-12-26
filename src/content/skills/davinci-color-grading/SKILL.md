@@ -22,7 +22,7 @@ Ordre à garder. Ne saute pas à un look ou à une LUT avant d'avoir fait les é
 
 1. **Gestion des couleurs.** Choisis une seule méthode : RCM, CST en sandwich ou ACES. Jamais deux à la fois. Détail : [references/color-management.md](references/color-management.md).
 2. **Primaires, un nœud dédié.** Exposition, puis contraste, puis balance des blancs, puis saturation.
-3. **Raccord.** Étalonne d'abord un plan de référence, puis aligne les autres (Grab Still, Image Wipe ou Split View > Selected Clips). Plusieurs caméras : [references/matching.md](references/matching.md).
+3. **Raccord.** Étalonne d'abord un plan de référence, puis aligne les autres (Grab Still, Image Wipe ou Split Screen > Selected Clips). Plusieurs caméras : [references/matching.md](references/matching.md).
 4. **Peau**, puis corrections locales seulement si besoin.
 5. **Look**, après la correction.
 6. **Contrôle** en lecture continue, puis sur un second écran.

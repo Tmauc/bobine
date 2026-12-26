@@ -1,19 +1,22 @@
+/* The longest word of all the track titles sets the first column, for every track at once. */
 .guide {
   display: grid;
+  grid-template-columns: min-content minmax(0, 1fr);
   gap: var(--sp-8);
   padding-block: var(--sp-8) var(--sp-9);
 }
 /* Track header on the left, clips on the right, like the edit page. */
 .guide-track {
   display: grid;
-  grid-template-columns: 15.5rem minmax(0, 1fr);
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
 }
 .guide-track-head {
   padding: 0 var(--sp-4) 0 var(--gut);
 }
 .guide-track h2 {
   font-size: var(--fs-h3);
-  font-stretch: 90%;
+  font-stretch: 78%;
   line-height: 1.1;
 }
 .guide-track-head p {

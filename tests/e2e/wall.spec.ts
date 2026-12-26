@@ -20,7 +20,7 @@ test("the wall only keeps the pictures of the demos near the screen", async ({ p
     await page.waitForTimeout(150);
   }
   expect(await painted()).toBeGreaterThan(20);
-  await expect.poll(kept).toBeLessThan(30);
+  await expect.poll(kept).toBeLessThan(60);
   await page.evaluate(() => {
     scrollTo(0, 0);
   });

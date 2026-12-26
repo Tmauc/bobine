@@ -1,4 +1,4 @@
-import { loadClip } from "./clips";
+import { erase, loadClip } from "./clips";
 
 export interface Film {
   readonly frames: readonly CanvasImageSource[];
@@ -100,8 +100,7 @@ export function releaseFilm(name: ShotName) {
     clips.delete(file);
     film.then(
       ({ frames }) => {
-        // Emptying a canvas frees its memory now, the garbage collector may wait for minutes.
-        for (const frame of frames) if (frame instanceof HTMLCanvasElement) frame.width = 0;
+        erase(frames);
       },
       () => undefined,
     );

@@ -42,6 +42,8 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
   /** Aborted when the canvas leaves the screen. */
   let stay: AbortController | undefined;
   let visible = false;
+  /** Clips take seconds to decode again: their last picture stays, a small one on the wall. */
+  let usesClips = false;
   let resting = true;
 
   const clock = createPlayback((position) => {
@@ -69,6 +71,7 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
       canvas.setAttribute("aria-label", loaded.description);
       canvas.dataset.ready = "";
       demo = loaded;
+      usesClips = loaded.media.some((source) => typeof source !== "string");
       clock.setDuration(loaded.duration);
       if (resting) clock.seek(loaded.poster);
       refresh();
@@ -84,11 +87,12 @@ export function mountDemo(canvas: HTMLCanvasElement, id: string, options: MountO
     stay?.abort();
     stay = undefined;
     demo = undefined;
+    if (usesClips) return;
     canvas.width = 0;
     delete canvas.dataset.ready;
   }
 
-  /** Away from the screen, the demo gives back its memory, its own picture included. */
+  /** Away from the screen, the demo gives back its memory, its own picture included when it is quick to repaint. */
   const observer = new IntersectionObserver(
     (entries) => {
       visible = entries.at(-1)?.isIntersecting ?? false;

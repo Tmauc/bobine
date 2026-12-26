@@ -4,6 +4,11 @@ const width = 768;
 const height = 320;
 let queue: Promise<unknown> = Promise.resolve();
 
+/** Emptying a canvas frees its memory now, the garbage collector may wait for minutes. */
+export function erase(frames: readonly (CanvasImageSource | undefined)[]) {
+  for (const frame of frames) if (frame instanceof HTMLCanvasElement) frame.width = 0;
+}
+
 function once(video: HTMLVideoElement, name: "loadeddata" | "seeked") {
   return new Promise<void>((resolve, reject) => {
     // A phone may never load a video, in low power mode for example: the next clips wait behind.
@@ -36,7 +41,12 @@ function capture(video: HTMLVideoElement) {
 }
 
 /** One pass at double speed grabs most frames, far faster than seeking to each of them. */
-function sweep(video: HTMLVideoElement, clip: Clip, frames: (HTMLCanvasElement | undefined)[]) {
+function sweep(
+  video: HTMLVideoElement,
+  clip: Clip,
+  frames: (HTMLCanvasElement | undefined)[],
+  isWanted: () => boolean,
+) {
   return new Promise<void>((resolve) => {
     const finish = () => {
       clearTimeout(timer);
@@ -49,7 +59,7 @@ function sweep(video: HTMLVideoElement, clip: Clip, frames: (HTMLCanvasElement |
       const index = Math.round(position);
       if (index >= 0 && index < frames.length && Math.abs(position - index) < 0.3)
         frames[index] ??= capture(video);
-      if (index >= frames.length - 1) finish();
+      if (index >= frames.length - 1 || !isWanted()) finish();
       else video.requestVideoFrameCallback(grab);
     };
     video.addEventListener("ended", finish, { once: true });
@@ -74,7 +84,11 @@ async function fetchClip(video: HTMLVideoElement, clip: Clip) {
   return URL.createObjectURL(await response.blob());
 }
 
-async function decode(clip: Clip): Promise<Film> {
+async function decode(clip: Clip, isWanted: () => boolean): Promise<Film> {
+  const check = () => {
+    if (!isWanted()) throw new Error(`Nobody waits for ${clip.file} anymore`);
+  };
+  check();
   const video = document.createElement("video");
   video.muted = true;
   video.playsInline = true;
@@ -89,12 +103,17 @@ async function decode(clip: Clip): Promise<Film> {
     await loaded;
     video.pause();
     await seek(video, clip.from);
-    if (typeof video.requestVideoFrameCallback === "function") await sweep(video, clip, frames);
+    if (typeof video.requestVideoFrameCallback === "function")
+      await sweep(video, clip, frames, isWanted);
     for (let index = 0; index < frames.length; index++) {
+      check();
       if (frames[index]) continue;
       await seek(video, clip.from + (index + 0.5) / clip.fps);
       frames[index] = capture(video);
     }
+  } catch (error) {
+    erase(frames);
+    throw error;
   } finally {
     video.removeAttribute("src");
     video.load();
@@ -105,10 +124,7 @@ async function decode(clip: Clip): Promise<Film> {
 
 /** Clips decode one after the other, so a page full of demos never starts ten videos at once. */
 export function loadClip(clip: Clip, isWanted: () => boolean): Promise<Film> {
-  const film = queue.then(() => {
-    if (!isWanted()) throw new Error(`Nobody waits for ${clip.file} anymore`);
-    return decode(clip);
-  });
+  const film = queue.then(() => decode(clip, isWanted));
   queue = film.catch(() => undefined);
   return film;
 }

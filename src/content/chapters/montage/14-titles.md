@@ -10,14 +10,14 @@ level: 3
 updated: "2026-12-26"
 ---
 
-L'habillage (graphics, motion design) comprend titres, sous-titres, cartes, bandeaux et animations. Il doit se lire en une fois.
+L'habillage (graphics, motion design) comprend titres, sous-titres, cartes, bandeaux et animations. Il doit se lire en une fois. Tu vas fixer une petite charte, choisir les éléments utiles et vérifier qu'ils se lisent sur un téléphone.
 
 ## Lisibilité
 
 - **Durée** : assez longtemps pour une lecture lente. Jack prend l'exemple d'une grand-mère. [Jack 4:20](https://youtu.be/S9OYXrZ69rU?t=260) Repère simple : lis le texte deux fois à voix haute.
 - **Contraste** : ombre portée, contour ou fond. Du blanc sur un mur blanc ne se lit pas. [Jack 16:20](https://youtu.be/bI1NNrg6YRI?t=980)
 - **Placement** : jamais sur un visage.
-- **Marges** : laisse de l'air au bord. En vertical, évite le bas et la droite, couverts par les boutons.
+- **Marges** : laisse de l'air au bord. En vertical, évite le bas et la droite, couverts par les boutons : les [marges exactes](/montage/monter-pour-l-ecran-vertical) existent.
 - **Taille** : vérifie sur un téléphone, à bout de bras.
 
 ## Une petite charte
@@ -63,7 +63,7 @@ Tableur, message, trace de course, photo d'archive : de petits éléments renden
 - Arrondis les bords et ajoute une ombre légère pour les intégrer. [Jack 12:00](https://youtu.be/2hgc2-rulco?t=720)
 
 ### Titre derrière un sujet
-Le sujet détouré passe devant le texte. À garder pour un titre important. Recette au chapitre Resolve.
+Le sujet détouré passe devant le texte. À garder pour un titre important. Avec Studio, suis la [recette au Magic Mask](/montage/recettes-davinci-resolve). En gratuit, suis [Fusion sans peur](/montage/fusion-sans-peur).
 
 ## Animer sobrement
 

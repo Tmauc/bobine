@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-Une transition doit dire quelque chose : le temps passe, l'idée continue, l'énergie monte. Sinon, garde la coupe franche.
+Une transition doit dire quelque chose : le temps passe, l'idée continue, l'énergie monte. Sinon, garde la coupe franche. Ce chapitre t'aide à choisir la bonne, à la préparer au tournage et à la fabriquer dans Resolve.
 
 ## Choisir
 
@@ -81,11 +81,10 @@ La vitesse change pendant le plan : lent sur l'important, rapide sur le trajet.
 
 ![Rampe de vitesse : rapide sur le trajet, lent sur le geste](diagram:speed-ramp)
 
-- **Resolve** : commandes de vitesse (*Retime Controls*), ajoute des points de vitesse, puis adoucis la courbe (*Retime Curve*).
-- **Erreur fréquente** : une rampe sur chaque plan.
+La méthode pas à pas est dans [ralentis et rampes propres](/montage/ralentis-et-rampes-propres). Une rampe sur chaque plan lasse vite : garde-la pour un moment.
 
 ### Créer des images manquantes
-Le **flux optique** (optical flow) calcule des images intermédiaires. Il se trompe avec les mains, l'eau et les grillages. **Speed Warp** est plus fin et réservé à Studio, contrairement à ce qu'affirme la vidéo sauvegardée. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7450861749105954053) [Blackmagic, Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio)
+Le **flux optique** (optical flow) calcule des images intermédiaires. Il se trompe avec les mains, l'eau et les grillages. **Speed Warp** va plus loin et demande Studio, même si cette démonstration dit le contraire. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7450861749105954053) [Blackmagic, Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio)
 
 ### Zoom compensé au montage (vertigo)
 Avance vers le sujet en filmant en 4K, puis dézoome en gardant le sujet à la même taille. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7444603907050949910)

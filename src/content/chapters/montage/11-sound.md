@@ -10,7 +10,7 @@ level: 2
 updated: "2026-12-26"
 ---
 
-Pour Jack, la musique est « la moitié du job ». [Jack 1:00](https://youtu.be/YDOmFWMfZ4E?t=60)
+Pour Jack, la musique est « la moitié du job ». [Jack 1:00](https://youtu.be/YDOmFWMfZ4E?t=60) Tu vas construire les couches du son une par une, monter ta musique, puis régler les niveaux pour que la voix passe toujours devant.
 
 ## Les couches du son
 
@@ -82,7 +82,7 @@ Coupe la musique et zoome légèrement : le vide fait rire. [Jack 1:00](https://
 | Pic maximal final | −1 dBTP |
 | Niveau moyen final | Autour de −14 LUFS pour le web |
 
-- **LUFS** : mesure du volume perçu. L'aide de YouTube consultée ne donne aucune cible, −14 est un usage courant, pas une consigne officielle.
+- **LUFS** : le volume perçu sur la durée. **dBTP** : la crête réelle. Pour les mesurer, suis [nettoyer une voix dans Fairlight](/montage/nettoyer-une-voix-dans-fairlight).
 - **Atténuation automatique** (ducking) : la musique baisse quand la voix parle.
 - **Faire de la place** : creuse les médiums ou les aigus de la musique, plutôt que de tout baisser. [TikTok @florentinangoston](https://www.tiktok.com/@florentinangoston/video/7437190301845900577)
 - **Chevauchement** : si la voix se perd, cherche si la musique occupe les mêmes fréquences. Jack relève ce défaut dans un montage d'élève. [Jack 3:00](https://youtu.be/u7qOHhde060?t=180)

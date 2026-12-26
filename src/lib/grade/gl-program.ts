@@ -8,9 +8,9 @@ function compile(gl: WebGL2RenderingContext, type: number, code: string): WebGLS
   gl.shaderSource(shader, code);
   gl.compileShader(shader);
   if (gl.getShaderParameter(shader, gl.COMPILE_STATUS) === true) return shader;
-  const message = gl.getShaderInfoLog(shader);
+  const message = gl.getShaderInfoLog(shader) ?? "";
   gl.deleteShader(shader);
-  throw new Error(message ?? "Cannot compile grade shader");
+  throw new Error(message.length > 0 ? message : "Cannot compile grade shader");
 }
 
 export function linkGrade(gl: WebGL2RenderingContext): WebGLProgram {
@@ -20,8 +20,11 @@ export function linkGrade(gl: WebGL2RenderingContext): WebGLProgram {
     shaders.push(compile(gl, gl.VERTEX_SHADER, vertexShader));
     shaders.push(compile(gl, gl.FRAGMENT_SHADER, fragmentShader));
     for (const shader of shaders) gl.attachShader(program, shader);
-    if (gl.getProgramParameter(program, gl.LINK_STATUS) !== true) {
-      throw new Error(gl.getProgramInfoLog(program) ?? "Cannot link grade program");
+    gl.linkProgram(program);
+    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+      const message = gl.getProgramInfoLog(program) ?? "";
+      const status = gl.isContextLost() ? "context lost" : `WebGL error ${gl.getError()}`;
+      throw new Error(message.length > 0 ? message : `Cannot link grade program (${status})`);
     }
     for (const shader of shaders) gl.detachShader(program, shader);
     return program;

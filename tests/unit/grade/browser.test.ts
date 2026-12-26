@@ -1,50 +1,25 @@
-import { readFile } from "node:fs/promises";
-import { createServer } from "node:http";
-import { stripTypeScriptTypes } from "node:module";
 import { chromium } from "@playwright/test";
 import { expect, it } from "vitest";
+import { withGradeServer } from "./browser-server";
 
 const enabled = process.env.RACCORD_GRADE_BROWSER === "1";
 
 it.skipIf(!enabled)(
   "measures the real WebGL framebuffer and restores the context",
   async () => {
-    const root = new URL("../../../src/lib/grade/", import.meta.url);
-    const server = createServer((request, response) => {
-      const path = request.url ?? "";
-      if (path === "/") {
-        response.setHeader("content-type", "text/html");
-        response.end("<!doctype html><meta charset=utf-8><title>Grade</title>");
-      } else if (/^\/[a-z-]+(?:\.ts)?$/.test(path)) {
-        const file = new URL(path.slice(1).replace(/(?:\.ts)?$/, ".ts"), root);
-        void readFile(file, "utf8")
-          .then((source) => {
-            response.setHeader("content-type", "text/javascript");
-            response.end(stripTypeScriptTypes(source));
-          })
-          .catch(() => {
-            response.writeHead(404).end();
-          });
-      } else {
-        response.writeHead(404).end();
-      }
-    });
-    await new Promise<void>((ready) => server.listen(0, "127.0.0.1", ready));
-    try {
-      const address = server.address();
-      if (typeof address !== "object" || !address)
-        throw new Error("Missing browser test server address");
+    await withGradeServer(async (url) => {
       const browser = await chromium.launch({
-        args: ["--use-gl=swiftshader", "--enable-unsafe-swiftshader"],
+        args: ["--use-gl=angle", "--use-angle=swiftshader-webgl", "--enable-unsafe-swiftshader"],
       });
       try {
         const page = await browser.newPage({ deviceScaleFactor: 3, reducedMotion: "reduce" });
         await page.exposeFunction("allowGradeMotion", () =>
           page.emulateMedia({ reducedMotion: "no-preference" }),
         );
-        await page.goto(`http://127.0.0.1:${String(address.port)}`);
-        const result = await page.evaluate(async (entry) => {
-          const grade = (await import(entry)) as typeof import("../../../src/lib/grade");
+        await page.goto(url);
+        const result = await page.evaluate(async () => {
+          const { grade } = window as Window & { grade?: typeof import("../../../src/lib/grade") };
+          if (!grade) throw new Error("Missing browser grade module");
           const stored = grade.writeLook(grade.LOOK_PRESETS.warm);
           const storedTemperature = grade.readLook().temperature;
           localStorage.setItem("raccord.look.v1", '{"version":0}');
@@ -138,8 +113,11 @@ it.skipIf(!enabled)(
 
             renderer.setSource(source);
             const canvasFrame = await nextFrame();
-            const extension = output.getContext("webgl2")?.getExtension("WEBGL_lose_context");
-            if (!extension) throw new Error("Missing WEBGL_lose_context");
+            const gl = output.getContext("webgl2");
+            const extension = gl?.getExtension("WEBGL_lose_context");
+            const debug = gl?.getExtension("WEBGL_debug_renderer_info");
+            if (!gl || !extension || !debug) throw new Error("Missing WebGL2 test extensions");
+            const rasterizer = String(gl.getParameter(debug.UNMASKED_RENDERER_WEBGL));
             const lost = new Promise((resolve) => {
               output.addEventListener("webglcontextlost", resolve, { once: true });
             });
@@ -170,14 +148,21 @@ it.skipIf(!enabled)(
               const framesInReducedMotion = drawn - settled;
               renderer.render();
               const manualFrame = await nextFrame();
-              const mediaWindow = window as Window & { allowGradeMotion: () => Promise<void> };
+              const { allowGradeMotion } = window as Window & {
+                allowGradeMotion?: () => Promise<void>;
+              };
+              if (!allowGradeMotion) throw new Error("Missing browser motion control");
               const playback = nextFrame();
-              await mediaWindow.allowGradeMotion();
-              input.fillStyle = "#7a933e";
-              input.fillRect(0, 0, source.width, source.height);
+              await allowGradeMotion();
+              for (let i = 0; i < 10; i++) {
+                input.fillStyle = i % 2 ? "#7a933e" : "#3459b4";
+                input.fillRect(0, 0, source.width, source.height);
+                await new Promise(requestAnimationFrame);
+              }
               const liveFrame = await playback;
               return {
                 savedLook: [stored, storedTemperature, fallbackTemperature],
+                rasterizer,
                 after,
                 before,
                 brightness,
@@ -203,7 +188,8 @@ it.skipIf(!enabled)(
           } finally {
             renderer.destroy();
           }
-        }, "/index.ts");
+        });
+        expect(result.rasterizer).toContain("SwiftShader");
         expect(result.failures).toEqual([]);
         expect(result.counts).toEqual([32768, 32768, 32768, 32768, 32768]);
         expect(result.savedLook).toEqual([true, 0.24, 0]);
@@ -217,13 +203,7 @@ it.skipIf(!enabled)(
       } finally {
         await browser.close();
       }
-    } finally {
-      await new Promise<void>((close) => {
-        server.close(() => {
-          close();
-        });
-      });
-    }
+    });
   },
   20000,
 );

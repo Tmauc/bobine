@@ -61,7 +61,7 @@
         "*Workspace > Video Scopes > On* pour afficher les scopes."
       ],
       "see": "L’image est grise et la forme d’onde reste tassée au milieu, loin du noir et du blanc.",
-      "pages": [852],
+      "pages": [3145],
       "chapter": "grading/3"
     },
     {
@@ -73,7 +73,7 @@
         "Vérifie que la gestion de couleur du projet n’est pas déjà activée."
       ],
       "see": "Les noirs descendent, les blancs montent, les couleurs de l’aile reviennent.",
-      "pages": [2192, 3457, 3610],
+      "pages": [3457, 3613, 3614],
       "chapter": "grading/21"
     },
     {

@@ -1,6 +1,6 @@
 ---
 title: "Lumière et prise de son"
-description: "## Lire la lumière"
+description: "Lis la lumière avant d'allumer quoi que ce soit, puis enregistre un son propre : micro près de la bouche, ambiance du lieu et copies de tes fichiers."
 slug: "lumiere-et-prise-de-son"
 guide: "editing"
 track: "Tourner"
@@ -51,7 +51,7 @@ Le spectateur pardonne une image imparfaite, rarement une voix incompréhensible
 | Micro intégré | On-board | Référence, ambiance | Loin de la voix |
 
 - **Distance** : c'est le réglage le plus important. Un micro ordinaire à 20 cm bat un bon micro à 2 m.
-- **Niveau** : vise des pointes autour de −12 dBFS. Au-dessus de 0, le son **sature** (clipping) et ne se répare pas bien.
+- **Niveau** : vise des pointes autour de −12 dBFS. À 0, le plafond du numérique, le son **sature** (clipping) et ne se répare pas bien.
 - **Vent** : bonnette à poils dehors, toujours.
 - **Contrôle** : écoute au casque avant la prise.
 - **Vêtements** : fixe le micro-cravate sur un tissu qui ne frotte pas.

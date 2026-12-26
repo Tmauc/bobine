@@ -21,6 +21,7 @@ const PUBLIC_ROUTES = [
   "/credits",
   "/mentions-legales",
   "/confidentialite",
+  "/droits",
 ];
 test.describe(`${SITE_CONFIG.name} E2E, i18n, security & WCAG 2.2 AA`, () => {
   for (const route of PUBLIC_ROUTES) {

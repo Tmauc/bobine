@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
-import { join, relative } from "node:path";
+import { extname, join, relative } from "node:path";
+import { homedir } from "node:os";
 import { SITE_CONFIG } from "../src/config/site.ts";
 
 const output = existsSync(".cloudflare/output/v1/workers/default/assets")
@@ -13,6 +14,32 @@ const root =
       : "dist"
     : join(output, "workers/default/assets");
 const read = (file) => readFileSync(join(root, file), "utf8");
+const binary = /^\.(avif|jpe?g|png|webp|gif|mp4|m4a|woff2?|wasm|ico)$/;
+// The author signs with a pseudonym: any longer word built on it would be a real name.
+const fullName = new RegExp("\\b\\w*" + SITE_CONFIG.authorName + "[a-zà-ÿ]+", "i");
+// Machine paths, checked in every file.
+const localPaths = [homedir(), process.cwd(), "/home/" + SITE_CONFIG.authorName.toLowerCase()];
+const forbidden = {
+  "placeholder address": /raccord\.example|example\.invalid|davinci\.mauc\.ai/i,
+  // Quotes and colons are excluded so that bundled JSX objects do not count.
+  "unfilled placeholder": /à renseigner|\{\{CONFIRME|\{\{[\wÀ-ÿ ,.-]+\}\}/i,
+  "real name": fullName,
+};
+// The MIT notice of Astro's vendored shorthash, which the license requires us to keep.
+const allowedEmails = new Set([SITE_CONFIG.contactEmail, "bibig@me.com"]);
+const leaks = [];
+function checkPrivacy(path, text) {
+  if (localPaths.some((local) => text.includes(local))) leaks.push("machine path in " + path);
+  if (binary.test(extname(path))) return;
+  for (const [label, pattern] of Object.entries(forbidden)) {
+    const found = pattern.exec(text);
+    if (found) leaks.push(`${label} in ${path}: ${found[0]}`);
+  }
+  for (const [email] of text.matchAll(/[\w.%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}/gi))
+    // Documentation domains (RFC 2606) come from examples inside libraries.
+    if (!allowedEmails.has(email) && !/@example\.(com|org|net)$/i.test(email))
+      leaks.push(`e-mail in ${path}: ${email}`);
+}
 const files = new Set();
 let count = 0,
   total = 0;
@@ -23,10 +50,12 @@ for (const entry of readdirSync(output, { recursive: true, withFileTypes: true }
   count++;
   total += bytes;
   assert(bytes < 25_000_000, "File over 25 MB: " + path);
+  checkPrivacy(path, readFileSync(path, "utf8"));
   const name = relative(root, path);
   if (!name.startsWith("../")) files.add("/" + name);
 }
 assert(count < 20_000 && total < 200_000_000, "Output exceeds file count or size budget");
+assert.deepEqual(leaks, []);
 const origin = SITE_CONFIG.defaultSiteUrl;
 const routes = new Set();
 for (const match of read("sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/g)) {

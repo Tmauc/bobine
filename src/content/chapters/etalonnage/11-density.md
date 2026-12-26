@@ -50,7 +50,7 @@ Dans **Color Warper** > **Chroma Warp**, tire un point vers l'extérieur pour sa
 2. Clic droit > **Composite Mode** > **Overlay**.
 3. Palette **Key** > **Node Key** > **Key Output** > baisse **Gain** selon le plan (Chloé reste souvent entre **0.150** et **0.200**, soit 15 à 20 %) [Chloé 12:40](https://youtu.be/IwDWgUJqHCU?t=760) [Chloé 13:00](https://youtu.be/IwDWgUJqHCU?t=780).
 
-Ce mode superpose l'image à elle-même pour densifier les noirs et renforcer le micro-contraste.
+Ce mode superpose l'image à elle-même : les zones sombres foncent, les claires s'éclaircissent. C'est le contraste de toute l'image qui monte, pas le détail fin.
 
 ## Dangers et limites
 

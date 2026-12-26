@@ -14,7 +14,7 @@ Vertical : 1080 x 1920, sans bandes noires ajoutées. Sous-titres : fichier .srt
 ## Gamma selon la destination
 
 - Télévision et publicité TV : Rec.709, Gamma 2.4.
-- Web ou ordinateur : Gamma 2.2.
+- Web ou ordinateur : Gamma 2.2 est un choix courant, aucune norme lue ne l'impose. Suis la demande de ton client ou de la plateforme.
 - Web géré seul depuis un Mac : Rec.709 (Scene), auto-tag Rec.709-A décoché (option de correspondance QuickTime à partir de Resolve 20.2.2).
 - Salle : suivre le cahier des charges (DCP).
 

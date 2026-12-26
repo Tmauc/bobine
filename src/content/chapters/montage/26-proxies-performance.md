@@ -12,7 +12,7 @@ updated: "2026-12-26"
 
 À la fin, tes rushs se liront sans à-coups, et tu sauras quel réglage a fait la différence.
 
-L'exemple est inventé : une heure de rushs en 4K H.265 tournés au téléphone, sur un portable de 8 Go de mémoire. Les proxys, le cache et la résolution proxy de timeline ne sont pas marqués « Studio Version Only » dans le manuel. Une différence compte : le tableau officiel, daté de la version 19, réserve à Studio le décodage matériel sur ordinateur, « selon le matériel et le codec ». [Blackmagic, Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) En gratuit, le H.265 pèse donc souvent plus lourd.
+L'exemple est inventé : une heure de rushs en 4K H.265 tournés au téléphone, sur un portable de 8 Go de mémoire. Les proxys, le cache et la résolution proxy de timeline ne sont pas marqués « Studio Version Only » dans le manuel. Une différence compte, et elle dépend de ton système. Pour lire le H.264 et le H.265, la version gratuite se sert déjà de la puce graphique sur Mac. Sous Windows, cette accélération est réservée à Studio. Sous Linux, ces formats ne se lisent qu'avec Studio. [Blackmagic, formats et codecs](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf) En gratuit sous Windows, le H.265 pèse donc souvent plus lourd. Le détail est dans [choisir son matériel](/montage/choisir-son-materiel).
 
 ![Quel remède selon l'endroit qui saccade](diagram:playback-diagnosis)
 

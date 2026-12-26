@@ -35,7 +35,7 @@ export function describe(before: Sequence, after: Sequence, index: number): stri
 export function createView(root: HTMLElement) {
   const clips = parts(root, ".trim-track .trim-clip");
   const ghosts = parts(root, ".trim-before i");
-  const rushes = parts(root, ".trim-rush");
+  const rushs = parts(root, ".trim-rush");
   const pictures = parts(root, ".trim-picture");
   const notes = parts(root, ".trim-notes span");
   const lengths = parts(root, ".trim-notes small");
@@ -68,8 +68,8 @@ export function createView(root: HTMLElement) {
         place(clips[index], startOf(sequence, index), duration(shot));
         const old = before[index];
         if (old) place(ghosts[index], startOf(before, index), duration(old));
-        place(rushes[index], shot.in, duration(shot));
-        rushes[index]?.style.setProperty("--length", String(shot.length / SPAN));
+        place(rushs[index], shot.in, duration(shot));
+        rushs[index]?.style.setProperty("--length", String(shot.length / SPAN));
         const note = notes[index];
         if (note) note.textContent = describe(before, sequence, index);
         const length = lengths[index];

@@ -26,7 +26,7 @@ Aucune ne gagne à tous les coups : le choix dépend de ton projet et de tes liv
 
 ![Trois façons d’aller de la caméra à l’écran](diagram:cm-pipelines)
 
-Pour débuter, prends RCM. Pour Chloé, il est idéal quand on veut aller vite, tandis que les nœuds laissent plus de liberté, par exemple pour une LUT film. [Chloé 11:00](https://youtu.be/fmkjoH-M64A?t=660) Le choix détaillé et les réglages du CST sont dans [RCM ou CST](/etalonnage/rcm-ou-cst). Pour travailler avec une équipe d'effets visuels, lis [ACES](/etalonnage/aces-explique-simplement).
+Pour débuter, prends RCM et tiens-le jusqu'au bout. Quand un pas à pas parle de nœuds `IN` et `OUT`, saute-les : ils remplacent RCM, ils ne s'y ajoutent pas. Pour Chloé, il est idéal quand on veut aller vite, tandis que les nœuds laissent plus de liberté, par exemple pour une LUT film. [Chloé 11:00](https://youtu.be/fmkjoH-M64A?t=660) Le choix détaillé et les réglages du CST sont dans [RCM ou CST](/etalonnage/rcm-ou-cst). Pour travailler avec une équipe d'effets visuels, lis [ACES](/etalonnage/aces-explique-simplement).
 
 ## Pourquoi travailler en DaVinci Wide Gamut ?
 

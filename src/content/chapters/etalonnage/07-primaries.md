@@ -56,7 +56,7 @@ La pipette automatique se règle sur un point que tu dis blanc [Manuel Resolve 2
 
 Les valeurs entre parenthèses viennent des plans de Chloé. Elles donnent un ordre de grandeur, pas une cible.
 
-1. Page **Color**, entre tes nœuds `IN` et `OUT`, crée un nœud `BALANCE` (`Option + S` / `Alt + S`).
+1. Page **Color**, entre tes nœuds `IN` et `OUT`, crée un nœud `BALANCE` (`Option + S` / `Alt + S`). **En RCM**, ces deux nœuds n'existent pas : pars du premier nœud vide et n'ajoute aucune conversion.
 2. Ouvre **HDR Color Wheels** et règle `Global Exp` en surveillant `0 à 1023` sur la forme d'onde [Chloé 6:40](https://youtu.be/YyjhW5eXYa8?t=400) (ex. `+0.62` sur son plan studio S-Log3).
 3. Passe sur **Primaries, Color Wheels** : règle `Lift` et `Gain` pour poser les noirs et les blancs (ex. `Lift -0.04`, `Gain 1.07` sur son plan studio).
 4. Ajoute un nœud `WB` : aligne les trois canaux dans les hautes lumières avec **RGB Mixer** [Chloé 5:40](https://youtu.be/1fTauVWpZQw?t=340) (ex. `Blue Output > Blue: 1.05` sur son plan de démo).
@@ -65,7 +65,7 @@ Les valeurs entre parenthèses viennent des plans de Chloé. Elles donnent un or
 
 ## Contrôle
 
-- [ ] Les conversions `IN` et `OUT` fonctionnent correctement avant de toucher aux primaires
+- [ ] Les conversions sont justes avant de toucher aux primaires : espaces d'entrée en RCM, nœuds `IN` et `OUT` en CST
 - [ ] L'exposition est réglée avant le contraste et la balance des blancs
 - [ ] Les neutres (gris, blancs) s'alignent sur la forme d'onde RGB ou la parade, sauf intention artistique
 - [ ] Le `Pivot` est choisi pour mon espace de travail

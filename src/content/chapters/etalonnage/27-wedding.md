@@ -39,7 +39,7 @@ Compte une bonne journée, davantage si l'exposition a été manquée.
 
 ## 1. Ranger avant de toucher une roue
 
-Fixe d'abord ta [gestion des couleurs](/etalonnage/rcm-ou-cst). Puis fais **un groupe par caméra**, avec sa conversion en *Group Pre-Clip* : tu la règles une seule fois pour tous les plans de l'appareil. Les gestes sont dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
+Fixe d'abord ta [gestion des couleurs](/etalonnage/rcm-ou-cst). Puis fais **un groupe par caméra**, avec sa conversion en *Group Pre-Clip* : tu la règles une seule fois pour tous les plans de l'appareil. **En RCM**, laisse *Group Pre-Clip* vide et règle l'*Input Color Space* de chaque caméra. Les gestes sont dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
 
 Ensuite, repère tes scènes. Pose un drapeau d'une couleur par lieu et filtre la bande de vignettes avec le menu à droite du bouton *Clips* : *Flagged Clips* n'affiche que la couleur voulue. [Manuel Resolve 21, p. 3169](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

@@ -41,19 +41,17 @@ Resolve applique quatre arbres, dans cet ordre [Manuel Resolve 21, p. 3441](http
 3. **`Group Post-Clip`** : commun au groupe, exécuté **après** les plans (look, conversion finale) [Chloé 7:00](https://youtu.be/WNyK-KSjyDQ?t=420).
 4. **`Timeline`** : appliqué en tout dernier à tous les plans de la timeline, y compris ceux hors groupe [Chloé 8:40](https://youtu.be/WNyK-KSjyDQ?t=520).
 
-Si tu regardes le récapitulatif de Chloé, elle y dit que le `Post-Clip` arrive « avant » ses réglages [Chloé 11:00](https://youtu.be/WNyK-KSjyDQ?t=660). Sa langue a fourché : il passe bien après.
-
 ### Créer un groupe caméra (pas à pas)
 1. Page **Color**, affiche le bandeau **Clips**. Sélectionne les plans d'une même caméra (`Shift`+clic ou `Cmd`/`Ctrl`+clic) [Chloé 2:20](https://youtu.be/WNyK-KSjyDQ?t=140).
 2. Clic droit sur une vignette > **Add Into New Group** [Manuel Resolve 21, p. 3439](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf), saisis le nom (ex. `ARRI`) et valide [Chloé 2:40](https://youtu.be/WNyK-KSjyDQ?t=160). Une petite chaîne verte apparaît sur chaque vignette [Chloé 3:20](https://youtu.be/WNyK-KSjyDQ?t=200) [Manuel Resolve 21, p. 3438](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf).
 3. Ouvre le menu déroulant en haut du graphe de nœuds : tu disposes maintenant de `Group Pre-Clip`, `Clip`, `Group Post-Clip` et `Timeline`.
-4. Place le **Color Space Transform** (CST) d'entrée en `Pre-Clip` et le CST de sortie en `Post-Clip`. Leurs réglages sont dans [RCM ou CST](/etalonnage/rcm-ou-cst).
+4. Place le **Color Space Transform** (CST) d'entrée en `Pre-Clip` et le CST de sortie en `Post-Clip`. Leurs réglages sont dans [RCM ou CST](/etalonnage/rcm-ou-cst). **En RCM**, saute cette étape : le groupe te sert seulement à partager une correction ou un look.
 
 ![L’arbre type de Chloé, simplifié](diagram:chloe-node-tree)
 
 ## L'arbre type de Chloé, nœud par nœud
 
-Voici l'arbre que Chloé montre dans un live, entre deux CST [Chloé 50:00](https://youtu.be/oANK-EZ4FaM?t=3000) [Chloé 51:20](https://youtu.be/oANK-EZ4FaM?t=3080). C'est un bon modèle de départ, pas une obligation :
+Voici l'arbre que Chloé montre dans un live, entre deux CST [Chloé 50:00](https://youtu.be/oANK-EZ4FaM?t=3000) [Chloé 51:20](https://youtu.be/oANK-EZ4FaM?t=3080). C'est un bon modèle de départ, pas une obligation. **En RCM**, le choix conseillé pour débuter, garde les étapes 2 à 5 et saute `IN` et `OUT` : le projet convertit déjà.
 
 1. **`IN` (CST d'entrée)** : convertit la caméra vers *DaVinci Wide Gamut / Intermediate* [Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf). Si tu débruites, fais-le juste après ce nœud [Chloé 58:40](https://youtu.be/K96rqXEQfjs?t=3520).
 2. **Bloc parallèle 1** (même source pour deux branches) [Chloé 27:00](https://youtu.be/oANK-EZ4FaM?t=1620) :
@@ -68,6 +66,6 @@ Voici l'arbre que Chloé montre dans un live, entre deux CST [Chloé 50:00](http
 
 - [ ] Chaque nœud porte un libellé clair (*Node Label*) et une seule fonction
 - [ ] Les nœuds parallèles ou calques ne sont pas branchés en parallèle *avec* `IN`
-- [ ] Toutes mes corrections créatives se trouvent *entre* `IN` et `OUT` dans un espace large
-- [ ] Les conversions répétées sont mutualisées dans `Group Pre-Clip` et `Group Post-Clip`
+- [ ] En CST, toutes mes corrections créatives se trouvent *entre* `IN` et `OUT`
+- [ ] En CST, les conversions répétées sont mutualisées dans `Group Pre-Clip` et `Group Post-Clip`
 - [ ] Le grain et la texture arrivent après le look et les corrections locales

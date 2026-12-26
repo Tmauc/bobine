@@ -64,9 +64,11 @@ Le SDR est déjà fini : tu peux aussi l'étalonner légèrement sans aucune con
 
 Range ces conversions dans des groupes, comme dans [RCM ou CST](/etalonnage/rcm-ou-cst).
 
+**En RCM**, ne pose aucun de ces nœuds : dans le Media Pool, clic droit sur les plans, *Input Color Space*, puis le couple de la même ligne du tableau.
+
 ## Corriger
 
-Ajoute un nœud entre les deux conversions. Sur son plan HDR, Maxime baisse un peu l'exposition dans les roues *HDR* et monte légèrement la saturation, en surveillant la forme d'onde. [Pile et Face 4:00](https://youtu.be/mJF9hddIvPk?t=240) Fais de même à ton goût : ces réglages dépendent de la scène. La suite est dans [la correction primaire](/etalonnage/la-correction-primaire).
+Ajoute un nœud entre les deux conversions, ou un simple nœud **en RCM**. Sur son plan HDR, Maxime baisse un peu l'exposition dans les roues *HDR* et monte légèrement la saturation, en surveillant la forme d'onde. [Pile et Face 4:00](https://youtu.be/mJF9hddIvPk?t=240) Fais de même à ton goût : ces réglages dépendent de la scène. La suite est dans [la correction primaire](/etalonnage/la-correction-primaire).
 
 Sur notre marché : le plan à l'ombre remonte, l'étal en plein soleil redescend.
 

@@ -20,6 +20,8 @@ Travaille sur de bons fichiers : RAW, Log 10 bits ou sortie directe de ta camér
 Page **Color**, crée trois nœuds série (`Option + S` (`Alt + S`)), un nœud avant (`Maj + S`), un parallèle (`Option + P` (`Alt + P`)), un calque (`Option + L` (`Alt + L`)) et un nœud inversé (`Option + O` (`Alt + O`)). [Chloé 3:20](https://youtu.be/_NHOm_4Zgtc?t=200) [Chloé 4:20](https://youtu.be/_NHOm_4Zgtc?t=260) Insère toujours un nœud correcteur après `IN` avant de brancher un parallèle. [Chloé 4:00](https://youtu.be/_NHOm_4Zgtc?t=240) Teste `Cmd + D` (`Ctrl + D`), `Maj + D` et le glisser avec `Cmd` (`Ctrl`) pour échanger deux nœuds. [Chloé 5:40](https://youtu.be/_NHOm_4Zgtc?t=340) [Chloé 7:50](https://youtu.be/_NHOm_4Zgtc?t=470)
 - **Réussite** : tu construis un arbre de 6 nœuds sans clic droit.
 
+**En RCM ?** Il n'y a pas de nœuds `IN` et `OUT` : saute-les dans les exercices 1 et 5. Les exercices 2 et 8 demandent un projet en CST.
+
 ### 2. Deux conversions, `IN` et `OUT`
 Configure `Project Settings > Color Management` sur `DaVinci YRGB` et `Timeline color space: DaVinci WG/Intermediate` ([Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf)). Pose un CST `IN` (caméra vers DWG/DI) et un CST `OUT` (DWG/DI vers Rec.709). [Chloé 11:40](https://youtu.be/MiMwtmvNKOc?t=700) [Chloé 14:20](https://youtu.be/MiMwtmvNKOc?t=860) Refais l'exercice en mode `DaVinci YRGB Color Managed` et vérifie les plans H.264 à la main. [Chloé 4:20](https://youtu.be/fmkjoH-M64A?t=260) [Chloé 4:40](https://youtu.be/fmkjoH-M64A?t=280)
 - **Réussite** : aucun plan converti deux fois, aucun plan resté gris. La méthode est dans [RCM ou CST](/etalonnage/rcm-ou-cst).
@@ -33,7 +35,7 @@ Choisis un plan avec une dominante nette. Compare : pipette automatique (à obse
 - **Réussite** : les neutres (mur gris, chemise blanche) s'alignent sur le graphe et à l'œil.
 
 ### 5. Raccorder deux caméras par groupes
-Monte une timeline avec 6 plans issus de deux caméras différentes. Regroupe chaque caméra (`Add into a New Group`), place le CST `IN` en `Group Pre-Clip`, équilibre chaque plan en `Clip` et pose le CST `OUT` en `Group Post-Clip`. [Chloé 5:20](https://youtu.be/WNyK-KSjyDQ?t=320) [Chloé 7:30](https://youtu.be/WNyK-KSjyDQ?t=450) [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100) [Chloé 3:20](https://youtu.be/sgxZY7C7Q6o?t=200) Compare deux plans avec `Split Screen > Selected Clips`. [Chloé 47:06](https://youtu.be/oANK-EZ4FaM?t=2826)
+Monte une timeline avec 6 plans issus de deux caméras différentes. Regroupe chaque caméra (`Add Into New Group`), place le CST `IN` en `Group Pre-Clip`, équilibre chaque plan en `Clip` et pose le CST `OUT` en `Group Post-Clip`. [Chloé 5:20](https://youtu.be/WNyK-KSjyDQ?t=320) [Chloé 7:30](https://youtu.be/WNyK-KSjyDQ?t=450) [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100) [Chloé 3:20](https://youtu.be/sgxZY7C7Q6o?t=200) Compare deux plans avec `Split Screen > Selected Clips`. [Chloé 47:06](https://youtu.be/oANK-EZ4FaM?t=2826)
 - **Réussite** : les raccords entre caméras ne sautent pas à la lecture.
 
 ### 6. Sauver un rush 8 bits Rec.709
@@ -72,7 +74,7 @@ Fais une pause de **5 à 10 minutes toutes les 2 heures** pour reposer ta vue et
 ## Critères de réussite globaux
 
 Tu peux passer au niveau suivant si ton mini-film de la semaine 6 tient ces quatre seuils :
-1. **Tout au bon endroit** : tes réglages sont entre `IN` et `OUT`.
+1. **Tout au bon endroit** : en CST, tes réglages sont entre `IN` et `OUT`. En RCM, aucune conversion ne traîne dans tes nœuds.
 2. **Continuité** : d'un plan à l'autre, la luminosité du visage varie peu et les noirs ne virent pas au vert puis au rose.
 3. **Sobriété** : un `Maj + D` montre une amélioration claire sans saturer la peau ni crier « filtre ».
 4. **Méthode** : tu sais refaire le même export le lendemain.

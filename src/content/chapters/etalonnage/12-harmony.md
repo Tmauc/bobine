@@ -34,7 +34,7 @@ Respecte l'intention de départ : ne force pas une peau orange sur un plan monoc
 Le **split tone** sépare la couleur des ombres et celle des hautes lumières en dissociant les canaux rouge, vert et bleu [Chloé 0:00](https://youtu.be/hVQW2hMaBr0?t=0). Il sert autant aux ambiances dramatiques qu'aux rendus subtils.
 
 Méthode fiable aux courbes (page **Color**, nœud série entre tes primaires et tes retouches locales) :
-1. Désactive tes autres nœuds de look, mais garde les conversions d'entrée et de sortie.
+1. Désactive tes autres nœuds de look, mais garde les conversions d'entrée et de sortie. **En RCM**, il n'y a rien à garder : la conversion est dans le projet.
 2. Sur le nœud de split tone, palette **HDR** > roue **Global**, mets **Sat** à **`0.00`** et **Cont** à **`0.000`**. L'image devient un aplat gris : c'est le gris moyen à 18 % (*middle gray*) [Chloé 4:40](https://youtu.be/hVQW2hMaBr0?t=280) [Chloé 5:20](https://youtu.be/hVQW2hMaBr0?t=320).
 3. Passe le viewer en mode **Qualifier**, ouvre **Curves - Custom** et clique sur le gris. Un point apparaît sur la courbe : c'est ton pivot [Chloé 5:40](https://youtu.be/hVQW2hMaBr0?t=340).
 4. Délie les canaux **Y / R / G / B**, puis aligne **R** et **B** sur le point blanc en maintenant `Option` (`Alt`) [Chloé 6:00](https://youtu.be/hVQW2hMaBr0?t=360).
@@ -52,7 +52,7 @@ Deux autres options :
 Le **teal and orange** (bleu-vert et orange) fonctionne parce qu'il aligne la teinte naturelle de la peau face à sa complémentaire dans les ombres ou le décor. Mais il rate souvent lorsqu'on pousse **Lift** vers le bleu et **Gamma** vers l'orange, ou qu'on tire brutalement les **Curves** : Chloé juge ces deux approches trop « digitales » [Chloé 0:20](https://youtu.be/BPPIUPfeK6U?t=20) [Chloé 7:40](https://youtu.be/BPPIUPfeK6U?t=460) [Chloé 12:20](https://youtu.be/BPPIUPfeK6U?t=740). De plus, l'appliquer par défaut sur une scène chaleureuse détruit son sens narratif [Chloé 6:40](https://youtu.be/gEBD2tv5JbE?t=400) [Chloé 7:20](https://youtu.be/gEBD2tv5JbE?t=440).
 
 Pour un rendu plus doux, Chloé reprend une technique de Stefan Ringelschwandtner, qui remplace le canal bleu par le vert dans le **RGB Mixer** [Chloé 0:40](https://youtu.be/BPPIUPfeK6U?t=40) :
-1. Entre tes CST d'entrée et de sortie, crée un nœud série. Palette **RGB Mixer**, laisse **Preserve Luminance** coché.
+1. Entre tes CST d'entrée et de sortie, crée un nœud série. **En RCM**, crée-le simplement après ta correction, sans CST. Palette **RGB Mixer**, laisse **Preserve Luminance** coché.
 2. Dans **Blue Output**, règle **G** à **`1.00`** et **B** à **`0.00`** [Chloé 8:40](https://youtu.be/BPPIUPfeK6U?t=520) [Chloé 9:00](https://youtu.be/BPPIUPfeK6U?t=540). Sur le **Vectorscope**, l'image se range sur une seule ligne, du rouge au cyan.
 3. Palette **Key** > **Node Key** > **Key Output** > baisse **Gain** (exemple sur son plan : **`0.599`**, soit ~60 %) [Chloé 9:40](https://youtu.be/BPPIUPfeK6U?t=580).
 4. Palette **Primaries**, tourne **Hue** vers le jaune/orange (exemple : **`48.60`**) pour aligner la peau [Chloé 10:00](https://youtu.be/BPPIUPfeK6U?t=600).

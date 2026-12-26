@@ -44,7 +44,7 @@ Les **versions distantes** (*remote versions*) relient tous les plans issus d'un
 
 Vérifie avant de commencer : le menu de filtrage à droite du bouton *Clips* propose *Common Media Pool Source*, qui montre les plans du même fichier. [Manuel Resolve 21, p. 3169](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Si un morceau doit différer, bascule-le sur une version locale.
 
-Ajoute **un groupe par caméra** pour les conversions, comme dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras).
+Ajoute **un groupe par caméra** pour les conversions, comme dans [raccorder plusieurs caméras](/etalonnage/raccorder-plusieurs-cameras). **En RCM**, les groupes ne portent aucune conversion.
 
 ## 2. Régler le visage
 

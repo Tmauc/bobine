@@ -66,7 +66,7 @@ Regarde le vecteurscope. Une teinte isolée qui n'a pas de rôle se calme avec l
 
 ### 3. Le tirage
 
-Resolve fournit des LUT *Film Looks*, qui imitent un tirage sur pellicule. Elles attendent un signal **Cineon Film Log** : fais la conversion juste avant. [Chloé 5:00](https://youtu.be/NBIe2u5bczc?t=300)
+Resolve fournit des LUT *Film Looks*, qui imitent un tirage sur pellicule. Elles attendent un signal **Cineon Film Log** : fais la conversion juste avant, dans un projet en CST. **En RCM**, le projet convertirait une seconde fois après la LUT : saute ce tirage et garde ta palette. [Chloé 5:00](https://youtu.be/NBIe2u5bczc?t=300)
 
 Pour doser, réunis la conversion et la LUT dans un **nœud composé** (*Create Compound Node*), puis baisse son **Key Output > Gain**. Si tu baisses la LUT seule, l'image tend vers le Cineon, gris et plat. [Manuel Resolve 21, p. 3465](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Pile et Face 17:20](https://youtu.be/e1zZT1IX1EA?t=1040) Maxime descend autour de 50 % sur son plan. [Pile et Face 18:00](https://youtu.be/e1zZT1IX1EA?t=1080) La LUT sort déjà en Rec.709 : aucune autre conversion après elle.
 

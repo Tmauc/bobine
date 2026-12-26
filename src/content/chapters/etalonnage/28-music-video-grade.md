@@ -50,7 +50,7 @@ Convertis et équilibre chaque plan sans aucun style, avec [la correction primai
 
 Fais **un groupe par section** : les plans des couplets dans l'un, ceux des refrains dans l'autre, comme dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
 
-- La conversion d'entrée va en *Group Pre-Clip*, la même dans chaque groupe.
+- La conversion d'entrée va en *Group Pre-Clip*, la même dans chaque groupe. **En RCM**, ne pose ni celle-ci ni celle de sortie.
 - La base reste au niveau *Clip*.
 - Le style va en *Group Post-Clip* : une retouche change toute la section.
 - La conversion de sortie va au niveau *Timeline*, qui passe en dernier. [Manuel Resolve 21, p. 3441](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)

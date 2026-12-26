@@ -34,7 +34,7 @@ On retrouve souvent la même logique : conversion, LUT film, corrections, textur
 
 ### Convertir le Log
 Une image grise livrée telle quelle est une erreur que Jack relève dans une émission : il faut un « délog », par exemple la LUT du constructeur. [Jack 0:20](https://youtu.be/ScbxXTqafLU?t=20) [Jack 1:20](https://youtu.be/ScbxXTqafLU?t=80)
-- **Resolve** : sur le nœud d'entrée, choisis l'espace et le gamma exacts de ta caméra. Le nœud de sortie finit en Rec.709. Les réglages sont dans [RCM ou CST](/etalonnage/rcm-ou-cst). Exemple Sony : [TikTok @2sunburn](https://www.tiktok.com/@2sunburn/video/7438573276714028320)
+- **Resolve** : sur le nœud d'entrée, choisis l'espace et le gamma exacts de ta caméra. Le nœud de sortie finit en Rec.709. **En RCM**, saute les lignes 1 et 9 du tableau. Les réglages sont dans [RCM ou CST](/etalonnage/rcm-ou-cst). Exemple Sony : [TikTok @2sunburn](https://www.tiktok.com/@2sunburn/video/7438573276714028320)
 - **Une seule conversion** : une LUT de conversion **ou** un CST, jamais les deux.
 - **Erreur fréquente** : choisir S-Log2 pour du S-Log3. Le contraste devient impossible à régler.
 

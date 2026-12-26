@@ -61,7 +61,7 @@ Monte le décor sur la piste **V1** et le plan sur fond vert au-dessus, en **V2*
 ![Préparer, tirer la clé, la brancher sur la sortie alpha](diagram:green-screen-nodes)
 
 1. Page Color, sélectionne le plan du dessus. Clic droit dans le fond de l'éditeur de nœuds, **Add Alpha Output**.
-2. Le nœud 1 prépare l'image, par exemple la conversion d'un Log.
+2. Le nœud 1 prépare l'image, par exemple la conversion d'un Log. **En RCM**, elle est déjà faite.
 3. Ajoute un nœud série et relie sa **sortie de clé** à l'*Alpha Output*.
 4. Sur ce nœud, ouvre le *Qualifier* en mode **3D** et trace un trait sur le vert.
 5. Coche **Invert** : le vert devient transparent.

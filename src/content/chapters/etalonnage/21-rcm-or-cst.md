@@ -37,6 +37,8 @@ Décide **avant le premier réglage**. Le manuel prévient : changer l'espace de
 
 Pour la poterie : une destination, aucune LUT film, trois sources à reconnaître. Ce sera RCM.
 
+**Tu débutes ?** Prends RCM et garde-le jusqu'au bout du projet. Les autres chapitres montrent souvent des nœuds `IN` et `OUT` : ils servent à la voie CST. En RCM, saute-les et fais tout le reste.
+
 ## Voie 1 : RCM
 
 1. Ouvre les réglages du projet (engrenage en bas à droite), onglet **Color Management**.

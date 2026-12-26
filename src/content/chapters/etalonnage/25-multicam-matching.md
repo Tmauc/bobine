@@ -29,7 +29,7 @@ La charte ne sert que si elle est bien filmée : éclairée uniformément, aucun
 
 Convertis d'abord, raccorde ensuite. Chloé amène toutes les caméras dans DaVinci Wide Gamut, ou bien dans le Log de la caméra principale. [Chloé 55:20](https://youtu.be/1M2uPbBnBoE?t=3320)
 
-Fais **un groupe par caméra**, avec sa conversion en *Group Pre-Clip* : deux caméras n'ont ni la même courbe ni le même gamut. [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100) La mise en place est dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds), les conversions dans [RCM ou CST](/etalonnage/rcm-ou-cst).
+Fais **un groupe par caméra**, avec sa conversion en *Group Pre-Clip* : deux caméras n'ont ni la même courbe ni le même gamut. [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100) La mise en place est dans [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds), les conversions dans [RCM ou CST](/etalonnage/rcm-ou-cst). **En RCM**, pas de conversion dans le groupe : vérifie seulement l'*Input Color Space* de chaque caméra.
 
 ## 2. Avec une charte : Color Match
 
@@ -97,7 +97,7 @@ Quand les plans se suivent sans accroc, pose le look en **Group Post-Clip** ou s
 
 ## Contrôle
 
-- [ ] Chaque caméra a son groupe et sa conversion
+- [ ] Chaque caméra a son groupe et sa conversion, par nœud en CST ou par *Input Color Space* en RCM
 - [ ] Un plan de référence par lumière
 - [ ] Exposition et blancs raccordés aux scopes
 - [ ] La peau vérifiée d'un plan à l'autre

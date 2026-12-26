@@ -7,7 +7,7 @@ const { creators, others } = await listPeople();
 <section class="credits-roll pad" aria-labelledby="credits-title">
   <h2 id="credits-title">Ils savent, on les cite</h2>
   <p class="lead">
-    Chaque conseil renvoie à la vidéo d’où il vient, à la seconde près quand on la connaît.
+    Chaque conseil renvoie à la vidéo d’où il vient, avec un repère de temps quand on le connaît.
   </p>
   <ul class="credits-main">
     {creators.map(({ slug, name, role }) => (

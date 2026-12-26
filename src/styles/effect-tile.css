@@ -20,6 +20,11 @@
   font-weight: 600;
   line-height: 1.25;
 }
+.effect-name small {
+  display: block;
+  font-size: inherit;
+  font-weight: 400;
+}
 .effect-tile[data-essential="3"] .effect-name {
   padding: var(--sp-2) var(--sp-4);
   font-size: var(--fs-body);

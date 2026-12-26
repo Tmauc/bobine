@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import EffectFrame from "../effects/EffectFrame.astro";
+import { triedLine } from "../../lib/effects/tried";
 import "../../styles/showcase.css";
 const effects = (await getCollection("effects")).map((item) => item.data);
 const picks = [
@@ -14,10 +15,11 @@ const picks = [
 
 <section class="showcase" data-section="effets" aria-labelledby="effects-title">
   <div class="showcase-head">
-    <h2 id="effects-title">{effects.length} effets, décomposés geste par geste</h2>
+    <h2 id="effects-title">{effects.length} effets expliqués étape par étape</h2>
     <div>
       <p class="lead">
-        Chaque fiche dit ce que l’effet raconte, comment le faire dans Resolve et quand s’en passer.
+        Chaque fiche dit ce que l’effet raconte, comment le faire dans Resolve et quand s’en passer.{" "}
+        {triedLine(effects)}
       </p>
       <a class="btn btn-main" href="/effets">
         Voir tous les effets

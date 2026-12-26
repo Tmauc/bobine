@@ -41,9 +41,9 @@ const demo = effect.demo && (await findDemo(effect.demo));
 const pictured = hasPicture(effect);
 const difficulty = ["Facile", "Difficulté moyenne", "Difficile"][effect.difficulty - 1];
 const status = {
-  tutorial: "Recette tirée d’un tutoriel cité plus bas",
-  reconstructed: "Recette reconstituée d’après le résultat visible",
-  verified: "Recette vérifiée",
+  tutorial: "Pas encore essayée dans Resolve. Recette tirée d’un tutoriel cité plus bas",
+  reconstructed: "Pas encore essayée dans Resolve. Recette déduite du résultat visible",
+  verified: "Essayée dans Resolve",
 }[effect.recipeStatus];
 ---
 
@@ -116,7 +116,7 @@ const status = {
             <br />
           </>
         )}
-        {status}
+        <b>{status}</b>
       </p>
       <h2>Quand l’utiliser</h2>
       <p>{typeset(effect.when)}</p>

@@ -17,6 +17,9 @@ const { effect } = Astro.props;
 >
   <a href={"/effets/" + effect.slug}>
     <EffectFrame effect={effect} sizes="(max-width: 45rem) 100vw, 34vw" />
-    <span class="effect-name">{effect.name}</span>
+    <span class="effect-name">
+      {effect.name}
+      {effect.recipeStatus === "verified" && <small>Essayée dans Resolve</small>}
+    </span>
   </a>
 </li>

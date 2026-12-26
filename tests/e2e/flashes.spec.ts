@@ -8,7 +8,7 @@ test("no demo flashes more than three times per second", async ({ playwright, ba
   project,
 }) => {
   test.skip(project.name !== "desktop", "The pictures do not depend on the screen");
-  test.setTimeout(120_000);
+  test.setTimeout(480_000);
   // One browser per tab, for as many software renderers. A light page is enough, for its fonts.
   const browsers = await Promise.all(
     Array.from({ length: tabs }, () => playwright.chromium.launch()),

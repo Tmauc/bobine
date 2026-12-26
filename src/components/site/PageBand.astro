@@ -6,9 +6,10 @@ interface Props {
   size?: "page" | "h1";
 }
 const { title, text, size = "page" } = Astro.props;
+const longest = Math.max(...title.split(/[\s-]/).map((word) => word.length));
 ---
 
-<header class:list={["page-band", size === "h1" && "page-band-small"]}>
+<header class:list={["page-band", size === "h1" && "page-band-small"]} style={`--chars:${longest}`}>
   <h1>{title}</h1>
   <div>
     {text && <p>{text}</p>}

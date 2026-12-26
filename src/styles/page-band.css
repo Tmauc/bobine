@@ -1,21 +1,25 @@
 .page-band {
+  --room: calc(100vw - 3 * var(--gut) - var(--aside));
+  --aside: 25rem;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 36ch);
+  grid-template-columns: minmax(0, 1fr) minmax(0, var(--aside));
   gap: var(--sp-5) var(--gut);
   align-items: end;
   padding: var(--sp-8) var(--gut) var(--sp-6);
   background: var(--section);
   color: var(--on-flat);
 }
+/* The longest word never leaves its column. */
 .page-band h1 {
-  font-size: var(--fs-page);
+  --size: var(--fs-page);
+  font-size: min(var(--size), calc(var(--room) / (var(--chars) * 0.68)));
   font-weight: 800;
   font-stretch: 100%;
   line-height: var(--lh-tight);
   letter-spacing: var(--track-wide);
 }
 .page-band-small h1 {
-  font-size: var(--fs-h1);
+  --size: var(--fs-h1);
 }
 .page-band div {
   font-weight: 500;
@@ -25,7 +29,8 @@
 
 @media (max-width: 60rem) {
   .page-band {
-    grid-template-columns: 1fr;
+    --room: calc(100vw - 2 * var(--gut));
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 .page-band p a {

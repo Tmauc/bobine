@@ -19,7 +19,8 @@ Le cadre décide de ce que le spectateur sait et de la distance à laquelle il s
 | Français | Anglais | On voit | Sert à |
 |---|---|---|---|
 | Plan d'ensemble | Establishing / extreme wide shot | Le lieu, personnage minuscule | Situer, isoler |
-| Plan large, plan pied | Wide / full shot | Le corps entier | Montrer l'action |
+| Plan large | Wide shot | Le personnage dans son décor | Situer l'action dans le lieu |
+| Plan en pied | Full shot | Le corps entier, de la tête aux pieds | Montrer la posture et le mouvement |
 | Plan américain | Cowboy / medium full shot | Jusqu'à mi-cuisse | Posture et gestes |
 | Plan taille | Medium shot | Jusqu'à la taille | Conversation |
 | Plan poitrine | Medium close-up | Jusqu'à la poitrine | Face caméra |

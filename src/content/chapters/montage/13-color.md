@@ -20,7 +20,7 @@ Un **nœud** (node) est une étape de traitement. Un nœud, une fonction : tu po
 
 | Nœud | Rôle | Outil dans Resolve |
 |---|---|---|
-| 1. Entrée | Convertir le Log de ta caméra vers l'espace de travail | Color Space Transform (CST) |
+| 1. Entrée | Convertir le Log de ta caméra vers l'espace de travail, *DaVinci Wide Gamut* et *DaVinci Intermediate* | Color Space Transform (CST) |
 | 2. Exposition | Placer la luminosité | Roue Global HDR, ou Offset |
 | 3. Balance | Neutraliser la dominante | Température, Teinte |
 | 4. Contraste | Donner du relief | Contraste et Pivot, Courbes |
@@ -29,6 +29,8 @@ Un **nœud** (node) est une étape de traitement. Un nœud, une fonction : tu po
 | 7. Look | L'ambiance | Courbes, roues, LUT créative |
 | 8. Texture | Halo, grain | Effets |
 | 9. Sortie | Convertir vers Rec.709 | CST |
+
+L'**espace de travail** est le grand espace de couleur dans lequel tu règles l'image. Dans le CST du nœud 1, c'est la sortie (*Output Color Space* et *Output Gamma*). Dans celui du nœud 9, c'est l'entrée.
 
 On retrouve souvent la même logique : conversion, LUT film, corrections, texture, masque. [TikTok @amryraw](https://www.tiktok.com/@amryraw/video/7445318108472036630) Un arbre de nœuds plus complet : [TikTok @shotbykrish](https://www.tiktok.com/@shotbykrish/video/7433499539010587937) Pour construire le tien, lis [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
 
@@ -78,7 +80,7 @@ Pour comparer deux plans et copier un seul nœud, va voir [raccorder les plans](
 - **Qualifier** : sélectionne une couleur. Peau, sable, vêtement trop vif. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7437802788257565984)
 - **Teinte contre teinte** (Hue vs Hue) : décale une seule teinte, par exemple un ciel. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7455317641788427525)
 - **Un raccord à cacher** : Jack désature des chaussettes rouges pour que le cycliste filmé ressemble à celui vu plus tôt dans la vidéo. [Jack 31:05](https://youtu.be/94zpDVGey-c?t=1865)
-- **Saturation douce** par un nœud en HSV, canal 2 seul. [TikTok @_mightymad](https://www.tiktok.com/@_mightymad/video/7448413375924604206)
+- **Saturation douce** par un nœud réglé en HSV (teinte, saturation, luminosité), canal 2 seul. Les gestes sont dans [densité et saturation soustractive](/etalonnage/densite-et-saturation-soustractive). [TikTok @_mightymad](https://www.tiktok.com/@_mightymad/video/7448413375924604206)
 
 ## Un style qui revient souvent
 

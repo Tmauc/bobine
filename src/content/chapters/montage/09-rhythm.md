@@ -62,7 +62,7 @@ Coupe dans une même prise, qui fait sauter le sujet. Pour un face caméra, Jack
 - **Coupe en J** (J-cut) : on entend la suite avant de la voir.
 - **Coupe en L** (L-cut) : on continue d'entendre la scène précédente sur la nouvelle image.
 - **Technique de Jack** : fais démarrer la phrase suivante sur la dernière syllabe de la précédente et décale la coupe visuelle. [Jack 0:06](https://youtu.be/5hmVNKWRHEs?t=6)
-- **Resolve** : page Edit, délie image et son, puis tire un seul des deux bords. Sur la page Cut ou en mode Trim, l'outil adapte les clips voisins.
+- **Resolve** : page Edit, clique sur un bord en maintenant `Option` (`Alt`) pour ne prendre que l'image ou que le son, puis tire-le [Manuel Resolve 21, p. 936](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Sur la page Cut ou en mode Trim, l'outil adapte les clips voisins.
 - **Erreur fréquente** : tout couper image et son au même instant, ce qui donne une suite de blocs.
 
 ::lab{id="sound-cut"}
@@ -90,7 +90,7 @@ Tu peux les essayer et les apprendre dans [la page Edit](/montage/la-page-edit-e
 - Alterne parole, action, silence et musique.
 - Change la **valeur** de plan avant de changer la vitesse.
 - Ralentis avant un moment important.
-- Pour adapter une image à une phrase, une variation légère passe inaperçue : Jack accélère un segment à 118 % puis ralentit le suivant à 91 % pour caler chaque pompe sur l'autre. [Jack 23:43](https://youtu.be/5-OV-f82AQ0?t=1423)
+- Pour adapter une image à une phrase, une variation légère passe inaperçue : dans une vidéo où il fait des pompes, Jack accélère un passage à 118 % puis ralentit le suivant à 91 % pour que les mouvements se raccordent. [Jack 23:43](https://youtu.be/5-OV-f82AQ0?t=1423)
 - Sur un face caméra, il ajoute un élément visuel environ toutes les 7 secondes. [Jack 4:19](https://youtu.be/2hgc2-rulco?t=259) C'est utile en tutoriel, trop agité pour un récit calme.
 
 Thomas Flight appelle *blender cutting* le réflexe inverse : empiler les angles sans jamais laisser vivre un plan [Thomas Flight 1:55](https://youtu.be/kQBWPGYGJkk?t=115).

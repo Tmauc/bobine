@@ -4,7 +4,7 @@
   "category": "Logiciels",
   "pricing": "Gratuit",
   "license": "Logiciel libre sous licence GPL-2.0. La licence porte sur le programme, pas sur les vidéos que tu produis avec.",
-  "summary": "Couper de longs rushes sans les réencoder, donc sans perte.",
+  "summary": "Couper de longs rushs sans les réencoder, donc sans perte.",
   "checked": "2026-12-26",
   "checkUrl": "https://github.com/mifi/lossless-cut"
 }

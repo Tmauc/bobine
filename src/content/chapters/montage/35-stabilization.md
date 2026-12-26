@@ -39,7 +39,7 @@ Page **Edit**, sélectionne le clip, ouvre l'Inspecteur, section *Stabilization*
 | *Smooth* | Plus il est haut, plus le mouvement est lissé |
 | *Strength* | Dose la correction calculée, 0 l'annule |
 
-Après un changement de mode, de *Cropping Ratio* ou de *Smooth*, clique à nouveau sur *Stabilize* , sinon l'image ne change pas. Fais de même après *Camera Lock*, pour être sûr de juger le bon résultat.
+Après un changement de mode, de *Cropping Ratio* ou de *Smooth*, clique à nouveau sur *Stabilize*, sinon l'image ne change pas. Fais de même après *Camera Lock*, pour être sûr de juger le bon résultat.
 
 ### Les trois modes, du plus complet au plus sage
 

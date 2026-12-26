@@ -23,10 +23,10 @@ La couverture (coverage) est l'ensemble des plans qui permettent de monter une s
 Filme chaque plan **au moins dix secondes**, avec deux secondes immobiles avant et après. Tu n'en garderas peut-être que deux, mais tu pourras choisir lesquelles.
 
 ### Séquence en dix plans
-Large, profil, contre-plongée, POV, face, dos, 45°, caméra solidaire du corps (snorricam), gros plan, zénithal. Une scène simple devient riche avec un téléphone et un trépied. [TikTok @jorgelim__](https://www.tiktok.com/@jorgelim__/video/7427334093249072404)
+Large, profil, contre-plongée, POV, face, dos, 45°, gros plan, zénithal. Une scène simple devient riche avec un téléphone et un trépied. [TikTok @jorgelim__](https://www.tiktok.com/@jorgelim__/video/7427334093249072404)
 
 ### Séquence à plusieurs échelles
-Situer, plan poitrine, plan taille, plan pied, détails, large, gros plan, cadre dans le cadre, hauteur du genou, sortie. Chaque valeur a un rôle dans le récit. [TikTok @kvnramirezz](https://www.tiktok.com/@kvnramirezz/video/7450564048338390278)
+Situer, plan poitrine, plan taille, plan en pied, détails, large, gros plan, cadre dans le cadre, hauteur du genou, sortie. Chaque valeur a un rôle dans le récit. [TikTok @kvnramirezz](https://www.tiktok.com/@kvnramirezz/video/7450564048338390278)
 
 ## Les plans qui sauvent un montage
 

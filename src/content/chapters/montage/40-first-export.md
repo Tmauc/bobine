@@ -68,7 +68,7 @@ Sélectionne le premier clip, puis clique sur le bouton *Append*, sous le Media 
 
 ## 7. Enlève un morceau
 
-Trouve un passage inutile. Place la tête de lecture (la ligne verticale) à l'endroit où il commence, fais un clic droit sur la poignée en haut de cette ligne, puis clique sur le bouton de coupe qui apparaît. [Manuel Resolve 21, p. 744](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Recommence là où il finit. Clique sur le morceau du milieu et appuie sur **Suppr**.
+Trouve un passage inutile. Place la tête de lecture (la ligne verticale) à l'endroit où il commence, puis clique sur l'icône des ciseaux (*Split Clips*), à l'extrême gauche des boutons de montage, sous le Media Pool. [Manuel Resolve 21, p. 744](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Recommence là où il finit. Clique sur le morceau du milieu et appuie sur **Suppr**.
 
 - **Tu dois voir** : le morceau disparaît et la suite se rapproche toute seule. [Manuel Resolve 21, p. 746](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Si ça ne marche pas** : si tout le clip part, tu n'avais coupé qu'une fois. Annule et coupe aussi l'autre côté.

@@ -23,7 +23,7 @@ Quelques repères officiels pour reconnaître un Log bien exposé sur le Wavefor
 - **ARRI LogC3** (EI 800) : gris moyen **18 %** vers **39 %** (code 10 bits ≈ **400**) [ARRI](https://www.arri.com/resource/blob/31918/66f56e6abb6e5b6553929edf9aa7483e/2017-03-alexa-logc-curve-in-vfx-data.pdf).
 - **ARRI LogC4** : gris moyen **18 %** placé plus bas vers **28 %** pour libérer de la réserve dans les hautes lumières, indépendant de l'EI [ARRI](https://www.arri.com/resource/blob/278790/bea879ac0d041a925bed27a096ab3ec2/2022-05-arri-logc4-specification-data.pdf).
 
-Au tournage, affiche ta LUT sur l'écran seulement et enregistre le vrai signal Log. Une LUT imprimée (*baked*) dans le fichier réduit la dynamique et fausse la conversion dans Resolve. [Chloé 55:09](https://youtu.be/qBv4stfM8gU?t=3309)
+Au tournage, affiche ta [LUT](/glossaire/lut) (table de conversion des couleurs) sur l'écran seulement et enregistre le vrai signal Log. Une LUT imprimée (*baked*) dans le fichier réduit la dynamique et fausse la conversion dans Resolve. [Chloé 55:09](https://youtu.be/qBv4stfM8gU?t=3309)
 
 Méfie-toi aussi des « faux » Log : certaines caméras compactes ou drones (comme certaines Osmo) produisent une image grisâtre qui ressemble à un Rec.709 plat plutôt qu'à un vrai profil D-Log. [Chloé 59:55](https://youtu.be/qBv4stfM8gU?t=3595)
 
@@ -43,8 +43,8 @@ En 10 bits, un LogC alloue environ **73 à 78 valeurs de code par diaphragme (*s
 
 Quand tu n'as que des rushs **8 bits / Rec.709** (smartphone ou caméra grand public) :
 - Évite le **Qualifier** (sélecteur de teinte), qui produit souvent des masques troués en patchs. [Chloé 2:46](https://youtu.be/NCubXqEd-pY?t=166)
-- Évite de tirer fortement les **Curves** (courbes), qui font « craquer » les pixels. [Chloé 14:40](https://youtu.be/NCubXqEd-pY?t=880)
-- Utilise plutôt un espace de travail large comme DaVinci Wide Gamut et le **Color Warper** pour garder des transitions douces. Dans cette démonstration, Chloé pose aussi des LUT de son pack payant. [Chloé 7:34](https://youtu.be/NCubXqEd-pY?t=454)
+- Évite de tirer fortement les **Curves** (courbes), qui cassent les dégradés (postérisation, *banding*). [Chloé 14:40](https://youtu.be/NCubXqEd-pY?t=880)
+- Utilise plutôt un espace de travail large comme [DaVinci Wide Gamut](/glossaire/davinci-wide-gamut) et le **Color Warper** (une grille où tu déplaces des familles de couleurs) pour garder des transitions douces. Dans cette démonstration, Chloé pose aussi des LUT de son pack payant. [Chloé 7:34](https://youtu.be/NCubXqEd-pY?t=454)
 
 Si tu hésites au tournage entre **10 bits SDR plat** et **Log** pour économiser des cartes mémoire, le Log offre toujours davantage de latitude à l'étalonnage. [Chloé 6:53](https://youtu.be/ITwIkrQQC7c?t=413) Et si tu tournes en **Rec.709 natif**, soigne particulièrement l'exposition des ombres et hautes lumières sur le plateau, car la marge de récupération reste étroite. [Chloé 72:47](https://youtu.be/oANK-EZ4FaM?t=4367)
 
@@ -62,7 +62,7 @@ En diffusion, les normes [ITU](https://www.itu.int/rec/R-REC-BT.709-6-201506-I/e
 
 Le **codec** définit comment l'image est compressée dans le fichier :
 
-- **H.264 / H.265 (HEVC)** : codecs compressés de tournage courant. Ils demandent beaucoup de calcul en montage et perdent souvent le **sous-échantillonnage chromatique** (*chroma subsampling*) : **4:2:0** jette trois quarts des infos de couleur par rapport à la luminance, **4:2:2** en conserve la moitié (plus robuste pour les découpes et la peau).
+- **H.264 / H.265 (HEVC)** : codecs compressés de tournage courant. Ils demandent beaucoup de calcul en montage et réduisent souvent l'information de couleur par **sous-échantillonnage chromatique** (*chroma subsampling*) : le **4:2:0** en jette trois quarts par rapport à la luminance, le **4:2:2** en conserve la moitié (plus robuste pour les découpes et la peau).
 - **ProRes / DNxHR** : codecs intermédiaires de post-production, fluides à lire et plus respectueux du signal (422, 422 HQ, 4444).
 - **RAW** (ARRIRAW, RED R3D, Blackmagic RAW / BRAW) : enregistre les données brutes du capteur avant développement couleur. Tu peux ajuster l'ISO et la balance des blancs comme des métadonnées non destructives.
 

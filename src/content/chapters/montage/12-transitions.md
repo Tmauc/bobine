@@ -87,7 +87,7 @@ La méthode pas à pas est dans [ralentis et rampes propres](/montage/ralentis-e
 Le **flux optique** (optical flow) calcule des images intermédiaires. Il se trompe avec les mains, l'eau et les grillages. **Speed Warp** va plus loin et demande Studio, même si cette démonstration dit le contraire. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7450861749105954053) [Blackmagic, Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio)
 
 ### Zoom compensé au montage (vertigo)
-Avance vers le sujet en filmant en 4K, puis dézoome en gardant le sujet à la même taille. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7444603907050949910)
+Avance vers le sujet en filmant en 4K. Au montage, dans une timeline 1080p, commence le plan agrandi à 200 % et redescends vers 100 % avec deux images clés : le sujet garde sa taille, le décor change. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7444603907050949910)
 
 ### Zoom infini
 Plusieurs plans fixes, du large au serré, emboîtés dans Fusion. [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7442742172417314080)

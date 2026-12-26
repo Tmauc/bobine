@@ -16,7 +16,7 @@ updated: "2026-12-26"
 
 Un étalonnage réussit quand il sert la scène et la photographie d'origine, sans se faire remarquer techniquement. [Chloé 9:11](https://youtu.be/1M2uPbBnBoE?t=551) Demande-toi ce que le plan raconte : chaleur, isolement, urgence, calme. Écris-le en une phrase.
 
-- **Respecte la lumière voulue** : sur un tournage préparé où le chef opérateur a assumé une dominante verte ou chaude, neutraliser automatiquement la balance des blancs (*white balance*) ruine son intention. [Chloé 23:27](https://youtu.be/oANK-EZ4FaM?t=1407)
+- **Respecte la lumière voulue** : sur un tournage préparé où le chef opérateur a assumé une dominante verte ou chaude, neutraliser automatiquement la [balance des blancs](/glossaire/balance-des-blancs) (*white balance*, le réglage qui rend un blanc vraiment blanc) ruine son intention. [Chloé 23:27](https://youtu.be/oANK-EZ4FaM?t=1407)
 - **Neutralise ce qui est accidentel** : en documentaire, en film d'entreprise ou sur le vif, où la lumière n'a pas été contrôlée, équilibre d'abord l'image. [Chloé 23:54](https://youtu.be/oANK-EZ4FaM?t=1434)
 - **Adapte la palette au récit** : Chloé cite l'exemple d'un banquet ou d'un plan monochrome. Imposer un contraste peau orange / fond cyan par défaut trahit parfois la scène. [Chloé 4:07](https://youtu.be/vvzI6IIMD0g?t=247) [Chloé 7:05](https://youtu.be/gEBD2tv5JbE?t=425)
 - **Moins de couleurs, plus de lisibilité** : selon le principe *less is more*, réduis les teintes parasites pour garder deux ou trois couleurs dominantes qui guident le regard. [Chloé 23:31](https://youtu.be/ITwIkrQQC7c?t=1411)
@@ -32,7 +32,7 @@ Travaille du plus global vers le plus local. Chaque étape repose sur la précé
 | 3. Secondaires (*secondaries*) | Zone ou teinte | Corriger une peau, un mur ou une lampe |
 | 4. Look et effets | Ambiance | Finir la séparation, la texture ou une vignette |
 
-Chloé insiste pour maîtriser d'abord les corrections primaires [Chloé 15:38](https://youtu.be/oANK-EZ4FaM?t=938) et la logique rouge-vert-bleu (RVB). [Chloé 18:37](https://youtu.be/oANK-EZ4FaM?t=1117) Les secondaires servent à corriger des détails précis, pas à fabriquer toute l'image. [Chloé 32:59](https://youtu.be/1M2uPbBnBoE?t=1979) Sur un arbre de nœuds (*node tree*), place les primaires au début, les secondaires au milieu et les effets en dernier. [Chloé 52:48](https://youtu.be/K96rqXEQfjs?t=3168) Pour une peau, par exemple, règle d'abord toute l'image avant de sortir un sélecteur (*qualifier*). [Chloé 46:44](https://youtu.be/K96rqXEQfjs?t=2804)
+Chloé insiste pour maîtriser d'abord les corrections primaires [Chloé 15:38](https://youtu.be/oANK-EZ4FaM?t=938) et la logique rouge-vert-bleu (RVB). [Chloé 18:37](https://youtu.be/oANK-EZ4FaM?t=1117) Les secondaires servent à corriger des détails précis, pas à fabriquer toute l'image. [Chloé 32:59](https://youtu.be/1M2uPbBnBoE?t=1979) Sur un arbre de nœuds (*node tree*, la suite de cases où Resolve range tes réglages), place les primaires au début, les secondaires au milieu et les effets en dernier. [Chloé 52:48](https://youtu.be/K96rqXEQfjs?t=3168) Pour une peau, par exemple, règle d'abord toute l'image avant de sortir un sélecteur (*qualifier*). [Chloé 46:44](https://youtu.be/K96rqXEQfjs?t=2804)
 
 ## Ton œil s'adapte et te trompe
 
@@ -60,7 +60,7 @@ Si un plan est irrémédiablement abîmé, ne t'acharne pas dessus. Intègre-le 
 
 - **Sursaturer les peaux** : c'est le défaut le plus courant relevé par Chloé, souvent copié des images très denses des réseaux sociaux, qui rend les visages orange. [Chloé 61:58](https://youtu.be/ITwIkrQQC7c?t=3718)
 - **Empiler les effets avant les bases** : Chloé raconte qu'à ses débuts elle adorait les outils « brillants » comme les DCTL (de petits effets de couleur écrits en code), puis qu'elle fait aujourd'hui presque tout avec les couleurs primaires. [Chloé 20:14](https://youtu.be/1M2uPbBnBoE?t=1214)
-- **Chercher une solution miracle** : aucune LUT ni aucun préréglage ne remplace la lecture de la scène. [Chloé 67:07](https://youtu.be/K96rqXEQfjs?t=4027)
+- **Chercher une solution miracle** : aucune [LUT](/glossaire/lut) (une table toute faite qui remplace des couleurs) ni aucun préréglage ne remplace la lecture de la scène. [Chloé 67:07](https://youtu.be/K96rqXEQfjs?t=4027)
 - **Juger un plan isolé** : un réglage flatteur sur une image figée peut casser le raccord avec le plan suivant.
 
 ## Contrôle

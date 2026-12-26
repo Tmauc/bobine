@@ -47,7 +47,7 @@ Si le sujet ou la caméra bouge, ouvre la palette **Tracker** (mode **Window**),
 
 **Magic Mask** isole automatiquement une personne, un visage ou un objet. Dans **DaVinci Resolve 20**, **AI Magic Mask 2** ([Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)) fonctionne par points : Chloé clique sur le sujet (et ses reflets dans un miroir), affine au pinceau (`+` / `-`) et obtient un suivi plus stable que l'ancienne version [Chloé 3:03](https://youtu.be/Z2tyZq12pAY?t=183) [Chloé 3:14](https://youtu.be/Z2tyZq12pAY?t=194) [Chloé 3:33](https://youtu.be/Z2tyZq12pAY?t=213) [Chloé 4:25](https://youtu.be/Z2tyZq12pAY?t=265).
 
-Dans **DaVinci Resolve 21**, le menu `...` de **AI Magic Mask 2** propose **Render in Place Magic Mask** ([Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)). Chloé convertit ainsi son masque en *matte* (cache) externe lié par un câble bleu, pour le réutiliser sur d'autres nœuds sans re-tracker [Chloé 11:39](https://youtu.be/KGssBjxYZSk?t=699) [Chloé 12:01](https://youtu.be/KGssBjxYZSk?t=721).
+Dans **DaVinci Resolve 21**, le menu `...` de **AI Magic Mask 2** propose **Render in Place Magic Mask** ([Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)). Chloé convertit ainsi son masque en cache externe (*External Matte*) relié par un câble bleu, pour le réutiliser sur d'autres nœuds sans relancer le suivi [Chloé 11:39](https://youtu.be/KGssBjxYZSk?t=699) [Chloé 12:01](https://youtu.be/KGssBjxYZSk?t=721).
 
 ## Relighting (rééclairage)
 

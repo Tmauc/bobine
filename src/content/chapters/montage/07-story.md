@@ -46,10 +46,10 @@ Jack déconseille de monter dans l'ordre du tournage par défaut : choisis d'abo
 Sauter ce que le spectateur peut deviner. Ce que tu ne montres pas travaille aussi. [Jack 0:39](https://youtu.be/YDOmFWMfZ4E?t=39)
 
 ### Rétention d'information
-Décider **quand** le spectateur apprend quelque chose. Sur le film Iron Man, la disqualification est gardée secrète longtemps, parce que la révéler tôt aurait cassé la tension. [Jack 0:40](https://youtu.be/kdEo0YxzmD8?t=40)
+Décider **quand** le spectateur apprend quelque chose. Dans une vidéo qu'il a montée sur l'Ironman (une course de triathlon) d'Eric Flagg, la disqualification est gardée secrète longtemps, parce que la révéler tôt aurait cassé la tension. [Jack 0:40](https://youtu.be/kdEo0YxzmD8?t=40)
 - **Trois positions** : le public en sait moins que le personnage (surprise), autant (partage), ou plus (suspense).
 
-### Tressage (intercutting, enchevêtrement)
+### Montage alterné (intercutting)
 Avancer deux fils en alternance : une action et son explication, un atelier et le retour à froid. Lance l'action pendant la parole plutôt que l'une après l'autre. [Jack 13:56](https://youtu.be/5-OV-f82AQ0?t=836)
 
 ### Point de vue
@@ -58,7 +58,7 @@ Qui raconte, et que sait cette personne ? Choisis-le volontairement. [Jack 5:53]
 ### Jalons (story beats)
 De petits indices semés dès l'ouverture : un regard, une phrase, un aperçu. Chacun est léger, mais leur somme donne envie de voir la suite. [Jack 15:25](https://youtu.be/5-OV-f82AQ0?t=925)
 
-### Mise en place et paiement (setup / payoff)
+### Préparation et paiement (setup / payoff)
 Montrer discrètement un élément au début, l'utiliser à la fin. Jack parle aussi de cacher un indice en plein jour. [Jack 20:46](https://youtu.be/94zpDVGey-c?t=1246)
 
 ### Contrepoint

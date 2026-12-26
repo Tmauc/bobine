@@ -61,7 +61,7 @@ Choisis les couleurs que tu veux, mais garde **toujours le même code** d'un pro
 
 Avec beaucoup de rushs, monte d'abord uniquement les 3.
 
-**D'un projet à l'autre** : Loris garde ses éléments récurrents dans le dossier **Master** des **Power Bins**, partagé entre les projets [Loris 4:10](https://youtu.be/CdvfWQWmd_4?t=250), enregistre ses réglages de projet en préréglages [Loris 2:01](https://youtu.be/CdvfWQWmd_4?t=121) et duplique une timeline modèle [Loris 6:07](https://youtu.be/CdvfWQWmd_4?t=367).
+**D'un projet à l'autre** : Loris garde ses éléments récurrents dans le dossier **Master** des **Power Bins** (des chutiers communs à tous les projets) [Loris 4:10](https://youtu.be/CdvfWQWmd_4?t=250), enregistre ses réglages de projet en préréglages [Loris 2:01](https://youtu.be/CdvfWQWmd_4?t=121) et duplique une timeline modèle [Loris 6:07](https://youtu.be/CdvfWQWmd_4?t=367).
 
 ## Monter en pancake
 
@@ -76,12 +76,12 @@ Deux timelines l'une au-dessus de l'autre : en haut la réserve triée, en bas l
 
 ![Organisation des pistes : une piste, une fonction](diagram:tracks)
 
-Une piste, une fonction. Jack réserve A1 à A4 aux voix, A5 à A8 aux bruitages, A9 et A10 à la musique. [Jack 1:36](https://youtu.be/S9OYXrZ69rU?t=96)
+Une piste, une fonction. Les pistes vidéo se nomment V1, V2 et les pistes son A1, A2. Jack réserve A1 à A4 aux voix, A5 à A8 aux bruitages, A9 et A10 à la musique. [Jack 1:36](https://youtu.be/S9OYXrZ69rU?t=96)
 - **Avantage** : tu règles toute une famille de sons d'un seul geste.
 - **Vidéo** : V1 récit principal, V2 B-roll, V3 incrustations, V4 titres.
 
 ## Synchroniser le son
-Sélectionne la vidéo et l'enregistrement externe dans le Media Pool, puis lance la synchronisation automatique par forme d'onde. Pour deux micros légèrement décalés, affine en unités audio plutôt qu'en images. [Jack 0:06](https://youtu.be/S9OYXrZ69rU?t=6) Avec plusieurs caméras, fabrique plutôt un [clip multicaméra](/montage/monter-a-plusieurs-cameras).
+Sélectionne la vidéo et l'enregistrement externe dans le Media Pool, puis lance la synchronisation automatique par forme d'onde. Pour deux micros légèrement décalés, affine plus finement qu'à l'image près sur la page **Fairlight**, la page son. [Jack 0:06](https://youtu.be/S9OYXrZ69rU?t=6) Avec plusieurs caméras, fabrique plutôt un [clip multicaméra](/montage/monter-a-plusieurs-cameras).
 
 ## Prêt à monter
 

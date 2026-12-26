@@ -34,7 +34,7 @@ Google résume ses conseils pour YouTube en quatre points : retenir l'attention,
 | 20 à 25 s | Relier | Le visage au sommet |
 | 25 à 30 s | Demander | Produit, texte et voix : quoi faire, où |
 
-Ces temps sont une proposition, à adapter. Sur YouTube, le spectateur peut passer une annonce « skippable » après 5 secondes : la marque et la promesse doivent arriver avant. [Google, formats](https://support.google.com/google-ads/answer/2375464?hl=en)
+Ces temps sont une proposition, à adapter. Sur YouTube, le spectateur peut ignorer après 5 secondes certaines annonces : la marque et la promesse doivent arriver avant. [Google, formats](https://support.google.com/google-ads/answer/2375464?hl=en)
 
 ## Monter le 30 secondes
 

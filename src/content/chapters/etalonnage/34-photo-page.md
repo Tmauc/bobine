@@ -62,7 +62,7 @@ Pour le repas : règle une photo à la lampe, reporte sur toutes celles prises �
 
 ## 4. Passer dans la page Color
 
-Avec l'album ouvert, clique sur **Color** dans la barre du bas. L'album se présente comme une timeline : nœuds, roues, courbes, qualifieurs et Power Windows travaillent sur tes photos. Ce que tu as fait dans la page Photo forme le premier nœud. Au retour, le résultat apparaît dans l'album. [Manuel Resolve 21, p. 612](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Avec l'album ouvert, clique sur **Color** dans la barre du bas. L'album se présente comme une timeline : nœuds, roues, courbes, sélecteurs (*Qualifiers*) et *Power Windows* travaillent sur tes photos. Ce que tu as fait dans la page Photo forme le premier nœud. Au retour, le résultat apparaît dans l'album. [Manuel Resolve 21, p. 612](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Les gestes sont ceux de la vidéo : [les primaires](/etalonnage/la-correction-primaire), [raccorder les plans](/etalonnage/raccorder-les-plans), [la peau](/etalonnage/la-peau). Fusion s'ouvre de la même façon pour composer des images. Cut, Edit et Fairlight n'apportent presque rien à un album. [Manuel Resolve 21, p. 613](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

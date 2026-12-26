@@ -37,9 +37,9 @@ Ces constats viennent des essais de Maxime sur ses propres projets. Les tiens pe
 | Poser des plans d'illustration | Une base, pas un montage fini | Regarde chaque plan bouger |
 | Marquer les plans manquants | Bien vu sur son essai | Décide de ce que tu retournes |
 
-[Pile et Face 2:42](https://youtu.be/Qkd-ptRpqhc?t=162) pour le rangement, [3:40 3:55](https://youtu.be/Qkd-ptRpqhc?t=235) pour la synchronisation, [5:00 5:06](https://youtu.be/Qkd-ptRpqhc?t=306) pour les thèmes, [7:40 7:34](https://youtu.be/Qkd-ptRpqhc?t=454) pour les reprises, [10:20 10:35](https://youtu.be/Qkd-ptRpqhc?t=635) pour les marqueurs.
+[Pile et Face 2:42](https://youtu.be/Qkd-ptRpqhc?t=162) pour le rangement, [3:55](https://youtu.be/Qkd-ptRpqhc?t=235) pour la synchronisation, [5:06](https://youtu.be/Qkd-ptRpqhc?t=306) pour les thèmes, [7:34](https://youtu.be/Qkd-ptRpqhc?t=454) pour les reprises, [10:35](https://youtu.be/Qkd-ptRpqhc?t=635) pour les marqueurs.
 
-Côté durée, sur son projet : vingt à trente minutes pour la synchronisation. La transcription interne de Resolve lui a pris près de deux heures, contre quelques minutes avec un outil externe appliqué aux fichiers audio bruts. [Pile et Face 5:57](https://youtu.be/Qkd-ptRpqhc?t=357) et [6:00 6:13](https://youtu.be/Qkd-ptRpqhc?t=373)
+Côté durée, sur son projet : vingt à trente minutes pour la synchronisation. La transcription interne de Resolve lui a pris près de deux heures, contre quelques minutes avec un outil externe appliqué aux fichiers audio bruts. [Pile et Face 5:57](https://youtu.be/Qkd-ptRpqhc?t=357) et [6:13](https://youtu.be/Qkd-ptRpqhc?t=373)
 
 ## La méthode, en six pas
 

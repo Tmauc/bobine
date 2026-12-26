@@ -10,7 +10,7 @@
     "Page Edit, place les deux prises de la même action bout à bout sur V1.",
     "Coupe le premier plan quelques images avant la fin du geste avec Blade (B).",
     "Démarre le second plan déjà en plein mouvement dans la continuité de la direction.",
-    "Utilise Dynamic Trim Mode (W) ou les touches virgule et point pour affiner le raccord à l'image près."
+    "Affine le raccord à l'image près avec les touches virgule et point, ou avec le mode Dynamic Trim (W), qui déplace la coupe pendant que tu lis avec J, K et L."
   ],
   "avoid": "Répéter la même portion du geste ou couper après son arrêt complet.",
   "difficulty": 2,

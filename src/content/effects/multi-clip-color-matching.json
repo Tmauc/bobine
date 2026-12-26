@@ -4,7 +4,7 @@
   "name": "Harmonisation multi-plans",
   "nameEn": "Multi-Clip Color Matching",
   "summary": "Plusieurs prises tournées séparément affichent la même exposition, le même contraste et des teintes cohérentes.",
-  "when": "Rendre une suite de plans issue d'une même scène visuelle.",
+  "when": "Rendre cohérente une suite de plans issus d'une même scène.",
   "shooting": "Garde la balance des blancs manuelle d'une prise à l'autre quand c'est possible.",
   "steps": [
     "Page Color : choisis un plan de référence bien exposé et ouvre Workspace > Video Scopes > On (Parade et Waveform).",

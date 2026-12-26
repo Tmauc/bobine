@@ -65,7 +65,7 @@ Une limite : ne colle jamais deux bouts de phrases pour faire dire une chose qui
 
 [Manuel Resolve 21, p. 904, 933 et 1014](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Ferme les yeux et écoute. Tu dois entendre une personne qui pense, avec ses respirations. Garde le silence qui suit « J'ai failli arrêter ». Pour les enchaînements, reprends les [coupes en J et en L](/montage/le-rythme).
+Ferme les yeux et écoute. Tu dois entendre une personne qui pense, avec ses respirations. Garde le silence qui suit « J'ai failli arrêter ». Pour les enchaînements, reprends les [coupes en J et en L](/montage/le-rythme), où le son change avant ou après l'image.
 
 ## 5. Cacher les coupes
 
@@ -85,7 +85,7 @@ Une coupe dans un même plan fait sauter la tête. Choisis selon la situation.
 
 ## 6. Illustrer après, jamais avant
 
-Quand la voix tient seule, pose le B-roll sur V2. Sur la page Cut, l'icône *Video Only* évite d'écraser ton son avec celui du plan. [Manuel Resolve 21, p. 714](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Quand la voix tient seule, pose le B-roll (les images d'illustration) sur V2, la piste au-dessus. Sur la page Cut, l'icône *Video Only* évite d'écraser ton son avec celui du plan. [Manuel Resolve 21, p. 714](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 - **Montre ce qui est dit** : « le bois bouge » appelle les planches, pas un sourire.
 - **Reviens au visage** pour les phrases qui coûtent.

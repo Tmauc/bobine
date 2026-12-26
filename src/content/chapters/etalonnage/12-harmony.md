@@ -37,7 +37,7 @@ Méthode fiable aux courbes (page **Color**, nœud série entre tes primaires et
 1. Désactive tes autres nœuds de look, mais garde les conversions d'entrée et de sortie. **En RCM**, il n'y a rien à garder : la conversion est dans le projet.
 2. Sur le nœud de split tone, palette **HDR** > roue **Global**, mets **Sat** à **`0.00`** et **Cont** à **`0.000`**. L'image devient un aplat gris : c'est le gris moyen à 18 % (*middle gray*) [Chloé 4:39](https://youtu.be/hVQW2hMaBr0?t=279) [Chloé 5:21](https://youtu.be/hVQW2hMaBr0?t=321).
 3. Passe le viewer en mode **Qualifier**, ouvre **Curves - Custom** et clique sur le gris. Un point apparaît sur la courbe : c'est ton pivot [Chloé 5:51](https://youtu.be/hVQW2hMaBr0?t=351).
-4. Délie les canaux **Y / R / G / B**, puis aligne **R** et **B** sur le point blanc en maintenant `Option` (`Alt`) [Chloé 6:07](https://youtu.be/hVQW2hMaBr0?t=367).
+4. Délie les canaux **Y / R / G / B**. Sur la courbe **R**, fais glisser ton point jusqu'à l'aplomb exact du point blanc du gris en maintenant `Option` (`Alt`) : il reste sur la diagonale, donc la couleur ne change pas. Fais pareil sur **B**. Ces points servent d'ancres au pivot [Chloé 6:07](https://youtu.be/hVQW2hMaBr0?t=367).
 5. Réinitialise la roue **HDR** : l'image revient.
 6. Sélectionne **R**, crée un point dans les ombres, sous le pivot, et abaisse-le légèrement. Du **cyan** entre dans les noirs [Chloé 7:26](https://youtu.be/hVQW2hMaBr0?t=446).
 
@@ -53,7 +53,7 @@ Le **teal and orange** (bleu-vert et orange) fonctionne parce qu'il aligne la te
 
 Pour un rendu plus doux, Chloé reprend une technique de Stefan Ringelschwandtner, qui remplace le canal bleu par le vert dans le **RGB Mixer** [Chloé 0:52](https://youtu.be/BPPIUPfeK6U?t=52) :
 1. Entre tes CST d'entrée et de sortie, crée un nœud série. **En RCM**, crée-le simplement après ta correction, sans CST. Palette **RGB Mixer**, laisse **Preserve Luminance** coché.
-2. Dans **Blue Output**, règle **G** à **`1.00`** et **B** à **`0.00`** [Chloé 8:53](https://youtu.be/BPPIUPfeK6U?t=533) [Chloé 8:53](https://youtu.be/BPPIUPfeK6U?t=533). Sur le **Vectorscope**, l'image se range sur une seule ligne, du rouge au cyan.
+2. Dans **Blue Output**, règle **G** à **`1.00`** et **B** à **`0.00`** [Chloé 8:53](https://youtu.be/BPPIUPfeK6U?t=533). Sur le **Vectorscope**, l'image se range sur une seule ligne, du rouge au cyan.
 3. Palette **Key** > **Node Key** > **Key Output** > baisse **Gain** (exemple sur son plan : **`0.599`**, soit ~60 %) [Chloé 9:39](https://youtu.be/BPPIUPfeK6U?t=579).
 4. Palette **Primaries**, tourne **Hue** vers le jaune/orange (exemple : **`48.60`**) pour aligner la peau [Chloé 9:54](https://youtu.be/BPPIUPfeK6U?t=594).
 5. Sur un nœud suivant, dose la saturation puis ajuste l'équilibre global via la roue **Global** de la palette **HDR** [Chloé 10:54](https://youtu.be/BPPIUPfeK6U?t=654).

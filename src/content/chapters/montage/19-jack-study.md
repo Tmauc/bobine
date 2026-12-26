@@ -42,7 +42,7 @@ Les coupes ont été détectées automatiquement sur 47 vidéos longues. Dans 45
 3. **Incrustation verticale bordée de rose** comme preuve. [Jack 2:40](https://youtu.be/n1SGGcNGxnA?t=160)
 4. **Cartouche en forme de cassette** avec le titre du morceau. [Jack 2:00](https://youtu.be/fiRqxrIKtw0?t=120)
 5. **Cartons ajoutés après coup** pour corriger ou commenter. [Jack 8:40](https://youtu.be/UfA6HMcQNek?t=520)
-6. **Plan fixe d'atelier avec le débrief par-dessus**. [Jack 15:00](https://youtu.be/Nnvzjy24_Uk?t=900)
+6. **Plan fixe d'atelier avec le bilan commenté par-dessus**. [Jack 15:00](https://youtu.be/Nnvzjy24_Uk?t=900)
 7. **Carte annotée** pour expliquer une galère. [Jack 9:40](https://youtu.be/tdAOxvETnbg?t=580)
 
 ## Ce qu'on peut faire mieux

@@ -51,7 +51,7 @@ Alterne les deux avec des coupes en J et en L pour éviter la monotonie. [Jack 6
 - Fais trois versions des phrases importantes : neutre, plus lente, plus intime.
 - Enregistre tout dans la même session, à la même distance.
 
-**Ton micro n'arrive pas sur la piste ?** Page Fairlight, menu **Fairlight > Patch Input/Output**. À gauche choisis **Audio Inputs** et le canal du micro, à droite **Track Input** et ta piste mono, puis **Patch**. Arme la piste avec **R** avant d'enregistrer. C'est faisable en version gratuite. [Jason Yadlovski 7:31](https://youtu.be/yu6vfL8YcZs?t=451) [Manuel Resolve 21, p. 3886](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Il prévient aussi : si tu lis ton texte depuis la transcription d'une piste, ne la mute pas, le texte disparaît [Jason Yadlovski 5:12](https://youtu.be/yu6vfL8YcZs?t=312).
+**Ton micro n'arrive pas sur la piste ?** Ouvre la page Fairlight (la page son, dans la barre du bas), menu **Fairlight > Patch Input/Output**. À gauche choisis **Audio Inputs** et le canal du micro, à droite **Track Input** et ta piste mono, puis **Patch**. Arme la piste avec **R** avant d'enregistrer. C'est faisable en version gratuite. [Jason Yadlovski 7:31](https://youtu.be/yu6vfL8YcZs?t=451) [Manuel Resolve 21, p. 3886](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Il prévient aussi : si tu lis ton texte depuis la transcription d'une piste (fonction de Resolve Studio), ne coupe pas son son avec *Mute*, sinon le texte disparaît [Jason Yadlovski 5:12](https://youtu.be/yu6vfL8YcZs?t=312).
 
 ## Traiter la voix
 

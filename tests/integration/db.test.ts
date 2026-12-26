@@ -166,4 +166,30 @@ describe("Zero-mock real SQLite integration", () => {
     expect(summary.dailyUniqueSum).toBe(1);
     expect(summary.topPages).toEqual([{ label: "/", count: 2 }]);
   });
+
+  it("keeps exactly 90 dates of counters and 24 hours of rate-limit codes", async () => {
+    const { driver, close } = await createNodeSqliteDriver(":memory:");
+    cleanup = close;
+    const ago = (ms: number) => Date.now() - ms;
+    const day = (count: number) => new Date(ago(count * 86_400_000)).toISOString().slice(0, 10);
+    const rows = await Effect.runPromise(
+      Effect.gen(function* () {
+        yield* ensureLocalSchema(driver);
+        for (const count of [0, 89, 90, 91])
+          yield* driver.execute("INSERT INTO daily_counters VALUES (?, 'view', 1)", [day(count)]);
+        for (const hours of [23, 25])
+          yield* driver.execute(
+            "INSERT INTO rate_limit_hits (bucket, ip_hash, hit_at) VALUES ('mcp', ?, ?)",
+            [String(hours), ago(hours * 3_600_000)],
+          );
+        yield* purgeExpiredTelemetry();
+        return {
+          days: yield* driver.query("SELECT day FROM daily_counters ORDER BY day DESC"),
+          codes: yield* driver.query("SELECT ip_hash FROM rate_limit_hits"),
+        };
+      }).pipe(Effect.provide(Layer.succeed(SqlDriverTag, driver))),
+    );
+    expect(rows.days).toEqual([{ day: day(0) }, { day: day(89) }]);
+    expect(rows.codes).toEqual([{ ip_hash: "23" }]);
+  });
 });

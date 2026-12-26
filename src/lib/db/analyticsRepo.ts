@@ -116,7 +116,7 @@ export function getAnalyticsSummary(
   });
 }
 
-/** Raw events and rate-limit hits live 24 h, aggregated daily counters live longer. */
+/** Raw events and rate-limit hits live 24 h, daily counters `retentionDays` dates, today included. */
 export function purgeExpiredTelemetry(
   retentionDays = 90,
 ): Effect.Effect<void, DbError, SqlDriverTag> {
@@ -129,7 +129,10 @@ export function purgeExpiredTelemetry(
         sql: "DELETE FROM analytics_events WHERE created_at < ?",
         params: [new Date(cutoffMs).toISOString()],
       },
-      { sql: "DELETE FROM daily_counters WHERE day < ?", params: [isoDayOffset(retentionDays)] },
+      {
+        sql: "DELETE FROM daily_counters WHERE day < ?",
+        params: [isoDayOffset(retentionDays - 1)],
+      },
     ]);
   });
 }

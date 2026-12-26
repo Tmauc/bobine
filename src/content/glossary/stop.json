@@ -3,11 +3,6 @@
   "term": "Diaph",
   "termEn": "Stop",
   "definition": "Unité d'exposition. Gagner un diaph double la quantité de lumière, en perdre un la divise par deux. Passer de f/2.8 à f/4, de 1/50 à 1/100 de seconde ou d'ISO 800 à 400 retire chacun un diaph. La plage dynamique d'une caméra se compte aussi en diaphs.",
-  "related": [
-    "aperture",
-    "shutter-speed",
-    "iso",
-    "dynamic-range"
-  ],
+  "related": ["aperture", "shutter-speed", "iso", "dynamic-range"],
   "sources": []
 }

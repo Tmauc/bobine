@@ -3,9 +3,6 @@
   "term": "Écrasement",
   "termEn": "Overwrite edit",
   "definition": "Ajout d'un clip qui remplace ce qui se trouve déjà sur la timeline à cet endroit, sans décaler la suite. La durée totale ne change pas. Dans Resolve, la touche F10 effectue cette opération depuis le visualiseur source.",
-  "related": [
-    "insert-edit",
-    "three-point-editing"
-  ],
+  "related": ["insert-edit", "three-point-editing"],
   "sources": []
 }

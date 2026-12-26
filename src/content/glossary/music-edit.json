@@ -4,10 +4,6 @@
   "termEn": "Music edit",
   "definition": "Adaptation d'un morceau à la durée d'une vidéo en retirant ou en répétant des parties entières, coupées sur les mesures pour que le raccord ne s'entende pas. On repère intro, couplets, refrain et fin avec des marqueurs, puis on cache chaque raccord sous un temps fort ou un fondu court.",
   "example": "Pour faire tenir un morceau de trois minutes dans une vidéo de deux, tu retires un couplet entier et tu raccordes sur le premier temps du refrain.",
-  "related": [
-    "drop",
-    "marker",
-    "audio-fade"
-  ],
+  "related": ["drop", "marker", "audio-fade"],
   "sources": []
 }

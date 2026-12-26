@@ -4,10 +4,6 @@
   "termEn": "Sound bridge",
   "definition": "Son qui traverse une coupe et relie deux plans. La coupe en J et la coupe en L en sont les formes les plus courantes, mais une musique, une ambiance ou une phrase peuvent tenir ce rôle. Le spectateur sent une continuité même quand le lieu change.",
   "example": "Tu entends encore la mer quand l'image passe déjà dans le train du retour.",
-  "related": [
-    "j-cut",
-    "l-cut",
-    "ambience"
-  ],
+  "related": ["j-cut", "l-cut", "ambience"],
   "sources": []
 }

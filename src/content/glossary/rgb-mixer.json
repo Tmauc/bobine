@@ -3,10 +3,6 @@
   "term": "Mélangeur RVB",
   "termEn": "RGB Mixer",
   "definition": "Palette de Resolve qui définit chaque canal de sortie à partir d'un mélange des canaux d'entrée rouge, vert et bleu. Elle sert à corriger une balance, à créer un noir et blanc contrôlé ou à fabriquer un look en remplaçant un canal par un autre.",
-  "related": [
-    "white-balance",
-    "look",
-    "rgb-parade"
-  ],
+  "related": ["white-balance", "look", "rgb-parade"],
   "sources": []
 }

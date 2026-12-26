@@ -3,9 +3,6 @@
   "term": "Écran partagé",
   "termEn": "Split screen",
   "definition": "Écran divisé en deux zones ou plus qui montrent des images différentes au même moment. Il sert à comparer, à montrer des actions simultanées ou à faire tenir des plans horizontaux dans un format vertical en les empilant.",
-  "related": [
-    "picture-in-picture",
-    "vertical-video"
-  ],
+  "related": ["picture-in-picture", "vertical-video"],
   "sources": []
 }

@@ -3,8 +3,6 @@
   "term": "Sonde de calibrage",
   "termEn": "Colorimeter, probe",
   "definition": "Capteur posé sur l'écran qui mesure la couleur et la luminosité des mires affichées par un logiciel de calibrage. Il permet de corriger l'écran vers une cible connue. Sans sonde, aucun réglage à l'œil ne garantit un écran juste.",
-  "related": [
-    "calibration"
-  ],
+  "related": ["calibration"],
   "sources": []
 }

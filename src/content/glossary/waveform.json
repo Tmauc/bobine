@@ -4,11 +4,6 @@
   "termEn": "Waveform",
   "definition": "Scope qui montre la luminosité de chaque colonne de l'image, de gauche à droite. Le bas correspond au noir, le haut au blanc, sur une échelle de 0 à 1023 en 10 bits ou de 0 à 100 en IRE. Un élément à gauche du cadre apparaît à gauche du graphe.",
   "example": "Si le ciel forme une bande plate collée en haut de la forme d'onde, il est écrêté.",
-  "related": [
-    "rgb-parade",
-    "vectorscope",
-    "histogram",
-    "ire"
-  ],
+  "related": ["rgb-parade", "vectorscope", "histogram", "ire"],
   "sources": []
 }

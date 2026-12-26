@@ -3,10 +3,6 @@
   "term": "Contraste",
   "termEn": "Contrast",
   "definition": "Écart entre les zones sombres et claires d'une image. Plus de contraste donne du relief et de la dureté, moins de contraste donne une image douce ou délavée. Dans Resolve, il se règle autour d'un pivot, avec la commande Contrast ou une courbe en S.",
-  "related": [
-    "pivot",
-    "curves",
-    "density"
-  ],
+  "related": ["pivot", "curves", "density"],
   "sources": []
 }

@@ -3,13 +3,6 @@
   "term": "Point blanc",
   "termEn": "White point",
   "definition": "Couleur qu'un espace colorimétrique ou un écran considère comme blanc neutre. La vidéo utilise D65, qui correspond à une lumière du jour moyenne autour de 6500 K. Le cinéma numérique DCI utilise un point blanc légèrement plus vert, et ACES un point blanc proche de D60.",
-  "related": [
-    "color-space",
-    "white-balance",
-    "bias-lighting"
-  ],
-  "sources": [
-    "web-88805fce3999",
-    "web-da86ac863ebd"
-  ]
+  "related": ["color-space", "white-balance", "bias-lighting"],
+  "sources": ["web-88805fce3999", "web-da86ac863ebd"]
 }

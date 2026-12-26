@@ -3,10 +3,6 @@
   "term": "Rétention",
   "termEn": "Audience retention",
   "definition": "Part du public qui continue à regarder une vidéo au fil du temps. Les plateformes en affichent la courbe dans leurs statistiques. Une chute brusque signale souvent un passage trop long, une promesse non tenue ou une question déjà résolue.",
-  "related": [
-    "hook",
-    "open-loop",
-    "pacing"
-  ],
+  "related": ["hook", "open-loop", "pacing"],
   "sources": []
 }

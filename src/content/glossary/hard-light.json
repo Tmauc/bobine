@@ -3,9 +3,6 @@
   "term": "Lumière dure",
   "termEn": "Hard light",
   "definition": "Lumière issue d'une source petite ou lointaine, comme le soleil de midi ou une ampoule nue. Elle produit des ombres nettes à bord franc et souligne les textures. Elle convient aux ambiances tendues, mais marque les défauts de peau.",
-  "related": [
-    "soft-light",
-    "key-light"
-  ],
+  "related": ["soft-light", "key-light"],
   "sources": []
 }

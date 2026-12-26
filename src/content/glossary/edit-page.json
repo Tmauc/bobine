@@ -3,12 +3,6 @@
   "term": "Page Edit",
   "termEn": "Edit page",
   "definition": "Page principale de montage de Resolve, avec un visualiseur source et un visualiseur timeline, des outils de trim, des titres, des transitions et des effets. On y construit et affine le récit. La page Cut et la page Edit travaillent sur la même timeline.",
-  "related": [
-    "cut-page",
-    "timeline",
-    "inspector"
-  ],
-  "sources": [
-    "web-0ba1074a19f2"
-  ]
+  "related": ["cut-page", "timeline", "inspector"],
+  "sources": ["web-0ba1074a19f2"]
 }

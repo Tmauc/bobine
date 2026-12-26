@@ -3,10 +3,6 @@
   "term": "Bandeau",
   "termEn": "Lower third",
   "definition": "Élément graphique placé dans le bas de l'image qui indique le nom et le rôle d'une personne, un lieu ou une date. Il reste quelques secondes, assez pour être lu deux fois. En vertical, évite la zone basse couverte par les boutons de l'application.",
-  "related": [
-    "title-card",
-    "subtitles",
-    "text-plus"
-  ],
+  "related": ["title-card", "subtitles", "text-plus"],
   "sources": []
 }

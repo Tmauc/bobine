@@ -4,11 +4,6 @@
   "termEn": "Color Space Transform",
   "definition": "Effet de Resolve qui convertit un plan d'un espace colorimétrique et d'une courbe vers d'autres, par exemple de S-Log3 vers DaVinci Wide Gamut. Posé en début et en fin d'arbre, il forme un sandwich entre lequel on étalonne. On ne le combine pas avec RCM sur le même plan.",
   "example": "Nœud d'entrée : Sony S-Gamut3.Cine et S-Log3 vers DaVinci Wide Gamut. Nœud de sortie : DaVinci Wide Gamut vers Rec.709 gamma 2,4.",
-  "related": [
-    "rcm",
-    "node-tree",
-    "davinci-wide-gamut",
-    "log-profile"
-  ],
+  "related": ["rcm", "node-tree", "davinci-wide-gamut", "log-profile"],
   "sources": []
 }

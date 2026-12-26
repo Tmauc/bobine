@@ -3,11 +3,6 @@
   "term": "Conformation",
   "termEn": "Conform",
   "definition": "Reconstruction d'un montage fait ailleurs ou sur des proxys à partir des fichiers d'origine en pleine qualité. On échange une liste au format XML, AAF ou EDL, puis on vérifie chaque plan contre une vidéo de référence. Elle précède l'étalonnage et le mixage final.",
-  "related": [
-    "offline-edit",
-    "edl",
-    "aaf",
-    "proxy"
-  ],
+  "related": ["offline-edit", "edl", "aaf", "proxy"],
   "sources": []
 }

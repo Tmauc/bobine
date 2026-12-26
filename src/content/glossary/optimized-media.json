@@ -3,9 +3,6 @@
   "term": "Média optimisé",
   "termEn": "Optimized media",
   "definition": "Copie légère d'un clip générée par Resolve pour fluidifier la lecture, proche du proxy. Les médias optimisés restent gérés par Resolve dans son dossier de cache, alors que les proxys sont des fichiers séparés, plus faciles à déplacer ou à partager avec un autre poste.",
-  "related": [
-    "proxy",
-    "render-cache"
-  ],
+  "related": ["proxy", "render-cache"],
   "sources": []
 }

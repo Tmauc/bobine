@@ -3,10 +3,6 @@
   "term": "Insert",
   "termEn": "Insert, detail shot",
   "definition": "Plan rapproché sur un objet ou un détail précis : une main qui tourne une clé, un écran, une étiquette. Il donne une information que le plan large ne rend pas lisible et sert aussi à cacher une coupe dans une action.",
-  "related": [
-    "cutaway",
-    "close-up",
-    "coverage"
-  ],
+  "related": ["cutaway", "close-up", "coverage"],
   "sources": []
 }

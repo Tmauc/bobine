@@ -3,10 +3,6 @@
   "term": "Nœud série",
   "termEn": "Serial node",
   "definition": "Nœud branché à la suite du précédent, qui reçoit l'image déjà modifiée. C'est le type le plus courant. Dans Resolve, Alt+S sur Windows ou Option+S sur Mac en ajoute un après le nœud sélectionné.",
-  "related": [
-    "node",
-    "parallel-node",
-    "layer-mixer"
-  ],
+  "related": ["node", "parallel-node", "layer-mixer"],
   "sources": []
 }

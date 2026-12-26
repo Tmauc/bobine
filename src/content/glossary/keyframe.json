@@ -3,10 +3,6 @@
   "term": "Image clé",
   "termEn": "Keyframe",
   "definition": "Point fixé sur la timeline qui enregistre la valeur d'un paramètre à un instant précis : position, taille, opacité, volume. Entre deux images clés, le logiciel calcule les valeurs intermédiaires. C'est la base de toute animation au montage.",
-  "related": [
-    "easing",
-    "speed-ramp",
-    "inspector"
-  ],
+  "related": ["easing", "speed-ramp", "inspector"],
   "sources": []
 }

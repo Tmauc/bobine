@@ -4,14 +4,6 @@
   "termEn": "Log profile",
   "definition": "Mode d'enregistrement qui range la lumière selon une courbe logarithmique pour conserver plus de détails dans les ombres et les hautes lumières. L'image paraît grise et plate tant qu'elle n'est pas convertie vers l'espace d'affichage. Exemples : S-Log3 chez Sony, V-Log chez Panasonic, LogC chez ARRI.",
   "example": "Un plan en S-Log3 livré sans conversion paraît délavé sur YouTube. Avec un CST vers Rec.709, il retrouve son contraste.",
-  "related": [
-    "color-space-transform",
-    "rec-709",
-    "dynamic-range",
-    "bit-depth"
-  ],
-  "sources": [
-    "web-96eeee3bfeca",
-    "web-2c966eca0ebd"
-  ]
+  "related": ["color-space-transform", "rec-709", "dynamic-range", "bit-depth"],
+  "sources": ["web-96eeee3bfeca", "web-2c966eca0ebd"]
 }

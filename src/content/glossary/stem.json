@@ -3,10 +3,6 @@
   "term": "Stem",
   "termEn": "Stem",
   "definition": "Mixage partiel qui regroupe une famille de sons : toutes les voix, toutes les musiques, tous les effets. Livrer des stems séparés permet de refaire un mixage, de doubler les dialogues dans une autre langue ou de remplacer une musique sans revenir au projet.",
-  "related": [
-    "fairlight-page",
-    "deliverables",
-    "aaf"
-  ],
+  "related": ["fairlight-page", "deliverables", "aaf"],
   "sources": []
 }

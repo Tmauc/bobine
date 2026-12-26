@@ -3,13 +3,6 @@
   "term": "Magic Mask",
   "termEn": "Magic Mask",
   "definition": "Masque de Resolve calculé par intelligence artificielle, qui isole une personne, un visage ou un objet et le suit dans le plan. Depuis Resolve 20, sa deuxième version fonctionne par points posés sur le sujet. La page officielle de Blackmagic le range dans la version Studio.",
-  "related": [
-    "power-window",
-    "rotoscoping",
-    "davinci-resolve-studio"
-  ],
-  "sources": [
-    "web-645892c01dd6",
-    "web-7e417f519e51"
-  ]
+  "related": ["power-window", "rotoscoping", "davinci-resolve-studio"],
+  "sources": ["web-645892c01dd6", "web-7e417f519e51"]
 }

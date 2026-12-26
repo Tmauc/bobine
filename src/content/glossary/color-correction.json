@@ -3,10 +3,6 @@
   "term": "Correction colorimétrique",
   "termEn": "Color correction",
   "definition": "Première étape du travail de la couleur, qui rend chaque plan juste et cohérent avec ses voisins : exposition, balance des blancs, contraste, saturation. Elle précède toujours l'étalonnage créatif, qui donne l'ambiance.",
-  "related": [
-    "color-grading",
-    "primary-correction",
-    "shot-matching"
-  ],
+  "related": ["color-grading", "primary-correction", "shot-matching"],
   "sources": []
 }

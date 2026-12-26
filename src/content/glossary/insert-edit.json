@@ -3,9 +3,6 @@
   "term": "Insertion",
   "termEn": "Insert edit",
   "definition": "Ajout d'un clip à la position de la tête de lecture qui pousse vers la droite tout ce qui suit. La durée de la timeline augmente d'autant. Dans Resolve, la touche F9 effectue une insertion depuis le visualiseur source.",
-  "related": [
-    "overwrite-edit",
-    "three-point-editing"
-  ],
+  "related": ["overwrite-edit", "three-point-editing"],
   "sources": []
 }

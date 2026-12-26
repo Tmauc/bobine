@@ -3,9 +3,6 @@
   "term": "Travelling compensé",
   "termEn": "Dolly zoom, vertigo effect",
   "definition": "Effet où la caméra avance pendant que l'objectif dézoome, ou l'inverse, pour garder le sujet à la même taille. Le décor semble se dilater ou s'écraser autour de lui. Il traduit le vertige ou une prise de conscience et doit avoir un sens dans le récit.",
-  "related": [
-    "tracking-shot",
-    "focal-length"
-  ],
+  "related": ["tracking-shot", "focal-length"],
   "sources": []
 }

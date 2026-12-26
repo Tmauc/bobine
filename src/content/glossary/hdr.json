@@ -3,12 +3,6 @@
   "term": "HDR",
   "termEn": "High dynamic range",
   "definition": "Vidéo à grande plage dynamique, capable d'afficher des hautes lumières bien plus intenses que la vidéo standard, souvent 1000 nits ou plus, avec un gamut large. Elle repose sur des courbes comme PQ ou HLG et se juge uniquement sur un écran compatible.",
-  "related": [
-    "sdr",
-    "pq",
-    "hlg",
-    "nit",
-    "tone-mapping"
-  ],
+  "related": ["sdr", "pq", "hlg", "nit", "tone-mapping"],
   "sources": []
 }

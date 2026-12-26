@@ -3,10 +3,6 @@
   "term": "Offset",
   "termEn": "Offset",
   "definition": "Commande qui décale tous les niveaux de l'image de la même valeur, des noirs aux blancs. Elle sert à poser l'exposition générale ou à corriger une dominante uniforme. Sur une image en codage logarithmique, elle se comporte comme un changement d'exposition à la prise de vue.",
-  "related": [
-    "lift",
-    "gain",
-    "log-profile"
-  ],
+  "related": ["lift", "gain", "log-profile"],
   "sources": []
 }

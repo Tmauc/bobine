@@ -3,10 +3,6 @@
   "term": "Lift",
   "termEn": "Lift",
   "definition": "Commande des roues primaires de Resolve qui agit surtout sur les noirs et les ombres. Monter le lift éclaircit le bas de l'image, le pousser vers une couleur teinte les ombres. Son influence diminue en allant vers les hautes lumières.",
-  "related": [
-    "gamma-wheel",
-    "gain",
-    "offset"
-  ],
+  "related": ["gamma-wheel", "gain", "offset"],
   "sources": []
 }

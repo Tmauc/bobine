@@ -4,10 +4,6 @@
   "termEn": "Look-up table",
   "definition": "Tableau qui associe à chaque couleur d'entrée une couleur de sortie. Une LUT technique convertit d'un espace à un autre, une LUT créative applique un style. Elle attend une entrée précise : appliquée sur le mauvais espace, elle donne des couleurs fausses. On corrige le plan avant elle.",
   "example": "Une LUT prévue pour du S-Log3 posée sur un fichier de téléphone en Rec.709 écrase les ombres et sursature tout.",
-  "related": [
-    "look",
-    "color-space-transform",
-    "film-print-emulation"
-  ],
+  "related": ["look", "color-space-transform", "film-print-emulation"],
   "sources": []
 }

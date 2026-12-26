@@ -3,9 +3,6 @@
   "term": "Plan de référence",
   "termEn": "Hero shot, reference shot",
   "definition": "Plan représentatif d'une scène, souvent un plan moyen où le visage est lisible, qu'on étalonne en premier. Les autres plans de la scène sont ensuite raccordés sur lui. On garde sa capture dans la galerie pour comparer.",
-  "related": [
-    "shot-matching",
-    "still"
-  ],
+  "related": ["shot-matching", "still"],
   "sources": []
 }

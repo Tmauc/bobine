@@ -3,10 +3,6 @@
   "term": "Media Pool",
   "termEn": "Media Pool",
   "definition": "Panneau de Resolve qui contient tous les médias importés dans le projet, rangés en chutiers. On y retrouve aussi les timelines et les clips composés. C'est là qu'on génère les proxys, qu'on synchronise le son ou qu'on relie un média hors ligne.",
-  "related": [
-    "bin",
-    "proxy",
-    "media-offline"
-  ],
+  "related": ["bin", "proxy", "media-offline"],
   "sources": []
 }

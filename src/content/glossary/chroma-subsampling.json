@@ -3,10 +3,6 @@
   "term": "Sous-échantillonnage chromatique",
   "termEn": "Chroma subsampling",
   "definition": "Réduction de l'information de couleur par rapport à la luminance pour alléger le fichier. En 4:2:0, la couleur est stockée pour un quart des pixels, en 4:2:2 pour la moitié, en 4:4:4 pour tous. Le 4:2:2 tient mieux une incrustation sur fond vert ou un étalonnage poussé.",
-  "related": [
-    "bit-depth",
-    "chroma-key",
-    "codec"
-  ],
+  "related": ["bit-depth", "chroma-key", "codec"],
   "sources": []
 }

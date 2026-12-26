@@ -3,10 +3,6 @@
   "term": "Trajectoire du regard",
   "termEn": "Eye trace",
   "definition": "Chemin que suit l'œil du spectateur d'un plan à l'autre. Si l'attention se trouve à droite à la fin d'un plan, placer l'information du plan suivant au même endroit rend la coupe facile à lire. C'est essentiel dans une rafale de plans courts.",
-  "related": [
-    "continuity",
-    "match-cut",
-    "hard-cut"
-  ],
+  "related": ["continuity", "match-cut", "hard-cut"],
   "sources": []
 }

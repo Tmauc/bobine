@@ -3,10 +3,6 @@
   "term": "Gamma (roue)",
   "termEn": "Gamma wheel",
   "definition": "Commande des roues primaires qui agit surtout sur les tons moyens, là où se trouvent souvent les visages. Elle éclaircit ou assombrit l'image sans trop déplacer les noirs et les blancs. À ne pas confondre avec le gamma d'un espace colorimétrique, qui décrit une courbe de transfert.",
-  "related": [
-    "lift",
-    "gain",
-    "gamma"
-  ],
+  "related": ["lift", "gain", "gamma"],
   "sources": []
 }

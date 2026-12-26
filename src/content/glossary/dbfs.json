@@ -3,10 +3,6 @@
   "term": "Décibel pleine échelle",
   "termEn": "dBFS",
   "definition": "Unité de niveau d'un signal audio numérique, où 0 dBFS est le maximum possible. Toutes les valeurs utiles sont donc négatives. Viser des pointes de voix autour de -12 à -6 dBFS laisse une marge avant la saturation.",
-  "related": [
-    "clipping",
-    "loudness",
-    "true-peak"
-  ],
+  "related": ["clipping", "loudness", "true-peak"],
   "sources": []
 }

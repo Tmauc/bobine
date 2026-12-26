@@ -3,10 +3,6 @@
   "term": "Groupe de plans",
   "termEn": "Clip group",
   "definition": "Ensemble de plans de la page Color qui partagent des nœuds communs. Le niveau Pre-Clip s'applique avant le réglage propre à chaque plan, le niveau Post-Clip après. On s'en sert pour convertir tous les plans d'une même caméra ou poser un look commun.",
-  "related": [
-    "node-tree",
-    "color-space-transform",
-    "shot-matching"
-  ],
+  "related": ["node-tree", "color-space-transform", "shot-matching"],
   "sources": []
 }

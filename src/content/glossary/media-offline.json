@@ -3,10 +3,6 @@
   "term": "Média hors ligne",
   "termEn": "Media offline",
   "definition": "Clip dont le logiciel ne trouve plus le fichier source, souvent parce qu'il a été renommé, déplacé, ou que le disque n'est pas branché. Resolve l'affiche en rouge. On le relie à nouveau en indiquant le nouvel emplacement du fichier.",
-  "related": [
-    "media-pool",
-    "bin",
-    "backup-3-2-1"
-  ],
+  "related": ["media-pool", "bin", "backup-3-2-1"],
   "sources": []
 }

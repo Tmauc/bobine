@@ -3,11 +3,6 @@
   "term": "Synchronisation du son",
   "termEn": "Audio sync",
   "definition": "Alignement d'un enregistrement audio externe avec l'image correspondante. Dans Resolve, tu sélectionnes la vidéo et le fichier son dans le Media Pool, puis tu lances la synchronisation automatique par forme d'onde ou par timecode. Vérifie ensuite une syllabe nette pour contrôler le résultat.",
-  "related": [
-    "double-system-sound",
-    "clap",
-    "media-pool",
-    "timecode"
-  ],
+  "related": ["double-system-sound", "clap", "media-pool", "timecode"],
   "sources": []
 }

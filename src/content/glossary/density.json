@@ -3,10 +3,6 @@
   "term": "Densité",
   "termEn": "Density",
   "definition": "Assombrissement d'une couleur sans augmentation de sa saturation. Il donne du poids aux teintes trop claires ou trop vives, par exemple un ciel ou un feuillage, et aide à détacher le sujet du fond. Le terme vient de la pellicule, où la densité mesure la quantité de colorant.",
-  "related": [
-    "subtractive-saturation",
-    "colorslice",
-    "contrast"
-  ],
+  "related": ["subtractive-saturation", "colorslice", "contrast"],
   "sources": []
 }

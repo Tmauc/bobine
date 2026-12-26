@@ -4,10 +4,6 @@
   "termEn": "Voice-over (VO)",
   "definition": "Voix enregistrée à part et posée sur les images, sans que la personne qui parle soit à l'écran. Elle relie les scènes, donne accès aux pensées ou à des informations absentes de l'image. Elle doit ajouter au visuel plutôt que décrire ce qu'on voit.",
   "example": "Sur une rue vide, « Je m'attendais à une fête » apporte plus que « La rue est vide ».",
-  "related": [
-    "b-roll",
-    "ducking",
-    "eq"
-  ],
+  "related": ["b-roll", "ducking", "eq"],
   "sources": []
 }

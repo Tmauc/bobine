@@ -4,11 +4,6 @@
   "termEn": "Clipping",
   "definition": "Perte d'information quand un signal dépasse la limite que le support peut enregistrer. En image, les blancs brûlés deviennent une zone uniforme sans détail. En son, les crêtes au-delà de 0 dBFS sont coupées net et produisent une distorsion. Dans les deux cas, la récupération reste très limitée.",
   "example": "Un ciel blanc uniforme derrière un visage bien exposé : aucun réglage ne fera revenir les nuages.",
-  "related": [
-    "zebra",
-    "dbfs",
-    "waveform",
-    "dynamic-range"
-  ],
+  "related": ["zebra", "dbfs", "waveform", "dynamic-range"],
   "sources": []
 }

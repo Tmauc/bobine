@@ -3,12 +3,6 @@
   "term": "ACES",
   "termEn": "Academy Color Encoding System",
   "definition": "Système ouvert de gestion des couleurs créé par l'Académie des arts et sciences du cinéma américaine. Il définit des espaces d'échange et de travail, comme ACEScct, et des transformations d'entrée et de sortie standard. Il sert surtout quand plusieurs studios, effets visuels et étalonnage, échangent des fichiers.",
-  "related": [
-    "acescct",
-    "color-management",
-    "rcm"
-  ],
-  "sources": [
-    "web-da86ac863ebd"
-  ]
+  "related": ["acescct", "color-management", "rcm"],
+  "sources": ["web-da86ac863ebd"]
 }

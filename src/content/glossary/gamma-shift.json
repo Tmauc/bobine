@@ -3,10 +3,6 @@
   "term": "Décalage gamma",
   "termEn": "Gamma shift",
   "definition": "Différence de contraste entre l'image vue dans Resolve et le même fichier lu ailleurs, souvent plus délavé dans QuickTime ou un navigateur sur Mac. Elle vient de l'interprétation des étiquettes de couleur par le système. Resolve 20.2.2 a ajouté une option qui aligne son visualiseur sur QuickTime.",
-  "related": [
-    "nclc-tags",
-    "rec709-a",
-    "gamma"
-  ],
+  "related": ["nclc-tags", "rec709-a", "gamma"],
   "sources": []
 }

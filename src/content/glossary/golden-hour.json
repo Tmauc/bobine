@@ -3,10 +3,6 @@
   "term": "Heure dorée",
   "termEn": "Golden hour",
   "definition": "Période juste après le lever et juste avant le coucher du soleil. La lumière est basse, chaude et rasante, les ombres s'allongent et les visages prennent une teinte dorée. Elle dure peu et change vite, donc on prépare les plans avant qu'elle commence.",
-  "related": [
-    "blue-hour",
-    "color-temperature",
-    "backlight"
-  ],
+  "related": ["blue-hour", "color-temperature", "backlight"],
   "sources": []
 }

@@ -3,10 +3,6 @@
   "term": "Travelling",
   "termEn": "Tracking shot, dolly",
   "definition": "Mouvement où la caméra se déplace physiquement, en avant, en arrière ou sur le côté, sur rail, sur chariot ou à la main. Contrairement au zoom, la perspective change, ce qui donne une impression d'espace. Un travelling avant fait souvent monter l'importance du sujet.",
-  "related": [
-    "dolly-zoom",
-    "pan",
-    "gimbal"
-  ],
+  "related": ["dolly-zoom", "pan", "gimbal"],
   "sources": []
 }

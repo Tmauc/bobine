@@ -3,10 +3,6 @@
   "term": "Compression (son)",
   "termEn": "Audio compression",
   "definition": "Traitement qui réduit l'écart entre les passages faibles et forts d'un son. Au-dessus d'un seuil, le niveau est réduit selon un ratio, par exemple 3:1. Une voix compressée reste intelligible sans monter le volume sur les murmures. Trop forte, la compression écrase la dynamique.",
-  "related": [
-    "limiter",
-    "eq",
-    "de-esser"
-  ],
+  "related": ["limiter", "eq", "de-esser"],
   "sources": []
 }

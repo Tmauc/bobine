@@ -3,10 +3,6 @@
   "term": "Micro-cravate",
   "termEn": "Lavalier microphone",
   "definition": "Petit micro fixé sur le vêtement, près de la poitrine. Il capte une voix constante même quand la personne bouge ou tourne la tête. Ses ennemis sont les frottements de tissu et le vent, d'où l'intérêt de le fixer sur une matière qui ne bouge pas et d'ajouter une bonnette dehors.",
-  "related": [
-    "shotgun-mic",
-    "field-recorder",
-    "room-tone"
-  ],
+  "related": ["shotgun-mic", "field-recorder", "room-tone"],
   "sources": []
 }

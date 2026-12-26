@@ -3,9 +3,6 @@
   "term": "Sortie vidéo dédiée",
   "termEn": "Video output, clean feed",
   "definition": "Signal vidéo envoyé à un moniteur de référence par une carte ou un boîtier, comme les DeckLink ou UltraStudio de Blackmagic, sans passer par la gestion des couleurs du système. Le moniteur reçoit l'image exacte calculée par Resolve, ce que le visualiseur de l'interface ne garantit pas.",
-  "related": [
-    "calibration",
-    "gamma-shift"
-  ],
+  "related": ["calibration", "gamma-shift"],
   "sources": []
 }

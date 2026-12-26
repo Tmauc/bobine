@@ -3,10 +3,6 @@
   "term": "Zébra",
   "termEn": "Zebra",
   "definition": "Hachures que la caméra affiche sur les zones dont la luminosité dépasse un seuil choisi. Réglé près de 100 %, il signale ce qui va brûler. Certains opérateurs le règlent plus bas pour vérifier le niveau de la peau. Il n'apparaît jamais dans le fichier enregistré.",
-  "related": [
-    "clipping",
-    "false-color",
-    "histogram"
-  ],
+  "related": ["clipping", "false-color", "histogram"],
   "sources": []
 }

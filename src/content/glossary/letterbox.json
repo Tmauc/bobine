@@ -3,11 +3,6 @@
   "term": "Bandes noires",
   "termEn": "Letterbox, pillarbox",
   "definition": "Bandes ajoutées en haut et en bas pour montrer une image plus large que l'écran, ou sur les côtés pour une image plus étroite. Ajoutées artificiellement pour faire cinéma, elles réduisent la surface utile. YouTube conseille de ne pas les intégrer soi-même au fichier envoyé.",
-  "related": [
-    "aspect-ratio",
-    "vertical-video"
-  ],
-  "sources": [
-    "web-dda3e005a14f"
-  ]
+  "related": ["aspect-ratio", "vertical-video"],
+  "sources": ["web-dda3e005a14f"]
 }

@@ -3,10 +3,6 @@
   "term": "EDL",
   "termEn": "Edit decision list",
   "definition": "Liste texte qui décrit un montage plan par plan : fichier source, timecodes d'entrée et de sortie, position dans la timeline. Ancien et simple, ce format ne transporte qu'une piste vidéo et peu d'effets. On l'utilise encore pour échanger une liste de plans à étalonner.",
-  "related": [
-    "aaf",
-    "conform",
-    "timecode"
-  ],
+  "related": ["aaf", "conform", "timecode"],
   "sources": []
 }

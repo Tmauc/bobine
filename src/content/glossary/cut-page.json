@@ -3,11 +3,6 @@
   "term": "Page Cut",
   "termEn": "Cut page",
   "definition": "Page de Resolve pensée pour monter vite. Elle affiche en même temps la timeline entière et une vue zoomée, et propose des outils qui choisissent seuls l'endroit de la coupe. Elle convient aux montages courts et aux délais serrés, la page Edit offrant plus de contrôle.",
-  "related": [
-    "edit-page",
-    "timeline"
-  ],
-  "sources": [
-    "web-0ba1074a19f2"
-  ]
+  "related": ["edit-page", "timeline"],
+  "sources": ["web-0ba1074a19f2"]
 }

@@ -3,10 +3,6 @@
   "term": "Bokeh",
   "termEn": "Bokeh",
   "definition": "Aspect des zones floues d'une image, surtout des points lumineux hors mise au point qui deviennent des disques. Sa forme dépend de l'objectif, du nombre de lamelles du diaphragme et de l'ouverture. On parle de bokeh doux ou nerveux selon que ces disques se fondent ou gardent des bords marqués.",
-  "related": [
-    "depth-of-field",
-    "aperture",
-    "focal-length"
-  ],
+  "related": ["depth-of-field", "aperture", "focal-length"],
   "sources": []
 }

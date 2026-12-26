@@ -3,12 +3,6 @@
   "term": "DaVinci Resolve Studio",
   "termEn": "DaVinci Resolve Studio",
   "definition": "Version payante de Resolve, vendue sous licence perpétuelle. Elle ajoute notamment la réduction de bruit, des outils d'intelligence artificielle comme Magic Mask, Speed Warp ou Voice Isolation, et les définitions au-delà de l'Ultra HD. La version gratuite suffit pour apprendre et pour beaucoup de projets web.",
-  "related": [
-    "ultra-hd",
-    "magic-mask",
-    "speed-warp"
-  ],
-  "sources": [
-    "web-645892c01dd6"
-  ]
+  "related": ["ultra-hd", "magic-mask", "speed-warp"],
+  "sources": ["web-645892c01dd6"]
 }

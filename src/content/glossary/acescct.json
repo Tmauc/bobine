@@ -3,12 +3,6 @@
   "term": "ACEScct",
   "termEn": "ACEScct",
   "definition": "Espace de travail logarithmique d'ACES pensé pour l'étalonnage. Il ressemble aux courbes log des caméras et possède un pied doux dans les noirs, ce qui rend les roues plus naturelles. La documentation officielle d'ACES le recommande plutôt qu'ACEScc, l'ancienne variante sans pied.",
-  "related": [
-    "aces",
-    "log-profile",
-    "davinci-wide-gamut"
-  ],
-  "sources": [
-    "web-da86ac863ebd"
-  ]
+  "related": ["aces", "log-profile", "davinci-wide-gamut"],
+  "sources": ["web-da86ac863ebd"]
 }

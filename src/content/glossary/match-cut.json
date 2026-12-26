@@ -3,10 +3,6 @@
   "term": "Raccord de forme",
   "termEn": "Match cut, graphic match",
   "definition": "Coupe qui relie deux plans par une forme, un mouvement ou une couleur semblables, placés au même endroit du cadre. Une roue devient une horloge, une main qui se lève continue dans un autre lieu. Pour l'aligner, superpose les deux plans avec une opacité à 50 %.",
-  "related": [
-    "continuity",
-    "cut-on-action",
-    "eye-trace"
-  ],
+  "related": ["continuity", "cut-on-action", "eye-trace"],
   "sources": []
 }

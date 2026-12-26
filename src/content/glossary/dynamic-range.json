@@ -3,13 +3,6 @@
   "term": "Plage dynamique",
   "termEn": "Dynamic range",
   "definition": "Écart entre le noir le plus sombre et le blanc le plus lumineux qu'un capteur, un fichier ou un écran peut reproduire avec du détail. Il se compte en diaphs. Une scène en contre-jour dépasse souvent la plage d'une petite caméra, il faut alors choisir ce qu'on sacrifie.",
-  "related": [
-    "stop",
-    "log-profile",
-    "hdr",
-    "clipping"
-  ],
-  "sources": [
-    "web-5a12e92013ba"
-  ]
+  "related": ["stop", "log-profile", "hdr", "clipping"],
+  "sources": ["web-5a12e92013ba"]
 }

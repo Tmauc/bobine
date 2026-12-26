@@ -3,10 +3,6 @@
   "term": "Linéaire",
   "termEn": "Linear light",
   "definition": "Codage où la valeur est proportionnelle à la quantité de lumière : doubler la valeur double la lumière. C'est l'espace des calculs physiques, flous, compositing, exposition. Dans Resolve, un nœud peut être passé en gamma Linear pour que ses roues agissent comme une variation de lumière.",
-  "related": [
-    "scene-referred",
-    "offset",
-    "log-profile"
-  ],
+  "related": ["scene-referred", "offset", "log-profile"],
   "sources": []
 }

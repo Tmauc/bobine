@@ -3,12 +3,6 @@
   "term": "Isolation de la voix",
   "termEn": "Voice isolation",
   "definition": "Traitement par intelligence artificielle qui sépare la voix des bruits de fond : circulation, vent, climatisation. Dans Resolve, la fonction Voice Isolation se règle par piste ou par clip, et la page officielle de Blackmagic la range dans la version Studio. Poussée au maximum, elle rend la voix métallique.",
-  "related": [
-    "eq",
-    "fairlight-page",
-    "davinci-resolve-studio"
-  ],
-  "sources": [
-    "web-645892c01dd6"
-  ]
+  "related": ["eq", "fairlight-page", "davinci-resolve-studio"],
+  "sources": ["web-645892c01dd6"]
 }

@@ -3,10 +3,6 @@
   "term": "Climax",
   "termEn": "Climax",
   "definition": "Moment décisif d'un récit, où la tension atteint son maximum et où l'enjeu se résout. Au montage, on le prépare par un passage plus calme juste avant, car le contraste le rend plus fort. Un simple plan bien placé peut porter un climax.",
-  "related": [
-    "story-arc",
-    "stakes",
-    "pacing"
-  ],
+  "related": ["story-arc", "stakes", "pacing"],
   "sources": []
 }

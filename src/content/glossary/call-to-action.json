@@ -3,9 +3,6 @@
   "term": "Appel à l'action",
   "termEn": "Call to action (CTA)",
   "definition": "Invitation explicite à faire quelque chose : s'abonner, regarder une autre vidéo, visiter un site. Placée trop tôt, elle interrompt le récit. Elle fonctionne mieux quand elle découle de ce que la vidéo vient d'apporter.",
-  "related": [
-    "hook",
-    "retention"
-  ],
+  "related": ["hook", "retention"],
   "sources": []
 }

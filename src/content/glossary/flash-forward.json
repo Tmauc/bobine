@@ -3,10 +3,6 @@
   "term": "Anticipation",
   "termEn": "Flash-forward",
   "definition": "Aperçu d'un moment qui arrivera plus tard dans le récit, montré tôt pour créer de l'attente. Le spectateur se demande comment on en arrive là. Beaucoup d'ouvertures de vlog montrent ainsi un instant fort avant de revenir au début.",
-  "related": [
-    "flashback",
-    "hook",
-    "cold-open"
-  ],
+  "related": ["flashback", "hook", "cold-open"],
   "sources": []
 }

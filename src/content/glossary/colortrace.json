@@ -3,10 +3,6 @@
   "term": "ColorTrace",
   "termEn": "ColorTrace",
   "definition": "Fonction de Resolve qui recopie l'étalonnage d'une timeline vers une autre version du même montage, par exemple une déclinaison de 30 secondes. Les plans sont associés grâce à leurs métadonnées, comme le nom de fichier et le timecode. Ceux que l'outil ne sait pas associer sont signalés pour un choix manuel.",
-  "related": [
-    "clip-group",
-    "timecode",
-    "deliverables"
-  ],
+  "related": ["clip-group", "timecode", "deliverables"],
   "sources": []
 }

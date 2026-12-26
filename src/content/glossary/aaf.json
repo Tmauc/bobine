@@ -3,10 +3,6 @@
   "term": "AAF",
   "termEn": "Advanced Authoring Format",
   "definition": "Format d'échange de projet qui transporte un montage avec plusieurs pistes, l'audio, les fondus et des métadonnées. Il sert surtout à envoyer le son vers un logiciel de mixage comme Pro Tools, ou à échanger avec Avid Media Composer.",
-  "related": [
-    "edl",
-    "conform",
-    "stem"
-  ],
+  "related": ["edl", "conform", "stem"],
   "sources": []
 }

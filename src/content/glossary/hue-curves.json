@@ -3,10 +3,6 @@
   "term": "Courbes de teinte",
   "termEn": "Hue vs Hue, Hue vs Sat, Hue vs Lum",
   "definition": "Courbes qui modifient une propriété en fonction de la teinte d'origine. Hue vs Hue décale une couleur vers une autre, Hue vs Sat change sa saturation, Hue vs Lum sa luminosité. Exemple courant : rendre un ciel moins cyan sans toucher au reste de l'image.",
-  "related": [
-    "curves",
-    "color-warper",
-    "secondary-correction"
-  ],
+  "related": ["curves", "color-warper", "secondary-correction"],
   "sources": []
 }

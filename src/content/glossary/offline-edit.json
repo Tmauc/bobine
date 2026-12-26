@@ -3,10 +3,6 @@
   "term": "Montage offline",
   "termEn": "Offline edit",
   "definition": "Phase où l'on construit le récit sur des copies légères ou dans un premier logiciel, sans se soucier des finitions. Une fois la coupe validée, la conformation relie le montage aux fichiers d'origine en pleine qualité pour l'étalonnage et le son. Le terme s'oppose à l'online, la finition.",
-  "related": [
-    "proxy",
-    "conform",
-    "picture-lock"
-  ],
+  "related": ["proxy", "conform", "picture-lock"],
   "sources": []
 }

@@ -3,10 +3,6 @@
   "term": "Montage verrouillé",
   "termEn": "Picture lock",
   "definition": "Étape où la coupe est déclarée définitive : plus aucun plan ne bouge d'une image. Le son, l'étalonnage et les effets peuvent alors être finalisés sans risque de décalage. Changer une coupe après ce point oblige à reprendre le travail des autres postes.",
-  "related": [
-    "offline-edit",
-    "conform",
-    "fine-cut"
-  ],
+  "related": ["offline-edit", "conform", "fine-cut"],
   "sources": []
 }

@@ -4,10 +4,6 @@
   "termEn": "Room tone",
   "definition": "Enregistrement d'une trentaine de secondes du lieu sans personne qui parle ni bouge. Au montage, il comble les trous entre deux phrases et rend les coupes de dialogue inaudibles. Sans lui, un silence numérique pur trahit chaque coupe.",
   "example": "Après l'interview, tu demandes trente secondes de silence à tout le monde et tu laisses tourner le micro.",
-  "related": [
-    "ambience",
-    "audio-fade",
-    "sound-bridge"
-  ],
+  "related": ["ambience", "audio-fade", "sound-bridge"],
   "sources": []
 }

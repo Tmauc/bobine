@@ -3,9 +3,6 @@
   "term": "Bout-à-bout",
   "termEn": "Assembly",
   "definition": "Première version où les plans retenus sont mis les uns après les autres, souvent dans l'ordre du scénario ou du tournage, sans recherche de rythme. Elle permet de voir toute la matière disponible et de repérer les manques avant de construire le récit.",
-  "related": [
-    "rough-cut",
-    "culling"
-  ],
+  "related": ["rough-cut", "culling"],
   "sources": []
 }

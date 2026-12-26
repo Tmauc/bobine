@@ -3,10 +3,6 @@
   "term": "Bruitage",
   "termEn": "Foley",
   "definition": "Sons réalistes recréés ou enregistrés à part pour accompagner l'image : pas, tissus, objets, portes. Ce que le spectateur voit doit s'entendre, sinon la scène paraît vide. Les bruitages enregistrés de près sur le lieu de tournage servent souvent mieux que ceux d'une banque.",
-  "related": [
-    "ambience",
-    "sound-effects",
-    "diegetic-sound"
-  ],
+  "related": ["ambience", "sound-effects", "diegetic-sound"],
   "sources": []
 }

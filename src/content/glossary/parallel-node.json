@@ -3,10 +3,6 @@
   "term": "Nœud parallèle",
   "termEn": "Parallel mixer",
   "definition": "Assemblage qui envoie la même image à plusieurs branches puis mélange leurs résultats à poids égal. Chaque branche travaille sur l'image d'origine et non sur le résultat de l'autre. Dans Resolve, Alt+P sur Windows ou Option+P sur Mac le crée.",
-  "related": [
-    "serial-node",
-    "layer-mixer",
-    "node-tree"
-  ],
+  "related": ["serial-node", "layer-mixer", "node-tree"],
   "sources": []
 }

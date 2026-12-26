@@ -3,10 +3,6 @@
   "term": "Suivi de mouvement",
   "termEn": "Tracking",
   "definition": "Analyse automatique du déplacement d'une zone de l'image d'une image à l'autre. Les données servent à faire suivre un masque, un texte ou un effet, ou à stabiliser le plan. Un suivi décroche sur le flou, les reflets et les zones sans détail, et se corrige alors à la main.",
-  "related": [
-    "power-window",
-    "planar-tracking",
-    "stabilization"
-  ],
+  "related": ["power-window", "planar-tracking", "stabilization"],
   "sources": []
 }

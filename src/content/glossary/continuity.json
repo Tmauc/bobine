@@ -3,11 +3,6 @@
   "term": "Raccord",
   "termEn": "Continuity, match",
   "definition": "Cohérence entre deux plans qui se suivent : même position des objets, même geste, même lumière, même direction des regards. Un faux raccord, comme un verre plein puis vide, sort le spectateur du récit. Par extension, le mot désigne toute coupe qui relie deux plans de façon fluide.",
-  "related": [
-    "cut-on-action",
-    "eyeline-match",
-    "match-cut",
-    "axis-rule"
-  ],
+  "related": ["cut-on-action", "eyeline-match", "match-cut", "axis-rule"],
   "sources": []
 }

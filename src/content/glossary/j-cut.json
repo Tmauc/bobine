@@ -3,10 +3,6 @@
   "term": "Coupe en J",
   "termEn": "J-cut",
   "definition": "Coupe où le son du plan suivant commence avant son image. Le spectateur entend la suite et la coupe visuelle paraît naturelle. Sur la timeline, la forme du raccord dessine un J. Dans Resolve, délie image et son puis tire seulement le bord audio.",
-  "related": [
-    "l-cut",
-    "sound-bridge",
-    "roll-edit"
-  ],
+  "related": ["l-cut", "sound-bridge", "roll-edit"],
   "sources": []
 }

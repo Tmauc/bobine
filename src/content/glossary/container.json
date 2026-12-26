@@ -3,9 +3,6 @@
   "term": "Conteneur",
   "termEn": "Container",
   "definition": "Format du fichier qui enveloppe la vidéo, le son, les sous-titres et les métadonnées : MP4, MOV, MXF. Deux fichiers MP4 peuvent contenir des codecs très différents. Quand un fichier refuse de s'ouvrir, c'est souvent le codec qui pose problème, pas le conteneur.",
-  "related": [
-    "codec",
-    "h264"
-  ],
+  "related": ["codec", "h264"],
   "sources": []
 }

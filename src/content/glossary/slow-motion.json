@@ -4,10 +4,6 @@
   "termEn": "Slow motion",
   "definition": "Mouvement montré plus lentement que dans la réalité. Pour un ralenti fluide, on filme à cadence élevée, par exemple 50 ou 100 i/s, puis on lit à 25 i/s. Ralentir un plan filmé à cadence normale oblige le logiciel à inventer des images, avec un risque d'artefacts.",
   "example": "Un plan filmé à 100 i/s puis lu dans une timeline à 25 i/s tourne à 25 % de sa vitesse sans saccade.",
-  "related": [
-    "frame-rate",
-    "optical-flow",
-    "speed-ramp"
-  ],
+  "related": ["frame-rate", "optical-flow", "speed-ramp"],
   "sources": []
 }

@@ -3,9 +3,6 @@
   "term": "Plan américain",
   "termEn": "Cowboy shot, medium full shot",
   "definition": "Cadre qui coupe le personnage à mi-cuisse. Il montre la posture et les gestes des mains tout en gardant le visage lisible. Le nom anglais vient des westerns, où ce cadre laissait voir l'étui du revolver.",
-  "related": [
-    "shot-size",
-    "medium-shot"
-  ],
+  "related": ["shot-size", "medium-shot"],
   "sources": []
 }

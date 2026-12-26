@@ -3,10 +3,6 @@
   "term": "Montage en pancake",
   "termEn": "Pancake editing",
   "definition": "Méthode qui affiche deux timelines l'une au-dessus de l'autre : en haut la réserve triée, en bas le montage. Tu fais descendre les meilleurs morceaux sans changer d'écran. Dans Resolve, elle passe par l'option des timelines empilées. Elle suppose une réserve déjà triée.",
-  "related": [
-    "selects",
-    "timeline",
-    "culling"
-  ],
+  "related": ["selects", "timeline", "culling"],
   "sources": []
 }

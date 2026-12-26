@@ -3,9 +3,6 @@
   "term": "Focus peaking",
   "termEn": "Focus peaking",
   "definition": "Aide à la mise au point qui souligne d'un liseré coloré les contours nets de l'image. Pratique en mise au point manuelle sur un petit écran. Sur une image très détaillée ou peu contrastée, le liseré peut tromper, et un grossissement de l'image le complète bien.",
-  "related": [
-    "focus",
-    "depth-of-field"
-  ],
+  "related": ["focus", "depth-of-field"],
   "sources": []
 }

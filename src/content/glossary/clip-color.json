@@ -3,10 +3,6 @@
   "term": "Couleur de clip",
   "termEn": "Clip color",
   "definition": "Couleur attribuée à un clip pour le repérer d'un coup d'œil sur la timeline ou dans un chutier : interviews, plans d'illustration, drone, musique. Le code exact importe peu, l'important est de garder le même d'un projet à l'autre.",
-  "related": [
-    "culling",
-    "marker",
-    "bin"
-  ],
+  "related": ["culling", "marker", "bin"],
   "sources": []
 }

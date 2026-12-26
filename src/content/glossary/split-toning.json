@@ -3,10 +3,6 @@
   "term": "Virage partiel",
   "termEn": "Split toning",
   "definition": "Coloration différente des ombres et des hautes lumières, par exemple des ombres bleu-vert et des lumières ambrées. Il crée une ambiance sans trop toucher aux tons moyens. Dosé fort, il salit les noirs, d'où l'intérêt de protéger les tons neutres.",
-  "related": [
-    "teal-and-orange",
-    "look",
-    "curves"
-  ],
+  "related": ["teal-and-orange", "look", "curves"],
   "sources": []
 }

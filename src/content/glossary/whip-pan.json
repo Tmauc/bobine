@@ -3,10 +3,6 @@
   "term": "Panoramique filé",
   "termEn": "Whip pan",
   "definition": "Panoramique si rapide que l'image devient un flou de mouvement. En le reproduisant dans la même direction à la fin d'un plan et au début du suivant, on coupe dans le flou et les deux plans semblent n'en faire qu'un. Il donne de l'énergie à un changement de lieu.",
-  "related": [
-    "pan",
-    "motion-blur",
-    "natural-wipe"
-  ],
+  "related": ["pan", "motion-blur", "natural-wipe"],
   "sources": []
 }

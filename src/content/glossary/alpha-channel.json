@@ -3,10 +3,6 @@
   "term": "Couche alpha",
   "termEn": "Alpha channel",
   "definition": "Quatrième canal d'une image, à côté du rouge, du vert et du bleu, qui stocke la transparence de chaque pixel. Un titre exporté avec sa couche alpha se pose sur n'importe quelle image. Tous les codecs ne la conservent pas : le ProRes 4444 oui, le H.264 non.",
-  "related": [
-    "matte",
-    "prores",
-    "blend-mode"
-  ],
+  "related": ["matte", "prores", "blend-mode"],
   "sources": []
 }

@@ -3,10 +3,6 @@
   "term": "DCP",
   "termEn": "Digital Cinema Package",
   "definition": "Ensemble de fichiers normalisés pour projeter un film dans une salle de cinéma numérique : image en JPEG 2000 dans l'espace XYZ, son, sous-titres et listes de lecture. Il se contrôle sur un vrai projecteur avant la diffusion.",
-  "related": [
-    "dci-p3",
-    "deliverables",
-    "master"
-  ],
+  "related": ["dci-p3", "deliverables", "master"],
   "sources": []
 }

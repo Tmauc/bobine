@@ -3,10 +3,6 @@
   "term": "Montage en trois points",
   "termEn": "Three-point editing",
   "definition": "Méthode qui définit trois des quatre points d'un montage, par exemple l'entrée et la sortie dans la source et l'entrée dans la timeline, le logiciel déduisant le quatrième. Elle permet de placer un extrait précis à l'image près, au clavier, sans glisser à la souris.",
-  "related": [
-    "in-out-points",
-    "insert-edit",
-    "overwrite-edit"
-  ],
+  "related": ["in-out-points", "insert-edit", "overwrite-edit"],
   "sources": []
 }

@@ -3,10 +3,6 @@
   "term": "Saturation",
   "termEn": "Saturation",
   "definition": "Intensité des couleurs, du gris pur aux teintes les plus vives. Sur un écran, monter la saturation rend aussi les couleurs plus lumineuses, ce qui peut aplatir l'image. Une peau sursaturée qui tire vers l'orange compte parmi les défauts de débutant les plus fréquents.",
-  "related": [
-    "subtractive-saturation",
-    "vectorscope",
-    "skin-tone"
-  ],
+  "related": ["subtractive-saturation", "vectorscope", "skin-tone"],
   "sources": []
 }

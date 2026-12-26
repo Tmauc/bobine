@@ -3,10 +3,6 @@
   "term": "Inspecteur",
   "termEn": "Inspector",
   "definition": "Panneau qui affiche les réglages du clip sélectionné : position, zoom, rotation, opacité, vitesse, stabilisation, volume. On y anime chaque paramètre avec des images clés. Dans Resolve, il est présent sur les pages Cut, Edit et Fusion.",
-  "related": [
-    "keyframe",
-    "easing",
-    "stabilization"
-  ],
+  "related": ["keyframe", "easing", "stabilization"],
   "sources": []
 }

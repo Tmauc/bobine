@@ -3,12 +3,6 @@
   "term": "Ultra HD",
   "termEn": "Ultra HD, UHD, 4K",
   "definition": "Définition de 3840 par 2160 pixels, quatre fois la HD, souvent appelée 4K dans le grand public. Le 4K du cinéma numérique DCI fait 4096 pixels de large. Selon Blackmagic, la version gratuite de Resolve travaille jusqu'à l'Ultra HD à 60 i/s.",
-  "related": [
-    "resolution",
-    "punch-in",
-    "davinci-resolve-studio"
-  ],
-  "sources": [
-    "web-0ba1074a19f2"
-  ]
+  "related": ["resolution", "punch-in", "davinci-resolve-studio"],
+  "sources": ["web-0ba1074a19f2"]
 }

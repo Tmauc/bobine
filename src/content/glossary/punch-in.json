@@ -3,10 +3,6 @@
   "term": "Recadrage dans l'axe",
   "termEn": "Punch-in",
   "definition": "Passage sec d'un cadre large à un cadre plus serré du même sujet, dans le même axe, souvent en recadrant une image 4K dans une timeline HD. Il souligne une phrase, une chute comique ou un geste. Au-delà de la définition d'origine, l'image devient molle.",
-  "related": [
-    "jump-cut",
-    "ultra-hd",
-    "shot-size"
-  ],
+  "related": ["jump-cut", "ultra-hd", "shot-size"],
   "sources": []
 }

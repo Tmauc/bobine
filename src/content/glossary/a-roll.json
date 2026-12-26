@@ -3,10 +3,6 @@
   "term": "Matière principale",
   "termEn": "A-roll",
   "definition": "Images qui portent le récit d'une vidéo : interview, face caméra, dialogue. On la monte d'abord pour construire la structure, puis on pose les plans d'illustration par-dessus. Le terme anglais s'oppose au B-roll.",
-  "related": [
-    "b-roll",
-    "voice-over",
-    "jump-cut"
-  ],
+  "related": ["b-roll", "voice-over", "jump-cut"],
   "sources": []
 }

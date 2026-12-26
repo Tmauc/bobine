@@ -3,10 +3,6 @@
   "term": "Champ-contrechamp",
   "termEn": "Shot, reverse shot",
   "definition": "Alternance de deux plans filmés de part et d'autre d'une conversation : on voit une personne parler, puis l'autre qui répond ou écoute. Les deux caméras restent du même côté de l'axe des regards pour que chacun semble bien regarder l'autre.",
-  "related": [
-    "axis-rule",
-    "over-the-shoulder",
-    "eyeline-match"
-  ],
+  "related": ["axis-rule", "over-the-shoulder", "eyeline-match"],
   "sources": []
 }

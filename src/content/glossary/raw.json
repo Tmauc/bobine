@@ -3,10 +3,6 @@
   "term": "RAW",
   "termEn": "RAW",
   "definition": "Enregistrement des données du capteur avant le développement couleur, comme l'ARRIRAW, le R3D ou le Blackmagic RAW. La sensibilité et la balance des blancs restent modifiables après coup, comme des métadonnées. Les fichiers RAW indiquent leur espace couleur au logiciel, qui les interprète automatiquement.",
-  "related": [
-    "braw",
-    "log-profile",
-    "rcm"
-  ],
+  "related": ["braw", "log-profile", "rcm"],
   "sources": []
 }

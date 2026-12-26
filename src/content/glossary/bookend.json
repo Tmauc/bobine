@@ -3,9 +3,6 @@
   "term": "Boucle visuelle",
   "termEn": "Bookend",
   "definition": "Structure où la dernière image répond à la première : même cadre, même lieu, même phrase ou même musique. Elle donne une sensation de fin nette et fait ressortir ce qui a changé entre les deux. Sur une vidéo courte, elle encourage aussi le revisionnage.",
-  "related": [
-    "story-arc",
-    "setup-payoff"
-  ],
+  "related": ["story-arc", "setup-payoff"],
   "sources": []
 }

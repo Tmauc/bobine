@@ -3,9 +3,6 @@
   "term": "Harmonie analogue",
   "termEn": "Analogous harmony",
   "definition": "Palette fondée sur des teintes voisines sur le cercle chromatique, par exemple du jaune à l'orange et au rouge. Sur le vecteurscope, le nuage forme un cône étroit. Elle donne une image calme et cohérente, que l'on structure par le contraste et la densité.",
-  "related": [
-    "complementary-harmony",
-    "color-wheel"
-  ],
+  "related": ["complementary-harmony", "color-wheel"],
   "sources": []
 }

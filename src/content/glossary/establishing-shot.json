@@ -3,9 +3,6 @@
   "term": "Plan d'ensemble",
   "termEn": "Establishing shot, extreme wide shot",
   "definition": "Plan très large qui montre le lieu où se déroule la scène, les personnages y paraissant petits. Placé au début d'une séquence, il situe le spectateur avant de passer aux plans plus serrés. Il sert aussi à marquer un changement de lieu.",
-  "related": [
-    "shot-size",
-    "coverage"
-  ],
+  "related": ["shot-size", "coverage"],
   "sources": []
 }

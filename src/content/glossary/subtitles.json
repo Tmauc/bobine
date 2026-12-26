@@ -3,12 +3,6 @@
   "term": "Sous-titres",
   "termEn": "Subtitles, captions",
   "definition": "Texte qui transcrit ou traduit la parole en bas de l'image. Deux lignes au plus, coupées selon le sens. Ils peuvent être incrustés dans l'image ou livrés dans un fichier séparé, comme le format SRT. Relis toujours les noms propres d'une transcription automatique.",
-  "related": [
-    "srt",
-    "lower-third",
-    "safe-area"
-  ],
-  "sources": [
-    "web-41933df04752"
-  ]
+  "related": ["srt", "lower-third", "safe-area"],
+  "sources": ["web-41933df04752"]
 }

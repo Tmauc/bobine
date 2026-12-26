@@ -3,9 +3,6 @@
   "term": "Vignettage",
   "termEn": "Vignette",
   "definition": "Assombrissement progressif des bords de l'image qui ramène le regard vers le centre ou vers le sujet. En étalonnage, on le fait avec un masque adouci dont on traite l'extérieur. Il doit rester imperceptible : si le spectateur voit le cercle, il est trop fort.",
-  "related": [
-    "power-window",
-    "outside-node"
-  ],
+  "related": ["power-window", "outside-node"],
   "sources": []
 }

@@ -3,10 +3,6 @@
   "term": "Plan taille",
   "termEn": "Medium shot",
   "definition": "Cadre qui montre une personne de la tête à la taille. Il convient bien à une conversation ou à un face caméra : on voit le visage et les gestes sans perdre le contexte. Le plan poitrine, un peu plus serré, coupe au niveau du buste.",
-  "related": [
-    "shot-size",
-    "cowboy-shot",
-    "close-up"
-  ],
+  "related": ["shot-size", "cowboy-shot", "close-up"],
   "sources": []
 }

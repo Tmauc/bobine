@@ -3,9 +3,6 @@
   "term": "Plan subjectif",
   "termEn": "Point of view shot (POV)",
   "definition": "Plan qui montre exactement ce que voit un personnage, comme si la caméra était ses yeux. Il est souvent précédé d'un plan du personnage qui regarde. Une caméra fixée sur la tête ou le torse donne un point de vue très immersif.",
-  "related": [
-    "eyeline-match",
-    "over-the-shoulder"
-  ],
+  "related": ["eyeline-match", "over-the-shoulder"],
   "sources": []
 }

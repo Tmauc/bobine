@@ -3,12 +3,6 @@
   "term": "Pivot",
   "termEn": "Pivot",
   "definition": "Point de la courbe de luminosité autour duquel s'applique le contraste. Les valeurs au-dessus s'éclaircissent, celles en dessous s'assombrissent, le pivot lui-même ne bouge pas. Dans Resolve, la valeur par défaut est 0,435. En DaVinci Wide Gamut, on la place souvent vers 0,336, le gris moyen de cet espace.",
-  "related": [
-    "contrast",
-    "davinci-wide-gamut",
-    "primary-correction"
-  ],
-  "sources": [
-    "web-c27e9da3db25"
-  ]
+  "related": ["contrast", "davinci-wide-gamut", "primary-correction"],
+  "sources": ["web-c27e9da3db25"]
 }

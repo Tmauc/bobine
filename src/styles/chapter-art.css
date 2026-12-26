@@ -30,7 +30,7 @@
   background: var(--well);
   color: var(--section);
 }
-.art-flat b {
+.art.art-flat b {
   align-self: end;
   justify-self: end;
   margin: 0 0.04em -0.13em 0;

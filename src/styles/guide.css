@@ -20,14 +20,17 @@
   margin-top: var(--sp-2);
   color: var(--muted);
 }
+.guide-rows {
+  display: grid;
+  gap: var(--sp-4);
+}
 .guide-track ol {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--sp-4) var(--gap);
+  gap: var(--gap);
 }
 .guide-track li {
-  flex: var(--length) 1 calc(var(--length) * 2.1rem);
-  min-width: 11.5rem;
+  flex: var(--length) 1 9rem;
+  min-width: 0;
 }
 .guide-clip {
   display: flex;
@@ -83,6 +86,9 @@
   }
   .guide-track h2 {
     font-size: var(--fs-h2);
+  }
+  .guide-rows {
+    gap: var(--gap);
   }
   .guide-track ol {
     display: grid;

@@ -26,6 +26,26 @@
   font-size: var(--fs-read);
 }
 
+.people-others {
+  padding: 0 var(--gut) var(--sp-9);
+}
+.credits-others {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--sp-5);
+  margin-top: var(--sp-4);
+}
+.credits-others a {
+  display: inline-block;
+  color: var(--muted);
+  line-height: 1.9;
+}
+.credits-others a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 @media (max-width: 60rem) {
   .people a {
     grid-template-columns: minmax(0, 1fr);

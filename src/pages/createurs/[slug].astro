@@ -34,9 +34,8 @@ const sources = (await getCollection("sources"))
       ))}
     </ul>
     <p>
-      Pour commencer :{" "}
       {creator.platforms.map((url) => (
-        <a href={url}>{new URL(url).hostname}</a>
+        <a href={url}>{url.includes("@") ? "Voir sa chaîne" : "Commencer par cette vidéo"}</a>
       ))}
     </p>
     <h2>Vidéos étudiées</h2>

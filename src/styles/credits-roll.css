@@ -18,20 +18,3 @@
   color: var(--ink);
   font-size: var(--fs-row);
 }
-.credits-others {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--sp-5);
-  max-width: 78rem;
-  margin-top: var(--sp-4);
-}
-.credits-others a {
-  display: inline-block;
-  color: var(--muted);
-  line-height: 1.9;
-}
-.credits-others a:hover {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}

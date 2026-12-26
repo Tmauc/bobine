@@ -20,6 +20,10 @@ main > .prose:not(.reading, .effect-body) > h2 {
   font-size: var(--fs-lead);
   line-height: 1.4;
 }
+.jump-links a {
+  display: inline-block;
+  margin-right: var(--sp-4);
+}
 .prose .term-links {
   display: flex;
   flex-wrap: wrap;

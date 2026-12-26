@@ -23,9 +23,9 @@
 .effect-word {
   align-self: start;
   padding: 6cqi;
-  color: var(--effects);
+  color: var(--ink);
   font-family: var(--display);
-  font-size: min(calc(84cqi / (var(--chars) * 0.46)), 15cqi);
+  font-size: min(84cqi / (var(--chars) * 0.46), 66cqi / sqrt(var(--letters)), 15cqi);
   font-weight: 800;
   font-stretch: var(--wd-tight);
   line-height: 0.92;

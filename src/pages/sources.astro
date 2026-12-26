@@ -18,12 +18,53 @@ const groups = { youtube: "YouTube", tiktok: "TikTok", web: "Documentation" };
   description="Retrouve les vidéos et la documentation étudiées pour préparer les guides et les fiches d’effets."
 >
   <PageBand title="Sources" text="Les vidéos et la documentation étudiées pour écrire les guides.">
-    <p>
+    <p class="jump-links">
       {Object.entries(groups).map(([id, title]) => (
-        <a href={"#" + id}>{title} </a>
+        <a href={"#" + id}>{title}</a>
       ))}
     </p>
   </PageBand>
+  <section class="prose method">
+    <h2>Notre méthode</h2>
+    <p>Nous apprenons de trois sortes de sources.</p>
+    <ol>
+      <li>
+        La documentation officielle de Blackmagic Design. Elle tranche pour les faits sur le
+        logiciel. Les versions et les prix changent : vérifie-les à la source.
+      </li>
+      <li>
+        Les vidéos publiques de créateurs. Nous retenons une technique, puis nous l’écrivons avec
+        nos mots, avec un lien vers la vidéo. Les formations payantes ne sont pas utilisées.
+      </li>
+      <li>Les démonstrations et les outils programmés pour {SITE_CONFIG.name}.</li>
+    </ol>
+
+    <h3>Les statuts d’une recette</h3>
+    <p>Chaque fiche d’effet dit d’où vient sa recette.</p>
+    <ul>
+      <li>Tutoriel : un créateur l’explique pas à pas, nous la résumons et nous lions sa vidéo.</li>
+      <li>
+        Reconstituée : nous avons vu l’effet à l’écran sans explication. Nous avons déduit la
+        recette. Le résultat peut différer de l’original.
+      </li>
+      <li>Vérifiée : la recette a été refaite dans DaVinci Resolve.</li>
+    </ul>
+    <p>
+      Les réglages chiffrés vus chez un créateur sont des exemples sur son plan, pas des règles.
+    </p>
+
+    <h3>L’intelligence artificielle et les erreurs</h3>
+    <p>
+      Des outils d’intelligence artificielle ont servi à analyser les sources et à préparer le
+      contenu du site. Les recettes n’ont pas toutes été refaites dans DaVinci Resolve. Des erreurs
+      sont possibles : un menu qui a bougé, une valeur mal comprise, un lien qui ne répond plus.
+    </p>
+    <p>
+      Tu en as repéré une ? Écris à{" "}
+      <a href={"mailto:" + SITE_CONFIG.contactEmail}>{SITE_CONFIG.contactEmail}</a> avec l’adresse
+      de la page. La page <a href="/droits">Droits et retrait</a> explique la suite.
+    </p>
+  </section>
   <div class="source-groups">
     <p class="lead">
       Dans les chapitres, chaque repère renvoie au passage étudié. Pour TikTok, les titres décrivent

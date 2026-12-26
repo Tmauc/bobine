@@ -21,6 +21,7 @@ export const goals = [
       "grading/1",
       "grading/3",
       "grading/4",
+      "grading/21",
       "grading/5",
       "grading/7",
       "grading/9",
@@ -36,11 +37,11 @@ export const goals = [
   {
     title: "Une interview nette",
     text: "Un son propre, des coupes invisibles, un récit clair.",
-    chapters: ["editing/5", "editing/27", "editing/24", "grading/8", "grading/30"],
+    chapters: ["editing/5", "editing/27", "editing/24", "grading/25", "grading/30"],
   },
   {
     title: "Des vidéos verticales qu’on regarde",
     text: "Un cadre étroit, une première seconde claire, des textes lisibles.",
-    chapters: ["editing/3", "editing/8", "editing/31", "editing/14", "editing/17"],
+    chapters: ["editing/3", "editing/8", "editing/31", "grading/26", "editing/14", "editing/17"],
   },
 ];

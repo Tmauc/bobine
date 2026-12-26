@@ -1,12 +1,10 @@
 ---
-import { getCollection } from "astro:content";
 import PageBand from "../../components/site/PageBand.astro";
 import Layout from "../../layouts/Layout.astro";
+import { listPeople } from "../../lib/content/people";
 import "../../styles/people.css";
 export const prerender = true;
-const creators = (await getCollection("creators"))
-  .map(({ data }) => data)
-  .sort((a, b) => a.name.localeCompare(b.name, "fr"));
+const { creators, others } = await listPeople();
 const description =
   "Les personnes dont les vidéos ont nourri les guides, et ce que chacune apporte.";
 ---
@@ -27,4 +25,14 @@ const description =
       </li>
     ))}
   </ul>
+  <section class="people-others">
+    <h2>Plans étudiés</h2>
+    <ul class="credits-others">
+      {others.map(([author, url]) => (
+        <li>
+          <a href={url}>{author}</a>
+        </li>
+      ))}
+    </ul>
+  </section>
 </Layout>

@@ -1,14 +1,7 @@
 ---
-import { getCollection } from "astro:content";
+import { listPeople } from "../../lib/content/people";
 import "../../styles/credits-roll.css";
-const creators = (await getCollection("creators")).map((item) => item.data);
-const known = new Set(creators.map((item) => item.name));
-const cited = new Map<string, string>();
-for (const { data } of await getCollection("sources")) {
-  if (data.platform !== "web" && !known.has(data.author) && !cited.has(data.author))
-    cited.set(data.author, data.url);
-}
-const others = Array.from(cited).sort(([a], [b]) => a.localeCompare(b, "fr"));
+const { creators, others } = await listPeople();
 ---
 
 <section class="credits-roll pad" aria-labelledby="credits-title">
@@ -26,12 +19,8 @@ const others = Array.from(cited).sort(([a], [b]) => a.localeCompare(b, "fr"));
       </li>
     ))}
   </ul>
-  <h3>Et leurs plans étudiés</h3>
-  <ul class="credits-others">
-    {others.map(([author, url]) => (
-      <li>
-        <a href={url}>{author}</a>
-      </li>
-    ))}
-  </ul>
+  <p class="lead">
+    On a aussi étudié les plans de {others.length} autres créateurs.{" "}
+    <a href="/createurs">Voir tout le monde</a>
+  </p>
 </section>

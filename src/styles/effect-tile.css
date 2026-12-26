@@ -25,14 +25,14 @@
   font-size: var(--fs-body);
 }
 /* The big word already says it: keep the name for screen readers only. */
-.effect-tile a:has(.effect-word) .effect-name {
+.effect-tile a:has(.effect-word):not(:has(canvas[data-ready])) .effect-name {
   clip-path: inset(50%);
 }
 .effect-tile a:hover .effect-name {
   background: var(--ink);
 }
 .effect-tile a:hover .effect-word {
-  color: var(--ink);
+  color: var(--effects);
 }
 .effect-tile a:focus-visible {
   outline-offset: -4px;

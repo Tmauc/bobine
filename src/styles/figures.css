@@ -68,6 +68,9 @@
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
   gap: var(--sp-6) var(--gut);
 }
+.player-note {
+  margin-bottom: var(--sp-5);
+}
 .sources li {
   display: flex;
   flex-direction: column;
@@ -79,7 +82,7 @@
   margin-left: 0;
 }
 .sources time,
-.player p {
+.player-note {
   color: var(--muted);
   font-size: var(--fs-micro);
 }

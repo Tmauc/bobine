@@ -6,6 +6,12 @@ interface Props {
   chapters: Chapter[];
 }
 const { title, chapters } = Astro.props;
+// Rows of six clips at most, balanced so that none ends up alone on its line.
+const rowCount = Math.ceil(chapters.length / 6);
+const perRow = Math.ceil(chapters.length / rowCount);
+const rows = Array.from({ length: rowCount }, (_, row) =>
+  chapters.slice(row * perRow, (row + 1) * perRow),
+);
 const total = chapters.reduce((sum, item) => sum + item.minutes, 0);
 ---
 
@@ -14,18 +20,22 @@ const total = chapters.reduce((sum, item) => sum + item.minutes, 0);
     <h2>{title}</h2>
     <p>{total} min</p>
   </div>
-  <ol>
-    {chapters.map((chapter) => (
-      <li style={`--length:${chapter.minutes}`}>
-        <a class="guide-clip" href={chapter.href}>
-          <Still id={chapter.still} sizes="(max-width: 60rem) 35vw, 30vw" />
-          <span class="guide-clip-text">
-            <b>{chapter.title}</b>
-            <span class="guide-clip-about">{chapter.description}</span>
-            <span class="guide-clip-time">{chapter.minutes} min</span>
-          </span>
-        </a>
-      </li>
+  <div class="guide-rows">
+    {rows.map((row, index) => (
+      <ol start={index * perRow + 1}>
+        {row.map((chapter) => (
+          <li style={`--length:${chapter.minutes}`}>
+            <a class="guide-clip" href={chapter.href}>
+              <Still id={chapter.still} sizes="(max-width: 60rem) 35vw, 30vw" />
+              <span class="guide-clip-text">
+                <b>{chapter.title}</b>
+                <span class="guide-clip-about">{chapter.description}</span>
+                <span class="guide-clip-time">{chapter.minutes} min</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
     ))}
-  </ol>
+  </div>
 </section>

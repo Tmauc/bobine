@@ -35,55 +35,56 @@ export function still(id: StillId) {
   return { src: base + "-1280.jpg", avif: srcset("avif"), jpg: srcset("jpg"), height, alt, focus };
 }
 
-/** Opening picture of each chapter, by guide and order. */
-const chapterStills: Record<"editing" | "grading", Record<number, StillId>> = {
-  editing: {
-    1: "bridge",
-    2: "rope",
-    3: "robot",
-    4: "celia",
-    5: "trio",
-    6: "junkyard",
-    7: "reverse",
-    8: "factory",
-    9: "descent",
-    10: "scream",
-    11: "landing",
-    12: "walk",
-    13: "city",
-    14: "forest",
-    15: "house",
-    16: "junkyard",
-    17: "cliffs",
-    18: "thomClose",
-    19: "thom",
-    20: "desert",
-  },
-  grading: {
-    1: "house",
-    2: "forest",
-    3: "houseLog",
-    4: "city",
-    5: "rope",
-    6: "factory",
-    7: "trio",
-    8: "thom",
-    9: "celia",
-    10: "robot",
-    11: "junkyard",
-    12: "cliffs",
-    13: "scream",
-    14: "descent",
-    15: "reverse",
-    16: "walk",
-    17: "desert",
-    18: "bridge",
-    19: "thomClose",
-    20: "landing",
-  },
+/**
+ * Opening picture of each chapter, by order. The list repeats after a full turn, so two uses of
+ * one picture stay several rows apart on the guide pages.
+ */
+const reels: Record<"editing" | "grading", readonly [StillId, ...StillId[]]> = {
+  editing: [
+    "bridge",
+    "rope",
+    "robot",
+    "celia",
+    "trio",
+    "junkyard",
+    "reverse",
+    "factory",
+    "descent",
+    "scream",
+    "landing",
+    "walk",
+    "city",
+    "forest",
+    "house",
+    "thom",
+    "cliffs",
+    "thomClose",
+    "desert",
+  ],
+  grading: [
+    "cliffs",
+    "forest",
+    "houseLog",
+    "city",
+    "rope",
+    "factory",
+    "trio",
+    "thom",
+    "celia",
+    "robot",
+    "junkyard",
+    "desert",
+    "scream",
+    "descent",
+    "reverse",
+    "walk",
+    "bridge",
+    "thomClose",
+    "landing",
+  ],
 };
-const pool = Object.keys(table).filter((id): id is StillId => id !== "houseLog");
 
 export function chapterStill(guide: "editing" | "grading", order: number): StillId {
-  return chapterStills[guide][order] ?? pool[(order * 7) % pool.length] ?? "house";
+  const reel = reels[guide];
+  return reel[(order - 1) % reel.length] ?? reel[0];
 }

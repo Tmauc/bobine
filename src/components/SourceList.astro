@@ -1,13 +1,16 @@
 ---
 import type { Reference } from "../lib/content/sources";
+import PlayerNote from "./PlayerNote.astro";
 import SourceLink from "./SourceLink.astro";
 interface Props {
   items: Reference[];
   compact?: boolean;
 }
-const { items, compact } = Astro.props;
+const { items, compact = false } = Astro.props;
+const playable = !compact && items.some(({ source }) => source.platform !== "web");
 ---
 
+{playable && <PlayerNote />}
 {items.length > 0 && (
   <ul class="sources">
     {items.map((item) => (

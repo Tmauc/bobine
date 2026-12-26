@@ -14,12 +14,15 @@
 .prose strong {
   font-weight: 650;
 }
-.prose :is(ul, ol):not(.sources, .notes ul) {
+.prose :is(ul, ol):where(:not(.sources, .notes ul)) {
   padding-left: 1.3em;
   list-style: revert;
 }
 .prose li + li {
   margin-top: 0.7em;
+}
+.prose > * + h2 {
+  margin-top: 1.5em;
 }
 .prose li > :is(ul, ol) {
   margin-top: 0.7em;

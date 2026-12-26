@@ -1,0 +1,17 @@
+{
+  "skills": {
+    "astro-cloudflare-d1-edge": {
+      "address": "mauc/astro-cloudflare-d1-edge",
+      "agents": {
+        "claude-code": "symlink",
+        "grok": "symlink"
+      },
+      "id": "profile:000deb22-7a2b-4b69-ae4f-9b21cf2d9e44",
+      "installedAt": "2026-12-26T00:09:38.683Z",
+      "source": "https://source.tanstack.com/skills/mauc/astro-cloudflare-d1-edge",
+      "treeOid": "0b566a6a1a0113df6de3dec3198aace2b736e652",
+      "version": 1
+    }
+  },
+  "version": 1
+}

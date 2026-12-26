@@ -20,3 +20,4 @@ test-results/
 !.dev.vars.example
 *.pem
 *.key
+.grok/

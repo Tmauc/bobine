@@ -114,6 +114,8 @@ Relis chaque nom propre. Les règles de lisibilité sont dans [textes et habilla
 | On regarde les images et on perd le propos | B-roll sans rapport | Montre le sujet de la phrase, ou le visage |
 | Trois minutes sans surprise | Entretien monté dans l'ordre | Ouvre sur la phrase la plus forte |
 
+Le montage est fixé ? Passe à la couleur avec [étalonner une interview](/etalonnage/etalonner-une-interview).
+
 Garde les plans écartés sur une timeline à part. Maxime conserve la sienne : couper un beau plan devient plus facile. [Pile et Face 36:00](https://youtu.be/nBbnRv9wECI?t=2160)
 
 ## Contrôle

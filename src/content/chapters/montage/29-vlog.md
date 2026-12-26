@@ -78,7 +78,7 @@ Il est dans la version gratuite. Les niveaux de départ sont dans [musique et so
 
 ### Le strict habillage
 
-Un titre, le lieu, et c'est presque tout. Voir [textes et habillage](/montage/textes-et-habillage). Pour la couleur, une [correction simple](/montage/la-couleur) et les mêmes réglages sur tous les plans d'une même lumière.
+Un titre, le lieu, et c'est presque tout. Voir [textes et habillage](/montage/textes-et-habillage). Pour la couleur, une correction simple et les mêmes réglages sur tous les plans d'une même lumière : la méthode rapide est dans [étalonner un vlog](/etalonnage/etalonner-un-vlog).
 
 ### Exporter
 

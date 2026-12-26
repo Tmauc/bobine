@@ -96,7 +96,7 @@ Plusieurs plans fixes, du large au serré, emboîtés dans Fusion. [TikTok @etie
 
 - **Incrustation** (picture-in-picture, PiP) : montre une preuve pendant qu'on raconte. Une vidéo verticale bordée d'une couleur constante est plus propre que des bandes noires. [Jack 2:40](https://youtu.be/n1SGGcNGxnA?t=160)
 - **Écran partagé** (split screen) : comparer, ou séparer deux chapitres en cinq secondes.
-- **Cadre arrondi** sur fond noir : signature fréquente dans la collection Inspiration, à garder constante. [TikTok @amryraw](https://www.tiktok.com/@amryraw/video/7430885464502062369)
+- **Cadre arrondi** sur fond noir : une signature visuelle, à garder constante. [TikTok @amryraw](https://www.tiktok.com/@amryraw/video/7430885464502062369)
 
 ## Contrôle
 

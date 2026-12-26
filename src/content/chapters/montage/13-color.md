@@ -30,7 +30,7 @@ Un **nœud** (node) est une étape de traitement. Un nœud, une fonction : tu po
 | 8. Texture | Halo, grain | Effets |
 | 9. Sortie | Convertir vers Rec.709 | CST |
 
-Plusieurs exemples de la collection suivent la même logique : conversion, LUT film, corrections, texture, masque. [TikTok @amryraw](https://www.tiktok.com/@amryraw/video/7445318108472036630) Un arbre de nœuds plus complet : [TikTok @shotbykrish](https://www.tiktok.com/@shotbykrish/video/7433499539010587937) Pour construire le tien, lis [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
+On retrouve souvent la même logique : conversion, LUT film, corrections, texture, masque. [TikTok @amryraw](https://www.tiktok.com/@amryraw/video/7445318108472036630) Un arbre de nœuds plus complet : [TikTok @shotbykrish](https://www.tiktok.com/@shotbykrish/video/7433499539010587937) Pour construire le tien, lis [l'arbre de nœuds](/etalonnage/construire-un-arbre-de-noeuds).
 
 ### Convertir le Log
 Une image grise livrée telle quelle est une erreur que Jack relève dans une émission : il faut un « délog », par exemple la LUT du constructeur. [Jack 0:20](https://youtu.be/ScbxXTqafLU?t=20) [Jack 1:20](https://youtu.be/ScbxXTqafLU?t=80)
@@ -82,9 +82,9 @@ Pour comparer deux plans et copier un seul nœud, va voir [raccorder les plans](
 
 ## Un style qui revient souvent
 
-Une centaine de vidéos de voyage de la collection TikTok ont un air de famille. Ce portrait est fait à l'œil : ce sont des tendances, pas des mesures.
+Beaucoup de vidéos de voyage partagent la même recette de couleurs :
 
-![Tendance de la collection : ombres bleu-vert, lumières ambrées, un accent](diagram:palette)
+![Un style courant : ombres bleu-vert, lumières ambrées, un accent](diagram:palette)
 
 - **Séparation** : ombres bleu-vert (teal), lumières ambrées.
 - **Contraste** marqué, noirs denses ou parfois légèrement relevés.

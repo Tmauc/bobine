@@ -70,7 +70,7 @@ L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.
 - **Fausses couleurs** (false color) : chaque niveau d'exposition a sa couleur.
 - **Focus peaking** : un liseré coloré sur ce qui est net.
 
-**Priorité** : protège les hautes lumières importantes. Un ciel brûlé ne revient pas, une ombre remonte un peu. Au téléphone, plusieurs listes de plans de la collection baissent l'exposition d'environ 1 à 2 crans face aux vitres et au ciel. [TikTok @withgeorgy](https://www.tiktok.com/@withgeorgy/video/7455272387127430422)
+**Priorité** : protège les hautes lumières importantes. Un ciel brûlé ne revient pas, une ombre remonte un peu. Au téléphone, baisse l'exposition d'environ 1 à 2 crans face aux vitres et au ciel. [TikTok @withgeorgy](https://www.tiktok.com/@withgeorgy/video/7455272387127430422)
 
 ## Cadence d'images (frame rate)
 

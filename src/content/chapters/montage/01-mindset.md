@@ -51,13 +51,13 @@ Faire une seule chose à la fois, sur toute la vidéo, puis passer à la suivant
 
 | Passe | Question unique | Ce qu'on ne touche pas encore |
 |---|---|---|
-| 1. Dérushage | Qu'est-ce qui mérite de rester ? | Musique, effets, couleur |
-| 2. Structure | L'histoire tient-elle debout ? | Transitions, titres |
-| 3. Rythme | Où est-ce que je m'ennuie ? | Couleur |
-| 4. Musique et son | Qu'est-ce que je ressens les yeux fermés ? | Habillage |
-| 5. Habillage | Manque-t-il une information ? | Couleur fine |
-| 6. Couleur | Les plans vont-ils ensemble ? | Coupe |
-| 7. Finitions | Qu'est-ce qui cloche en plein écran ? | Tout le reste |
+| 1. [Dérushage](/montage/organiser-et-derusher) | Qu'est-ce qui mérite de rester ? | Musique, effets, couleur |
+| 2. [Structure](/montage/construire-l-histoire) | L'histoire tient-elle debout ? | Transitions, titres |
+| 3. [Rythme](/montage/le-rythme) | Où est-ce que je m'ennuie ? | Couleur |
+| 4. [Musique et son](/montage/musique-et-sound-design) | Qu'est-ce que je ressens les yeux fermés ? | Habillage |
+| 5. [Habillage](/montage/textes-et-habillage) | Manque-t-il une information ? | Couleur fine |
+| 6. [Couleur](/montage/la-couleur) | Les plans vont-ils ensemble ? | Coupe |
+| 7. [Finitions](/montage/finitions-export-et-erreurs) | Qu'est-ce qui cloche en plein écran ? | Tout le reste |
 
 Étalonner un plan que tu supprimeras ensuite est du temps perdu, et changer sans cesse de tâche fatigue.
 

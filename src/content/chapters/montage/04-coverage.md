@@ -47,7 +47,7 @@ Les images d'illustration posées sur une parole ou une voix off. L'**A-roll** e
 Laisse la personne entrer dans un cadre vide et en sortir complètement. Ce sont des débuts et des fins de scène gratuits.
 
 ### Transitions prévues au tournage
-Un passant, un véhicule ou un pilier qui bouche l'objectif donne un volet naturel. C'est l'un des procédés les plus fréquents dans la collection Inspiration : tram [TikTok @peace_gates](https://www.tiktok.com/@peace_gates/video/7448594848635997447), véhicules [TikTok @jaysonrobertson](https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202), passant sombre [TikTok @jaysonrobertson](https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928).
+Un passant, un véhicule ou un pilier qui bouche l'objectif donne un volet naturel. Exemples : tram [TikTok @peace_gates](https://www.tiktok.com/@peace_gates/video/7448594848635997447), véhicules [TikTok @jaysonrobertson](https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202), passant sombre [TikTok @jaysonrobertson](https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928).
 
 ## Listes de plans prêtes à l'emploi
 

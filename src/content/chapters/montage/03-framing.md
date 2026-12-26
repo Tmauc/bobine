@@ -102,7 +102,7 @@ La zone nette. Elle diminue si tu ouvres, si tu t'approches ou si la focale est 
 - **Tenue** : coudes au corps, genoux souples, pas glissés.
 
 ### Hyperlapse
-Une photo par pas en visant toujours le même repère, puis stabilisation au montage. [TikTok @tarekestla](https://www.tiktok.com/@tarekestla/video/7525806710192213270)
+Une photo par pas en visant toujours le même repère, puis [stabilisation](/montage/stabiliser-sans-abimer) au montage. [TikTok @tarekestla](https://www.tiktok.com/@tarekestla/video/7525806710192213270)
 
 ## Règle des 180° de l'axe (180-degree rule)
 

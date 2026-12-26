@@ -36,7 +36,7 @@ L'obturation vaut environ le double de la cadence. Le mouvement paraît alors na
 | 30 i/s | 1/60 | Web, pays en 60 Hz |
 | 50 i/s | 1/100 | Ralenti à 50 % en 25 i/s |
 | 100 i/s | 1/200 | Ralenti à 25 % en 25 i/s |
-| 120 i/s | 1/250 | Ralenti à 20 % en 24 i/s |
+| 120 i/s | 1/240 (souvent 1/250) | Ralenti à 20 % en 24 i/s |
 
 - **Quand la briser** : obturation rapide pour un rendu nerveux et saccadé, lente pour des traînées de lumière.
 - **Scintillement** (flicker) : sous éclairage artificiel, utilise 1/50 ou 1/100 si le courant est en 50 Hz, 1/60 ou 1/120 s'il est en 60 Hz.
@@ -73,7 +73,7 @@ L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.
 
 ## Cadence d'images (frame rate)
 
-Le nombre d'images par seconde. Choisis la cadence du **projet** en premier, elle est difficile à changer ensuite. Dans Resolve, la cadence de la timeline se fixe avant d'importer le premier plan.
+Le nombre d'images par seconde. Choisis la cadence du **projet** en premier, elle est difficile à changer ensuite. Dans Resolve, la cadence du projet ne se change plus dès qu'un fichier est dans le Media Pool. [Manuel Resolve 21, p. 144](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **24 ou 25** : récit, voyage, documentaire.
 - **50, 60 et plus** : seulement pour les plans que tu comptes ralentir.
 - **VFR** (cadence variable) : fréquente avec les téléphones, elle peut décaler le son ou faire saccader la lecture. Crée des proxys. [Jack 4:00](https://youtu.be/S9OYXrZ69rU?t=240)

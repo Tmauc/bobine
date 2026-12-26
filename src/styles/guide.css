@@ -1,0 +1,99 @@
+.guide {
+  display: grid;
+  gap: var(--sp-8);
+  padding-block: var(--sp-8) var(--sp-9);
+}
+/* Track header on the left, clips on the right, like the edit page. */
+.guide-track {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+}
+.guide-track-head {
+  padding: 0 var(--sp-4) 0 var(--gut);
+}
+.guide-track h2 {
+  font-size: var(--fs-h3);
+  font-stretch: 90%;
+  line-height: 1.1;
+}
+.guide-track-head p {
+  margin-top: var(--sp-2);
+  color: var(--muted);
+}
+.guide-track ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4) var(--gap);
+}
+.guide-track li {
+  flex: var(--length) 1 calc(var(--length) * 2.1rem);
+  min-width: 11.5rem;
+}
+.guide-clip {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.guide-clip .still {
+  height: clamp(8rem, 13vw, 16rem);
+}
+.guide-clip-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-3) var(--sp-3);
+  background: var(--section);
+  color: var(--on-flat);
+}
+.guide-clip b {
+  font-family: var(--display);
+  font-size: var(--fs-h3);
+  font-weight: 750;
+  font-stretch: 78%;
+  line-height: 1.02;
+  letter-spacing: var(--track-title);
+  transition: font-stretch var(--t-stretch) var(--ease);
+}
+.guide-clip-about {
+  display: none;
+}
+.guide-clip-time {
+  margin-top: auto;
+  font-size: var(--fs-small);
+  font-weight: 500;
+}
+.guide-clip:hover .guide-clip-text {
+  background: var(--ink);
+}
+
+@media (max-width: 60rem) {
+  .guide-track {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-4);
+  }
+  .guide-track-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-inline: var(--gut);
+  }
+  .guide-track-head p {
+    margin: 0;
+  }
+  .guide-track h2 {
+    font-size: var(--fs-h2);
+  }
+  .guide-track ol {
+    display: grid;
+    gap: var(--gap);
+  }
+  .guide-clip {
+    display: grid;
+    grid-template-columns: 34vw minmax(0, 1fr);
+    min-height: 6rem;
+  }
+  .guide-clip .still {
+    height: 100%;
+  }
+}

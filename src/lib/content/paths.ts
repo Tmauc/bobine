@@ -1,7 +1,7 @@
 import { getCollection } from "astro:content";
-import { sections, information, chapterSection } from "../../config/navigation";
+import { chapterSection, rootPages } from "../../config/navigation";
 async function collectPaths() {
-  const pages = ["/", ...Object.keys({ ...sections, ...information }).map((key) => "/" + key)];
+  const pages = ["/", ...rootPages];
   for (const entry of await getCollection("chapters")) {
     pages.push("/" + chapterSection(entry.data.guide) + "/" + entry.data.slug);
   }

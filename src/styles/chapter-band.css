@@ -1,0 +1,51 @@
+.chapter-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  min-height: min(60svh, 46rem);
+  background: var(--section);
+  color: var(--on-flat);
+}
+.chapter-band > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--sp-6);
+  padding: var(--sp-7) var(--sp-5) var(--sp-5) var(--gut);
+}
+/* The longest word sets the size, so every title fills its half without breaking. */
+.chapter-band h1 {
+  font-size: clamp(2.4rem, calc(46vw / (var(--chars) * 0.45)), var(--fs-page));
+  font-weight: 800;
+  font-stretch: var(--wd-tight);
+  line-height: 0.9;
+  letter-spacing: var(--track-title);
+}
+.chapter-band ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--sp-5);
+  font-weight: 500;
+}
+.chapter-band a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.chapter-band a:focus-visible {
+  outline-color: var(--on-flat);
+}
+
+@media (max-width: 60rem) {
+  .chapter-band {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .chapter-band > div {
+    padding: var(--sp-6) var(--gut) var(--sp-4);
+  }
+  .chapter-band h1 {
+    font-size: clamp(2.4rem, calc(88vw / (var(--chars) * 0.45)), 5rem);
+  }
+  .chapter-band .still {
+    aspect-ratio: 2;
+  }
+}

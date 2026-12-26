@@ -1,0 +1,60 @@
+/* Text pages: legal notices, credits, definitions. */
+.page-body,
+main > .prose:not(.reading, .effect-body) {
+  padding: var(--sp-7) var(--gut) var(--sp-9);
+  font-size: var(--fs-read);
+}
+main > .prose > h1 {
+  margin-bottom: var(--sp-6);
+  font-size: var(--fs-h1);
+  font-weight: 800;
+  font-stretch: var(--wd-title);
+  line-height: 0.95;
+  letter-spacing: var(--track-title);
+}
+main > .prose:not(.reading, .effect-body) > h2 {
+  margin: 1.8em 0 0.7em;
+  font-size: var(--fs-h3);
+}
+.definition {
+  font-size: var(--fs-lead);
+  line-height: 1.4;
+}
+.prose .term-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-6);
+  max-width: none;
+  padding: 0;
+  list-style: none;
+}
+.prose .term-links li {
+  margin: 0;
+}
+.term-links a {
+  display: inline-block;
+  font-size: var(--fs-row);
+}
+.site .prose .lead {
+  color: var(--ink);
+}
+
+.resource-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  gap: var(--sp-7) var(--gut);
+  padding: var(--sp-8) var(--gut) var(--sp-9);
+}
+.resource-list p {
+  margin-top: var(--sp-2);
+}
+.resource-list p + p {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.source-groups {
+  padding: var(--sp-7) var(--gut) var(--sp-9);
+}
+.source-groups h2 {
+  margin: 1.6em 0 0.8em;
+}

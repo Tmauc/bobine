@@ -1,0 +1,170 @@
+.hero {
+  --cut: 46%;
+  --wave: clamp(3.5rem, 13svh, 9rem);
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  height: calc(100svh - var(--header));
+  min-height: 34rem;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* The picture covers its frame, and the waveform below shares its exact width and offset. */
+.hero-pic {
+  --stage: max(100cqw, (100cqh - var(--wave)) * 2.4);
+  --shift: calc((100cqw - var(--stage)) * 0.42);
+  container-type: size;
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--well);
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.hero-stage {
+  position: absolute;
+  left: var(--shift);
+  bottom: calc(var(--wave) + (100cqh - var(--wave) - var(--stage) / 2.4) * 0.45);
+  width: var(--stage);
+  aspect-ratio: 2.4;
+}
+.hero-stage :is(img, canvas) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.hero-after {
+  clip-path: inset(0 0 0 calc(var(--cut-px, 46cqw) - var(--shift)));
+}
+.hero-live {
+  visibility: hidden;
+}
+.hero[data-live] .hero-live {
+  visibility: visible;
+}
+.hero-wave {
+  position: absolute;
+  inset: auto 0 0;
+  height: var(--wave);
+  background: var(--well);
+}
+.hero-wave canvas {
+  position: absolute;
+  left: var(--shift);
+  width: var(--stage);
+  height: 100%;
+}
+.hero-vector {
+  position: absolute;
+  right: var(--gut);
+  bottom: calc(var(--wave) + var(--sp-4));
+  width: 9.5rem;
+  border-radius: var(--radius);
+  background: var(--well);
+}
+.hero-credit {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: var(--sp-1) var(--gut) var(--sp-1) var(--sp-3);
+  background: var(--well);
+  color: var(--muted);
+  font-size: var(--fs-micro);
+}
+.hero-credit:hover {
+  color: var(--ink);
+}
+.hero-tag-log,
+.hero-tag-graded {
+  position: absolute;
+  bottom: calc(var(--wave) + var(--sp-4));
+}
+.hero-tag-log {
+  right: calc(100% - var(--cut) + 1.1rem);
+}
+.hero-tag-graded {
+  left: calc(var(--cut) + 1.1rem);
+}
+
+.hero-words {
+  display: grid;
+  grid-template-columns: var(--cut) 1fr;
+}
+.hero-words a {
+  --side: clamp(1rem, 2vw, 2.25rem);
+  min-width: 0;
+  overflow: hidden;
+  padding: clamp(0.9rem, 1.6vw, 1.75rem) var(--side) clamp(1.1rem, 1.8vw, 2rem);
+  background: var(--section);
+  color: var(--on-flat);
+}
+.hero-words a:first-child {
+  padding-left: var(--gut);
+}
+.hero-words a:last-child {
+  padding-right: var(--gut);
+}
+.hero-words b {
+  display: inline-block;
+  font-family: var(--display);
+  font-size: var(--fs-page);
+  font-weight: 800;
+  font-stretch: 90%;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--track-wide);
+  white-space: nowrap;
+}
+.hero-words span {
+  display: block;
+  max-width: 44ch;
+  min-height: 2.7em;
+  margin-top: var(--sp-3);
+  font-weight: 500;
+  line-height: 1.35;
+}
+.hero-words a:focus-visible {
+  outline: 3px solid var(--on-flat);
+  outline-offset: calc(-2 * var(--playhead));
+}
+
+.hero-cut {
+  position: absolute;
+  inset: 0 auto 0 var(--cut);
+  width: var(--hit);
+  margin-left: calc(var(--hit) / -2);
+  cursor: ew-resize;
+  touch-action: none;
+}
+.hero-cut::before,
+.hero-cut::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  translate: -50%;
+  background: var(--ink);
+}
+.hero-cut::before {
+  bottom: 0;
+  width: var(--playhead);
+}
+.hero-cut::after {
+  width: 1.75rem;
+  height: 1.9rem;
+  clip-path: polygon(0 0, 100% 0, 100% 55%, 50% 100%, 0 55%);
+}
+.hero-cut:focus-visible {
+  outline-offset: -3px;
+}
+
+@media (max-width: 45rem) {
+  .hero-vector {
+    display: none;
+  }
+  .hero-words span {
+    min-height: 5.4em;
+    font-size: var(--fs-small);
+  }
+}

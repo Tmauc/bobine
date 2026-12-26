@@ -1,0 +1,17 @@
+---
+import "../../styles/page-band.css";
+interface Props {
+  title: string;
+  text?: string;
+  size?: "page" | "h1";
+}
+const { title, text, size = "page" } = Astro.props;
+---
+
+<header class:list={["page-band", size === "h1" && "page-band-small"]}>
+  <h1>{title}</h1>
+  <div>
+    {text && <p>{text}</p>}
+    <slot />
+  </div>
+</header>

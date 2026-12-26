@@ -1,0 +1,156 @@
+@layer base {
+  html {
+    background-color: var(--page);
+    color: var(--ink);
+    font-family: var(--text);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: var(--sp-5);
+  }
+
+  body {
+    min-height: 100dvh;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: ui-monospace, SFMono-Regular, monospace;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 2px;
+  }
+}
+
+.site {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--fs-body);
+  line-height: var(--lh-text);
+  font-variant-numeric: tabular-nums;
+}
+.site main {
+  flex: 1;
+}
+.site :is(code, pre) {
+  font-family: inherit;
+}
+.site :is(h1, h2, h3) {
+  font-family: var(--display);
+  text-wrap: balance;
+}
+.site h2 {
+  font-size: var(--fs-h2);
+  font-weight: 750;
+  font-stretch: var(--wd-title);
+  line-height: var(--lh-title);
+  letter-spacing: var(--track-title);
+}
+.site h3 {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  font-stretch: 90%;
+  line-height: 1.15;
+}
+:where(.site main :is(p, .prose li, td, dd)) a:not([class]) {
+  text-decoration: underline;
+  text-decoration-color: var(--section);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+:where(.site main :is(p, .prose li, td, dd)) a:not([class]):hover {
+  background: var(--section);
+  color: var(--on-flat);
+}
+
+.pad {
+  padding: var(--sp-9) var(--gut);
+}
+.lead {
+  max-width: 54ch;
+  color: var(--muted);
+  font-size: var(--fs-lead);
+  line-height: 1.4;
+}
+.big-link {
+  font-family: var(--display);
+  font-weight: 700;
+  font-stretch: 75%;
+  line-height: var(--lh-title);
+  letter-spacing: var(--track-title);
+  text-decoration: none;
+  transition: font-stretch var(--t-stretch) var(--ease);
+}
+:is(a, button):is(:hover, :focus-visible) > .big-link,
+.big-link:is(:hover, :focus-visible) {
+  font-stretch: var(--wd-wide);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--hit);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--radius);
+  background: var(--raised);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover,
+.btn[aria-pressed="true"] {
+  background: var(--section);
+  color: var(--on-flat);
+}
+.btn-main {
+  background: var(--section);
+  color: var(--on-flat);
+}
+.btn-main:hover {
+  background: var(--ink);
+}
+
+/* Stills: the graded copy sits exactly on top of the original picture. */
+.still {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--well);
+}
+.still :is(img, canvas) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--focus, 50% 50%);
+}
+.tag {
+  background: var(--well);
+  color: var(--ink);
+  font-size: var(--fs-small);
+  line-height: 1.3;
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--radius);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+.darkroom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  pointer-events: none;
+}

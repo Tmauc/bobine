@@ -1,0 +1,130 @@
+.effect-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+}
+.effect-head > :first-child {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding: var(--sp-5) var(--sp-5) var(--sp-5) var(--gut);
+  background: var(--section);
+  color: var(--on-flat);
+  font-weight: 500;
+}
+.effect-head a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.effect-head h1 {
+  margin-top: auto;
+  font-size: clamp(2.25rem, calc(29vw / (var(--chars) * 0.45)), 6.5rem);
+  font-weight: 800;
+  font-stretch: var(--wd-tight);
+  line-height: 0.92;
+  letter-spacing: var(--track-title);
+}
+.effect-screen {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100svh - var(--header) - 5rem);
+  width: 100%;
+  background: var(--well);
+}
+.effect-transport {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  min-height: 4rem;
+  padding: var(--sp-2) var(--gut) var(--sp-2) var(--sp-4);
+  background: var(--surface);
+  color: var(--muted);
+}
+.effect-transport .btn {
+  min-width: 5.5rem;
+  justify-content: center;
+  background: var(--section);
+  color: var(--on-flat);
+}
+
+.effect-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: var(--sp-8) clamp(2rem, 7vw, 9rem);
+  padding: var(--sp-8) var(--gut) var(--sp-9);
+  font-size: var(--fs-read);
+}
+.effect-summary {
+  font-size: var(--fs-lead);
+  line-height: 1.4;
+}
+.effect-body h2 {
+  margin: 1.4em 0 0.6em;
+}
+.effect-steps {
+  counter-reset: step;
+}
+.prose .effect-steps {
+  padding: 0;
+  list-style: none;
+}
+.effect-steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  align-items: baseline;
+}
+.effect-steps li::before {
+  content: counter(step);
+  color: var(--section);
+  font-family: var(--display);
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  line-height: 1.1;
+}
+.effect-facts h2 {
+  margin: 1.5em 0 0.3em;
+  font-size: var(--fs-h3);
+}
+.effect-facts > p:first-child {
+  padding-left: var(--sp-4);
+  border-left: var(--marker) solid var(--section);
+}
+
+.effect-clips {
+  padding: 0 var(--gut) var(--sp-9);
+}
+.effect-clips h2,
+.effect-related h2 {
+  margin-bottom: var(--sp-5);
+}
+.effect-related h2 {
+  padding-inline: var(--gut);
+}
+.effect-related ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--playhead);
+}
+.effect-related .effect-tile {
+  aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 60rem) {
+  .effect-head,
+  .effect-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .effect-head h1 {
+    margin-top: var(--sp-4);
+    font-size: clamp(2.5rem, calc(88vw / (var(--chars) * 0.45)), 4.25rem);
+  }
+  .effect-head > :first-child {
+    padding-right: var(--gut);
+  }
+  .effect-related ul {
+    grid-template-columns: 1fr 1fr;
+  }
+  .effect-steps li {
+    grid-template-columns: 3rem minmax(0, 1fr);
+  }
+}

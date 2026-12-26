@@ -1,0 +1,81 @@
+.goals > ul {
+  display: grid;
+  gap: var(--sp-7);
+  margin-top: var(--sp-7);
+}
+.goals h2 {
+  max-width: 16ch;
+  font-size: var(--fs-h1);
+}
+.goals > ul > li {
+  min-width: 0;
+}
+.goal-head {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 38ch) 5rem;
+  align-items: baseline;
+  gap: var(--sp-5);
+  color: var(--muted);
+}
+.goal-head .big-link {
+  color: var(--ink);
+  font-size: var(--fs-row);
+  font-stretch: 75%;
+}
+.goals li:is(:hover, :focus-within) > .goal-head .big-link {
+  font-stretch: var(--wd-wide);
+}
+.goal-time {
+  text-align: right;
+}
+
+/* A route is a track: yellow clips edit, magenta clips grade, length is reading time. */
+.track {
+  display: flex;
+  gap: var(--gap);
+  margin-top: var(--sp-4);
+}
+.track > li {
+  flex: var(--length) 1 0;
+  min-width: 0;
+}
+.track a {
+  display: block;
+  height: 100%;
+  min-height: 4.25rem;
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--section);
+  color: var(--on-flat);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  line-height: 1.25;
+  hyphens: auto;
+}
+.track a:hover {
+  background: var(--ink);
+}
+.track a:focus-visible {
+  outline-color: var(--on-flat);
+  outline-offset: -5px;
+}
+
+@media (max-width: 60rem) {
+  .goal-head {
+    grid-template-columns: 1fr auto;
+    gap: var(--sp-1) var(--sp-4);
+  }
+  .goal-head p:not(.goal-time) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .track {
+    overflow-x: auto;
+    margin-inline: calc(-1 * var(--gut));
+    padding-inline: var(--gut);
+    scrollbar-width: none;
+  }
+  .track > li {
+    flex: none;
+    width: calc(6.5rem + var(--length) * 0.75rem);
+  }
+}

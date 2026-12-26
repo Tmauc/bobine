@@ -1,0 +1,47 @@
+/* Page change: the playhead crosses the screen and lays down the next shot. */
+.wipe-head {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--playhead);
+  view-transition-name: playhead;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+::view-transition-group(*) {
+  animation-duration: var(--t-wipe);
+  animation-timing-function: linear;
+}
+::view-transition-old(root) {
+  animation: none;
+}
+::view-transition-new(root) {
+  animation: wipe var(--t-wipe) linear both;
+}
+::view-transition-old(playhead) {
+  display: none;
+}
+::view-transition-new(playhead) {
+  height: 100%;
+  background: var(--ink);
+  animation: cross var(--t-wipe) linear both;
+}
+@keyframes wipe {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes cross {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100vw);
+  }
+}

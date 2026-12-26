@@ -1,0 +1,111 @@
+.skip-link {
+  position: fixed;
+  top: -8rem;
+  left: var(--sp-4);
+  z-index: 100;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: var(--on-flat);
+  padding: var(--sp-3) var(--sp-4);
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: var(--sp-4);
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+  height: var(--header);
+  padding-inline: var(--gut);
+}
+.logo {
+  margin-right: auto;
+  font-family: var(--display);
+  font-size: var(--fs-logo);
+  font-weight: 800;
+  font-stretch: var(--wd-logo);
+  letter-spacing: -0.02em;
+  line-height: var(--hit);
+}
+.rubrics {
+  display: flex;
+  gap: var(--sp-5);
+}
+.rubrics a {
+  line-height: calc(var(--hit) - 2 * var(--marker));
+  border-block: var(--marker) solid transparent;
+}
+.rubrics a:is(:hover, [aria-current]) {
+  border-bottom-color: var(--section);
+}
+.site-search input {
+  width: 13rem;
+  height: 2.6rem;
+  padding-inline: var(--sp-4);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+}
+.site-search input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.menu-button {
+  display: none;
+}
+
+.site-footer {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: var(--sp-6) var(--gut);
+  padding: var(--sp-7) var(--gut);
+  background: var(--well);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.site-footer p {
+  max-width: 48ch;
+}
+.site-footer p + p {
+  margin-top: var(--sp-3);
+}
+.site-footer a {
+  color: var(--ink);
+}
+.site-footer li a {
+  display: inline-block;
+  line-height: 2;
+}
+.site-footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 60rem) {
+  .site-header {
+    gap: var(--sp-2);
+  }
+  .site-search {
+    flex: 0 1 9.5rem;
+  }
+  .rubrics,
+  .site-header .look-reset {
+    display: none;
+  }
+  .menu-button {
+    display: inline-flex;
+  }
+  .site-search input {
+    width: 100%;
+    padding-inline: var(--sp-3);
+    font-size: var(--fs-micro);
+  }
+  .site-footer {
+    grid-template-columns: 1fr 1fr;
+  }
+  .site-footer > :first-child {
+    grid-column: 1 / -1;
+  }
+}

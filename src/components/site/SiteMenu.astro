@@ -1,0 +1,32 @@
+---
+import { references, sections } from "../../config/navigation";
+interface Props {
+  section?: string;
+}
+const { section } = Astro.props;
+---
+
+<div id="menu" class="menu" popover role="dialog" aria-label="Menu">
+  <button type="button" class="btn menu-close" popovertarget="menu" popovertargetaction="hide">
+    Fermer
+  </button>
+  <nav class="menu-main" aria-label="Rubriques du menu">
+    {Object.entries(sections).map(([key, label]) => (
+      <a
+        href={"/" + key}
+        data-section={key}
+        aria-current={key === section ? "location" : undefined}
+      >
+        <span class="big-link">{label}</span>
+      </a>
+    ))}
+  </nav>
+  <nav class="menu-more" aria-label="Références">
+    {Object.entries(references).map(([key, label]) => (
+      <a href={"/" + key}>{label}</a>
+    ))}
+    <button type="button" class="btn look-reset" hidden>
+      Retirer mon look
+    </button>
+  </nav>
+</div>

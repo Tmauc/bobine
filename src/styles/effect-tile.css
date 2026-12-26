@@ -1,0 +1,62 @@
+.effect-tile {
+  position: relative;
+}
+.effect-tile a {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  background: var(--well);
+}
+.effect-name {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  max-width: calc(100% - var(--sp-4));
+  padding: var(--sp-1) var(--sp-3);
+  background: var(--effects);
+  color: var(--on-flat);
+  font-size: var(--fs-micro);
+  font-weight: 600;
+  line-height: 1.25;
+}
+.effect-tile[data-essential="3"] .effect-name {
+  padding: var(--sp-2) var(--sp-4);
+  font-size: var(--fs-body);
+}
+/* The big word already says it: keep the name for screen readers only. */
+.effect-tile a:has(.effect-word) .effect-name {
+  clip-path: inset(50%);
+}
+.effect-tile a:hover .effect-name {
+  background: var(--ink);
+}
+.effect-tile a:hover .effect-word {
+  color: var(--ink);
+}
+.effect-tile a:focus-visible {
+  outline-offset: -4px;
+}
+
+.effect-wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(50%, 15rem), 1fr));
+  grid-auto-flow: dense;
+  gap: var(--playhead);
+  padding-inline: var(--gut);
+}
+.effect-wall .effect-tile {
+  aspect-ratio: 16 / 9;
+}
+.effect-wall [data-essential="3"] {
+  grid-area: span 2 / span 2;
+}
+.effect-wall [hidden] {
+  display: none;
+}
+@media (max-width: 45rem) {
+  .effect-wall {
+    grid-template-columns: 1fr 1fr;
+    padding-inline: 0;
+  }
+}

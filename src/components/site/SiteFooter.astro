@@ -1,0 +1,31 @@
+---
+import { SITE_CONFIG } from "../../config/site";
+import { information, references } from "../../config/navigation";
+const groups = { Références: references, Informations: information };
+---
+
+<footer class="site-footer">
+  <div>
+    <p>
+      {SITE_CONFIG.name} est un site indépendant. DaVinci Resolve est une marque de Blackmagic
+      Design, qui n’a pas participé à ce site.
+    </p>
+    <p>
+      Les images de film viennent de Tears of Steel, (CC) Blender Foundation,{" "}
+      <a href="https://mango.blender.org">mango.blender.org</a>, licence{" "}
+      <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Le détail est dans les{" "}
+      <a href="/credits">crédits</a>.
+    </p>
+  </div>
+  {Object.entries(groups).map(([title, links]) => (
+    <nav aria-label={title}>
+      <ul>
+        {Object.entries(links).map(([key, label]) => (
+          <li>
+            <a href={"/" + key}>{label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  ))}
+</footer>

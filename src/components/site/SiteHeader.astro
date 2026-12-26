@@ -1,0 +1,36 @@
+---
+import { SITE_CONFIG } from "../../config/site";
+import { sections } from "../../config/navigation";
+import SiteMenu from "./SiteMenu.astro";
+interface Props {
+  section?: string;
+}
+const { section } = Astro.props;
+---
+
+<header class="site-header">
+  <a class="logo" href="/">
+    {SITE_CONFIG.name}
+  </a>
+  <nav class="rubrics" aria-label="Rubriques">
+    {Object.entries(sections).map(([key, label]) => (
+      <a
+        href={"/" + key}
+        data-section={key}
+        aria-current={key === section ? "location" : undefined}
+      >
+        {label}
+      </a>
+    ))}
+  </nav>
+  <button type="button" class="btn look-reset" hidden>
+    Retirer mon look
+  </button>
+  <form class="site-search" action="/recherche" role="search">
+    <input type="search" name="q" aria-label="Chercher un terme" placeholder="Chercher un terme" />
+  </form>
+  <button type="button" class="btn menu-button" popovertarget="menu">
+    Menu
+  </button>
+</header>
+<SiteMenu section={section} />

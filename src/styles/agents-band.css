@@ -1,0 +1,51 @@
+.agents-band {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-6) var(--gut);
+  align-items: end;
+  padding: var(--sp-7) var(--gut);
+  background: var(--section);
+  color: var(--on-flat);
+}
+.agents-band h2 {
+  max-width: 14ch;
+}
+.agents-band h2 + p {
+  max-width: 48ch;
+  margin-top: var(--sp-4);
+  font-weight: 500;
+}
+.site .agents-band a {
+  display: block;
+  color: inherit;
+  text-decoration-color: currentcolor;
+}
+.prompt {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+  padding: var(--sp-5);
+  border-radius: var(--radius);
+  background: var(--well);
+  color: var(--ink);
+  font-size: var(--fs-read);
+}
+.prompt p {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 60rem) {
+  .agents-band {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 45rem) {
+  .prompt {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .prompt .btn {
+    justify-content: center;
+  }
+}

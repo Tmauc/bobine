@@ -1,0 +1,90 @@
+.prose :is(p, ul, ol, h3, blockquote) {
+  max-width: var(--measure);
+}
+.prose * + :is(p, ul, ol, pre, blockquote, .scroll, .diagram) {
+  margin-top: 1.1em;
+}
+.prose h2 + *,
+.prose h3 + * {
+  margin-top: 0;
+}
+.prose h3 {
+  margin: 2em 0 0.6em;
+}
+.prose strong {
+  font-weight: 650;
+}
+.prose :is(ul, ol):not(.sources, .notes ul) {
+  padding-left: 1.3em;
+  list-style: revert;
+}
+.prose li + li {
+  margin-top: 0.7em;
+}
+.prose li > :is(ul, ol) {
+  margin-top: 0.7em;
+}
+.prose li::marker {
+  color: var(--section);
+  font-weight: 700;
+}
+.prose .check {
+  margin-left: -1.3em;
+  list-style: none;
+}
+.check label {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  cursor: pointer;
+}
+.check p {
+  margin: 0;
+}
+.check input {
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-top: 0.15em;
+  accent-color: var(--section);
+}
+.prose code {
+  overflow-wrap: anywhere;
+  padding: 0.1em 0.4em;
+  border-radius: var(--radius);
+  background: var(--raised);
+  font-size: 0.94em;
+  font-weight: 600;
+}
+.prose :is(strong code, code strong) {
+  font-weight: 650;
+}
+.prose pre {
+  padding: var(--sp-5);
+  background: var(--well);
+  white-space: pre-wrap;
+}
+.prose pre code {
+  padding: 0;
+  background: none;
+}
+.prose blockquote {
+  padding-left: var(--sp-5);
+  border-left: var(--marker) solid var(--section);
+  font-size: var(--fs-lead);
+  line-height: 1.4;
+}
+.citation {
+  display: inline-block;
+  margin-left: 0.15em;
+  padding-left: 0.4em;
+  border-left: var(--marker) solid var(--section);
+  color: var(--muted);
+  font-size: var(--fs-micro);
+  line-height: 1.15;
+}
+.citation:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

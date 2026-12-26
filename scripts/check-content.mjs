@@ -4,12 +4,9 @@ import { parse } from "yaml";
 import { marked } from "marked";
 import { schemas } from "../src/lib/content/schemas.ts";
 import { credits } from "../src/data/credits.ts";
-import { sections, information, chapterSection } from "../src/config/navigation.ts";
+import { chapterSection, rootPages } from "../src/config/navigation.ts";
 
-const routes = new Set([
-  "/",
-  ...Object.keys({ ...sections, ...information }).map((key) => "/" + key),
-]);
+const routes = new Set(["/", ...rootPages]);
 const indexes = {};
 const sources = new Map();
 const chapters = [];

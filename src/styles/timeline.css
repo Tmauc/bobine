@@ -1,0 +1,85 @@
+.timeline {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  background: var(--well);
+  user-select: none;
+}
+.timeline-now {
+  display: none;
+}
+.timeline-clips {
+  position: relative;
+  display: flex;
+  gap: var(--gap);
+  height: var(--band);
+  padding: var(--sp-1) var(--gut);
+  cursor: ew-resize;
+  touch-action: none;
+}
+.timeline-clips a {
+  flex: var(--length) 1 0;
+  min-width: 0.75rem;
+  position: relative;
+  overflow: hidden;
+  padding-inline: var(--sp-3);
+  background: var(--raised);
+  color: var(--ink);
+  font-size: var(--fs-micro);
+  line-height: calc(var(--band) - 2 * var(--sp-1));
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.timeline-clips a:hover {
+  background: var(--rule);
+}
+.timeline-clips a[aria-current] {
+  background: var(--section);
+  color: var(--on-flat);
+  font-weight: 600;
+}
+.timeline-clips a:focus-visible {
+  outline-offset: -3px;
+}
+.timeline-head {
+  position: absolute;
+  inset-block: calc(-1 * var(--sp-2)) 0;
+  left: 0;
+  width: var(--marker);
+  margin-left: calc(var(--marker) / -2);
+  background: var(--ink);
+  transform: translateX(var(--at, var(--gut)));
+  pointer-events: none;
+}
+.timeline-head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1rem;
+  height: 0.9rem;
+  translate: -50%;
+  background: var(--ink);
+  clip-path: polygon(0 0, 100% 0, 100% 45%, 50% 100%, 0 45%);
+}
+
+@media (max-width: 60rem) {
+  .timeline-now {
+    display: block;
+    overflow: hidden;
+    padding: var(--sp-2) var(--gut) 0;
+    font-size: var(--fs-small);
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .timeline-clips span {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    overflow: hidden;
+  }
+  .timeline-head::before {
+    display: none;
+  }
+}

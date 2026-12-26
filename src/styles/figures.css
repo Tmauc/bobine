@@ -1,0 +1,133 @@
+.scroll {
+  overflow-x: auto;
+}
+.scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+.scroll :is(th, td) {
+  padding: var(--sp-3) var(--sp-5) var(--sp-3) 0;
+  vertical-align: top;
+}
+.scroll th {
+  color: var(--muted);
+  font-weight: 600;
+}
+.scroll td {
+  min-width: 7rem;
+  border-top: 1px solid var(--rule);
+}
+.scroll td:first-child {
+  font-weight: 600;
+}
+
+/* Diagrams were drawn for paper: every ink and ground moves to the dark tokens. */
+.diagram {
+  --surface: var(--well);
+  --panel: var(--raised);
+  --line: var(--line-strong);
+  --c-blue: var(--effects);
+  --c-orange: var(--editing);
+  --c-red: var(--lab);
+  --c-green: var(--agents);
+  --c-violet: var(--grading);
+  --ok: var(--agents);
+  padding: clamp(1rem, 3vw, 2.5rem);
+  background: var(--well);
+}
+.prose * + .diagram,
+.prose .diagram + * {
+  margin-top: 2em;
+}
+.diagram svg {
+  display: block;
+  width: 100%;
+  max-width: 44rem;
+  height: auto;
+  font-family: var(--text);
+}
+.diagram text[fill="#fff"] {
+  fill: var(--on-flat);
+}
+.diagram [fill="#51656b"] {
+  fill: var(--muted);
+}
+.diagram figcaption {
+  max-width: var(--measure);
+  margin-top: var(--sp-4);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+/* Cited videos */
+.sources {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  gap: var(--sp-6) var(--gut);
+}
+.sources li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-1);
+  margin: 0;
+}
+.sources .citation {
+  margin-left: 0;
+}
+.sources time,
+.player p {
+  color: var(--muted);
+  font-size: var(--fs-micro);
+}
+.player {
+  width: 100%;
+}
+.player .btn,
+.player button {
+  margin-top: var(--sp-2);
+}
+.player iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--well);
+}
+.player iframe[src*="tiktok"] {
+  max-width: 25rem;
+  aspect-ratio: 9 / 16;
+}
+
+@media (max-width: 45rem) {
+  .diagram {
+    margin-inline: calc(-1 * var(--gut));
+    padding: var(--sp-4) var(--gut);
+  }
+  .scroll thead {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+  .scroll :is(table, tbody, tr, td) {
+    display: block;
+  }
+  .scroll tr {
+    padding-block: var(--sp-4);
+    border-top: 1px solid var(--rule);
+  }
+  .scroll td {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: var(--sp-3);
+    padding: var(--sp-1) 0;
+    border: 0;
+  }
+  .scroll td::before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-weight: 400;
+    font-size: var(--fs-small);
+    line-height: 1.65;
+  }
+}

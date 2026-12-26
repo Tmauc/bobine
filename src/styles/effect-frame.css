@@ -1,0 +1,34 @@
+/* A demo, one still, the two shots of a cut, or the bare name when nothing honest exists yet. */
+.effect-frame {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  background: var(--well);
+  container-type: inline-size;
+}
+.effect-frame .still {
+  min-width: 0;
+}
+.effect-frame canvas[data-demo] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.effect-cut {
+  grid-template-columns: 1fr 1fr;
+  gap: var(--playhead);
+  background: var(--ink);
+}
+.effect-word {
+  align-self: start;
+  padding: 6cqi;
+  color: var(--effects);
+  font-family: var(--display);
+  font-size: min(calc(84cqi / (var(--chars) * 0.46)), 15cqi);
+  font-weight: 800;
+  font-stretch: var(--wd-tight);
+  line-height: 0.92;
+  letter-spacing: var(--track-title);
+  hyphens: none;
+}

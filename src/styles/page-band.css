@@ -1,0 +1,40 @@
+.page-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 36ch);
+  gap: var(--sp-5) var(--gut);
+  align-items: end;
+  padding: var(--sp-8) var(--gut) var(--sp-6);
+  background: var(--section);
+  color: var(--on-flat);
+}
+.page-band h1 {
+  font-size: var(--fs-page);
+  font-weight: 800;
+  font-stretch: 100%;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--track-wide);
+}
+.page-band-small h1 {
+  font-size: var(--fs-h1);
+}
+.page-band div {
+  font-weight: 500;
+  font-size: var(--fs-read);
+  line-height: 1.4;
+}
+
+@media (max-width: 60rem) {
+  .page-band {
+    grid-template-columns: 1fr;
+  }
+}
+.page-band p a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.page-band a:focus-visible {
+  outline-color: var(--on-flat);
+}
+.page-band p + p {
+  margin-top: var(--sp-3);
+}

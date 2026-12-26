@@ -1,7 +1,10 @@
 ---
 import { SITE_CONFIG } from "../config/site";
 import { DEFAULT_LOCALE } from "../i18n/registry";
-import { sections, information } from "../config/navigation";
+import SiteFooter from "../components/site/SiteFooter.astro";
+import SiteHeader from "../components/site/SiteHeader.astro";
+import displayFont from "@fontsource-variable/anybody/files/anybody-latin-standard-normal.woff2?url";
+import textFont from "@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2?url";
 import { buildSiteJsonLd } from "../lib/seo/jsonLd";
 import "../styles/global.css";
 interface Props {
@@ -30,6 +33,9 @@ const json = buildSiteJsonLd(origin, DEFAULT_LOCALE, path, fullTitle, descriptio
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {[displayFont, textFont].map((font) => (
+      <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+    ))}
     {noindex ? (
       <meta name="robots" content="noindex" />
     ) : (
@@ -52,32 +58,17 @@ const json = buildSiteJsonLd(origin, DEFAULT_LOCALE, path, fullTitle, descriptio
     <a class="skip-link" href="#main">
       Aller au contenu principal
     </a>
-    <header class="shell">
-      <a class="brand" href="/">
-        {SITE_CONFIG.name}
-      </a>
-      <nav aria-label="Rubriques">
-        {Object.entries(sections).map(([key, label]) => (
-          <a href={"/" + key} aria-current={key === section ? "location" : undefined}>
-            {label}
-          </a>
-        ))}
-      </nav>
-    </header>
-    <main class="shell" id="main">
+    <SiteHeader section={section} />
+    <main id="main">
       <slot />
     </main>
-    <footer class="shell">
-      <nav aria-label="Informations">
-        {Object.entries(information).map(([key, label]) => (
-          <a href={"/" + key}>{label}</a>
-        ))}
-      </nav>
-      <p>Site indépendant. DaVinci Resolve est une marque de Blackmagic Design.</p>
-    </footer>
+    <SiteFooter />
+    <i class="wipe-head" aria-hidden="true"></i>
     <script>
       import { sendPageViewBeacon } from "../lib/dom/analyticsBeacon";
+      import { followLook } from "../lib/look/follow";
       if (document.body.dataset.track) sendPageViewBeacon("fr");
+      followLook();
     </script>
   </body>
 </html>

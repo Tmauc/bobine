@@ -1,0 +1,112 @@
+/* Range: a flat rail and a playhead. */
+.site input[type="range"] {
+  appearance: none;
+  width: 100%;
+  height: 1.75rem;
+  background: none;
+  cursor: ew-resize;
+}
+.site input[type="range"]::-webkit-slider-runnable-track {
+  height: var(--playhead);
+  background: var(--rule);
+}
+.site input[type="range"]::-moz-range-track {
+  height: var(--playhead);
+  background: var(--rule);
+}
+.site input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 0.6rem;
+  height: 1.4rem;
+  margin-top: calc((var(--playhead) - 1.4rem) / 2);
+  background: var(--ink);
+}
+.site input[type="range"]::-moz-range-thumb {
+  width: 0.6rem;
+  height: 1.4rem;
+  border: 0;
+  border-radius: 0;
+  background: var(--ink);
+}
+
+/* Wheel: the pad reads like a vectorscope, targets sit at their real hue angle. */
+.wheel {
+  flex: 1;
+  min-width: 0;
+  max-width: 10rem;
+  text-align: center;
+}
+.wheel legend {
+  margin-inline: auto;
+  margin-bottom: var(--sp-3);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  line-height: 1.25;
+}
+.wheel legend span {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+}
+.wheel-pad {
+  --mark: 0.55rem;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  margin-bottom: var(--sp-2);
+  border-radius: 50%;
+  background: var(--well);
+  cursor: crosshair;
+  touch-action: none;
+}
+.wheel-pad:has(:focus-visible) {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+.wheel-pad .sr-only {
+  inset: 0 auto auto 0;
+}
+.wheel-pad :is(i, b) {
+  position: absolute;
+  left: calc(50% + var(--x, 0) * 50%);
+  top: calc(50% - var(--y, 0) * 50%);
+  width: var(--mark);
+  height: var(--mark);
+  translate: -50% -50%;
+}
+.wheel-puck {
+  --mark: 1.1rem;
+  border-radius: 50%;
+  border: var(--marker) solid var(--ink);
+  background: var(--page);
+}
+.wheel-red {
+  --x: -0.19;
+  --y: 0.84;
+  background: var(--hue-red);
+}
+.wheel-magenta {
+  --x: 0.56;
+  --y: 0.64;
+  background: var(--grading);
+}
+.wheel-blue {
+  --x: 0.85;
+  --y: -0.08;
+  background: var(--hue-blue);
+}
+.wheel-cyan {
+  --x: 0.19;
+  --y: -0.84;
+  background: var(--effects);
+}
+.wheel-green {
+  --x: -0.56;
+  --y: -0.64;
+  background: var(--agents);
+}
+.wheel-yellow {
+  --x: -0.85;
+  --y: 0.08;
+  background: var(--editing);
+}

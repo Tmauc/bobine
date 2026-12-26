@@ -1,0 +1,94 @@
+.reading {
+  padding: var(--sp-8) var(--gut) var(--sp-9);
+  font-size: var(--fs-read);
+}
+.part {
+  display: grid;
+  grid-template-columns: minmax(0, 54rem) minmax(14rem, 22rem);
+  gap: var(--sp-6) clamp(2rem, 5vw, 6rem);
+}
+.part + .part {
+  padding-top: var(--sp-8);
+}
+.part-text h2 {
+  max-width: 22ch;
+  margin-bottom: 0.6em;
+}
+.part-intro .part-text > p {
+  max-width: 32em;
+  font-size: var(--fs-lead);
+  line-height: 1.45;
+}
+
+/* Sources sit beside the part that uses them. */
+.notes {
+  font-size: var(--fs-micro);
+  line-height: 1.4;
+  color: var(--muted);
+}
+.part + .part .notes {
+  padding-top: 0.6rem;
+}
+.notes ul {
+  position: sticky;
+  top: var(--sp-5);
+  display: grid;
+  gap: var(--sp-3);
+}
+.notes li {
+  padding-left: var(--sp-3);
+  border-left: var(--marker) solid var(--section);
+}
+.notes b {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+}
+.notes li a {
+  text-decoration: none;
+}
+.notes li a:hover {
+  background: none;
+  color: var(--ink);
+  text-decoration: underline;
+}
+.notes span {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--sp-3);
+}
+.notes span a {
+  color: var(--ink);
+  line-height: 1.75;
+}
+.chapter-sources h2 {
+  margin-bottom: var(--sp-6);
+}
+
+@media (max-width: 75rem) {
+  .part {
+    grid-template-columns: minmax(0, 54rem);
+  }
+  .notes {
+    display: none;
+  }
+}
+@media (min-width: 110rem) {
+  .reading {
+    font-size: 1.375rem;
+  }
+  .part {
+    grid-template-columns: minmax(0, 68rem) minmax(0, 44rem);
+  }
+  .notes {
+    font-size: 1rem;
+  }
+  .notes ul {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-5);
+    align-items: start;
+  }
+  .reading .diagram svg {
+    max-width: 58rem;
+  }
+}

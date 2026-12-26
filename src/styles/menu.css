@@ -1,0 +1,41 @@
+/* Full screen menu: one flat clip per section. */
+.menu {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  background: var(--page);
+  color: var(--ink);
+}
+.menu:popover-open {
+  display: flex;
+  flex-direction: column;
+}
+.menu-close {
+  align-self: flex-end;
+  margin: var(--sp-2) var(--gut);
+}
+.menu-main {
+  flex: 1;
+  display: grid;
+  gap: var(--gap);
+}
+.menu-main a {
+  display: flex;
+  align-items: flex-end;
+  padding: var(--sp-3) var(--gut);
+  background: var(--section);
+  color: var(--on-flat);
+}
+.menu-main .big-link {
+  font-size: clamp(2.25rem, 9svh, 5rem);
+  font-weight: 800;
+}
+.menu-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--sp-5);
+  padding: var(--sp-4) var(--gut);
+  line-height: var(--hit);
+}

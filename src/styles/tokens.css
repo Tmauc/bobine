@@ -1,0 +1,91 @@
+:root {
+  color-scheme: dark;
+
+  /* Neutral room: zero chroma, the picture brings the colour. */
+  --page: #1b1b1b;
+  --surface: #262626;
+  --raised: #333333;
+  --rule: #3d3d3d;
+  --line-strong: #777777;
+  --well: #0d0d0d;
+  --ink: #ededed;
+  --muted: #ababab;
+  --on-flat: #0d0d0d;
+
+  /* One vectorscope target per section. */
+  --editing: #f2c22e;
+  --grading: #ea6bb8;
+  --effects: #45cbd6;
+  --lab: #ff6a55;
+  --agents: #6fce6b;
+  --hue-red: #ff5a5a;
+  --hue-blue: #5a7dff;
+  --section: var(--ink);
+
+  /* Type */
+  --display: "Anybody Variable", sans-serif;
+  --text: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --fs-micro: 0.875rem;
+  --fs-small: 0.9375rem;
+  --fs-body: 1.0625rem;
+  --fs-read: clamp(1.0625rem, 1rem + 0.2vw, 1.25rem);
+  --fs-lead: clamp(1.25rem, 1.05rem + 0.7vw, 1.75rem);
+  --fs-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.75rem);
+  --fs-h2: clamp(1.9rem, 1.2rem + 2.2vw, 3.75rem);
+  --fs-row: clamp(1.75rem, 3.5vw, 4rem);
+  --fs-h1: clamp(2.75rem, 5.6vw, 6.5rem);
+  --fs-page: clamp(3.25rem, 10.4vw, 12rem);
+  --fs-logo: 1.5rem;
+  --lh-tight: 0.88;
+  --lh-title: 1;
+  --lh-text: 1.6;
+  --track-title: -0.015em;
+  --track-wide: -0.03em;
+  --wd-tight: 72%;
+  --wd-title: 84%;
+  --wd-wide: 118%;
+  --wd-logo: 125%;
+  --measure: 35em;
+
+  /* Space */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2.25rem;
+  --sp-7: 3.5rem;
+  --sp-8: clamp(3rem, 5vw, 6rem);
+  --sp-9: clamp(4.5rem, 9vw, 10rem);
+  --gut: clamp(1rem, 3vw, 3rem);
+
+  /* Editing suite */
+  --header: 3.75rem;
+  --band: 2.75rem;
+  --playhead: 4px;
+  --gap: 2px;
+  --marker: 3px;
+  --radius: 4px;
+  --hit: 2.75rem;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-wipe: 280ms;
+  --t-stretch: 350ms;
+}
+
+[data-section="montage"] {
+  --section: var(--editing);
+}
+[data-section="etalonnage"] {
+  --section: var(--grading);
+}
+[data-section="effets"] {
+  --section: var(--effects);
+}
+[data-section="labo"] {
+  --section: var(--lab);
+}
+[data-section="agents"] {
+  --section: var(--agents);
+}

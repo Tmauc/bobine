@@ -1,0 +1,38 @@
+/* A straight cut into the next chapter: picture on one side, its title on the other. */
+.next-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+  gap: var(--playhead);
+  min-height: clamp(18rem, 34vw, 44rem);
+  background: var(--ink);
+}
+.next-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--sp-6);
+  overflow: hidden;
+  padding: var(--sp-5) var(--gut) var(--sp-6) var(--sp-6);
+  background: var(--section);
+  color: var(--on-flat);
+  font-weight: 500;
+  font-size: var(--fs-read);
+}
+.next-chapter .big-link {
+  font-size: clamp(2.75rem, 7vw, 9rem);
+  font-weight: 800;
+  font-stretch: var(--wd-tight);
+  line-height: 0.9;
+}
+.next-chapter:is(:hover, :focus-visible) .big-link {
+  font-stretch: 92%;
+}
+
+@media (max-width: 45rem) {
+  .next-chapter {
+    grid-template: 45vw auto / minmax(0, 1fr);
+  }
+  .next-text {
+    padding: var(--sp-4) var(--gut) var(--sp-6);
+  }
+}

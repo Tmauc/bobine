@@ -86,6 +86,8 @@ for (const path of routes) {
     "Canonical mismatch: " + path,
   );
   assert(html.includes('type="application/ld+json"') && html.includes('<html lang="fr"'), path);
+  const inline = /<script(?![^>]*(?:\ssrc=|ld\+json))[^>]*>|<[a-z][^>]*\son[a-z]+=/i.exec(html);
+  assert(!inline, `Script refused by the CSP on ${path}: ${inline?.[0]}`);
   assert(
     !/<iframe\b|\s(?:src|poster|srcset)=["'](?:https?:)?\/\//i.test(html),
     "Remote media: " + path,

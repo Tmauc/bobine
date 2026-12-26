@@ -48,5 +48,9 @@ export default defineConfig({
   },
   vite: {
     plugins: [tailwindcss()],
+    build: {
+      // The CSP refuses inline scripts, and Astro would inline the smallest ones.
+      assetsInlineLimit: (file) => (/\.m?js$/.test(file) ? false : undefined),
+    },
   },
 });

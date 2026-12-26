@@ -6,7 +6,7 @@ const PUBLIC_CSP = [
   "object-src 'none'",
   "frame-ancestors 'none'",
   "form-action 'self'",
-  "script-src 'self' 'unsafe-inline'",
+  "script-src 'self'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   // Lab clips are fetched whole, then read from memory: the static host has no byte ranges.
@@ -19,6 +19,9 @@ const PUBLIC_CSP = [
 
 /** Search and answering are welcome, model training is not. Mirrored in public/_headers. */
 export const CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=no";
+
+/** The admin workbench is hydrated by inline scripts that Astro writes in the page. */
+const ADMIN_CSP = PUBLIC_CSP.replace("script-src 'self'", "script-src 'self' 'unsafe-inline'");
 
 const API_CSP = "default-src 'none'; frame-ancestors 'none'";
 
@@ -44,7 +47,10 @@ export function applySecurityHeaders(
       : "max-age=63072000";
     headers.set("Strict-Transport-Security", hsts);
   }
-  headers.set("Content-Security-Policy", options.isApi ? API_CSP : PUBLIC_CSP);
+  headers.set(
+    "Content-Security-Policy",
+    options.isApi ? API_CSP : options.isAdmin ? ADMIN_CSP : PUBLIC_CSP,
+  );
   if (options.isApi || options.isAdmin) {
     headers.set("Cache-Control", "no-store, private");
     headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");

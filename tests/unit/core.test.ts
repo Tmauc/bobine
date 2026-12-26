@@ -101,6 +101,12 @@ describe("Security primitives", () => {
     expect(pubHeaders.get("Content-Security-Policy")).toBe(PUBLIC_SECURITY_CSP);
     expect(pubHeaders.get("Strict-Transport-Security")).toBe("max-age=63072000");
 
+    // Only the admin workbench needs the inline scripts that hydrate it.
+    expect(PUBLIC_SECURITY_CSP).toContain("script-src 'self';");
+    const adminHeaders = new Headers();
+    applySecurityHeaders(adminHeaders, { isApi: false, isAdmin: true, isHttps: true });
+    expect(adminHeaders.get("Content-Security-Policy")).toContain("'self' 'unsafe-inline'; style");
+
     const apiHeaders = new Headers();
     applySecurityHeaders(apiHeaders, { isApi: true, isAdmin: false, isHttps: false });
     expect(apiHeaders.get("Content-Security-Policy")).toBe(

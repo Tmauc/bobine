@@ -19,7 +19,7 @@ Le **Log** (logarithmique) est une courbe d'encodage qui tasse cette grande dyna
 
 Quelques repères officiels pour reconnaître un Log bien exposé sur le Waveform :
 - **Sony S-Log3** : noir **0 %** à **3,5 %** (code 10 bits **95**), gris moyen **18 %** à **41 %** (code **420**), blanc **90 %** à **61 %** (code **598**) [Sony](https://pro.sony/s3/cms-static-content/uploadfile/06/1237494271406.pdf).
-- **ARRI LogC3** (EI 800) : gris moyen **18 %** vers **39 %** (code 10 bits ≈ **400**) [ARRI](https://www.arri.com/resource/blob/31888/2022-09-dynamic-range-white-paper-data.pdf).
+- **ARRI LogC3** (EI 800) : gris moyen **18 %** vers **39 %** (code 10 bits ≈ **400**) [ARRI](https://www.arri.com/resource/blob/31918/66f56e6abb6e5b6553929edf9aa7483e/2017-03-alexa-logc-curve-in-vfx-data.pdf).
 - **ARRI LogC4** : gris moyen **18 %** placé plus bas vers **28 %** pour libérer de la réserve dans les hautes lumières, indépendant de l'EI [ARRI](https://www.arri.com/resource/blob/278790/bea879ac0d041a925bed27a096ab3ec2/2022-05-arri-logc4-specification-data.pdf).
 
 Au tournage, active ta LUT uniquement en prévisualisation (*preview*) et enregistre le vrai signal Log. Imprimer (*bake*) la LUT dans le fichier réduit la dynamique et fausse l'interprétation dans Resolve. [Chloé 55:40](https://youtu.be/qBv4stfM8gU?t=3340)
@@ -38,7 +38,7 @@ La **profondeur de bits** (*bit depth*) indique le nombre de nuances disponibles
 
 ![Log et Rec.709 : comment chaque courbe range la lumière](diagram:log-vs-rec709)
 
-En 10 bits, un LogC alloue environ **73 à 78 valeurs de code par diaphragme (*stop*)** dans sa zone linéaire [ARRI](https://www.arri.com/resource/blob/31888/2022-09-dynamic-range-white-paper-data.pdf). Si tu étires un signal **8 bits** en contraste ou en saturation, les gradations se cassent en bandes visibles : c'est le **banding** (postérisation). C'est pourquoi ARRI et Sony déconseillent le Log en 8 bits, même si certains appareils proposent ce mode.
+En 10 bits, un LogC alloue environ **73 à 78 valeurs de code par diaphragme (*stop*)** dans sa zone linéaire [ARRI](https://www.arri.com/resource/blob/31918/66f56e6abb6e5b6553929edf9aa7483e/2017-03-alexa-logc-curve-in-vfx-data.pdf). Si tu étires un signal **8 bits** en contraste ou en saturation, les gradations se cassent en bandes visibles : c'est le **banding** (postérisation). Le Log en 8 bits, proposé par certains appareils, est donc le cas le plus fragile.
 
 Quand tu n'as que des rushes **8 bits / Rec.709** (smartphone ou caméra grand public) :
 - Évite le **Qualifier** (sélecteur de teinte), qui produit souvent des masques troués en patchs. [Chloé 2:40](https://youtu.be/NCubXqEd-pY?t=160)

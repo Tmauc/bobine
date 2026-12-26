@@ -44,7 +44,7 @@ Les **valeurs IRE usuelles pour la peau** en SDR Rec.709 sont des repères de tr
 - Peaux moyennes : environ **45 à 60 IRE** (460 à 615).
 - Peaux foncées : environ **30 à 45 IRE** (307 à 460).
 
-En tournage **Log**, les constructeurs fixent le gris moyen (18 %) à des hauteurs précises : vers **39 %** en LogC3 à EI 800 [ARRI](https://www.arri.com/resource/blob/31888/2022-09-dynamic-range-white-paper-data.pdf), vers **28 %** en LogC4 [ARRI](https://www.arri.com/resource/blob/278790/bea879ac0d041a925bed27a096ab3ec2/2022-05-arri-logc4-specification-data.pdf), et à **41 % IRE** (code `420`) en S-Log3, avec un noir à 3,5 % (`95`) et un blanc à 90 % à **61 % IRE** (`598`) [Sony](https://pro.sony/s3/cms-static-content/uploadfile/06/1237494271406.pdf).
+En tournage **Log**, les constructeurs fixent le gris moyen (18 %) à des hauteurs précises : vers **39 %** en LogC3 à EI 800 [ARRI](https://www.arri.com/resource/blob/31918/66f56e6abb6e5b6553929edf9aa7483e/2017-03-alexa-logc-curve-in-vfx-data.pdf), vers **28 %** en LogC4 [ARRI](https://www.arri.com/resource/blob/278790/bea879ac0d041a925bed27a096ab3ec2/2022-05-arri-logc4-specification-data.pdf), et à **41 % IRE** (code `420`) en S-Log3, avec un noir à 3,5 % (`95`) et un blanc à 90 % à **61 % IRE** (`598`) [Sony](https://pro.sony/s3/cms-static-content/uploadfile/06/1237494271406.pdf).
 
 ## Les limites des scopes
 

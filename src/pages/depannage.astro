@@ -71,9 +71,9 @@ const groups = Map.groupBy(await listProblems(), ({ group }) => group);
   const open = () => {
     const target = document.getElementById(location.hash.slice(1));
     const fold = target?.closest("details");
-    if (!fold) return;
+    if (!target || !fold) return;
     fold.open = true;
-    fold.scrollIntoView();
+    target.scrollIntoView();
   };
   addEventListener("hashchange", open);
   open();

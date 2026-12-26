@@ -11,7 +11,6 @@
 }
 .trouble details {
   border-top: 1px solid var(--rule);
-  scroll-margin-top: calc(var(--header) + var(--sp-4));
 }
 .trouble summary {
   padding-block: var(--sp-4);
@@ -28,6 +27,8 @@
   text-underline-offset: 0.2em;
 }
 .trouble dl {
+  /* A link lands on the answer: leave room for its question above. */
+  scroll-margin-top: 7rem;
   display: grid;
   gap: var(--sp-4);
   padding-bottom: var(--sp-6);

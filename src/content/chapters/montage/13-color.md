@@ -63,7 +63,7 @@ Un tableau qui transforme des couleurs en d'autres. Une **LUT technique** conver
 
 - Choisis un **plan de référence** par scène et étalonne-le en premier.
 - Capture une image fixe (*still*) et compare en volet.
-- Copie la correction vers les plans semblables : clic molette sur la vignette corrigée [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7432495851974462725), ou sélection multiple puis application [TikTok @2sunburn](https://www.tiktok.com/@2sunburn/video/7437831071128997152).
+- Copie la correction vers les plans semblables : sélectionne le plan à corriger, puis clic molette sur la vignette déjà corrigée [Manuel Resolve 21, p. 3424](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7432495851974462725), ou sélection multiple puis application [TikTok @2sunburn](https://www.tiktok.com/@2sunburn/video/7437831071128997152).
 - Travaille avec des **groupes** pour appliquer un look à toute une scène.
 
 ## Corrections locales (secondaries)
@@ -107,6 +107,7 @@ La palette peut raconter : froide au départ, chaude à l'arrivée. Exemple d'un
 
 Sur Mac, l'image peut paraître plus pâle dans QuickTime que dans Resolve. Une solution courante est de régler la timeline et l'étiquette gamma d'export sur **Rec.709-A**. [TikTok @2sunburn](https://www.tiktok.com/@2sunburn/video/7446737574560845078)
 - **À savoir** : cela règle surtout l'affichage dans l'univers Apple. Fais un essai de dix secondes et regarde-le sur tes appareils.
+- **Autre piste** : les préférences de Resolve ont aussi une case pour que le viewer imite QuickTime. [Manuel Resolve 21, p. 110](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Le chapitre [Exporter sans mauvaise surprise](/etalonnage/exporter-sans-mauvaise-surprise) compare les méthodes.
 
 ## Passe couleur
 

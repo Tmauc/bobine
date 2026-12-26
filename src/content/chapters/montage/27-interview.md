@@ -10,28 +10,21 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu sauras tirer d'un long entretien un film court où la personne parle clairement, sans dire autre chose que ce qu'elle a voulu dire. L'ordre ne change pas : d'abord les mots, ensuite les images.
+D'un long entretien, tu vas tirer un film court où la personne parle clairement, sans lui faire dire autre chose que ce qu'elle a voulu dire. L'ordre ne change pas : d'abord les mots, ensuite les images.
 
-L'exemple qui suit est inventé : Nora fabrique des guitares. Tu as 40 minutes d'entretien, deux caméras, un micro-cravate, et tu veux un film de 3 minutes.
+Imaginons Nora, qui fabrique des guitares. Tu as 40 minutes d'entretien, deux caméras, un micro-cravate, et tu veux un film de 3 minutes.
 
 ![Une voix continue, et trois façons de cacher les coupes](diagram:interview-cuts)
 
 ## Si tu tournes encore
 
-Trois choix faciliteront tout le montage. Maxime, de la chaîne Pile et Face, commence par dix à quinze minutes de souvenirs heureux, qu'il sait ne pas utiliser. [Pile et Face 18:40](https://youtu.be/nBbnRv9wECI?t=1120) La personne le regarde lui, pas l'objectif. [Pile et Face 19:00](https://youtu.be/nBbnRv9wECI?t=1140) Et il pose une seconde caméra plus serrée, qui servira à cacher les coupes. [Pile et Face 10:00](https://youtu.be/a1wrk4YsmTU?t=600)
+Trois choix faciliteront tout le montage. Maxime, de Pile et Face, commence par dix à quinze minutes de souvenirs heureux, qu'il sait ne pas utiliser. [Pile et Face 18:40](https://youtu.be/nBbnRv9wECI?t=1120) La personne le regarde lui, pas l'objectif. [Pile et Face 19:00](https://youtu.be/nBbnRv9wECI?t=1140) Et il pose une seconde caméra plus serrée, qui servira à cacher les coupes. [Pile et Face 10:00](https://youtu.be/a1wrk4YsmTU?t=600)
 
 Pour le reste, vois la [couverture d'un entretien](/montage/couverture-d-une-scene) et la [prise de son](/montage/lumiere-et-prise-de-son).
 
 ## 1. Réunir les angles et le son
 
-Si tu as plusieurs caméras, fabrique un **clip multicaméra** (multicam) :
-
-1. Importe les deux plans et le son du micro dans le Media Pool.
-2. Sélectionne-les, clic droit, *Create Multicam Clip Using Selected Clips*.
-3. Dans *Angle Sync*, choisis *Sound* : Resolve aligne les fichiers d'après leur son. Il faut donc que chaque caméra ait enregistré le sien.
-4. Clique sur *Create*, puis pose ce clip dans une nouvelle timeline.
-
-La création de clips multicaméra ne fait pas partie des fonctions réservées à Studio. [Manuel Resolve 21, p. 1061](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Blackmagic, tableau des fonctions](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf)
+Avec plusieurs caméras, réunis les plans et le son du micro dans un **clip multicaméra** (multicam), aligné d'après le son. Il se fait en version gratuite. [Manuel Resolve 21, p. 1061](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les réglages sont dans [monter à plusieurs caméras](/montage/monter-a-plusieurs-cameras). Pose ensuite ce clip dans une nouvelle timeline.
 
 Avec une seule caméra et un son séparé, une [synchronisation](/montage/organiser-et-derusher) suffit.
 
@@ -41,7 +34,7 @@ Avec une seule caméra et un son séparé, une [synchronisation](/montage/organi
 
 Maxime dérushe l'interview avant de regarder les autres plans : c'est là qu'il trouve le squelette du film. [Pile et Face 31:00](https://youtu.be/nBbnRv9wECI?t=1860)
 
-**Avec Studio**, Resolve peut transcrire. Clic droit sur le clip dans le Media Pool, puis *AI Tools > Audio Transcription > Transcribe*. Dans la fenêtre de transcription, sélectionne une phrase : ses points d'entrée et de sortie se posent seuls, et tu peux l'envoyer dans la timeline. La transcription et le montage par le texte sont réservés à Studio. [Manuel Resolve 21, p. 1018 et 1028](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+**Avec Studio**, Resolve peut transcrire. Clic droit sur le clip dans le Media Pool, puis *AI Tools > Audio Transcription > Transcribe*. Dans la fenêtre de transcription, sélectionne une phrase : ses points d'entrée et de sortie se posent seuls, et tu peux l'envoyer dans la timeline. [Manuel Resolve 21, p. 1018 et 1028](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 **En version gratuite**, les marqueurs et une feuille de papier font le même travail, plus lentement.
 
@@ -63,10 +56,10 @@ Une limite : ne colle jamais deux bouts de phrases pour faire dire une chose qui
 
 ## 4. Monter la voix seule
 
-1. Ouvre le clip dans le viseur source, pose **I** et **O** autour d'une phrase.
-2. **Shift+F12** l'ajoute à la fin de la timeline, sur Mac comme sur Windows.
+1. Ouvre le clip dans le viewer source, pose **I** et **O** autour d'une phrase.
+2. **Maj + F12** l'ajoute à la fin de la timeline.
 3. Recommence dans l'ordre de ta feuille.
-4. Resserre. Sélectionne un morceau inutile et appuie sur la touche de suppression avant (**Fn+Retour arrière** sur un portable Mac, **Suppr** sur Windows) : le trou se referme.
+4. Resserre. Sélectionne un morceau inutile et appuie sur **Suppr** (**Fn + Retour arrière** sur un portable Mac) : le trou se referme.
 
 [Manuel Resolve 21, p. 912 et 913](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -84,9 +77,9 @@ Une coupe dans un même plan fait sauter la tête. Choisis selon la situation.
 | Petite coupe, tête presque immobile | Smooth Cut |
 | Rien de tout cela | Laisser la coupe franche, assumée |
 
-**Changer d'angle.** Sur la page Edit, choisis *Multicam* dans le menu de mode du viseur source. Sélectionne le bouton *Video Only* pour garder le son du micro. Lance la lecture et clique sur un angle : la coupe se crée. **Option+clic** (Mac) ou **Alt+clic** (Windows) change l'angle du morceau en cours sans ajouter de coupe. [Manuel Resolve 21, p. 1066](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+**Changer d'angle.** Sur la page Edit, choisis *Multicam* dans le menu de mode du viewer source. Sélectionne le bouton *Video Only* pour garder le son du micro. Lance la lecture et clique sur un angle : la coupe se crée. **Option + clic** (Mac) ou **Alt + clic** (Windows) change l'angle du morceau en cours sans ajouter de coupe. [Manuel Resolve 21, p. 1066](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-**Smooth Cut.** Ce raccord fabrique des images intermédiaires entre deux positions proches. Sur la page Cut, place la tête de lecture sur la coupe et clique sur *Smooth Cut*. Réduis ensuite sa durée d'une seconde à 2 à 6 images, comme le conseille le manuel. Il échoue si le fond ou la personne bougent beaucoup. [Manuel Resolve 21, p. 778](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Le manuel ne le réserve pas à Studio. Il précise qu'il utilise désormais Speed Warp, [une fonction Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) : en version gratuite, essaie avant de compter dessus.
+**Smooth Cut.** Ce raccord fabrique des images intermédiaires entre deux positions proches. Sur la page Cut, place la tête de lecture sur la coupe et clique sur *Smooth Cut*. Réduis ensuite sa durée d'une seconde à 2 à 6 images, comme le conseille le manuel. Il échoue si le fond ou la personne bougent beaucoup. [Manuel Resolve 21, p. 778](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Il s'appuie désormais sur Speed Warp, [une fonction Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf). En version gratuite, essaie-le avant de compter dessus.
 
 ## 6. Illustrer après, jamais avant
 
@@ -101,7 +94,7 @@ Une scène rejouée après coup doit se voir comme telle, par son style ou par u
 
 ## 7. Le son, puis les sous-titres
 
-Sur chaque coupe de voix qui claque, sélectionne le point de coupe et fais **Shift+T** : un fondu audio s'ajoute. [Manuel Resolve 21, p. 1196](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Étends le silence du lieu sous les trous. Si le volume varie, le *Dialogue Leveler* existe en version gratuite. *Voice Isolation*, contre le bruit, demande Studio. [Blackmagic, tableau des fonctions](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf) La suite est dans [la voix off et la parole](/montage/la-voix-off-et-la-parole).
+Sur chaque coupe de voix qui claque, sélectionne le point de coupe et fais **Maj + T** : un fondu audio s'ajoute. [Manuel Resolve 21, p. 1196](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Étends le silence du lieu sous les trous. Si le volume varie ou si la pièce fait du bruit, passe par [nettoyer une voix dans Fairlight](/montage/nettoyer-une-voix-dans-fairlight).
 
 Fais les sous-titres en dernier, quand plus rien ne bouge.
 
@@ -123,7 +116,7 @@ Relis chaque nom propre. Les règles de lisibilité sont dans [textes et habilla
 
 Garde les plans écartés sur une timeline à part. Maxime conserve la sienne : couper un beau plan devient plus facile. [Pile et Face 36:00](https://youtu.be/nBbnRv9wECI?t=2160)
 
-## Avant de livrer
+## Contrôle
 
 - [ ] La voix seule se comprend, les yeux fermés
 - [ ] Aucune phrase ne dit autre chose que dans l'entretien

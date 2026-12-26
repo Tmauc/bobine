@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu auras un clip dont les lèvres et les gestes tombent juste, qui monte en intensité avec la chanson et garde de la surprise jusqu'au dernier refrain.
+Les lèvres et les gestes doivent tomber juste, et le clip monter avec la chanson en gardant une surprise pour le dernier refrain. Tu vas le construire dans cet ordre : la synchro, la forme, l'interprétation, puis le récit.
 
-L'exemple est inventé : un titre de 3 minutes. Tu as quatre prises où le groupe joue et chante en écoutant le morceau, et des plans d'une cycliste qui traverse la ville de nuit.
+Prenons un titre de 3 minutes. Tu as quatre prises où le groupe joue et chante en écoutant le morceau, et des plans d'une cycliste qui traverse la ville de nuit.
 
 ![La forme de la chanson décide du nombre de coupes](diagram:music-video-map)
 
@@ -33,7 +33,7 @@ La version finale du morceau est ta référence. On ne la coupe pas et on ne cha
 3. *Angle Sync* : **Sound**. *Multicam Audio* : **Reference Audio**, pour que le fichier studio serve de son à tous les angles.
 4. Pose le clip multicaméra dans une timeline.
 
-Le manuel précise qu'un fichier audio seul, placé comme référence, devient la piste de tous les angles. [Manuel Resolve 21, p. 1062 et 1063](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les clips multicaméra ne sont pas réservés à Studio. [Blackmagic, tableau des fonctions](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf)
+Le manuel précise qu'un fichier audio seul, placé comme référence, devient la piste de tous les angles. [Manuel Resolve 21, p. 1062 et 1063](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les autres réglages de la fenêtre sont dans [monter à plusieurs caméras](/montage/monter-a-plusieurs-cameras).
 
 Vérifie chaque angle sur une syllabe marquée, un « p » ou un « b ». Si la bouche est en retard, ouvre le clip dans sa timeline et décale la piste avec les touches **virgule** et **point**. [Manuel Resolve 21, p. 1066](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
@@ -46,9 +46,9 @@ Vérifie chaque angle sur une syllabe marquée, un « p » ou un « b ». Si la 
 
 ## 3. Monter l'interprétation d'abord
 
-Choisis *Multicam* dans le viseur source, active **Video Only**, lance la lecture et clique sur les angles comme un réalisateur en direct. [Manuel Resolve 21, p. 1066 et 1067](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Fais deux ou trois passes sans revenir en arrière, puis garde le meilleur de chacune. La page Cut a ses propres outils, mais le principe ne change pas.
+Choisis *Multicam* dans le viewer source, active **Video Only**, lance la lecture et clique sur les angles comme un réalisateur en direct. [Manuel Resolve 21, p. 1066 et 1067](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Fais deux ou trois passes sans revenir en arrière, puis garde le meilleur de chacune. La page Cut a ses propres outils, mais le principe ne change pas.
 
-Ensuite, déplace les coupes au besoin. **Option+clic** (Mac) ou **Alt+clic** (Windows) sur un angle remplace celui du morceau en cours.
+Ensuite, déplace les coupes au besoin. **Option + clic** (Mac) ou **Alt + clic** (Windows) sur un angle remplace celui du morceau en cours.
 
 ## 4. Glisser le récit par-dessus
 
@@ -80,13 +80,13 @@ Si le morceau doit être raccourci, fais-le avant de monter l'image, en retirant
 Ralentis les plans de récit. Ne change pas la vitesse d'un plan chanté, sauf s'il a été tourné pour ça.
 
 - **Vitesse constante** : clic droit sur le clip, *Change Clip Speed*. [Manuel Resolve 21, p. 1255](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-- **Rampe** : sélectionne le clip, **Cmd+R** (Mac) ou **Ctrl+R** (Windows), puis *Add Speed Point* au début et à la fin du passage à modifier. [Manuel Resolve 21, p. 1257 et 1259](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+- **Rampe** : la vitesse change à l'intérieur du plan. Suis [ralentis et rampes propres](/montage/ralentis-et-rampes-propres).
 
-Cale la reprise de vitesse normale sur un marqueur. La recette complète est dans [rampe de vitesse](/effets/rampe-de-vitesse). Les effets viennent après : un effet fort par partie se remarque, dix s'annulent. Voir [transitions et effets](/montage/transitions-mouvement-et-effets).
+Cale la reprise de vitesse normale sur un marqueur. Les effets viennent après : un effet fort par partie se remarque, dix s'annulent. Voir [transitions et effets](/montage/transitions-mouvement-et-effets).
 
 ## Finir
 
-Étalonne l'interprétation et le récit séparément, pour qu'on les distingue d'un coup d'œil. Commence par [construire un look](/etalonnage/construire-un-look). Puis exporte avec le son du morceau tel quel : pas de compresseur ni de normalisation ajoutés par réflexe. Vérifie enfin que tu as les droits sur la musique et sur chaque image.
+Étalonne l'interprétation et le récit séparément, pour qu'on les distingue d'un coup d'œil. Commence par [étalonner un clip](/etalonnage/etalonner-un-clip). Puis exporte avec le son du morceau tel quel : pas de compresseur ni de normalisation ajoutés par réflexe. Vérifie enfin que tu as les droits sur la musique et sur chaque image.
 
 ## Erreurs fréquentes
 
@@ -99,7 +99,7 @@ Cale la reprise de vitesse normale sur un marqueur. La recette complète est dan
 | Le récit se perd | Plans sans ordre ni évolution | Début, obstacle, arrivée, même courts |
 | Les gestes tremblent au ralenti | Cadence de tournage trop basse | Ralentis moins, ou filme plus vite |
 
-## Avant de publier
+## Contrôle
 
 - [ ] Le morceau est intact du début à la fin
 - [ ] Chaque plan chanté a été vérifié aux lèvres

@@ -10,9 +10,9 @@ level: 3
 updated: "2026-12-26"
 ---
 
-À la fin, tu auras une méthode pour passer d'un disque plein de fichiers à un film qui suit un seul fil, sans te perdre et sans inventer ce qui n'a pas eu lieu.
+Voici une méthode pour passer d'un disque plein de fichiers à un film qui suit un seul fil, sans te perdre et sans inventer ce qui n'a pas eu lieu.
 
-L'exemple suivi ici est inventé : une boulangerie de village cherche quelqu'un pour la reprendre. Tu as douze heures de rushes, un entretien, des photos de famille, et tu vises douze minutes.
+On suivra une boulangerie de village qui cherche quelqu'un pour la reprendre. Tu as douze heures de rushs, un entretien, des photos de famille, et tu vises douze minutes.
 
 ![Le présent découpé en morceaux, le passé glissé entre eux](diagram:documentary-weave)
 
@@ -20,13 +20,13 @@ L'exemple suivi ici est inventé : une boulangerie de village cherche quelqu'un 
 
 Une phrase : « Jean veut transmettre son four avant l'été. » Elle contient une personne, un désir et une échéance. Tout bloc qui ne la touche pas devra se défendre.
 
-Avant de monter, Maxime, de la chaîne Pile et Face, regarde d'autres documentaires en les analysant : rythme, façon de raconter, plans filmés ou non. [Pile et Face 15:00](https://youtu.be/nBbnRv9wECI?t=900) Choisis un film proche du tien et note la durée de ses dix premiers passages.
+Avant de monter, Maxime, de Pile et Face, regarde d'autres documentaires en les analysant : rythme, façon de raconter, plans filmés ou non. [Pile et Face 15:00](https://youtu.be/nBbnRv9wECI?t=900) Choisis un film proche du tien et note la durée de ses dix premiers passages.
 
 ## 2. Ranger pour retrouver
 
 Fais un chutier (bin) par jour, plus un pour les entretiens et un pour les archives. La méthode générale est dans [organiser et dérusher](/montage/organiser-et-derusher).
 
-Ensuite, ajoute des mots-clés aux plans (four, pain, famille, vitrine) dans les métadonnées, puis crée un **chutier intelligent** (Smart Bin) : clic droit dans la zone des Smart Bins, *Add Smart Bin*, et une règle sur le mot-clé. Il se remplit seul, même avec des plans de jours différents. Si la zone n'apparaît pas, active *Show Smart Bins* dans le menu d'options du Media Pool. [Manuel Resolve 21, p. 362](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Cette fonction ne demande pas Studio sur ordinateur. [Blackmagic, tableau des fonctions](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf)
+Ensuite, ajoute des mots-clés aux plans (four, pain, famille, vitrine) dans les métadonnées, puis crée un **chutier intelligent** (Smart Bin) : clic droit dans la zone des Smart Bins, *Add Smart Bin*, et une règle sur le mot-clé. Il se remplit seul, même avec des plans de jours différents. Si la zone n'apparaît pas, active *Show Smart Bins* dans le menu d'options du Media Pool. [Manuel Resolve 21, p. 362](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## 3. Dérusher la parole, puis les images
 
@@ -56,8 +56,6 @@ Dans Resolve, deux façons de fabriquer un bloc :
 
 - **Couleur** : sélectionne les clips d'un bloc, clic droit, *Clip Color*. [Manuel Resolve 21, p. 924](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Clip composé** (compound clip) : sélectionne, clic droit, *New Compound Clip*, nomme le bloc. Il se déplace d'un seul geste et se décompose si besoin. [Manuel Resolve 21, p. 1077](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
-
-Aucune de ces deux fonctions n'est réservée à Studio dans le manuel.
 
 Les autres outils de récit, boucles ouvertes et contrepoint, sont dans [construire l'histoire](/montage/construire-l-histoire).
 
@@ -91,13 +89,13 @@ Sous chaque bloc, laisse l'ambiance du lieu en continu, et fais-la déborder sur
 |---|---|---|
 | Le film ressemble à un agenda | Ordre du tournage | Ouvre sur un moment sous tension |
 | On décroche au quart | L'échéance n'est pas dite | Pose l'enjeu tôt |
-| Trois passages disent la même chose | Attachement aux rushes | Garde le meilleur |
+| Trois passages disent la même chose | Attachement aux rushs | Garde le meilleur |
 | Un beau plan sans fonction | Il a coûté cher à filmer | Mets-le dans la timeline des chutes |
 | Le spectateur croit une scène rejouée authentique | Aucun signe distinctif | Carton ou style à part |
 
-Fais enfin regarder la V2 à quelqu'un qui ne connaît pas l'histoire, sans rien lui expliquer, puis demande-lui de te la raconter. Ce qu'il oublie ou invente te dit où retravailler.
+Fais enfin regarder la V2 à quelqu'un qui ne connaît pas l'histoire, avec la méthode de [montrer son montage](/montage/montrer-son-montage-et-ecouter).
 
-## Avant de livrer
+## Contrôle
 
 - [ ] La phrase du film tient toujours, ou a été réécrite
 - [ ] Chaque bloc fait avancer ou éclaire ce fil

@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu auras une vidéo verticale dont le sujet et les textes restent visibles sous les boutons des applications, et qui commence sans temps mort.
+Sur un téléphone, l'application pose ses boutons par-dessus ton image. Tu vas recadrer ta vidéo, garder le sujet et les textes dans la zone libre, et la faire démarrer sans temps mort.
 
-L'exemple est inventé : une recette de crêpes filmée à l'horizontale, à réduire à trente secondes debout.
+Prenons une recette de crêpes filmée à l'horizontale, à réduire à trente secondes debout.
 
 ![La zone commune à YouTube et TikTok, sur une image de 1080 par 1920](diagram:vertical-safe-zone)
 
@@ -42,7 +42,7 @@ Vérifie ensuite chaque coupe. L'œil ne doit pas sauter d'un bord à l'autre : 
 
 ## 3. Les zones sûres
 
-L'application pose ses boutons, la légende et le nom du compte sur ton image. Les régies publicitaires publient des gabarits. En voici les marges, relevées le 26 décembre 2026 sur une image de 1080 × 1920.
+La légende et le nom du compte couvrent aussi l'image. YouTube et TikTok publient des gabarits pour leurs publicités. En voici les marges, relevées le 26 décembre 2026 sur une image de 1080 × 1920.
 
 | Gabarit | Haut | Bas | Gauche | Droite |
 |---|---|---|---|---|
@@ -52,9 +52,9 @@ L'application pose ses boutons, la légende et le nom du compte sur ton image. L
 
 [Google, zones sûres](https://support.google.com/google-ads/answer/13547298?hl=en) [TikTok, annonces dans le fil](https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads)
 
-La ligne « commun prudent » est notre calcul. Elle laisse un rectangle de **660 × 960 px** pour les visages, les textes et le produit. Les marges de TikTok viennent de son fichier à télécharger, dessiné en 720 × 1280 et converti ici. TikTok précise que la zone change avec la longueur de la légende et le format de l'annonce.
+La ligne « commun prudent » retient la plus grande marge de chaque côté. Il reste un rectangle de **660 × 960 px** pour les visages, les textes et le produit. Chez TikTok, la zone change avec la longueur de la légende et le format de l'annonce.
 
-Deux limites. Ces gabarits concernent la publicité : pour une publication ordinaire, prends-les comme une précaution. Pour Instagram, nous n'avons pas pu lire la page officielle, donc aucun chiffre ici : affiche l'aperçu de l'application avant de publier.
+Pour une publication ordinaire, prends ces marges comme une précaution. Pour Instagram, nous n'avons pas de chiffre vérifié : regarde l'aperçu de l'application avant de publier.
 
 ### Voir la zone dans Resolve
 
@@ -62,7 +62,7 @@ Deux limites. Ces gabarits concernent la publicité : pour une publication ordin
 2. Pose-le sur la piste vidéo la plus haute, sur toute la durée.
 3. Avant d'exporter, sélectionne-le et appuie sur **D** pour le désactiver. [Manuel Resolve 21, p. 973](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-Le guide *9:16* du viseur montre un cadrage, pas les boutons d'une application. [Manuel Resolve 21, p. 1214](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Le guide *9:16* du viewer montre un cadrage, pas les boutons d'une application. [Manuel Resolve 21, p. 1214](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## 4. La première seconde
 
@@ -96,7 +96,7 @@ Sur la page Deliver, choisis le préréglage *TikTok* et coche **Use Vertical Re
 | Image floue | Zoom trop fort sur un petit fichier | Filme plus large ou en plus grand |
 | Le gabarit apparaît dans l'export | Clip resté actif | Désactive-le avec **D** |
 
-## Avant de publier
+## Contrôle
 
 - [ ] La timeline est en 1080 × 1920
 - [ ] Visages et textes tiennent dans la zone commune

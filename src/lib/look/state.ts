@@ -1,4 +1,5 @@
-import { LOOK_PRESETS, parseLook, readLook, writeLook, type Look } from "../grade";
+import { LOOK_PRESETS, parseLook, type Look } from "../grade/look";
+import { readLook, writeLook } from "../grade/storage";
 
 const CHANGE = "bobine:look";
 const SHARED = "bobine.look.site.v1";

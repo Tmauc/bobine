@@ -1,4 +1,4 @@
-import { LOOK_PRESETS, type Look } from "../grade";
+import { LOOK_PRESETS, type Look } from "../grade/look";
 import { isNeutral, onSiteLook, shareLook } from "./state";
 import type { Darkroom } from "./darkroom";
 
@@ -29,10 +29,6 @@ export function followLook(): void {
     },
     { rootMargin: "50%" },
   );
-  document.querySelectorAll(GRADABLE).forEach((image) => {
-    observer.observe(image);
-  });
-
   const bar = document.querySelector<HTMLElement>(".look-bar");
   bar?.querySelector("button")?.addEventListener("click", () => {
     shareLook(false);
@@ -40,13 +36,22 @@ export function followLook(): void {
   });
 
   onSiteLook((next) => {
+    const wasOff = isNeutral(look);
     look = next;
     const off = isNeutral(look);
     if (bar) bar.hidden = off;
-    if (off)
+    if (off && !wasOff) {
+      observer.disconnect();
+      visible.clear();
       document.querySelectorAll(".still canvas.graded").forEach((copy) => {
         copy.remove();
       });
-    else visible.forEach(develop);
+    }
+    if (off) return;
+    if (wasOff) {
+      document.querySelectorAll(GRADABLE).forEach((image) => {
+        observer.observe(image);
+      });
+    } else visible.forEach(develop);
   });
 }

@@ -35,6 +35,24 @@ export const labTools = {
     seoTitle: "Couper sur la musique : trouve le tempo et pose tes coupes",
     text: "Tape un tempo, pose tes coupes sur les temps, puis compare un montage mécanique et un montage qui respire.",
   },
+  scopes: {
+    slug: "scopes",
+    title: "Scopes",
+    seoTitle: "Lire les scopes : dix exercices corrigés",
+    text: "Dix images, dix questions. Réponds avec la forme d’onde, la parade et le vecteurscope, puis lis la correction.",
+  },
+  match: {
+    slug: "raccord",
+    title: "Raccord",
+    seoTitle: "Raccorder deux plans : exercice avec mesure en direct",
+    text: "Deux plans de la même scène, dont un déréglé. Rapproche-les avec les roues et suis l’écart sur le gris et sur la peau.",
+  },
+  calculators: {
+    slug: "calculateurs",
+    title: "Calculateurs",
+    seoTitle: "Calculateurs vidéo : obturation, ND, débit, ralenti",
+    text: "Obturation, filtre ND, poids des fichiers, ralenti et recadrage, avec la formule sous chaque résultat.",
+  },
   grade: {
     slug: "etalonneur",
     title: "Étalonneur",

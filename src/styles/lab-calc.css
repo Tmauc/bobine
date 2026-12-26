@@ -1,0 +1,98 @@
+.calc fieldset {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: var(--sp-5) var(--gut);
+  min-width: 0;
+  padding: var(--sp-7) var(--gut);
+}
+.calc fieldset:nth-child(even) {
+  background: var(--surface);
+}
+.calc legend {
+  float: left;
+  grid-column: 1 / -1;
+  font-family: var(--display);
+  font-size: var(--fs-h2);
+  font-weight: 750;
+  font-stretch: var(--wd-title);
+  line-height: var(--lh-title);
+}
+.calc-fields {
+  display: grid;
+  gap: var(--sp-4);
+  align-content: start;
+}
+.site .calc .calc-fields > p {
+  max-width: 34em;
+  color: var(--muted);
+}
+.calc-fields > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 8rem 5rem;
+  gap: var(--sp-3);
+  align-items: center;
+  max-width: 34rem;
+}
+.calc input {
+  width: 100%;
+  min-height: var(--hit);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--well);
+  color: var(--ink);
+  text-align: right;
+}
+.calc input[aria-invalid="true"] {
+  border-color: var(--hue-red);
+}
+.calc-fields span {
+  color: var(--muted);
+}
+.calc output {
+  display: block;
+  color: var(--lab);
+  font-family: var(--display);
+  font-size: var(--fs-h1);
+  font-weight: 800;
+  font-stretch: var(--wd-title);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+.site .calc .calc-note {
+  max-width: 36em;
+  margin-top: var(--sp-4);
+  font-size: var(--fs-read);
+}
+.site .calc .calc-formula {
+  margin-top: var(--sp-3);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+
+/* The frame kept inside the picture, at scale. */
+.calc-frame {
+  display: grid;
+  place-items: center;
+  width: min(100%, calc(12rem * var(--ratio, 1.7778)));
+  aspect-ratio: var(--ratio, 1.7778);
+  margin-top: var(--sp-5);
+  background: var(--raised);
+}
+.calc-frame i {
+  width: calc(var(--w, 0.3164) * 100%);
+  height: calc(var(--h, 1) * 100%);
+  background: var(--lab);
+}
+
+@container (max-width: 56rem) {
+  .calc fieldset {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: var(--sp-6);
+  }
+}
+@container (max-width: 30rem) {
+  .calc-fields > div {
+    grid-template-columns: minmax(0, 1fr) 6.5rem 4.5rem;
+  }
+}

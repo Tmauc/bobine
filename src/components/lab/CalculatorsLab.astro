@@ -1,0 +1,63 @@
+---
+import { CALCULATORS } from "../../lib/lab/calculators/list";
+import "../../styles/lab-tool.css";
+import "../../styles/lab-calc.css";
+interface Props {
+  share?: boolean;
+}
+const { share = false } = Astro.props;
+// The page already holds the answers for the starting values: nothing jumps, no script needed.
+const blocks = CALCULATORS.map((calculator) => ({
+  ...calculator,
+  result: calculator.run(
+    Object.fromEntries(calculator.fields.map(({ name, value }) => [name, value])),
+  ),
+}));
+---
+
+<div
+  class="tool calc"
+  data-section="labo"
+  data-tool="calculators"
+  data-share={share ? "" : undefined}
+>
+  {blocks.map(({ id, title, help, fields, result }) => (
+    <fieldset data-calc={id}>
+      <legend>{title}</legend>
+      <div class="calc-fields">
+        <p>{help}</p>
+        {fields.map(({ name, label, unit, value, max }) => (
+          <div>
+            <label for={"calc-" + name}>{label}</label>
+            <input
+              id={"calc-" + name}
+              name={name}
+              type="number"
+              inputmode="decimal"
+              min="0"
+              max={max}
+              step="any"
+              value={value}
+              aria-describedby={"calc-unit-" + name}
+            />
+            <span id={"calc-unit-" + name}>{unit}</span>
+          </div>
+        ))}
+      </div>
+      <div class="calc-result">
+        <output for={fields.map(({ name }) => "calc-" + name).join(" ")}>{result.value}</output>
+        <p class="calc-note">{result.note}</p>
+        <p class="calc-formula">{result.formula}</p>
+        {id === "crop" && (
+          <div class="calc-frame" aria-hidden="true">
+            <i />
+          </div>
+        )}
+      </div>
+    </fieldset>
+  ))}
+</div>
+<script>
+  import { startTools } from "../../lib/lab/start";
+  startTools();
+</script>

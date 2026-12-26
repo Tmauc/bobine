@@ -58,6 +58,8 @@ Des lunettes de soleil pour l'objectif. Il retire de la lumière sans changer la
 ### Diaph ou stop
 L'unité de l'exposition. Un diaph de plus double la lumière. Passer de f/2.8 à f/4, de 1/50 à 1/100 ou d'ISO 800 à 400 retire un diaph.
 
+::lab{id="calculators"}
+
 ## Mesurer au lieu de deviner
 
 L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.

@@ -1,0 +1,84 @@
+---
+import { still } from "../../data/stills";
+import { AREAS, FAULTS } from "../../lib/lab/match/model";
+import "../../styles/lab-tool.css";
+import "../../styles/lab-match.css";
+import GradeDesk from "./GradeDesk.astro";
+interface Props {
+  share?: boolean;
+}
+const { share = false } = Astro.props;
+const reference = still("thom");
+const patches = { grey: "Gris de la main", skin: "Peau de la joue" };
+const place = ([x, y, width, height]: readonly number[]) =>
+  `left:${(x ?? 0) * 100}%;top:${(y ?? 0) * 100}%;width:${(width ?? 0) * 100}%;height:${(height ?? 0) * 100}%`;
+---
+
+<div class="tool match" data-section="labo" data-tool="match" data-share={share ? "" : undefined}>
+  <p class="tool-off">Ton navigateur ne peut pas afficher cet exercice. Il lui faut WebGL 2.</p>
+  <div class="match-screen">
+    <figure>
+      <div class="match-frame">
+        <img src={reference.src} alt={reference.alt} width="1280" height={reference.height} />
+        {Object.values(AREAS.reference).map((area) => (
+          <i style={place(area)} aria-hidden="true" />
+        ))}
+        <figcaption>Plan de référence</figcaption>
+      </div>
+      <canvas data-scope="reference" width="900" height="260" aria-hidden="true"></canvas>
+    </figure>
+    <figure>
+      <div class="match-frame">
+        <span class="sr-only">{still("celia").alt}</span>
+        <canvas class="match-view" aria-hidden="true"></canvas>
+        {Object.values(AREAS.target).map((area) => (
+          <i style={place(area)} aria-hidden="true" />
+        ))}
+        <figcaption>Plan à raccorder</figcaption>
+      </div>
+      <canvas data-scope="target" width="900" height="260" aria-hidden="true"></canvas>
+    </figure>
+  </div>
+  <div class="match-read">
+    {Object.entries(patches).map(([patch, label]) => (
+      <div data-patch={patch}>
+        <i aria-hidden="true"></i>
+        <p>
+          <span>{label}</span>
+          <b aria-live="polite"></b>
+          <small />
+        </p>
+      </div>
+    ))}
+  </div>
+  <div class="tool-bar">
+    <div class="tool-group" role="group" aria-label="Plan à corriger">
+      {FAULTS.map(({ name }, index) => (
+        <button
+          type="button"
+          class="btn"
+          data-case={index}
+          aria-pressed={index === 0 ? "true" : "false"}
+        >
+          {name}
+        </button>
+      ))}
+    </div>
+    <p class="tool-hint">
+      Les cadres blancs montrent les zones mesurées. Commence par le niveau, puis la couleur.
+    </p>
+  </div>
+  <GradeDesk prefix="match-">
+    <button type="button" class="btn" data-action="reset">
+      Remettre à zéro
+    </button>
+    <button type="button" class="btn" data-action="solve">
+      Montrer un réglage
+    </button>
+  </GradeDesk>
+  <p class="tool-credit">Images : (CC) Blender Foundation | mango.blender.org</p>
+</div>
+<script>
+  import { startTools } from "../../lib/lab/start";
+  startTools();
+</script>

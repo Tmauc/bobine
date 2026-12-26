@@ -102,3 +102,36 @@ test("places cuts, taps a tempo and plays the rhythm", async ({ page }) => {
   await page.getByRole("button", { name: "Arrêter" }).click();
   await expect(page.locator(".rhythm-stage img").first()).toHaveAttribute("data-on", "");
 });
+
+test("corrects a scope exercise and moves to the next one", async ({ page }) => {
+  await open(page, "/labo/scopes?exercice=8");
+  await expect(page.locator(".quiz-cover")).toBeVisible();
+  await page.getByRole("button", { name: /Froide/ }).click();
+  await expect(page.locator(".quiz-verdict")).toContainText("Non, la réponse est");
+  await expect(page.locator(".quiz-cover")).toBeHidden();
+  await page.getByRole("button", { name: "Exercice suivant" }).press("Enter");
+  await expect(page.locator(".quiz-count")).toHaveText("Exercice 9 sur 10");
+  await expect(page).toHaveURL(/exercice=9/);
+});
+
+test("matches the second shot and reads the gap live", async ({ page }) => {
+  await open(page, "/labo/raccord");
+  const skin = page.locator("[data-patch=skin] b");
+  await expect(skin).toContainText("trop sombre");
+  const before = await skin.textContent();
+  await page.getByRole("slider", { name: "Température" }).press("ArrowRight");
+  await expect(skin).not.toHaveText(before ?? "");
+  await page.getByRole("button", { name: "Montrer un réglage" }).click();
+  await expect(skin).toContainText(/^[23],\d points trop clair, .* vers le cyan/);
+});
+
+test("calculates from the keyboard and shares the numbers", async ({ page }) => {
+  await open(page, "/labo/calculateurs");
+  const first = page.getByRole("group", { name: "Obturation et angle" });
+  await expect(first.locator("output")).toHaveText("1/50 s");
+  await first.getByLabel("Cadence").fill("24");
+  await expect(first.locator("output")).toHaveText("1/48 s");
+  await expect(page).toHaveURL(/fps=24/);
+  await first.getByLabel("Cadence").fill("0");
+  await expect(first.locator("output")).toHaveText("?");
+});

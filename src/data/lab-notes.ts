@@ -51,6 +51,45 @@ export const labNotes: Record<LabToolId, Notes> = {
       ["/effets/coupes-calees-sur-le-rythme", "Coupes calées sur le rythme"],
     ],
   },
+  scopes: {
+    tries: [
+      "Réponds d’abord avec les scopes, puis vérifie sur l’image.",
+      "Sur la forme d’onde et la parade, cherche ce qui touche 0 ou 100 %, puis à quel endroit de gauche à droite.",
+      "Sur le vecteurscope, lis la direction du nuage avant sa taille.",
+    ],
+    limits:
+      "Les scopes sont calculés sur l’image affichée, en huit bits. Certaines images sont déréglées exprès pour l’exercice. Ceux de Resolve sont plus précis, mais se lisent de la même façon.",
+    chapters: [
+      ["/etalonnage/lire-les-scopes", "Lire les scopes"],
+      ["/etalonnage/la-correction-primaire", "La correction primaire"],
+    ],
+  },
+  match: {
+    tries: [
+      "Règle d’abord le niveau avec le curseur des lumières, puis la couleur avec Température et Teinte.",
+      "Compare les deux parades : leurs pieds et leurs sommets doivent se ressembler, sans être identiques.",
+      "Ferme les yeux deux secondes, rouvre-les et regarde les deux visages. Ton œil a le dernier mot.",
+    ],
+    limits:
+      "L’écart est mesuré sur la moitié la plus claire de chaque cadre blanc, en points sur 100. Il ne tombe pas à zéro, même sur les plans d’origine : ce sont deux visages et deux axes de caméra. Ce n’est pas une note.",
+    chapters: [
+      ["/etalonnage/raccorder-les-plans", "Raccorder les plans"],
+      ["/etalonnage/la-correction-primaire", "La correction primaire"],
+    ],
+  },
+  calculators: {
+    tries: [
+      "Entre la cadence et l’angle de ta caméra, puis reprends la vitesse trouvée dans le calcul du filtre ND.",
+      "Prépare un tournage : débit, durée totale, puis nombre de cartes.",
+      "Vérifie un recadrage vertical avant de filmer, pas après.",
+    ],
+    limits:
+      "Les résultats sont des calculs exacts à partir de tes nombres. Le débit réel d’un fichier peut varier autour de la valeur annoncée par la caméra. L’adresse de la page garde tes nombres, tu peux l’envoyer.",
+    chapters: [
+      ["/montage/exposition-et-reglages-camera", "Exposition et réglages caméra"],
+      ["/montage/ralentis-et-rampes-propres", "Ralentis et rampes propres"],
+    ],
+  },
   grade: {
     tries: [
       "Pousse le point d’une roue : il teinte l’image dans la même direction que sur le vecteurscope.",

@@ -1,0 +1,131 @@
+.quiz {
+  --mark: #ff6a55;
+}
+.quiz-screen {
+  display: grid;
+  grid-template: 1fr 1fr / minmax(0, 1.35fr) minmax(0, 0.8fr) minmax(0, 0.65fr);
+  gap: var(--gap);
+  height: clamp(20rem, 34cqi, 46rem);
+}
+.quiz-frame {
+  position: relative;
+  grid-row: 1 / -1;
+}
+.quiz-screen canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.quiz-screen figure {
+  position: relative;
+  overflow: hidden;
+}
+.quiz-vectorscope {
+  grid-area: 1 / 3 / -1;
+}
+.quiz-vectorscope canvas {
+  object-fit: contain;
+}
+.quiz-screen figcaption,
+.quiz-screen figure i {
+  position: absolute;
+  padding: 0 var(--sp-2);
+  background: var(--well);
+  color: var(--muted);
+  font-size: var(--fs-micro);
+  font-style: normal;
+}
+.quiz-screen figcaption {
+  left: 0;
+  top: 0;
+  color: var(--ink);
+}
+.quiz-screen figure i {
+  right: 0;
+  top: 0;
+}
+.quiz-screen figure i + i {
+  top: auto;
+  bottom: 0;
+}
+.quiz-marks,
+.quiz-cover {
+  visibility: hidden;
+}
+.quiz-marks {
+  object-fit: contain;
+}
+.quiz[data-marked] .quiz-marks {
+  visibility: visible;
+}
+.quiz[data-covered] .quiz-view {
+  visibility: hidden;
+}
+.quiz[data-covered] .quiz-cover {
+  visibility: visible;
+}
+.site .quiz .quiz-cover {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  background: var(--raised);
+  font-weight: 600;
+}
+.quiz-ask {
+  justify-content: space-between;
+}
+.quiz-ask > div:first-child {
+  flex: 1 1 24rem;
+}
+.quiz-count {
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.quiz .btn[data-result="right"] {
+  background: var(--agents);
+  color: var(--on-flat);
+}
+.quiz .btn[data-result="wrong"] {
+  background: var(--ink);
+  color: var(--on-flat);
+  text-decoration: line-through;
+}
+.quiz-answer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--sp-4) var(--sp-6);
+  align-items: start;
+  min-height: 7.5rem;
+  padding: var(--sp-5) var(--gut);
+}
+.site .quiz .quiz-verdict {
+  max-width: 44em;
+  font-size: var(--fs-read);
+}
+.quiz[data-answered] .btn[data-action="next"] {
+  background: var(--section);
+  color: var(--on-flat);
+}
+
+@container (max-width: 56rem) {
+  .quiz-screen {
+    grid-template: auto 9rem 13rem / 1fr 1fr;
+    height: auto;
+  }
+  .quiz-frame {
+    grid-area: 1 / 1 / auto / -1;
+    aspect-ratio: 2;
+  }
+  .quiz-waveform,
+  .quiz-parade {
+    grid-row: 2;
+  }
+  .quiz-vectorscope {
+    grid-area: 3 / 1 / auto / -1;
+  }
+  .quiz-answer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

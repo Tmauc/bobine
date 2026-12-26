@@ -1,0 +1,70 @@
+---
+import { EXERCISES } from "../../lib/lab/scopes/exercises";
+import "../../styles/lab-tool.css";
+import "../../styles/lab-quiz.css";
+interface Props {
+  share?: boolean;
+}
+const { share = false } = Astro.props;
+const [first] = EXERCISES;
+const scopes = [
+  { name: "waveform", label: "Forme d’onde", width: 720, height: 400, levels: true },
+  { name: "parade", label: "Parade", width: 720, height: 400, levels: true },
+  { name: "vectorscope", label: "Vecteurscope", width: 520, height: 520, levels: false },
+];
+---
+
+<div class="tool quiz" data-section="labo" data-tool="scopes" data-share={share ? "" : undefined}>
+  <p class="tool-off">Ton navigateur ne peut pas calculer ces scopes. Il lui faut WebGL 2.</p>
+  <div class="quiz-screen">
+    <div class="quiz-frame" role="img" aria-label="Image à analyser">
+      <canvas class="quiz-view"></canvas>
+      <canvas class="quiz-marks"></canvas>
+      <p class="quiz-cover">Image cachée. Lis les scopes.</p>
+    </div>
+    {scopes.map(({ name, label, width, height, levels }) => (
+      <figure class={"quiz-" + name}>
+        <canvas data-scope={name} width={width} height={height} aria-hidden="true" />
+        <figcaption>{label}</figcaption>
+        {levels && (
+          <span aria-hidden="true">
+            <i>100 %</i>
+            <i>0 %</i>
+          </span>
+        )}
+      </figure>
+    ))}
+  </div>
+  <div class="tool-bar quiz-ask">
+    <div aria-live="polite">
+      <p class="quiz-count">Exercice 1 sur {EXERCISES.length}</p>
+      <p class="tool-status quiz-question">{first?.question}</p>
+    </div>
+    <div class="tool-group">
+      {first?.choices.map((choice, index) => (
+        <button type="button" class="btn" data-choice={index}>
+          {choice}
+        </button>
+      ))}
+    </div>
+  </div>
+  <div class="quiz-answer">
+    <p class="quiz-verdict" aria-live="polite"></p>
+    <div class="tool-group">
+      <button type="button" class="btn" data-action="previous">
+        Précédent
+      </button>
+      <button type="button" class="btn" data-action="next">
+        Exercice suivant
+      </button>
+    </div>
+  </div>
+  <p class="tool-credit">
+    Images : (CC) Blender Foundation | mango.blender.org, et photos libres créditées dans les{" "}
+    <a href="/credits">crédits</a>.
+  </p>
+</div>
+<script>
+  import { startTools } from "../../lib/lab/start";
+  startTools();
+</script>

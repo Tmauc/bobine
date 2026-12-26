@@ -1,7 +1,7 @@
 import { LOOK_PRESETS, parseLook } from "./look";
 import type { Look } from "./look";
 
-const storageKey = "raccord.look.v1";
+const storageKey = "bobine.look.v1";
 
 /** Return a neutral look for missing, invalid or inaccessible storage. */
 export function readLook(storage?: Pick<Storage, "getItem">, key = storageKey): Look {

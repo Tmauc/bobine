@@ -1,4 +1,4 @@
-# Raccord
+# Bobine
 
 Guides francophones de montage et d’étalonnage dans DaVinci Resolve. Projet indépendant de Blackmagic Design. Astro 7 pré-rend le contenu public en français à la racine. Cloudflare Workers sert l’administration React 19 et la collecte d’audience. Effect et D1 gèrent les données dynamiques.
 

@@ -1,4 +1,4 @@
-# Contribuer à Raccord
+# Contribuer à Bobine
 
 Les fichiers de `src/content` font foi. Leur chemin relatif à la collection, sans extension, est leur identifiant. Utilise des noms anglais en kebab-case et conserve la casse des identifiants de vidéos. Le slug français fixe l’URL. Les dates sont des chaînes ISO. Les exemples ci-dessous illustrent le format, les domaines example.org et les auteurs fictifs servent uniquement aux exemples.
 

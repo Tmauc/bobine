@@ -22,7 +22,7 @@ it.skipIf(!enabled)(
           if (!grade) throw new Error("Missing browser grade module");
           const stored = grade.writeLook(grade.LOOK_PRESETS.warm);
           const storedTemperature = grade.readLook().temperature;
-          localStorage.setItem("raccord.look.v1", '{"version":0}');
+          localStorage.setItem("bobine.look.v1", '{"version":0}');
           const fallbackTemperature = grade.readLook().temperature;
           const output = document.createElement("canvas");
           output.style.cssText = "width:240px;height:120px";

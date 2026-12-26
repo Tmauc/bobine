@@ -1,4 +1,4 @@
-# Raccord
+# Bobine
 
 Every contributor and coding agent working in this repository MUST follow these non-negotiable standards. Most of them are enforced statically by ESLint, TypeScript, Knip, Vitest, and Playwright.
 

@@ -13,12 +13,12 @@ export interface SiteConfig {
  * Single source of truth for site branding and defaults.
  */
 export const SITE_CONFIG: SiteConfig = {
-  id: "raccord",
-  name: "Raccord",
-  defaultSiteUrl: "https://raccord.example",
+  id: "bobine",
+  name: "Bobine",
+  defaultSiteUrl: "https://bobine.mauc.ai",
   authorName: "Mauc",
   contactEmail: "contact@mauc.ai",
   themeColor: "#1b1b1b",
-  cookiePrefix: "raccord",
+  cookiePrefix: "bobine",
   hstsIncludeSubdomains: false,
 };

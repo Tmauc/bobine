@@ -3,7 +3,7 @@ import { SITE_CONFIG } from "./src/config/site.ts";
 import manifest from "./package.json" with { type: "json" };
 
 // EU-jurisdiction production database.
-const D1_DATABASE_ID = "305f2b88-f3d5-4a6f-b463-ebef7231fa94";
+const D1_DATABASE_ID = "9c742f13-e618-46f8-9377-5457111c43bc";
 
 export default defineConfig(() => ({
   worker: {

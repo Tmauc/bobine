@@ -37,7 +37,7 @@ Son associé :
 - **Deux polices** au maximum.
 - **Une couleur d'accent**. Jack garde le rose pour ses titres, cadres et repères de lieu dans ses vlogs. [Jack 0:20](https://youtu.be/bI1NNrg6YRI?t=20)
 - **Cohérence des détails** : si « 10 km » a une espace, « 5 h » aussi. [Jack 3:40](https://youtu.be/u7qOHhde060?t=220)
-- **Entrée et sortie** : chaque élément arrive et repart. [Jack 14:00](https://youtu.be/2hgc2-rulco?t=840)
+- **Entrée et sortie** : chaque élément arrive et repart. [Jack 14:00](https://youtu.be/2hgc2-rulco?t=840) Sans animation, cale-les sur la coupe : une image qui dépasse se voit. [Jack 2:25](https://youtu.be/ScbxXTqafLU?t=145)
 
 ## Les éléments utiles
 

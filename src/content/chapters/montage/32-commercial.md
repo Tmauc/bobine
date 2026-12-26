@@ -18,7 +18,7 @@ Le produit de ce chapitre est une gourde. Tu l'as filmée sur une table, avec qu
 
 ## Avant la timeline : une phrase
 
-« Ton eau reste fraîche jusqu'au sommet. » Une seule promesse. Les autres qualités de la gourde iront dans un autre film.
+« Ton eau reste fraîche jusqu'au sommet. » Une seule promesse.
 
 Demande aussi au client la durée exacte, les formats d'image, les mentions obligatoires et l'endroit où le film passera. La télévision et certains secteurs ont leurs règles : fais-les confirmer par écrit.
 
@@ -52,6 +52,8 @@ La coupe franche suffit presque partout. Quand un objet traverse tout le cadre, 
 ## Faire regarder le produit
 
 L'œil va vers la zone claire et nette. Sur un plan de plusieurs canettes, Maxime éclaire celle du centre, assombrit les autres et floute légèrement les fruits autour. [Pile et Face 11:30](https://youtu.be/PxwzpxIFhq8?t=690)
+
+Au tournage déjà : essuie produit et table [Pile et Face 4:28](https://youtu.be/WfXuea8tLmM?t=268), cale une planche ou une assiette pour l'incliner vers l'objectif [Pile et Face 8:10](https://youtu.be/06HE1QPM4eY?t=490). Sur une bouteille, une lampe menée en arc fait glisser un reflet [Pile et Face 5:27](https://youtu.be/WfXuea8tLmM?t=327), puis placée derrière elle révèle la couleur du liquide [Pile et Face 9:40](https://youtu.be/WfXuea8tLmM?t=580).
 
 Sur la page **Color**, en version gratuite :
 

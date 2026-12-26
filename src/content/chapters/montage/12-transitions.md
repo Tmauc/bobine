@@ -46,7 +46,7 @@ La main ferme un plan et en ouvre un autre. Simple, à garder pour un moment imp
 
 - **Fondu enchaîné** (cross dissolve) : temps qui passe, douceur. Pas entre deux morceaux d'un même face caméra, où l'on voit la coupe à travers. [Jack 4:40](https://youtu.be/kdEo0YxzmD8?t=280)
 - **Fondu au noir** (fade to black) : fin de chapitre.
-- **Fuite de lumière** (light leak), **brûlure de pellicule** (film burn) : souvenir. Vite répétitif si le même flash revient à chaque changement de lieu.
+- **Fuite de lumière** (light leak), **brûlure de pellicule** (film burn) : souvenir. Vite répétitif si le même flash revient à chaque changement de lieu. Une fuite de lumière en mode *Screen* peut aussi lier deux plans qui raccordent mal. [Pile et Face 11:08](https://youtu.be/CwsYPCMKxNE?t=668)
 - **Glitch** : numérique, futuriste. **Super 8** : archives, nostalgie. [Jack 0:52](https://youtu.be/S9OYXrZ69rU?t=52)
 - **Clignotement** (flicker) : des fragments du plan B sur le plan A, calés sur un son. [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7442666794013216055)
 

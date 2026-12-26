@@ -49,6 +49,7 @@ Sources : [YouTube, encodage](https://support.google.com/youtube/answer/1722171?
 | Erreur | Comment la trouver |
 |---|---|
 | Image noire entre deux clips | Parcourir la timeline zoomée [Jack](https://youtu.be/EqiKLoDGASA) |
+| Image noire à la fin d'une vidéo courte | La supprimer : elle casse la boucle [Jack 0:23](https://youtu.be/EqiKLoDGASA?t=23) |
 | Image parasite d'un autre plan | Lecture image par image autour des coupes [Jack 2:04](https://youtu.be/ScbxXTqafLU?t=124) |
 | Mot coupé | Écoute au casque |
 | Clic sonore | Fondus courts sur chaque coupe audio |

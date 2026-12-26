@@ -22,6 +22,8 @@ Pour Jack, la musique est « la moitié du job ». [Jack 1:12](https://youtu.be/
 4. **Effets artificiels** (SFX) : whoosh, impact, riser.
 5. **Musique** : l'émotion et le tempo.
 
+Un bruitage peut venir d'ailleurs : des coups à une porte, découpés, imitent un poivron qui roule. [Pile et Face 14:11](https://youtu.be/CwsYPCMKxNE?t=851)
+
 Méthode en trois couches ambiance, foley, artificiel : [TikTok @ckstudiio](https://www.tiktok.com/@ckstudiio/video/7438672799604100398). Exemple d'ambiance continue sous des bruitages : [TikTok @iykezachariah](https://www.tiktok.com/@iykezachariah/video/7452516051570543879)
 
 ## Choisir et monter la musique
@@ -33,7 +35,7 @@ Méthode en trois couches ambiance, foley, artificiel : [TikTok @ckstudiio](http
 
 ### Monter sur la musique
 - Couper **sur** chaque temps devient vite mécanique. Place les moments importants sur les temps forts et laisse les autres vivre.
-- Remonte le morceau **sur les mesures** pour l'adapter à ta durée. [Jack 1:23](https://youtu.be/YDOmFWMfZ4E?t=83)
+- Remonte le morceau **sur les mesures** pour l'adapter à ta durée. [Jack 1:23](https://youtu.be/YDOmFWMfZ4E?t=83) Avec Studio, *Music Editor* le fait seul. [Manuel Resolve 21, p. 1148](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Pile et Face 1:38](https://youtu.be/V-nDbOg83iM?t=98)
 - Fais coïncider le drop avec l'**émotion**, qui n'est pas toujours l'événement attendu. [Jack 38:20](https://youtu.be/94zpDVGey-c?t=2300)
 - Évite une musique épique sur toute une longue séquence : garde-la pour les dernières secondes les plus intenses, comme Jack le fait sur les dernières répétitions. [Jack 15:05](https://youtu.be/5-OV-f82AQ0?t=905)
 

@@ -59,7 +59,7 @@ Ne formate la carte qu'après avoir ouvert un fichier sur chacun des deux disque
 
 ### Combien de copies
 
-L'ANSSI, l'agence française de cybersécurité, recommande la règle **3-2-1** : trois copies, sur deux supports différents, dont une hors ligne, c'est-à-dire débranchée. [ANSSI, sauvegarde, R11](https://messervices.cyber.gouv.fr/documents-guides/anssi_fondamentaux_sauvegarde_systemes_dinformation_v1.1.pdf) Pour le mariage : le disque de travail, un second disque branché le temps de la copie, et une copie rangée ailleurs que chez toi.
+L'ANSSI, l'agence française de cybersécurité, recommande la règle **3-2-1** : trois copies, sur deux supports différents, dont une hors ligne, c'est-à-dire débranchée. [ANSSI, sauvegarde, R11](https://messervices.cyber.gouv.fr/documents-guides/anssi_fondamentaux_sauvegarde_systemes_dinformation_v1.1.pdf) Pour le mariage : le disque de travail, un second disque branché le temps de la copie, et une copie rangée ailleurs que chez toi. Maxime préfère plusieurs petits disques à un seul gros : une panne emporte moins. [Pile et Face 4:30](https://youtu.be/E7lM2SVMtO0?t=270)
 
 ## 4. Les copies que tu fais toi-même
 

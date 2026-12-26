@@ -101,6 +101,8 @@ Le **cache** (render cache) calcule à l'avance les passages lourds et les garde
 | Export en petite qualité | *Use proxy media* coché | Décoche avant de relancer |
 | Le disque se remplit | Cache et proxys conservés | *Delete Render Cache*, supprime les vieux proxys à la main |
 
+Pour ne plus y penser, coche *Delete Cache files older than* dans les préférences : le vieux cache s'efface seul. [Manuel Resolve 21, p. 117](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Pile et Face 6:47](https://youtu.be/V-nDbOg83iM?t=407)
+
 ## Contrôle
 
 - [ ] Je sais si c'est la lecture, les effets ou le disque qui bloque

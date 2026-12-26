@@ -9,5 +9,9 @@
   "check": "L’horizon ne saute plus, et le décor ne se tord pas sur les bords.",
   "next": "Le décor ondule comme de l’eau : passe du mode *Perspective* à *Similarity*, puis à *Translation*, et relance.",
   "chapter": "editing/35",
-  "pages": [1247]
+  "pages": [1247],
+  "map": {
+    "page": "inspector",
+    "zones": ["stabilization"]
+  }
 }

@@ -47,6 +47,8 @@ Resolve applique quatre arbres, dans cet ordre [Manuel Resolve 21, p. 3441](http
 3. Ouvre le menu déroulant en haut du graphe de nœuds : tu disposes maintenant de `Group Pre-Clip`, `Clip`, `Group Post-Clip` et `Timeline`.
 4. Place le **Color Space Transform** (CST) d'entrée en `Pre-Clip` et le CST de sortie en `Post-Clip`. Leurs réglages sont dans [RCM ou CST](/etalonnage/rcm-ou-cst). **En RCM**, saute cette étape : le groupe te sert seulement à partager une correction ou un look.
 
+::map{page="color" zones="nodes,clips"}
+
 ![L’arbre type de Chloé, simplifié](diagram:chloe-node-tree)
 
 ## L'arbre type de Chloé, nœud par nœud

@@ -9,5 +9,9 @@
   "check": "Coche *Listen to Noise Only* : tu entends du souffle, et aucun mot.",
   "next": "C’est un bourdonnement grave et fixe. Essaie *De-Hummer*, sur 50 Hz.",
   "chapter": "editing/24",
-  "pages": [4014, 4102, 4122]
+  "pages": [4014, 4102, 4122],
+  "map": {
+    "page": "fairlight",
+    "zones": ["mixer"]
+  }
 }

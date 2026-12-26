@@ -9,5 +9,9 @@
   "check": "Le visage se lit encore et les ombres ne bougent plus.",
   "next": "Il faut vraiment garder l’image claire. La réduction de bruit de la page Color demande Studio.",
   "chapter": "editing/2",
-  "pages": []
+  "pages": [],
+  "map": {
+    "page": "color",
+    "zones": ["primaries"]
+  }
 }

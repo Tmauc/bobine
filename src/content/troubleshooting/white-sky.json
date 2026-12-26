@@ -9,5 +9,9 @@
   "check": "Sur la forme d’onde, le haut n’est plus une ligne plate.",
   "next": "Rien ne revient : le détail n’existe pas. Resserre le cadre ou choisis un autre plan, et expose pour le ciel la prochaine fois.",
   "chapter": "editing/2",
-  "pages": []
+  "pages": [],
+  "map": {
+    "page": "color",
+    "zones": ["primaries"]
+  }
 }

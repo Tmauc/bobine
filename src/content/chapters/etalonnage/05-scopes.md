@@ -32,6 +32,8 @@ Chloé préfère la forme d'onde, surtout pour débuter, parce qu'elle conserve 
 3. Bascule vers **Vectorscope** pour contrôler les couleurs. Ouvre le menu d'options (trois points ou icône de réglages) et coche **Show Skin Tone Indicator** (ligne de teinte de peau) et **Show 2X Zoom** [Manuel Resolve 21, p. 3157](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 11:08](https://youtu.be/YyjhW5eXYa8?t=668).
 4. Pour une balance précise sur une zone neutre, passe en **Parade** afin de séparer nettement le rouge, le vert et le bleu.
 
+::map{page="color" zones="scopes"}
+
 ## Quatre réglages qui changent la lecture
 
 Darren Mostyn les montre à la suite [Darren Mostyn 0:19](https://youtu.be/e4sCVGFoHlM?t=19). Ils sont tous en version gratuite.

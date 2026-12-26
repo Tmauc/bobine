@@ -27,6 +27,8 @@ Toute la chaîne ci-dessous se fait en version gratuite, *Dialogue Leveler* comp
 
 **Le mixeur n'apparaît pas ?** Affiche-le par le bouton *Mixer* de la barre du haut. [Manuel Resolve 21, p. 3818](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
+::map{page="fairlight" zones="toolbar,mixer,headers,timeline"}
+
 ## 1. Égaliser les niveaux des clips
 
 1. Sélectionne tous les clips de la piste voix.

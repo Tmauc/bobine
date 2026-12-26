@@ -9,5 +9,9 @@
   "check": "Pendant la lecture, les indicateurs de niveau bougent et tu entends le clip.",
   "next": "Les indicateurs bougent sans rien faire entendre. Choisis ta sortie dans *Preferences > System > Video and Audio I/O*, puis redémarre.",
   "chapter": "editing/24",
-  "pages": [22, 104]
+  "pages": [22, 104],
+  "map": {
+    "page": "edit",
+    "zones": ["tools", "headers"]
+  }
 }

@@ -20,6 +20,8 @@ Avant chaque clic, tu sauras dire ce qui va bouger dans ta timeline et ce qui re
 
 **Q** fait passer le clavier d'un viewer à l'autre. [Manuel Resolve 21, p. 880](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
+::map{page="edit" zones="pool,source,program,headers,timeline"}
+
 ## 1. Marquer en trois points
 
 Le montage à trois points (three-point editing) consiste à donner trois repères, Resolve calcule le quatrième. [Manuel Resolve 21, p. 990](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)

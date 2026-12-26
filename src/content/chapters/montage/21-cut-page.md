@@ -28,6 +28,8 @@ Tu n'as pas à choisir pour de bon. Les deux pages ouvrent la même timeline, av
 2. En haut du Media Pool, clique sur *Import Media Folder* et choisis ton dossier de rushs. Le dossier devient un chutier (bin), un classeur de clips.
 3. Si Resolve propose de changer la cadence d'images du projet, clique sur *Change*, à condition que tes rushs soient bien à la cadence voulue. [Manuel Resolve 21, p. 673](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
+::map{page="cut" zones="pages,import,pool"}
+
 **Rien n'apparaît ?** Double-clique sur le chutier. Le format peut aussi ne pas être lu : essaie un autre fichier du même dossier. Pour ranger et nommer avant d'importer, vois [organiser et dérusher](/montage/organiser-et-derusher).
 
 ## 2. Feuilleter avec la bande source
@@ -40,11 +42,15 @@ La *Source Tape* (bande source) colle bout à bout tous les clips du chutier ouv
 4. Au début du passage voulu, appuie sur **I** (point d'entrée).
 5. À la fin, appuie sur **O** (point de sortie). La plage choisie se dessine sur la bande.
 
+::map{page="cut" zones="modes,viewer"}
+
 **La bande montre un seul clip ?** Tu es en mode *Source Clip* : reclique sur l'icône de la bande. **Des plans inutiles l'encombrent ?** Déplace-les dans un autre chutier. [Manuel Resolve 21, p. 674](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## 3. Poser les plans
 
 Sous le Media Pool, une rangée de boutons pose la plage marquée. [Manuel Resolve 21, p. 716](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+::map{page="cut" zones="edits,upper,lower"}
 
 | Bouton | Où arrive le plan | Pour quoi |
 |---|---|---|

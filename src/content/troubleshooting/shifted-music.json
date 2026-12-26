@@ -9,5 +9,9 @@
   "check": "La dernière coupe calée sur un temps tombe encore dessus.",
   "next": "Tu veux tirer les images sans toucher à la musique, et un trou reste. Comble-le en allongeant le plan voisin.",
   "chapter": "editing/22",
-  "pages": [845, 1097]
+  "pages": [845, 1097],
+  "map": {
+    "page": "edit",
+    "zones": ["headers"]
+  }
 }

@@ -9,5 +9,9 @@
   "check": "Écoute sur un téléphone, posé sur la table. Tu comprends tout sans tendre l’oreille.",
   "next": "La musique est basse et gêne encore. Creuse ses médiums à l’égaliseur, là où se trouve la voix.",
   "chapter": "editing/11",
-  "pages": []
+  "pages": [],
+  "map": {
+    "page": "edit",
+    "zones": ["mixer"]
+  }
 }

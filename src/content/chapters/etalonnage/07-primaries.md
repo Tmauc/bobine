@@ -23,6 +23,8 @@ La **correction primaire** (*primary correction*) agit sur toute l'image. Tu vas
 
 Les quatre sont dans la version gratuite, palette HDR comprise [Manuel Resolve 21, p. 3215](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) : son nom ne veut pas dire que tu livres en HDR. Chloé utilise surtout les roues **Primaries** : leur plage d'action plus large lui paraît plus naturelle que les roues **Log**, qu'elle trouve trop segmentées [Chloé 51:42](https://youtu.be/ITwIkrQQC7c?t=3102).
 
+::map{page="palettes" zones="primaries,hdr,curves"}
+
 ![Zone d’action des roues : large, resserrée, ou découpée en six](diagram:zones-primaires-log-hdr)
 
 ## Exposition et contraste

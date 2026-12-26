@@ -43,6 +43,8 @@ Clique sur **New Project**, en bas de la fenêtre. Écris `premiere-video`, puis
 
 Clique sur **Cut**, dans la rangée du bas. C'est la page la plus simple pour assembler vite. [Manuel Resolve 21, p. 655](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
+::map{page="cut" zones="pages,import,pool,viewer,lower"}
+
 - **Tu dois voir** : une zone vide à gauche (le *Media Pool*, la réserve de clips), un écran, et la timeline en bas.
 - **Si ça ne marche pas** : si la réserve n'est pas là, clique sur *Media Pool*, tout en haut à gauche.
 
@@ -58,6 +60,8 @@ Clique sur **Import Media**, en haut du Media Pool, et sélectionne tes trois vi
 ## 6. Pose les clips bout à bout
 
 Sélectionne le premier clip, puis clique sur le bouton *Append*, sous le Media Pool. Fais pareil avec les deux autres. [Manuel Resolve 21, p. 716 à 721](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+
+::map{page="cut" zones="edits"}
 
 - **Tu dois voir** : trois blocs qui se suivent dans la timeline. Appuie sur **Espace** : la vidéo se lit.
 - **Si ça ne marche pas** : passe la souris sur les boutons sans cliquer, leur nom s'affiche. En cas d'erreur, Cmd + Z sur Mac ou Ctrl + Z sous Windows annule.

@@ -32,6 +32,8 @@ Un **nœud** (node) est une boîte qui fait une seule chose : lire une image, é
 2. Clique sur la page **Fusion**. [Manuel Resolve 21, p. 1320](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Tu vois *MediaIn1* relié à *MediaOut1*, les viewers en haut, l'Inspecteur à droite.
 3. Clique sur *MediaOut1*, puis appuie sur **2** : il s'affiche dans le viewer de droite. [Manuel Resolve 21, p. 1500](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
+::map{page="fusion" zones="effects,right,inspector,nodes"}
+
 **L'image paraît plate et grise ?** Ton plan est en log. Fusion passe avant l'étalonnage, c'est normal. [Manuel Resolve 21, p. 1373](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime applique une LUT dans le viewer pour s'y repérer, sans toucher au rendu. [Pile et Face 55:46](https://youtu.be/4EkjNoUMG6k?t=3346)
 
 ## 2. Poser un titre

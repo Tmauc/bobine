@@ -55,6 +55,8 @@ Il te faut Resolve 20.2.2 ou plus récent. La méthode est celle de Chloé et de
 5. Ouvre **`Advanced Settings`** (`Color Space Tag` et `Gamma Tag` valent `Same as project` par défaut [Manuel Resolve 21, p. 251](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)) : `Pixel aspect ratio: Square`, `Data Levels: Auto`, `Color Space Tag: Rec.709`, `Gamma Tag: Rec.709` (ou `Same as project` si le projet est déjà sur `Rec.709 (Scene)`). [Chloé 41:33](https://youtu.be/oANK-EZ4FaM?t=2493) [Chloé 5:41](https://youtu.be/rLr4rhBvkrw?t=341)
 6. Clique sur **Add to Render Queue**, puis **Render All**.
 
+::map{page="deliver" zones="settings,add,queue,start"}
+
 **Tu dois rester en `Gamma 2.4` ?** Chloé compense avec un nœud `COMP` au niveau `Timeline` : roue **Gamma** à **`-0.06`**, puis export avec l'étiquette `Rec.709` ou `Rec.709-A`. [Chloé 7:43](https://youtu.be/rLr4rhBvkrw?t=463) [Chloé 8:34](https://youtu.be/rLr4rhBvkrw?t=514) C'est un essai sur son plan : règle la valeur sur le tien. Désactive `COMP` quand tu compares dans Resolve. [Chloé 8:16](https://youtu.be/rLr4rhBvkrw?t=496)
 
 ## Contrôler avant d'envoyer

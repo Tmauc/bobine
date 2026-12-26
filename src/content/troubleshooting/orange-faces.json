@@ -9,5 +9,9 @@
   "check": "Sur le vecteurscope, le nuage de la joue reste sur la ligne de peau et se rapproche du centre.",
   "next": "Les murs sont orange aussi : c’est la balance des blancs. Baisse *Temp* sur toute l’image.",
   "chapter": "grading/9",
-  "pages": [3157]
+  "pages": [3157],
+  "map": {
+    "page": "palettes",
+    "zones": ["slice"]
+  }
 }

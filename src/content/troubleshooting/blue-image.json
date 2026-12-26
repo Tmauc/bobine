@@ -9,5 +9,9 @@
   "check": "Un mur ou un tee-shirt blanc n’a plus de couleur.",
   "next": "Une moitié est bleue, l’autre jaune : deux lumières se mélangent. Corrige une zone avec une [fenêtre](/etalonnage/les-corrections-locales).",
   "chapter": "grading/7",
-  "pages": [3181]
+  "pages": [3181],
+  "map": {
+    "page": "color",
+    "zones": ["primaries"]
+  }
 }

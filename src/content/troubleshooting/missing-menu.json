@@ -9,5 +9,9 @@
   "check": "Les noms de menus correspondent à ceux du tutoriel.",
   "next": "La fonction est réservée à Studio, ou arrivée dans une version plus récente. Cherche-la dans [Gratuit ou Studio](/gratuit-ou-studio).",
   "chapter": "editing/21",
-  "pages": [20, 113]
+  "pages": [20, 113],
+  "map": {
+    "page": "edit",
+    "zones": ["pages"]
+  }
 }

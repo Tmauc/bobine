@@ -1,16 +1,10 @@
-import { env } from "cloudflare:workers";
 import type { APIRoute } from "astro";
 import { retryAfter } from "../../lib/agents/mcp/limit";
 import { handleMcp } from "../../lib/agents/mcp/server";
 import { failure, RpcError } from "../../lib/agents/mcp/rpc";
 import { readServerEnv } from "../../lib/server/env";
+import { readPublished } from "../../lib/server/published";
 export const prerender = false;
-
-interface Assets {
-  fetch: (url: URL) => Promise<Response>;
-}
-
-const bindings: Record<string, unknown> = env;
 
 export const POST: APIRoute = async ({ request, url }) => {
   // DNS rebinding guard required by the MCP transport. Agents send no Origin at all.
@@ -25,14 +19,7 @@ export const POST: APIRoute = async ({ request, url }) => {
     return response;
   }
 
-  return handleMcp(request, async (path) => {
-    const target = new URL(path, url);
-    // The dev server has no built assets: it renders the same files on demand.
-    const response = await (import.meta.env.DEV
-      ? fetch(target)
-      : (bindings.ASSETS as Assets).fetch(target));
-    return response.ok ? response.text() : null;
-  });
+  return handleMcp(request, (path) => readPublished(path, url));
 };
 
 export const ALL: APIRoute = () => new Response(null, { status: 405, headers: { Allow: "POST" } });

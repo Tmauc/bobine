@@ -54,10 +54,13 @@ export function checkSlidingRateLimit(input: {
     }
 
     const bounds = yield* driver.query(
-      `SELECT MIN(hit_at) AS oldest, MAX(hit_at) AS latest
-       FROM rate_limit_hits
-       WHERE bucket = ? AND ip_hash = ? AND hit_at >= ?`,
-      [input.bucket, input.ipHash, windowStart],
+      // Two index lookups: MIN and MAX in one query would read every hit of the window.
+      `SELECT
+         (SELECT MIN(hit_at) FROM rate_limit_hits
+          WHERE bucket = ? AND ip_hash = ? AND hit_at >= ?) AS oldest,
+         (SELECT MAX(hit_at) FROM rate_limit_hits
+          WHERE bucket = ? AND ip_hash = ? AND hit_at >= ?) AS latest`,
+      [input.bucket, input.ipHash, windowStart, input.bucket, input.ipHash, windowStart],
     );
     const oldest = Number(bounds[0]?.oldest ?? now);
     const latest = Number(bounds[0]?.latest ?? 0);

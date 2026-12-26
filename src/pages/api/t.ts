@@ -1,6 +1,6 @@
 import type { APIRoute } from "astro";
 import { Effect, Schema } from "effect";
-import { publicPaths } from "../../lib/content/paths";
+import { SITE_CONFIG } from "../../config/site";
 import { recordPageView } from "../../lib/db/analyticsRepo";
 import { checkSlidingRateLimit } from "../../lib/db/rateLimitRepo";
 import { runDb } from "../../lib/db/runtime";
@@ -10,6 +10,7 @@ import {
   readJsonWithLimit,
 } from "../../lib/security/requestGuard";
 import { readServerEnv } from "../../lib/server/env";
+import { readPublished } from "../../lib/server/published";
 
 const BeaconSchema = Schema.Struct({
   path: Schema.String.check(Schema.isMinLength(1), Schema.isMaxLength(240)),
@@ -17,6 +18,21 @@ const BeaconSchema = Schema.Struct({
   referrer: Schema.optional(Schema.String.check(Schema.isMaxLength(240))),
   deviceType: Schema.Literals(["mobile", "tablet", "desktop"]),
 });
+
+let known: Set<string> | undefined;
+
+/** Reads the site map once per instance: loading the content itself costs over 10 ms of CPU. */
+async function isPublicPath(path: string, base: URL): Promise<boolean> {
+  if (!known) {
+    const sitemap = (await readPublished("/sitemap.xml", base)) ?? "";
+    const pages = Array.from(sitemap.matchAll(/<loc>(.*?)<\/loc>/g), ([, page = ""]) =>
+      page.slice(SITE_CONFIG.defaultSiteUrl.length),
+    );
+    if (!pages.length) return false;
+    known = new Set(pages);
+  }
+  return known.has(path);
+}
 
 function extractHost(rawUrl: string | undefined): string {
   if (!rawUrl) return "";
@@ -27,7 +43,7 @@ function extractHost(rawUrl: string | undefined): string {
   }
 }
 
-export const POST: APIRoute = async ({ request, clientAddress }) => {
+export const POST: APIRoute = async ({ request, url, clientAddress }) => {
   const optedOut = ["sec-gpc", "dnt"].some((name) => request.headers.get(name) === "1");
   if (optedOut) return new Response(null, { status: 204 });
   let raw: unknown;
@@ -42,7 +58,7 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
   if (decoded._tag === "Failure") return new Response(null, { status: 204 });
 
   const body = decoded.success;
-  if (body.locale !== "fr" || !(await publicPaths()).has(body.path))
+  if (body.locale !== "fr" || !(await isPublicPath(body.path, url)))
     return new Response(null, { status: 204 });
 
   const env = readServerEnv();
@@ -65,8 +81,9 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
         const rl = yield* checkSlidingRateLimit({
           bucket: "analytics",
           ipHash,
-          windowMs: 60_000,
-          maxHits: 60,
+          // A view writes about 14 rows: one address must not use up the 100,000 of the day.
+          windowMs: 3_600_000,
+          maxHits: 120,
         });
         if (!rl.allowed) return;
         yield* recordPageView({

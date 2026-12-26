@@ -3,6 +3,7 @@ import { typeset } from "../../src/lib/content/typeset";
 import { axisFor } from "../../src/lib/dom/stretch";
 import { LOOK_PRESETS } from "../../src/lib/grade";
 import { inside, toLook, toWheel } from "../../src/lib/lab/wheel";
+import { arrangeWall } from "../../src/lib/effects/order";
 import { composeLook } from "../../src/lib/look/state";
 import { search, type SearchEntry } from "../../src/lib/search/match";
 
@@ -58,5 +59,27 @@ describe("site search", () => {
     expect(search(entries, "fondu")).toEqual(entries);
     expect(search(entries, "fondu rouge")).toEqual([]);
     expect(search(entries, "  ")).toEqual([]);
+  });
+});
+
+describe("effect wall", () => {
+  it("puts useful effects first and lets types take turns", () => {
+    const effect = (name: string, type: string, mustHave: number) => ({
+      slug: name,
+      name,
+      type,
+      mustHave,
+    });
+    const wall = arrangeWall(
+      [
+        effect("a", "son", 3),
+        effect("b", "son", 3),
+        effect("c", "son", 3),
+        effect("d", "texte", 3),
+        effect("e", "texte", 1),
+      ],
+      (slug) => slug === "c",
+    );
+    expect(wall.map(({ name }) => name)).toEqual(["c", "d", "a", "b", "e"]);
   });
 });

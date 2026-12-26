@@ -108,6 +108,15 @@
 .effect-clips {
   padding: 0 var(--gut) var(--sp-9);
 }
+.effect-clips details {
+  margin-top: var(--sp-6);
+}
+.effect-clips summary {
+  list-style: none;
+}
+.effect-clips [open] summary {
+  margin-bottom: var(--sp-5);
+}
 .effect-clips h2,
 .effect-related h2 {
   margin-bottom: var(--sp-5);

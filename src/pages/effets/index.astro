@@ -3,17 +3,14 @@ import { getCollection } from "astro:content";
 import EffectTile from "../../components/effects/EffectTile.astro";
 import Filters from "../../components/effects/Filters.astro";
 import PageBand from "../../components/site/PageBand.astro";
-import { hasPicture } from "../../data/effect-stills";
+import { effectStills } from "../../data/effect-stills";
 import Layout from "../../layouts/Layout.astro";
+import { arrangeWall } from "../../lib/effects/order";
 export const prerender = true;
-const effects = (await getCollection("effects"))
-  .map(({ data }) => data)
-  .sort(
-    (a, b) =>
-      b.mustHave - a.mustHave ||
-      Number(hasPicture(b)) - Number(hasPicture(a)) ||
-      a.name.localeCompare(b.name, "fr"),
-  );
+const effects = arrangeWall(
+  (await getCollection("effects")).map(({ data }) => data),
+  (slug) => slug in effectStills,
+);
 const types = Array.from(new Set(effects.map(({ type }) => type))).sort((a, b) =>
   a.localeCompare(b, "fr"),
 );

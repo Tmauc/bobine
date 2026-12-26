@@ -6,7 +6,7 @@
 /* Track header on the left, clips on the right, like the edit page. */
 .guide-track {
   display: grid;
-  grid-template-columns: 13rem minmax(0, 1fr);
+  grid-template-columns: 15.5rem minmax(0, 1fr);
 }
 .guide-track-head {
   padding: 0 var(--sp-4) 0 var(--gut);
@@ -17,6 +17,7 @@
   line-height: 1.1;
 }
 .guide-track-head p {
+  white-space: nowrap;
   margin-top: var(--sp-2);
   color: var(--muted);
 }

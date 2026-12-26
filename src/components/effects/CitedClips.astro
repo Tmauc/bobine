@@ -10,24 +10,41 @@ interface Props {
 }
 const { title, clips } = Astro.props;
 const lookup = await getSources();
+/** Enough to judge the effect. The rest stays one click away. */
+const SHOWN = 6;
+const groups = [clips.slice(0, SHOWN), clips.slice(SHOWN)];
 ---
 
 {clips.length > 0 && (
   <section class="effect-clips">
     <h2>{title}</h2>
     <PlayerNote />
-    <ul class="sources">
-      {clips.map((clip) => (
-        <li>
-          {clip.observed && (
-            <p>
-              {clip.confident === false && "À confirmer. "}
-              {typeset(clip.observed)}
-            </p>
-          )}
-          <SourceLink {...lookup(clip.url)} start={clip.start} end={clip.end} />
-        </li>
-      ))}
-    </ul>
+    {groups.map((group, index) => {
+      if (group.length === 0) return null;
+      const list = (
+        <ul class="sources">
+          {group.map((clip) => (
+            <li>
+              {clip.observed && (
+                <p>
+                  {clip.confident === false && "À confirmer. "}
+                  {typeset(clip.observed)}
+                </p>
+              )}
+              <SourceLink {...lookup(clip.url)} start={clip.start} end={clip.end} />
+            </li>
+          ))}
+        </ul>
+      );
+      if (index === 0) return list;
+      return (
+        <details>
+          <summary class="btn">
+            {group.length > 1 ? `Voir les ${group.length} autres` : "Voir un autre exemple"}
+          </summary>
+          {list}
+        </details>
+      );
+    })}
   </section>
 )}

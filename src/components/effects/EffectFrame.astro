@@ -22,7 +22,7 @@ const longest = Math.max(...effect.name.split(/[\s-]/).map((word) => word.length
     <Still id={id} sizes={sizes} />
   ))}
   {effect.demo && <canvas data-demo={effect.demo} data-player={player ? "" : undefined} />}
-  {shots.length === 0 && (
+  {shots.length === 0 && !player && (
     <span class="effect-word" aria-hidden="true">
       {effect.name}
     </span>

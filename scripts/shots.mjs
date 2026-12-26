@@ -1,4 +1,4 @@
-// Screenshots of every template at three sizes: node scripts/shots.mjs '[["name","/path","top|full|<scroll px>"]]' [sizes]
+// Screenshots of every template at three sizes: node scripts/shots.mjs '[["name","/path","top|full|<scroll px>","selector to click"]]' [sizes]
 import { spawn } from "node:child_process";
 import { mkdirSync } from "node:fs";
 import { chromium } from "@playwright/test";
@@ -33,7 +33,7 @@ for (const size of sizes) {
   const [width, height] = SIZES[size];
   const context = await browser.newContext({ viewport: { width, height }, hasTouch: size === "m" });
   await Promise.all(
-    shots.map(async ([name, path, mode = "top"]) => {
+    shots.map(async ([name, path, mode = "top", click]) => {
       const page = await context.newPage();
       page.on("pageerror", (error) => console.log(`${name}-${size} ERROR ${error.message}`));
       page.on("console", (message) => {
@@ -49,6 +49,7 @@ for (const size of sizes) {
           scrollTo(0, 0);
         });
       else if (mode !== "top") await page.evaluate((y) => scrollTo(0, y), Number(mode));
+      if (click) await page.click(click);
       await page.waitForTimeout(2500);
       const wide = await page.evaluate(() =>
         document.documentElement.scrollWidth <= innerWidth + 1

@@ -50,6 +50,9 @@ function player(mount: Mount, canvas: HTMLCanvasElement, id: string): void {
     },
     onError: (error) => {
       drop(canvas, error);
+      if (root?.querySelector(".still")) return;
+      root?.closest(".effect-head")?.classList.add("effect-head-plain");
+      root?.remove();
     },
   });
   range?.addEventListener("input", () => {

@@ -132,9 +132,11 @@
 .lab-plates :checked + .still {
   box-shadow: inset 0 0 0 var(--playhead) var(--section);
 }
-.lab-plates :checked + .still picture {
+.lab-plates :checked + .still :is(picture, canvas) {
   position: absolute;
   inset: var(--playhead);
+  width: calc(100% - 2 * var(--playhead));
+  height: calc(100% - 2 * var(--playhead));
 }
 .lab-plates :focus-visible + .still {
   outline: 3px solid var(--ink);

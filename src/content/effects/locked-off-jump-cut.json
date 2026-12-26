@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@meenmeen_0/video/7576251058603707666",
       "start": 11.2,
       "end": 14.8,
-      "observed": "Coupe franche entre deux plans au cadrage strictement identique (8,5 à 11,2 s puis 11,2 à 14,8 s) : le décor ne bouge pas mais la posture du sujet et l'objet changent d'un coup.",
+      "observed": "Le décor ne bouge pas, mais la personne a changé de position d'un coup.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
       "start": 3.5,
       "end": 5.1,
-      "observed": "Même cadrage fixe au bureau, mais trois coupes successives font passer instantanément le sujet d'un t-shirt blanc à un sweat beige puis au téléphone.",
+      "observed": "Trois coupes au bureau : tee-shirt, sweat, puis téléphone.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
       "start": 5.75,
       "end": 6.2,
-      "observed": "Deux plans consécutifs (~0,2 s chacun) conservent exactement le même balcon, rideau noir à gauche et horizon au coucher du soleil, seul le débardeur du sujet change.",
+      "observed": "Le balcon et le rideau ne changent pas, seul le débardeur change.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@dangleberrries/video/7447149671790677256",
       "start": 3,
       "end": 3.8,
-      "observed": "Un même manège cadré de façon quasi identique passe brusquement d'un ciel bleu crépusculaire à une nuit noire illuminée en coupe franche vers 3,5 s.",
+      "observed": "Le même manège passe du crépuscule à la nuit.",
       "confident": true
     }
   ],

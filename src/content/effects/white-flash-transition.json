@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@rob.focht/video/7441110599502794015",
       "start": 1,
       "end": 1.2,
-      "observed": "Une brève image quasi blanche surexposée coupe la rafale d'enseignes pour atterrir brutalement sur un plan fixe à 1,1 s.",
+      "observed": "Un éclair blanc arrête la rafale d'enseignes sur un plan fixe.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
       "start": 4.2,
       "end": 4.5,
-      "observed": "L'image s'efface brutalement en un flash blanc bleuté très lumineux pendant 1 à 2 images (répété aussi à 9,2 s) pour masquer la coupe.",
+      "observed": "Une ou deux images blanches cachent la coupe.",
       "confident": true
     }
   ],

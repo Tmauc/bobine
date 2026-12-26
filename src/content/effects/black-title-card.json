@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
       "start": 2.5,
       "end": 31,
-      "observed": "Cartes noires minimalistes d'environ 0,5 à 0,8 seconde avant chaque groupe de plans, affichant un nom japonais au-dessus de son équivalent romaji en cut sec.",
+      "observed": "Un carton noir d'une demi-seconde annonce chaque lieu, en japonais puis en lettres latines.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
       "start": 13.8,
       "end": 14.2,
-      "observed": "Écran noir pur surgissant 0,4 seconde juste avant le refrain avec deux lignes de texte blanc centrées, en coupe sèche à l'entrée comme à la sortie.",
+      "observed": "Deux lignes blanches sur noir, juste avant le refrain.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@massimorosati_/video/7455360727302294806",
       "start": 11,
       "end": 14.5,
-      "observed": "Chiffre « 2025 » centré et immobile en orange ambré sur fond noir pur, sans aucun autre élément graphique, pendant que le réveil continue de sonner.",
+      "observed": "« 2025 » en orange sur noir, pendant que le réveil sonne encore.",
       "confident": true
     }
   ],

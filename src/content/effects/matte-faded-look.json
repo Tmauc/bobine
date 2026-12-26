@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@_______mikii/video/7429984094580133127",
       "start": 0,
       "end": 14.5,
-      "observed": "Contraste doux aux noirs légèrement délavés (cheveux et ombres gris-olive), hautes lumières crème-chaud et tons chair adoucis, homogènes sur toute la vidéo.",
+      "observed": "Regarde les cheveux : le noir est devenu gris olive.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
       "start": 0,
       "end": 14.5,
-      "observed": "L'ensemble des plans partage des hautes lumières chaudes jaune-vert, des noirs légèrement délavés et des bleus tirant vers le cyan désaturé.",
+      "observed": "Les lumières sont jaune-vert, les bleus presque passés.",
       "confident": true
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
       "start": 0,
       "end": 30,
-      "observed": "Contraste modéré, noirs légèrement relevés, teintes chaudes/légèrement verdâtres et tons orangés soutenus rappelant la pellicule.",
+      "observed": "Le contraste est faible et les orange restent forts.",
       "confident": true
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
       "start": 0,
       "end": 34.4,
-      "observed": "Palette uniforme : ombres profondes teintées vert olive, hautes lumières jaune-ambre chaudes, saturation modérée et noirs légèrement relevés en intérieur comme en extérieur nocturne.",
+      "observed": "Les noirs virent au vert olive, dedans comme dehors.",
       "confident": true
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://www.tiktok.com/@fundaysfilms/video/7423060477036547334",
       "start": 0,
       "end": 16.2,
-      "observed": "Teinte chaude dorée et ambrée sur l'ensemble du film, ombres mates légèrement relevées et hautes lumières orangées prononcées.",
+      "observed": "Tout est doré, et les ombres ne sont jamais vraiment noires.",
       "confident": true
     },
     {
@@ -65,7 +65,7 @@
       "url": "https://www.tiktok.com/@julescathalapro/video/7435315023209057568",
       "start": 0,
       "end": 18.4,
-      "observed": "Rendu clair et adouci aux tons pastel, ombres légèrement relevées, verts naturels et contrastes modérés sur toute la séquence.",
+      "observed": "Des tons pastel et des ombres claires sur toute la vidéo.",
       "confident": true
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
       "start": 0,
       "end": 13.4,
-      "observed": "Teintes globales jaune-ocre chaudes associées à des bleus-verts décalés et des noirs légèrement relevés (aspect mat et délavé) donnant un rendu nostalgique homogène sur tous les plans.",
+      "observed": "Le jaune ocre domine, les bleus tirent vers le vert.",
       "confident": true
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
       "start": 0,
       "end": 17.5,
-      "observed": "Image au contraste adouci avec des noirs laiteux très relevés, saturation réduite et dominante jaune pâle verdâtre marquée dans les ciels et hautes lumières.",
+      "observed": "Les noirs sont laiteux et le ciel jaune pâle.",
       "confident": true
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
       "start": 0,
       "end": 34.4,
-      "observed": "Noirs légèrement relevés, contraste adouci, ciels tirés vers le bleu-cyan désaturé et tons clairs crème-beige donnant un aspect homogène et nostalgique.",
+      "observed": "Les blancs sont crème et les ciels bleu délavé.",
       "confident": true
     }
   ],

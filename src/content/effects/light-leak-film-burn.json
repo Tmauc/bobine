@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
       "start": 2.8,
       "end": 3.8,
-      "observed": "Un voile lumineux jaune-orangé envahit tout le cadre (pic vers 3,25 s) en masquant le titre d'intro pour découvrir le premier mois.",
+      "observed": "Un voile jaune cache le titre et découvre le premier mois.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@tyron.shi/video/7424298540895178015",
       "start": 1.7,
       "end": 15,
-      "observed": "Flashs colorés (vert à 1,7 s, cyan/orange à 5,6 s, orange à perforations à 9,3 s et 14,8 s, or/bleu à 12,7 s) masquant les coupes.",
+      "observed": "Chaque coupe a sa couleur : vert, cyan, orange, puis or.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
       "start": 29.6,
       "end": 30.6,
-      "observed": "Après un zoom avant sur le drapeau japonais, un flash orangé vif avec légère stries horizontales (29,8 à 30,4 s) brûle l'image et débouche sur le selfie au café.",
+      "observed": "Un éclat orange part du drapeau et arrive au café.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
       "start": 0.7,
       "end": 1,
-      "observed": "Un flash lumineux rayé et surexposé aux teintes cyan-vert, avec perforations de film visibles sur les deux bords, relie le noir au plan d'avion en 0,3 s.",
+      "observed": "Les perforations d'une pellicule passent avec le flash.",
       "confident": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
       "start": 13.1,
       "end": 13.5,
-      "observed": "Un voile lumineux bleu-beige balaie l'image finale jusqu'au blanc pur avec perforations de film visibles des deux côtés, faisant écho à la transition d'ouverture.",
+      "observed": "Le dernier plan part au blanc, avec les perforations vues au début.",
       "confident": true
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
       "start": 14.7,
       "end": 15.7,
-      "observed": "Un flash blanc plein écran coupe net la scène (14,75 s), suivi d'un voile rose-magenta diffus (15,3 s), un flash ambré apparaît aussi à 17,5 s.",
+      "observed": "Un flash blanc coupe la scène, un voile rose lui succède.",
       "confident": true
     },
     {
@@ -72,7 +72,7 @@
       "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
       "start": 7,
       "end": 7.3,
-      "observed": "Un éclair jaune-orangé surexpose brutalement l'image au changement de plan avant de revenir à l'exposition normale, un autre voile lumineux vertical coupe le cadre vers 11,8 secondes.",
+      "observed": "L'image devient trop claire un instant au changement de plan.",
       "confident": true
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
       "start": 0,
       "end": 0.25,
-      "observed": "Traînée lumineuse dorée texturée recouvrant brièvement l'image à l'ouverture (0,0 à 0,25 s) et à la toute fin (9,9 à 10,3 s) pour fermer en boucle.",
+      "observed": "La même traînée dorée ouvre et ferme le film.",
       "confident": true
     }
   ],

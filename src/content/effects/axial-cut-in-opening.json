@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
       "start": 0,
       "end": 2.2,
-      "observed": "Plan large symétrique fixe sur un sujet de dos (0.0-1.5 s), suivi d'une coupe franche beaucoup plus serrée exactement dans le même axe vertical (1.5-2.2 s).",
+      "observed": "Une personne de dos en plan large, puis la même beaucoup plus près, sans changer d'axe.",
       "confident": true
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
       "start": 0,
       "end": 1.8,
-      "observed": "Plan large bref (0,5 s) puis coupe franche sur un très gros plan d'œil fermé qui s'ouvre dès l'entrée de la voix off.",
+      "observed": "Une demi-seconde de plan large, puis un œil fermé qui s'ouvre avec la voix.",
       "confident": true
     }
   ],

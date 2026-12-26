@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@cinematicmemories/video/7421550360755571998",
       "start": 0,
       "end": 6,
-      "observed": "L'écran vertical 9:16 est divisé en trois bandes horizontales empilées bord à bord, diffusant simultanément trois plans urbains nocturnes de mouvement différent sur toute la durée.",
+      "observed": "Trois scènes de nuit jouent l'une au-dessus de l'autre.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
       "start": 28,
       "end": 32,
-      "observed": "Trois bandes vidéo horizontales empilées remplissent tout le format vertical 9:16, d'abord sous un grand titre blanc « REAL », puis avec un second trio de plans synchrones.",
+      "observed": "Trois bandes sous un grand titre, puis trois autres.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@kirtcollin/video/7457314575596260615",
       "start": 0,
       "end": 11,
-      "observed": "L'image verticale 9:16 est découpée en 10 bandes horizontales empilées bord à bord, jouant simultanément 10 vidéos distinctes.",
+      "observed": "Dix bandes, dix vidéos, un seul écran.",
       "confident": true
     }
   ],

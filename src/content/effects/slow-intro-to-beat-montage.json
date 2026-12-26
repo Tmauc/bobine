@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
       "start": 7.4,
       "end": 21.7,
-      "observed": "Après un plan d'ouverture fixe de plus de sept secondes, la vidéo enchaîne une dizaine de plans courts (0,7 à 1,8 s) calés sur le tempo.",
+      "observed": "Plus de sept secondes sans coupe, puis une dizaine de plans sur le tempo.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@julescathalapro/video/7435315023209057568",
       "start": 0,
       "end": 18.4,
-      "observed": "Un plan d'ouverture lent de quatre secondes précède dix plans fixes très courts d'une à deux secondes chacun.",
+      "observed": "Quatre secondes lentes, puis dix plans courts.",
       "confident": true
     }
   ],

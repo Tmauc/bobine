@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@meenmeen_0/video/7576251058603707666",
       "start": 0,
       "end": 1,
-      "observed": "Dès la première image, le sujet est déjà en l'air en train de sauter dans le cadre avant de se figer complètement au bout d'une seconde.",
+      "observed": "À la première image, la personne est déjà en l'air. Elle se fige une seconde plus tard.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
       "start": 0,
       "end": 1.8,
-      "observed": "La vidéo démarre directement sur un mouvement clair (bascule en arrière bras écartés) filmé en plan large fixe sans texte ni introduction.",
+      "observed": "Le film commence sur une bascule en arrière, sans titre ni mise en place.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@mmpluie/video/7572662554644860181",
       "start": 0,
       "end": 2,
-      "observed": "La vidéo démarre directement en mouvement sur le sujet de dos, sans fondu ni texte, le premier plan masquant encore totalement l'arrière-plan.",
+      "observed": "On suit quelqu'un de dos dès la première image, sans fondu ni texte.",
       "confident": true
     }
   ],

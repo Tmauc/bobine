@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
       "start": 1.1,
       "end": 2.1,
-      "observed": "Rotation rapide autour du centre avec fort flou directionnel reliant le plan large en plongée verticale au plan plus serré retourné.",
+      "observed": "L'image tourne sur son centre et arrive sur un plan plus serré.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
       "start": 7,
       "end": 7.6,
-      "observed": "Le plan sortant pivote fortement avec flou directionnel, puis le plan entrant arrive incliné dans l'axe inverse et se redresse brutalement.",
+      "observed": "Un plan part en tournant, le suivant arrive penché puis se redresse.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
       "start": 0,
       "end": 34.5,
-      "observed": "Aucune musique : seuls les sons réels enregistrés (circulation, voix, trains, métro) accompagnent chaque plan et changent nettement à chaque coupe de 5 s.",
+      "observed": "Toutes les cinq secondes, l'image et le bruit du lieu changent ensemble.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
       "start": 0,
       "end": 30,
-      "observed": "Chaque nouveau plan apporte instantanément sa propre texture sonore (rail, pas, tintement, corne/chant, foule, annonce vocale, cloches) sans musique.",
+      "observed": "Un rail, des pas, une foule, des cloches : chaque plan a son son.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
       "start": 0,
       "end": 9.1,
-      "observed": "La moitié supérieure affiche la vidéo montée, la moitié inférieure montre la timeline DaVinci Resolve synchronisée avec tête de lecture mobile, pistes V1-V3 et A1-A9.",
+      "observed": "Suis la tête de lecture en bas : chaque coupe se voit en haut au même moment.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
       "start": 0,
       "end": 10.3,
-      "observed": "Écran vertical divisé en deux : vidéo montée en haut, enregistrement synchronisé de la timeline multipistes en bas.",
+      "observed": "Le film en haut, sa timeline en bas, en même temps.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
       "start": 0,
       "end": 37.5,
-      "observed": "Le format vertical affiche le film final en haut et la timeline DaVinci Resolve synchronisée en bas avec la tête de lecture qui défile en direct.",
+      "observed": "La timeline de Resolve défile sous le film terminé.",
       "confident": true
     }
   ],

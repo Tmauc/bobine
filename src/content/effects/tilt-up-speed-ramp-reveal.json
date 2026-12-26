@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
       "start": 0,
       "end": 1.3,
-      "observed": "La vidéo démarre caméra vers les pieds qui marchent sur un sol sombre, puis se redresse fluidement pour dévoiler une rue illuminée de néons sous un titre centré.",
+      "observed": "On part des pieds, la caméra se redresse et la rue de néons apparaît.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@alexcisse_/video/7421456108402773281",
       "start": 0,
       "end": 0.5,
-      "observed": "Ouverture directe sur un gros plan d'objectif reflété dans un miroir, flou puis recul rapide exposant la scène avant la coupe à 0,5 s.",
+      "observed": "Un objectif dans un miroir, puis un recul rapide montre la pièce.",
       "confident": true
     }
   ],

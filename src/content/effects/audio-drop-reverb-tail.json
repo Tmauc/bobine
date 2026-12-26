@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
       "start": 0,
       "end": 2.2,
-      "observed": "La séquence démarre sur une montée sonore nerveuse calée sur les coupes rapides puis bascule brusquement vers un piano calme exactement à l'entrée du plan large des chevaux à 2,0 s.",
+      "observed": "La montée nerveuse s'arrête à 2 s et un piano calme prend la place, sur le plan large des chevaux.",
       "confident": false
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
       "start": 60,
       "end": 69.5,
-      "observed": "La musique orchestrale/synthé enfle pendant l'accélération des plans, puis s'arrête net sur un impact grave et métallique à l'apparition du gros plan eyes-closed contre la porte bleue.",
+      "observed": "La musique enfle, un choc métallique tombe, puis plus rien sur le gros plan du visage.",
       "confident": true
     }
   ],

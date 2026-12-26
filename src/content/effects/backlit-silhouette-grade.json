@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@tonyolsenfilm/video/7440618577637526830",
       "start": 5,
       "end": 14.5,
-      "observed": "Sujet en silhouette noire pure devant une demi-lune orange très lumineuse avec un léger contour ambré autour des cheveux.",
+      "observed": "Quelqu'un en noir devant une demi-lune orange. Un fin contour reste visible dans les cheveux.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@mmpluie/video/7572662554644860181",
       "start": 0,
       "end": 7,
-      "observed": "Le sujet et le toit sont écrasés en noir pur, le premier plan reste froid et désaturé, tandis que le second plan et le ciel saturent en orange doré.",
+      "observed": "Le toit et la personne sont noirs, le ciel est orange doré derrière eux.",
       "confident": false
     }
   ],

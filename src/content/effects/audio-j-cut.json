@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
       "start": 12,
       "end": 15,
-      "observed": "Sur la timeline, le clip de crépitement (Fire crackle sur A3) démarre sous le plan précédent avant la coupe franche vers l'image du feu.",
+      "observed": "Sur la timeline, le crépitement commence sous le plan précédent, avant l'image du feu.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
       "start": 3.5,
       "end": 4.2,
-      "observed": "La piste musicale rythmée démarre environ 0,5 s avant la coupe visuelle (vers 3.5 s, juste après la dernière réplique) et explose exactement à l'entrée du plan suivant à 4.0 s.",
+      "observed": "La musique arrive une demi-seconde avant le nouveau plan, juste après la dernière réplique.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7416833248078105863",
       "start": 0,
       "end": 4.7,
-      "observed": "Whoosh et montée sonore sur l'ouverture rapide, cri d'oiseau calé sur le plan animalier, puis sonnerie de réveil démarrant sur l'extérieur avant de couper vers la chambre.",
+      "observed": "Le réveil sonne sur le plan extérieur, puis on découvre la chambre.",
       "confident": true
     }
   ],

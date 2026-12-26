@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
       "start": 5.3,
       "end": 8.7,
-      "observed": "Succession rapide de trois plans teintés bleu avec bruit de clic synchronisé, impact grave puis silence noir d'environ une seconde avant la reprise musicale.",
+      "observed": "Trois plans bleus, un choc grave, puis une seconde de noir et de silence.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
       "start": 0,
       "end": 4.5,
-      "observed": "Impact grave et nappe montante sous le titre, coupure sèche vers un écran noir de 0,4 s, deux flashs rapides, puis démarrage de la musique douce.",
+      "observed": "Le choc coupe le titre, le noir dure un instant, et la musique revient en douceur.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
       "start": 2,
       "end": 3.5,
-      "observed": "Arpège calme de guitare pendant le décompte, coup de cloche grave et résonnant au cut vers le noir, puis départ de la chanson complète.",
+      "observed": "Le décompte finit sur un coup de cloche, dans le noir.",
       "confident": true
     }
   ],

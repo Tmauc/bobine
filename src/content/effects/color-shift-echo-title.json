@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
       "start": 0.17,
       "end": 6.2,
-      "observed": "Titre centré s'assemblant rapidement : grand mot principal passant du blanc au rouge, sous-titre blanc dédoublé puis stabilisé, dates rouges.",
+      "observed": "Le mot principal passe du blanc au rouge, pendant que le sous-titre se dédouble puis se fixe.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7436818179562704160",
       "start": 0.2,
       "end": 5,
-      "observed": "Le titre principal apparaît en cut en blanc, suivi mot par mot du sous-titre, d'un bref écho vertical avec flash rouge, puis le titre bascule brutalement au rouge vif.",
+      "observed": "Un écho vertical, un flash rouge, puis le titre reste rouge.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
       "start": 0.25,
       "end": 1,
-      "observed": "Le sous-titre se révèle en deux mots, se duplique brièvement vers le bas (0,6 s), s'écarte à gauche en rouge et à droite en blanc (0,75 s), puis revient net centré (0,87 s).",
+      "observed": "Le sous-titre se dédouble vers le bas, s'écarte des deux côtés, puis revient net.",
       "confident": true
     }
   ],

@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
       "start": 0,
       "end": 24.5,
-      "observed": "Palette homogène sur tout le montage : noirs denses et neutres, hautes lumières légèrement chaudes, rouges et ocres riches et naturels.",
+      "observed": "Les noirs sont neutres, seules les lumières sont chaudes.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@matthias.dangl/video/7437574395972914465",
       "start": 0,
       "end": 17.8,
-      "observed": "Palette homogène à tons chauds dorés dans les hautes lumières, verts et bleus soutenus, noirs marqués sur tous les plans.",
+      "observed": "Les lumières sont dorées, les verts et les bleus restent forts.",
       "confident": true
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
       "start": 0,
       "end": 37.5,
-      "observed": "L'image associe des ombres profondes légèrement désaturées à des sources chaudes dorées qui détachent le sujet sur le fond sombre.",
+      "observed": "Une source chaude détache la personne d'un fond très sombre.",
       "confident": false
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
       "start": 0,
       "end": 17.5,
-      "observed": "Les ciels et hautes lumières affichent une teinte ambre-orangée prononcée avec rouges et verts intenses, contrastant avec des ombres plus profondes légèrement verdâtres dans le train.",
+      "observed": "Le ciel est ambré, et les ombres du train un peu vertes.",
       "confident": true
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
       "start": 0,
       "end": 27.5,
-      "observed": "Sur tous les plans, les tons moyens et hautes lumières virent au jaune-olive, les noirs sont profonds et légèrement teintés, tandis que les rouges restent saturés.",
+      "observed": "Les tons moyens tirent vers le jaune olive, les rouges restent vifs.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
       "start": 9,
       "end": 9.8,
-      "observed": "Une silhouette sombre et floue traverse l'image de part en part devant un premier kiosque rouge et découvre, juste derrière son passage, un second kiosque lumineux avec un autre vendeur.",
+      "observed": "Un passant traverse le cadre : derrière lui, le kiosque n'est plus le même.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
       "start": 9.7,
       "end": 10.7,
-      "observed": "Un véhicule flou passe en travers du cadre avant de découvrir un nouveau plan d'étal, la coupe exacte reste dissimulée dans le flou de mouvement.",
+      "observed": "Un véhicule flou passe, et l'étal a changé.",
       "confident": false
     }
   ],

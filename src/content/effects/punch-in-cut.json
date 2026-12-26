@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
       "start": 78.2,
       "end": 79,
-      "observed": "Passage instantané d'un plan large calme allongé dans le lit à un gros plan serré avec léger flou de mouvement qui casse la blague.",
+      "observed": "Du lit en plan large au visage tout près : la coupe fait la blague.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7416833248078105863",
       "start": 8.1,
       "end": 8.9,
-      "observed": "Coupe franche d'un plan large vers un cadrage plus serré du même sujet immobile centré, même motif répété vers 15,2 à 15,8 s.",
+      "observed": "La personne ne bouge pas, seul le cadre se resserre.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@garrettholtz/video/7428022414279216427",
       "start": 3.5,
       "end": 5.5,
-      "observed": "Coupe franche passant du plan large du sujet assis de dos (0 à 3,5 s) à un plan rapproché dans le même axe et la même orientation de regard (3,6 à 5,5 s).",
+      "observed": "La personne assise de dos est vue de plus près, dans le même axe.",
       "confident": true
     }
   ],

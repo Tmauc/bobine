@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
       "start": 0,
       "end": 31.5,
-      "observed": "Une voix off féminine continue porte l'ensemble du récit sur une nappe musicale douce (piano et cordes discrètes), dictant la durée des plans et l'apparition des textes.",
+      "observed": "Le piano reste loin derrière la voix, qui décide de la durée des plans.",
       "confident": true
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
       "start": 0,
       "end": 19.3,
-      "observed": "Voix off masculine grave posée au premier plan sur une nappe musicale piano et ambient continue et discrète.",
+      "observed": "La voix grave est devant, la musique ne gêne aucun mot.",
       "confident": true
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://www.tiktok.com/@michael.abroad/video/7449761930706685206",
       "start": 0,
       "end": 8.5,
-      "observed": "Voix off grave et chuchotée en deux temps, posée sur une nappe orchestrale qui enfle jusqu'à la coupe vague puis redescend doucement.",
+      "observed": "La musique enfle entre les deux phrases, puis redescend.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
       "start": 0,
       "end": 27.5,
-      "observed": "Les sons réels captés sur place (bruits de rue, activité, voix lointaines) restent audibles en continu sous une musique instrumentale douce.",
+      "observed": "On entend toujours la rue sous la musique.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@fundaysfilms/video/7423060477036547334",
       "start": 0,
       "end": 16.2,
-      "observed": "Musique instrumentale douce et continue du début à la fin, laissant entendre rires et brèves voix d'ambiance par-dessus.",
+      "observed": "Des rires passent au-dessus d'une musique douce.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
       "start": 0,
       "end": 37.5,
-      "observed": "De brefs déclics accompagnent le titre, puis une nappe musicale calme traverse toutes les coupes tandis que les sons réels (eau, discussions, voiture) affleurent par-dessus, notamment au plan nocturne.",
+      "observed": "L'eau, les voix et une voiture reviennent sous la même musique.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7436818179562704160",
       "start": 0,
       "end": 63.5,
-      "observed": "Une musique atmosphérique continue accompagne les plans tandis que les bruits réels (train, rue, voix) restent audibles en arrière-plan discret.",
+      "observed": "Le train et la rue restent audibles, plus bas que la musique.",
       "confident": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
       "start": 3,
       "end": 14.5,
-      "observed": "Des sons naturels discrets (exclamation de randonneurs vers 4 s, souffle d'eau vers 11-12 s) s'intègrent à une musique ample qui monte jusqu'au final.",
+      "observed": "Un souffle d'eau, vers 11 s, se mêle à la musique.",
       "confident": false
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
       "start": 0,
       "end": 40.5,
-      "observed": "Une mélodie de violon solo porte le montage en continu tandis que des sons d'ambiance et de gestes (café, fenêtre, rue, scooter, feux d'artifice, TV) ponctuent chaque scène.",
+      "observed": "Chaque geste garde son bruit sous le violon.",
       "confident": true
     }
   ],

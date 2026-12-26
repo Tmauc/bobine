@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
       "start": 0,
       "end": 31.8,
-      "observed": "« Japan diaries » reste fixe en bas à droite dès 0,0 s, et « Mt. Tateyama 3015m » apparaît en bas à gauche vers 1,0 s, tous deux jusqu'à la fin.",
+      "observed": "Deux petits textes restent dans les coins du bas jusqu'à la fin.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
       "start": 6.3,
       "end": 29.5,
-      "observed": "Deux petites lignes centrées en bas indiquent le modèle et le codec sur presque tous les plans étalonnés, absentes durant la démo Log.",
+      "observed": "La caméra et le codec sont indiqués en bas de chaque plan étalonné.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
       "start": 0,
       "end": 63,
-      "observed": "Carton blanc centré en bas durant tout le film : « VISUALS BY » très petit au-dessus de « GEORGE HARPER » en capitales grasses condensées, avec minuscule symbole en exposant.",
+      "observed": "Le nom de l'auteur reste en bas pendant tout le film.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
       "start": 2.2,
       "end": 17,
-      "observed": "Quatre textes fixes encadrent l'image façon viseur (haut, bas, gauche, droite), seule l'étiquette de droite change à chaque nouvelle destination tandis que les autres libellés restent constants.",
+      "observed": "Quatre textes entourent l'image, et seul celui de droite change avec la destination.",
       "confident": true
     }
   ],

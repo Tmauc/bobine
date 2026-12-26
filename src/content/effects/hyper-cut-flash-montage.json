@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
       "start": 4.75,
       "end": 12.5,
-      "observed": "Une trentaine de plans de voyage très variés s'enchaînent à environ 0,25 s par plan (4 plans/seconde) sur la pulsation électronique, juste après le calme de l'introduction.",
+      "observed": "Quatre plans de voyage par seconde, juste après une introduction calme.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
       "start": 0,
       "end": 5.8,
-      "observed": "Une vingtaine de plans très brefs (0,15 à 0,35 seconde chacun) s'enchaînent uniquement en coupes franches sur moins de 6 secondes.",
+      "observed": "Une vingtaine de plans en moins de six secondes, sans transition.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
       "start": 0,
       "end": 7.6,
-      "observed": "Enchaînement continu de 23 plans verticaux d'environ 0,33 s chacun (3 plans par seconde), alternant sujets humains, circulation et détails statiques jusqu'au plan symétrique final.",
+      "observed": "Vingt-trois plans défilent, puis un plan symétrique arrête la course.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@tarantinho_/video/7449482432492899606",
       "start": 0,
       "end": 6.9,
-      "observed": "Succession ultra-rapide de plans variés alternant des flashs de 2 à 3 images (0,07 s) et des plans d'ancrage plus longs (0,2 à 0,25 s).",
+      "observed": "Des plans de deux images alternent avec d'autres un peu plus longs, pour laisser un repère.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
       "start": 0,
       "end": 4,
-      "observed": "Un plan large fixe de 4 secondes ouvre la vidéo sans coupe ni mouvement rapide, laissant lire la scène et le titre avant les plans rapprochés.",
+      "observed": "Quatre secondes sans coupe : on a le temps de voir le lieu et de lire le titre.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@yu_xion/video/7446018800689892626",
       "start": 0,
       "end": 4.1,
-      "observed": "Le premier plan est maintenu 4,1 secondes sans coupe ni effet, avec un grand espace négatif permettant la lecture calme du titre avant l'enchaînement.",
+      "observed": "Un grand vide dans l'image laisse la place au titre.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@howell.wakayama/video/7447120167823346945",
       "start": 0,
       "end": 3,
-      "observed": "Plan large parfaitement symétrique affiché dès la première image, sans noir d'intro, tandis que le titre apparaît doucement.",
+      "observed": "Un plan symétrique s'affiche tout de suite, et le titre arrive en douceur.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
       "start": 0,
       "end": 4.5,
-      "observed": "La vidéo s'ouvre sur un plan fixe de 4,5 secondes avec trafic traversant et un sujet de dos centré, servant de toile de fond à un titre animé avant la série.",
+      "observed": "Le trafic traverse le cadre pendant que le titre s'anime.",
       "confident": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
       "start": 0,
       "end": 4.6,
-      "observed": "La vidéo s'ouvre sur un unique plan fixe de 4,6 s où le métro traverse le cadre derrière un bâtiment, laissant la musique poser l'ambiance avant toute coupe.",
+      "observed": "Un métro passe derrière un bâtiment : c'est lui qui donne la durée du plan.",
       "confident": true
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
       "start": 0,
       "end": 4.5,
-      "observed": "Un unique plan large fixe dure 4,5 secondes au début pendant que piétons et taxi circulent, servant de toile de fond stable au titre.",
+      "observed": "Les piétons et un taxi bougent, la caméra non.",
       "confident": true
     }
   ],

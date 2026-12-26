@@ -35,7 +35,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
       "start": 0,
       "end": 21.8,
-      "observed": "Les hautes lumières, ciels de lever/coucher et sables sont réchauffés en ambre doré, tandis que les ciels diurnes, la mer et les ombres tirent vers le cyan/bleu-vert désaturé.",
+      "observed": "Compare le sable et la mer : l'un est doré, l'autre bleu-vert.",
       "confident": true
     },
     {
@@ -43,7 +43,7 @@
       "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
       "start": 0,
       "end": 12.5,
-      "observed": "Les ombres et zones secondaires tirent vers le vert-bleu froid (sarcelle) tandis que les lampes, la peau et les hautes lumières tirent vers l'orange chaud.",
+      "observed": "Les lampes et la peau sont orange, tout le reste est froid.",
       "confident": true
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
       "start": 6.3,
       "end": 15,
-      "observed": "Ciels crépusculaires et ombres tirent vers le cyan/sarcelle tandis que les sources lumineuses et tons chauds ressortent dorés, avec noirs légèrement denses.",
+      "observed": "Le crépuscule est bleu-vert, les lumières de la ville sont dorées.",
       "confident": true
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7456237750350531858",
       "start": 0,
       "end": 12.4,
-      "observed": "Palette bipolaire saturée opposant des bleus turquoise aquatiques froids et des oranges ambrés ardents, avec des silhouettes rendues quasi noir pur sur les ciels crépusculaires.",
+      "observed": "Une eau turquoise, des ciels orange et des silhouettes presque noires.",
       "confident": true
     },
     {
@@ -67,7 +67,7 @@
       "url": "https://www.tiktok.com/@pintst0n3/video/7455929958720933128",
       "start": 0,
       "end": 12,
-      "observed": "Palette homogène aux hautes lumières et feuillages dorés contrastant avec un ciel bleu-cyan légèrement désaturé et des ombres denses.",
+      "observed": "Le feuillage est doré, le ciel d'un bleu un peu passé.",
       "confident": true
     },
     {
@@ -75,7 +75,7 @@
       "url": "https://www.tiktok.com/@urboy.tmycinematic/video/7448047706745900306",
       "start": 0,
       "end": 15,
-      "observed": "Teintes dorées et orangées chaudes dans les lumières et ciels couchants, opposées à des ciels cyan/sarcelle et des ombres profondes presque noires en silhouette.",
+      "observed": "Au couchant, le bas du ciel est orange et le haut bleu-vert.",
       "confident": true
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
       "start": 0,
       "end": 19.8,
-      "observed": "Les ombres restent denses et légèrement ardoise/froides (plans 1 et 3) ou noires profondes (plans 4-8), tandis que les hautes lumières sont poussées vers l’orange rouge saturé.",
+      "observed": "Les ombres sont ardoise, les lumières presque rouges.",
       "confident": true
     },
     {
@@ -91,7 +91,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
       "start": 0,
       "end": 24.8,
-      "observed": "Toute la séquence urbaine unifie ses ciels vers un cyan-vert doux, réchauffe les façades et néons en ambre brun, et assombrit les coins par vignettage.",
+      "observed": "Toute la ville garde le même ciel vert-bleu et des façades ambrées.",
       "confident": true
     },
     {
@@ -99,7 +99,7 @@
       "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
       "start": 0,
       "end": 21.7,
-      "observed": "Les zones froides, l'eau, la neige et les ombres tirent nettement vers le cyan/sarcelle, faisant ressortir intensément les vestes, bois et flammes orange.",
+      "observed": "Les vestes et les flammes orange ressortent sur la neige et l'eau.",
       "confident": true
     },
     {
@@ -107,7 +107,7 @@
       "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
       "start": 0,
       "end": 18.8,
-      "observed": "Les tons moyens et hautes lumières tirent fortement vers l'ambre chaud, tandis que les zones claires de ciel basculent vers un cyan clair légèrement désaturé.",
+      "observed": "Les tons moyens sont très chauds, seul le ciel reste froid.",
       "confident": true
     },
     {
@@ -115,7 +115,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
       "start": 8.8,
       "end": 21.9,
-      "observed": "Les scènes nocturnes opposent des ombres et ciels bleu-sarcelle profonds à des lumières artificielles chaudes orangées et des néons saturés.",
+      "observed": "La nuit est bleu-vert et les lampes orange.",
       "confident": true
     },
     {
@@ -123,7 +123,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
       "start": 0,
       "end": 21.8,
-      "observed": "Signature contrastée chaud/froid : plans diurnes dorés aux ciels cyan, crépuscules aux ombres bleu nuit et ciels magenta-violet très saturés.",
+      "observed": "Le jour est doré avec un ciel cyan, le soir tourne au violet.",
       "confident": true
     },
     {
@@ -131,7 +131,7 @@
       "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
       "start": 1.6,
       "end": 11,
-      "observed": "Sur les plans crépusculaires (hors insert route 4,2 à 4,7 s), ombres tirées vers un bleu cobalt profond et ciel/reflets saturés en rose-orangé, avec contraste marqué et hautes lumières douces.",
+      "observed": "Au crépuscule, les ombres sont d'un bleu fort et le ciel rose orangé.",
       "confident": true
     },
     {
@@ -139,7 +139,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
       "start": 2.1,
       "end": 17.5,
-      "observed": "Les ombres et ciels gris/bleus tirent vers le cyan/sarcelle tandis que les lumières chaudes, briques, néons et tons de peau sont poussés vers l'orange/ambre riche.",
+      "observed": "Les briques et la peau sont chaudes, le ciel gris est devenu cyan.",
       "confident": true
     },
     {
@@ -147,7 +147,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
       "start": 3.2,
       "end": 18.3,
-      "observed": "Après l'accroche terne, les plans alternent ciels bleus profonds nocturnes et couchers de soleil orange saturé, avec contrastes appuyés et éclats solaires marqués (étoiles optiques).",
+      "observed": "Des nuits bleues alternent avec des couchers de soleil très orange.",
       "confident": true
     },
     {
@@ -155,7 +155,7 @@
       "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
       "start": 0,
       "end": 13.1,
-      "observed": "Contraste marqué entre des ombres sombres bleu-sarcelle ou vert froid (pluie, tunnel, crépuscule) et des hautes lumières dorées ou cuivrées sur les nuages et contre-jours.",
+      "observed": "La pluie et le tunnel sont froids, les nuages cuivrés.",
       "confident": true
     },
     {
@@ -163,7 +163,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
       "start": 0,
       "end": 20.9,
-      "observed": "Les ciels tirent vers le cyan doux ou crépusculaire, les pierres et peaux restent ambrées chaudes, tandis que les rouges (foulard, tramway, drapeaux) ressortent nettement saturés.",
+      "observed": "Les pierres et les peaux sont ambrées, les foulards et tramways rouges restent vifs.",
       "confident": true
     },
     {
@@ -171,7 +171,7 @@
       "url": "https://www.tiktok.com/@cinematicmemories/video/7421550360755571998",
       "start": 0,
       "end": 6,
-      "observed": "Les trois plans partagent des ombres froides tirées vers le cyan et le bleu nuit, contrastées par des lumières chaudes ambrées et des noirs denses mais détaillés.",
+      "observed": "Trois plans, les mêmes ombres bleues et les mêmes lampes chaudes.",
       "confident": true
     },
     {
@@ -179,7 +179,7 @@
       "url": "https://www.tiktok.com/@garrettholtz/video/7428022414279216427",
       "start": 0,
       "end": 22.7,
-      "observed": "Les hautes lumières et feuillages tirent vers le jaune doré chaud tandis que les ombres lointaines et le ciel restent bleu-gris froid, avec des noirs profonds.",
+      "observed": "Le feuillage est doré, les lointains gris-bleu.",
       "confident": true
     },
     {
@@ -187,7 +187,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
       "start": 0,
       "end": 15.5,
-      "observed": "Les ombres, eaux et zones froides tirent vers le bleu-canard tandis que les soleils rasants, roches et reflets conservent une dominante ambre dorée contrastée.",
+      "observed": "L'eau tire vers le bleu canard, les roches vers l'ambre.",
       "confident": true
     },
     {
@@ -195,7 +195,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7423650508121967892",
       "start": 0,
       "end": 24.6,
-      "observed": "Palette harmonisée entre ombres olive-froides et ciels cyan face aux teintes ocre, dorées et rouges saturées des vêtements, drapeaux et couchers de soleil.",
+      "observed": "Les vêtements ocre et rouges répondent à un ciel cyan.",
       "confident": true
     },
     {
@@ -203,7 +203,7 @@
       "url": "https://www.tiktok.com/@alexcisse_/video/7421456108402773281",
       "start": 0,
       "end": 12,
-      "observed": "Dominante chaude ambre/orangée dans les tons moyens et lumières artificielles, ombres très denses parfois teintées vert/froid, fort contraste sur les plans de nuit.",
+      "observed": "De nuit, l'ambre domine et les ombres sont très denses.",
       "confident": true
     },
     {
@@ -211,7 +211,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7416833248078105863",
       "start": 0,
       "end": 24.5,
-      "observed": "Ombres et ciels tirés vers le cyan-ardoise désaturé, verts virant vers l'ocre, tandis que les rouges et tons chair restent présents et contrastés.",
+      "observed": "Les verts virent à l'ocre, les peaux gardent leur couleur.",
       "confident": true
     }
   ],

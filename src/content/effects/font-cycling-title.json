@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
       "start": 0,
       "end": 3.6,
-      "observed": "Trois lignes centrales sur fond en mouvement : lignes supérieure et inférieure fixes, mot central changeant rapidement de police, contour et remplissage jaune.",
+      "observed": "Seule la ligne du milieu change de police, les deux autres restent fixes.",
       "confident": true
     }
   ],

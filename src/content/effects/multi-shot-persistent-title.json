@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@howell.wakayama/video/7447120167823346945",
       "start": 0,
       "end": 11.5,
-      "observed": "Titre centré en deux lignes séparées par un filet fin, qui apparaît en fondu puis reste immobile à la même place sur tous les plans.",
+      "observed": "Le titre apparaît doucement, puis ne bouge plus pendant que les plans défilent.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
       "start": 6,
       "end": 16.5,
-      "observed": "Nom japonais, filet horizontal fin et sous-titre anglais espacé, apparus en fondu rapide à 6,0 s et maintenus fixes sur tous les plans jusqu'à la fin.",
+      "observed": "Le titre japonais et sa traduction restent en place jusqu'à la fin.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
       "start": 2.75,
       "end": 15,
-      "observed": "Le titre associant « Tateyama » en cursive jaune pâle à « A day at » et « with me » en blanc reste immobile par-dessus huit plans successifs avant de disparaître net.",
+      "observed": "« Tateyama » reste affiché sur huit plans.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@capcut_huutuyen77/video/7421217853325528327",
       "start": 4.25,
       "end": 18.25,
-      "observed": "Un titre court centré surmonte un paragraphe de trois lignes, fixe en bas d'image pendant que les quatre plans défilent derrière en coupe franche.",
+      "observed": "Le paragraphe reste en bas pendant que les quatre plans changent.",
       "confident": true
     }
   ],

@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@howell.wakayama/video/7447120167823346945",
       "start": 0,
       "end": 11.5,
-      "observed": "Tous les plans partagent une dominante verte et cyan refroidie, des noirs profonds légèrement adoucis et des hautes lumières contenues.",
+      "observed": "Toutes les images tirent vers le vert et le cyan, sans blancs brillants.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
       "start": 3.5,
       "end": 31.5,
-      "observed": "Rendu uniforme sur l'ensemble des extérieurs avec des ombres tirant vers le bleu-vert froid, des verts profonds saturés et des hautes lumières adoucies.",
+      "observed": "Les extérieurs partagent les mêmes ombres froides.",
       "confident": true
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@michael.abroad/video/7449761930706685206",
       "start": 0,
       "end": 8.5,
-      "observed": "Image globalement désaturée en nuances gris-bleu froides et sombres, sur lesquelles le texte jaune or se détache nettement par contraste.",
+      "observed": "L'image est gris-bleu, et le texte jaune ressort d'autant plus.",
       "confident": true
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://www.tiktok.com/@michael.abroad/video/7449045223134465302",
       "start": 0,
       "end": 13.8,
-      "observed": "Dominante bleu-gris et cyan constante, ombres denses, saturation globale abaissée tout en conservant les bruns et teintes chair discrets.",
+      "observed": "La couleur est basse, mais les peaux gardent un peu de brun.",
       "confident": true
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
       "start": 6,
       "end": 16.5,
-      "observed": "Teintes vertes assombries tirant vers le sarcelle froid, saturation modérée et noirs légèrement relevés, homogènes sur les six plans du sanctuaire.",
+      "observed": "Les verts du sanctuaire sont sombres et froids sur les six plans.",
       "confident": true
     }
   ],

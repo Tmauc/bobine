@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
       "start": 0,
       "end": 34.5,
-      "observed": "Sept plans fixes successifs d’environ 5 secondes chacun, montés uniquement en coupes franches sans transition, sans zoom ajouté ni variation de cadence (hors plan 5).",
+      "observed": "Sept plans fixes d'environ cinq secondes, rien d'autre.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
       "start": 4.5,
       "end": 37.5,
-      "observed": "Neuf scènes fixes de 3 à 7 secondes s'enchaînent uniquement par coupes franches (hard cuts), alternant plans larges, moyens et de nuit, chacune centrée sur une action quotidienne autonome.",
+      "observed": "Neuf petites scènes du quotidien, une action par plan.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
       "start": 0,
       "end": 30,
-      "observed": "Huit plans majoritairement fixes de 3,5 à 4 secondes chacun s'enchaînent en coupes franches sans transition ni musique.",
+      "observed": "Huit plans presque fixes, sans musique.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
       "start": 6.3,
       "end": 36.8,
-      "observed": "Suite de plans larges parfaitement fixes de 2 à 6 secondes où seuls les passants et véhicules animent l'image.",
+      "observed": "Les passants et les voitures bougent, le cadre jamais.",
       "confident": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7436818179562704160",
       "start": 0,
       "end": 63.5,
-      "observed": "Dix plans fixes de 3 à 6 secondes (un plan plus long de 18 s au milieu), montés uniquement par coupes franches sans transition.",
+      "observed": "Dix plans fixes, dont un de dix-huit secondes au milieu.",
       "confident": true
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://www.tiktok.com/@garrettholtz/video/7428022414279216427",
       "start": 0,
       "end": 22.7,
-      "observed": "Sept plans fixes sur trépied s'enchaînent uniquement par coupes franches de 2 à 7,5 s, alternant échelles larges, plan rapproché et plans d'ambiance sans aucune transition visible.",
+      "observed": "Des plans larges et serrés alternent, toujours sur trépied.",
       "confident": true
     },
     {
@@ -72,7 +72,7 @@
       "url": "https://www.tiktok.com/@alone_travell/video/7455997819980123410",
       "start": 0,
       "end": 24.5,
-      "observed": "Dix plans totalement fixes sans mouvement de caméra ni transition sont enchaînés par coupes sèches régulières de 2 à 3 secondes.",
+      "observed": "Dix plans immobiles, deux à trois secondes chacun.",
       "confident": true
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://www.tiktok.com/@michael.abroad/video/7449045223134465302",
       "start": 0,
       "end": 13.8,
-      "observed": "Cinq plans quasi fixes de 2,2 à 3,6 s s'enchaînent en coupes franches en alternant les échelles : moyen, large, dos, gros plan, contre-plongée.",
+      "observed": "Cinq plans, cinq distances différentes.",
       "confident": true
     }
   ],

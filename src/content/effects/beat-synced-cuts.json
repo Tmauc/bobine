@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
       "start": 0,
       "end": 31.3,
-      "observed": "Chaque coupe tombe précisément sur les pulsations rythmiques, la rupture vocale pré-refrain et les accents du refrain de la chanson pop, créant un rythme entraînant.",
+      "observed": "Écoute l'arrêt de la voix avant le refrain : le montage s'arrête avec elle.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@sarasantiagoa/video/7541008217623497989",
       "start": 0,
       "end": 19.5,
-      "observed": "Coupes franches régulières environ toutes les 0,5 à 0,7 seconde, parfois tenues plus longtemps, calées sur la pulsation musicale atmosphérique.",
+      "observed": "Une coupe toutes les demi-secondes environ, avec quelques plans tenus plus longtemps.",
       "confident": true
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@tonyolsenfilm/video/7440618577637526830",
       "start": 4.9,
       "end": 5.1,
-      "observed": "Passage instantané de l'écran de contrôle montrant la lune au plan téléobjectif plein cadre pile sur l'entrée vocale.",
+      "observed": "On passe de l'écran de la caméra à la lune plein cadre, pile quand la voix entre.",
       "confident": true
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
       "start": 81.2,
       "end": 88.5,
-      "observed": "Sauts temporels jour/nuit sur plan fixe au bureau puis inserts très courts (0,4 à 0,5 s : lampe, souris, playlist, geste final) calés sur la relance musicale.",
+      "observed": "Jour et nuit alternent au bureau, puis la musique relance une série de détails très courts.",
       "confident": true
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://www.tiktok.com/@maxbotox/video/7455765936826502422",
       "start": 0,
       "end": 25.5,
-      "observed": "Un piano seul lent et réverbérant accompagne tout le montage sans bruitage, les changements de plan suivent la cadence espacée des accords jusqu'à la note finale tenue.",
+      "observed": "Un piano lent fixe le rythme : chaque accord change le plan.",
       "confident": false
     },
     {
@@ -65,7 +65,7 @@
       "url": "https://www.tiktok.com/@tarantinho_/video/7449482432492899606",
       "start": 0,
       "end": 6.9,
-      "observed": "Coupes franches de l'image calées sur une musique électronique/funk rythmée aux percussions marquées, renforçant l'effet de défilement continu.",
+      "observed": "Des percussions marquées donnent la cadence des coupes.",
       "confident": true
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
       "start": 0,
       "end": 12.6,
-      "observed": "Chaque coupe franche tombe régulièrement (env. 1,5 à 1,8 s) sur la pulsation ou la fin d'un vers de la musique pop rythmée.",
+      "observed": "Les coupes attendent la fin d'un vers chanté.",
       "confident": true
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
       "start": 0,
       "end": 14.5,
-      "observed": "Les coupes tombent sur la musique avec des plans longs en ouverture/fin (~1,8 s) et une accélération centrale à plans courts (~0,8 à 1,2 s).",
+      "observed": "Les plans raccourcissent au milieu, puis s'allongent pour la fin.",
       "confident": true
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://www.tiktok.com/@nnghija/video/7437091512577461512",
       "start": 4.6,
       "end": 15,
-      "observed": "Les coupes franches s'enchaînent régulièrement environ toutes les 1,5 seconde, calées sur le phrasé et la pulsation musicale.",
+      "observed": "Une coupe toutes les secondes et demie environ, posée sur la phrase musicale.",
       "confident": true
     },
     {
@@ -97,7 +97,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
       "start": 0,
       "end": 5.8,
-      "observed": "Chaque coupe tombe en cadence avec la boucle rapide de cordes pincées qui maintient une impulsion constante du début à la fin.",
+      "observed": "Une boucle de cordes pincées tient le tempo du début à la fin.",
       "confident": true
     },
     {
@@ -105,7 +105,7 @@
       "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
       "start": 2.3,
       "end": 18.8,
-      "observed": "Une montée rythmique débouche sur une frappe musicale vers 2,3 secondes, puis les coupes entre plans suivent les attaques de la bande-son jusqu'à la fin.",
+      "observed": "Une montée mène à une frappe vers 2 s. À partir de là, chaque attaque change le plan.",
       "confident": true
     },
     {
@@ -113,7 +113,7 @@
       "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
       "start": 0,
       "end": 11,
-      "observed": "Neuf changements de plan francs, sans fondu ni transition, synchronisés aux phrases musicales : intro rythmée (0,0 à 1,6 s), relances à 3,1 s et 4,2 s, envolée à 4,8 s.",
+      "observed": "Neuf coupes franches, avec une envolée vers 5 s.",
       "confident": true
     },
     {
@@ -121,7 +121,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
       "start": 0,
       "end": 7.6,
-      "observed": "La musique électronique pulsée dicte une cadence régulière de coupes visuelles et d'incréments du compteur (0 à 7) toutes les secondes.",
+      "observed": "Le compteur et l'image changent ensemble, une fois par seconde.",
       "confident": false
     },
     {
@@ -129,7 +129,7 @@
       "url": "https://www.tiktok.com/@peace_gates/video/7448594848635997447",
       "start": 2.5,
       "end": 18.5,
-      "observed": "Après deux plans longs sur l'intro guitare (0-2,6 s), la batterie entre et déclenche une succession de plans courts (0,6 à 1,4 s) en coupes franches régulières.",
+      "observed": "Deux plans longs sur la guitare, puis la batterie lance les plans courts.",
       "confident": true
     },
     {
@@ -137,7 +137,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
       "start": 0,
       "end": 18.3,
-      "observed": "La musique atmosphérique ralentie démarre dès l'accroche, le passage du plan coulisses à la série verticale (3,2 s) puis chaque coupe suivante tombent précisément sur les accents rythmiques.",
+      "observed": "La première coupe marque la fin des coulisses, les suivantes tombent sur les accents.",
       "confident": true
     },
     {
@@ -145,7 +145,7 @@
       "url": "https://www.tiktok.com/@tyron.shi/video/7424298540895178015",
       "start": 0,
       "end": 16.5,
-      "observed": "Les coupes franches, flashs encadrés et fuites lumineuses tombent sur les kicks réguliers de la musique électronique, créant une alternance dynamique entre rafales et plans plus posés.",
+      "observed": "Les flashs tombent sur la grosse caisse, puis des plans plus calmes laissent souffler.",
       "confident": true
     },
     {
@@ -153,7 +153,7 @@
       "url": "https://www.tiktok.com/@benematics/video/7436909826640235807",
       "start": 0.8,
       "end": 2.5,
-      "observed": "Cinq plans variés s'enchaînent en coupes franches très courtes (0,3 à 0,4 s), strictement synchronisés sur les temps forts de la musique.",
+      "observed": "Cinq plans en moins de deux secondes, un par temps fort.",
       "confident": true
     },
     {
@@ -161,7 +161,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7423650508121967892",
       "start": 1.6,
       "end": 21.7,
-      "observed": "Enchaînement continu de plans fixes coupés sec sans transition, presque tous calibrés autour de 1,0 à 1,5 seconde sur une pulsation régulière.",
+      "observed": "Des plans fixes d'une seconde environ, tous coupés net.",
       "confident": true
     },
     {
@@ -169,7 +169,7 @@
       "url": "https://www.tiktok.com/@alexcisse_/video/7421456108402773281",
       "start": 0,
       "end": 6.3,
-      "observed": "Enchaînement de 11 plans en coupes franches sans fondu, d'environ 0,5 à 0,6 s chacun, calés sur la pulsation régulière de la bande synthétique.",
+      "observed": "Onze plans de même durée, sans aucun fondu.",
       "confident": true
     },
     {
@@ -177,7 +177,7 @@
       "url": "https://www.tiktok.com/@yu_xion/video/7446018800689892626",
       "start": 4.2,
       "end": 20.5,
-      "observed": "Quatorze plans s'enchaînent uniquement en coupes franches de 0,5 à 1,9 seconde, sans fondu ni transition graphique, suivant la progression lente des cordes et du piano.",
+      "observed": "Quatorze plans de durées variées suivent un morceau lent aux cordes et au piano.",
       "confident": true
     },
     {
@@ -185,7 +185,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
       "start": 3.2,
       "end": 27.3,
-      "observed": "Douze plans fixes d'environ 2 s chacun s'enchaînent de janvier à décembre en coupes franches régulières sur la musique.",
+      "observed": "Douze mois, douze plans fixes de deux secondes.",
       "confident": true
     },
     {
@@ -193,7 +193,7 @@
       "url": "https://www.tiktok.com/@matthias.dangl/video/7437574395972914465",
       "start": 2.9,
       "end": 17.8,
-      "observed": "Douze plans de 1 à 1,9 s s'enchaînent en coupes franches régulières, se terminant par un plan nocturne.",
+      "observed": "Douze plans réguliers, et le dernier est de nuit.",
       "confident": true
     },
     {
@@ -201,7 +201,7 @@
       "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
       "start": 0,
       "end": 31.8,
-      "observed": "Les plans alternent vues larges, détails et auto-portraits par simples coupes franches toutes les 1 à 2,5 s sans aucun effet de transition ajouté.",
+      "observed": "Plans larges, détails et autoportraits alternent sans aucun effet.",
       "confident": true
     },
     {
@@ -209,7 +209,7 @@
       "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
       "start": 0,
       "end": 12.6,
-      "observed": "Huit plans fixes d'environ 1,5 à 1,8 seconde chacun s'enchaînent par coupes franches, sans transition ni mouvement de caméra.",
+      "observed": "Huit plans fixes, sans mouvement de caméra.",
       "confident": true
     },
     {
@@ -217,7 +217,7 @@
       "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
       "start": 4,
       "end": 15.6,
-      "observed": "Série de six plans larges fixes de 0,8 à 2,5 s où les mêmes sujets évoluent en silhouettes minuscules dans le cadre, reliés par des coupes franches régulières.",
+      "observed": "Les mêmes personnes, toutes petites dans six grands paysages.",
       "confident": true
     },
     {
@@ -225,7 +225,7 @@
       "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
       "start": 6,
       "end": 16.5,
-      "observed": "Six plans de 1,5 à 2,5 s enchaînés par coupes sèches régulières (plan large symétrique, révélation latérale, allée, statue, contre-plongée inclinée, plan bas).",
+      "observed": "Six plans aux angles très différents, reliés par un rythme régulier.",
       "confident": true
     },
     {
@@ -233,7 +233,7 @@
       "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
       "start": 16.5,
       "end": 31.1,
-      "observed": "Sept plans fixes ou quasi fixes, souvent centrés, s'enchaînent en coupes franches régulières d'environ 2 s, jusqu'au rappel d'un plan entrevu à 4,2 s.",
+      "observed": "Sept plans calmes. Le dernier rappelle une image vue plus tôt.",
       "confident": true
     },
     {
@@ -241,7 +241,7 @@
       "url": "https://www.tiktok.com/@urboy.tmycinematic/video/7448047706745900306",
       "start": 2.5,
       "end": 15,
-      "observed": "Enchaînement de plans majoritairement fixes (0,5 à 1 s chacun) coupés net sans transition, alternant silhouettes humaines et éléments naturels à contre-jour.",
+      "observed": "Silhouettes et paysages à contre-jour, une seconde au plus chacun.",
       "confident": true
     },
     {
@@ -249,7 +249,7 @@
       "url": "https://www.tiktok.com/@juansalafilms/video/7438841161789361464",
       "start": 4.4,
       "end": 31.2,
-      "observed": "Série régulière de plans quasi-fixes (0,7 à 2 s chacun) sans mouvement brusque ni transition élaborée, le mouvement provient des passants, véhicules ou gestes dans le cadre.",
+      "observed": "La caméra ne bouge presque pas : ce sont les passants et les voitures qui animent les plans.",
       "confident": true
     },
     {
@@ -257,7 +257,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
       "start": 0,
       "end": 9.1,
-      "observed": "Découpage serré en plans de 0,25 à 1 s visibles sur V1, ponctués de marqueurs bleus sur la piste musicale A1 pour synchroniser les coupes.",
+      "observed": "Sur la timeline, des marqueurs bleus posés sur la musique montrent où couper.",
       "confident": true
     },
     {
@@ -265,7 +265,7 @@
       "url": "https://www.tiktok.com/@georgethedop/video/7431937808132082976",
       "start": 4,
       "end": 11.5,
-      "observed": "Dès le drop électro à 4,0 s, les coupes sèches s'enchaînent régulièrement toutes les 0,25 à 0,30 s en alternant vues aériennes, silhouettes, gros plans et actions.",
+      "observed": "À l'entrée de la musique, vers 4 s, les plans défilent quatre fois plus vite.",
       "confident": true
     },
     {
@@ -273,7 +273,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
       "start": 3.2,
       "end": 18.3,
-      "observed": "Seize plans d'environ 0,8 à 1,0 seconde s'enchaînent exclusivement par coupes franches calées sur les temps de la musique, avec une tenue finale plus longue (1,7 s) pour conclure.",
+      "observed": "Seize plans d'une seconde environ, puis un dernier tenu presque deux fois plus longtemps.",
       "confident": true
     },
     {
@@ -281,7 +281,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
       "start": 2.8,
       "end": 17.1,
-      "observed": "Près de trente plans très brefs (0,4 à 1,2 s) s'enchaînent rapidement sur la pulsation musicale entre l'introduction (0 à 2,7 s) et le plan final (17,2 à 20,9 s), en alternant larges et très gros plans.",
+      "observed": "Près de trente plans très courts entre une introduction et une fin plus calmes.",
       "confident": true
     },
     {
@@ -289,7 +289,7 @@
       "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
       "start": 0.6,
       "end": 14.4,
-      "observed": "Série de plans très courts (0,3 à 0,8 seconde) enchaînés en coupes sèches sur la musique, alternant plans larges, détails macro, vue subjective et visages rapprochés.",
+      "observed": "Plans larges, détails et visages se succèdent en moins d'une seconde.",
       "confident": true
     },
     {
@@ -297,7 +297,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
       "start": 10.3,
       "end": 21.8,
-      "observed": "Douze plans s'enchaînent en coupes franches de 0,5 à 1,5 s sans transition ajoutée, alternant sujets, silhouettes et plans d'ensemble urbains.",
+      "observed": "Douze plans de ville et de silhouettes, tous en coupe franche.",
       "confident": true
     },
     {
@@ -305,7 +305,7 @@
       "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
       "start": 8.9,
       "end": 12.6,
-      "observed": "Quatre plans extérieurs ensoleillés très différents s'enchaînent en moins de quatre secondes par coupes sèches, chacun durant entre 0,7 et 1 seconde.",
+      "observed": "Quatre lieux ensoleillés en moins de quatre secondes.",
       "confident": true
     },
     {
@@ -313,7 +313,7 @@
       "url": "https://www.tiktok.com/@rob.focht/video/7441110599502794015",
       "start": 3.8,
       "end": 13.8,
-      "observed": "Une vingtaine de plans courts (~0,2 à 0,8 s) s'enchaînent sur la basse, certains cadrages fixes (devanture, ruelle) reviennent plus tard avec un passant différent.",
+      "observed": "Une vingtaine de plans sur la basse. Certains lieux reviennent avec un autre passant.",
       "confident": true
     }
   ],

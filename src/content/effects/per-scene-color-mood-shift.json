@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
       "start": 20.7,
       "end": 31,
-      "observed": "Après une première moitié ambre et dorée (0.0-20.7 s), la coupe bascule durablement vers une teinte froide gris-vert fortement désaturée jusqu'à la fin (20.7-31.0 s).",
+      "observed": "À 20,7 s, le doré laisse la place à un gris-vert froid, jusqu'à la fin.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@yu_xion/video/7446018800689892626",
       "start": 0,
       "end": 20.5,
-      "observed": "Enchaînement de palettes cohérentes et douces : blanc-bleu froid, ambre doré, bleu profond glacé, puis rose pastel et or chaud, avec noirs légèrement relevés.",
+      "observed": "Chaque séquence a sa couleur : blanc froid, ambre, bleu, puis rose.",
       "confident": true
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
       "start": 4,
       "end": 99,
-      "observed": "Dominante cyan/bleu sombre sur la routine, le métro, la salle de bain et la mer, opposée à une lumière ambre-orange chaude très marquée sur les scènes du canapé le soir.",
+      "observed": "Le métro et la mer sont bleus, le canapé du soir est orange.",
       "confident": true
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
       "start": 0,
       "end": 12.6,
-      "observed": "Les plans alternent des dominantes marquées (vert vif, cyan sombre en silhouette, ocre doré, bleu froid) d'une coupe à l'autre.",
+      "observed": "La couleur dominante change à chaque coupe.",
       "confident": false
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
       "start": 0,
       "end": 12.6,
-      "observed": "La séquence nocturne affiche des ombres bleutées et noirs profonds, tandis que la série suivante bascule vers des tons dorés, ambrés et ensoleillés.",
+      "observed": "La nuit est bleue, la partie suivante est dorée.",
       "confident": true
     },
     {
@@ -65,7 +65,7 @@
       "url": "https://www.tiktok.com/@efimmmmmm/video/7451329296133524758",
       "start": 0,
       "end": 24.5,
-      "observed": "Contraste modéré avec noirs légèrement adoucis, les scènes extérieures basculent vers des ombres bleu-vert froides tandis que l'intérieur conserve des teintes chaudes tamisées.",
+      "observed": "Dehors tout est froid, dedans tout est chaud.",
       "confident": true
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
       "start": 4,
       "end": 15.6,
-      "observed": "Opposition nette entre une ouverture nocturne froide (bleu profond et éclairage artificiel jaune, 0.0-4.0 s) et une suite diurne chaude (verts et jaunes dorés saturés, 4.0-15.6 s).",
+      "observed": "À 4 s, on passe d'une nuit bleue à un jour vert et doré.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
       "start": 12.7,
       "end": 14.3,
-      "observed": "Passage net de la couleur au noir et blanc contrasté sur le gros plan en plongée, puis retour instantané à la couleur sur le plan large.",
+      "observed": "Le gros plan passe en noir et blanc, puis la couleur revient avec le plan large.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@georgethedop/video/7431937808132082976",
       "start": 3,
       "end": 3.7,
-      "observed": "Le plan de village enneigé au lever du soleil bascule sèchement en noir et blanc à 3,0 s pendant l'affichage du texte jaune, puis retrouve sa couleur vive à 3,75 s.",
+      "observed": "Le village enneigé perd ses couleurs pendant que le texte jaune s'affiche.",
       "confident": true
     }
   ],

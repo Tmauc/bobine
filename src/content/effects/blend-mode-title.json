@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
       "start": 0.13,
       "end": 5.3,
-      "observed": "SEOUL apparaît net en rouge condensé au centre, les zones sombres traversent les lettres façon mode Produit. Même effet repris sur SONY à 9,73 s.",
+      "observed": "Les zones sombres de l'image traversent les lettres rouges de SEOUL.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
       "start": 2.2,
       "end": 17,
-      "observed": "Le texte rouge en bas au centre change automatiquement vers le cyan/vert sur les fonds clairs et redevient rouge vif sur les zones sombres.",
+      "observed": "Le texte rouge vire au bleu-vert sur les fonds clairs, puis redevient rouge.",
       "confident": true
     }
   ],

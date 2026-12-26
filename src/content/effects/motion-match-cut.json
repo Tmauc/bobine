@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
       "start": 14.5,
       "end": 15.4,
-      "observed": "Un taxi jaune filmé en mouvement très rapide avec fort flou latéral coupe directement sur un motard en plein filé latéral à vitesse et direction comparables.",
+      "observed": "Un taxi file, puis un motard file dans le même sens, à la même vitesse.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
       "start": 2.8,
       "end": 14.5,
-      "observed": "Des plans distincts s'enchaînent par des motifs mobiles proches : envol de pigeons puis mouette (3,3 s), tram latéral puis de face (4,3 s), mouette avant contre-plongée (14,0 s).",
+      "observed": "Des pigeons s'envolent, une mouette prend la suite.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
       "start": 15.33,
       "end": 17,
-      "observed": "Un cadre rectangulaire net plus petit que l'écran glisse entre l'ancien décor et le sujet détouré, faisant défiler plusieurs scènes avant d'ouvrir plein écran (repris à 12,16 s et 19,50 s).",
+      "observed": "Un cadre s'ouvre entre la personne et son décor, et montre d'autres lieux.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
       "start": 4.6,
       "end": 5.4,
-      "observed": "Un sujet détouré apparaît net à l'emplacement exact d'une silhouette lointaine, puis un cadre vertical s'ouvre derrière lui pour révéler son décor.",
+      "observed": "Une silhouette lointaine est remplacée par la personne nette, puis son décor s'ouvre derrière elle.",
       "confident": true
     }
   ],

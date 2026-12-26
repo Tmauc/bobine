@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@massimorosati_/video/7428833245766159648",
       "start": 3,
       "end": 3.6,
-      "observed": "Des faisceaux lumineux marqués traversent diagonalement le cadre sombre sur un sujet en intérieur, créant un fort contraste atmosphérique.",
+      "observed": "Des rayons traversent la pièce sombre en diagonale.",
       "confident": false
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
       "start": 24,
       "end": 30.5,
-      "observed": "Des colonnes de lumière cyan translucides jaillissent vers le haut depuis les cadres posés au sol, puis se multiplient et s'intensifient jusqu'à saturer l'image d'un voile lumineux avant le noir.",
+      "observed": "La lumière monte des cadres posés au sol, jusqu'à voiler toute l'image.",
       "confident": true
     }
   ],

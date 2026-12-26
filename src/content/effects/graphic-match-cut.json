@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
       "start": 18,
       "end": 21.9,
-      "observed": "Un lampadaire ancien centré contre le ciel (18.0-20.6 s) cède la place à un lampadaire moderne placé au même emplacement vertical et à la même échelle (20.8-21.9 s).",
+      "observed": "Un vieux lampadaire laisse la place à un moderne, au même endroit.",
       "confident": true
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@bygiuliapaie/video/7436150834271997240",
       "start": 1.9,
       "end": 2.1,
-      "observed": "Coupe sèche passant directement du bouchon d'objectif incrusté dans l'iris au même bouchon réel posé sur un bureau, taille et centre alignés.",
+      "observed": "Le bouchon dessiné dans l'œil devient le vrai bouchon posé sur un bureau.",
       "confident": true
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
       "start": 71.8,
       "end": 72.5,
-      "observed": "Le visage centré aux yeux fermés reste exactement à la même taille et position tandis que le fond coupe franchement d'une porte bleue intérieure à la mer au crépuscule.",
+      "observed": "Le visage ne bouge pas, mais la porte bleue devient la mer.",
       "confident": true
     },
     {
@@ -58,7 +58,7 @@
       "url": "https://www.tiktok.com/@massimorosati_/video/7455360727302294806",
       "start": 5.5,
       "end": 7.2,
-      "observed": "Passage du gros plan nocturne bleu-froid des yeux au même cadrage très serré en plein soleil doré où les yeux s'ouvrent.",
+      "observed": "Les mêmes yeux passent de la nuit au plein soleil.",
       "confident": true
     },
     {
@@ -66,7 +66,7 @@
       "url": "https://www.tiktok.com/@sarasantiagoa/video/7541008217623497989",
       "start": 0,
       "end": 19.5,
-      "observed": "Enchaînement de plans courts en cut sec où la personne reste centrée dans le cadre tandis que lieux et tenues changent instantanément.",
+      "observed": "La personne reste au centre pendant que les lieux et les vêtements changent.",
       "confident": true
     },
     {
@@ -74,7 +74,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7435685154854653202",
       "start": 5.5,
       "end": 6.9,
-      "observed": "Un avion traversant le ciel en plan moyen coupe franchement sur le même axe d'avion vu plus près au-dessus d'un sujet.",
+      "observed": "Un avion, puis le même plus près, sur le même axe.",
       "confident": true
     },
     {
@@ -82,7 +82,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
       "start": 0,
       "end": 1.5,
-      "observed": "Des coupes rapides enchaînent plusieurs immeubles en contre-plongée dont le sommet ou l'angle converge exactement au même point central de l'image.",
+      "observed": "Le sommet de chaque immeuble tombe au même point.",
       "confident": true
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://www.tiktok.com/@bygiuliapaie/video/7436150834271997240",
       "start": 2,
       "end": 4.3,
-      "observed": "Enchaînement d'environ onze objets ronds (tasse, assiette, poudre, pot, ventilateur, horloge, couvercle, brûleur, lampe, molette), tous centrés et de diamètre similaire, coupés toutes les 0,15 à 0,25 s.",
+      "observed": "Onze objets ronds, tous au centre et presque de la même taille.",
       "confident": true
     },
     {
@@ -98,7 +98,7 @@
       "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
       "start": 1.3,
       "end": 1.9,
-      "observed": "Cinq plans ultra-courts de clavier défilent en rafale en gardant au centre exact du cadre les touches S, T, A, R et T.",
+      "observed": "Cinq touches de clavier épellent START, toujours au même endroit.",
       "confident": true
     }
   ],

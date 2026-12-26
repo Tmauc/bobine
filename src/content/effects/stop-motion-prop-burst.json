@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@krimium/video/7535561716822854930",
       "start": 0,
       "end": 4.5,
-      "observed": "Les boules de papier autour du bureau disparaissent rapidement à l'ouverture (0,0 à 0,4 s) puis réapparaissent par vagues rapides (3,5 à 4,25 s) jusqu'à saturer le sol.",
+      "observed": "Les boules de papier disparaissent, puis reviennent par vagues.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
       "start": 45.2,
       "end": 47.8,
-      "observed": "Série de photos fixes au même endroit où les personnes s'ajoutent progressivement (deux, puis trois, puis quatre) en coupes sèches sur la voix.",
+      "observed": "Deux personnes, puis trois, puis quatre, au même endroit.",
       "confident": true
     }
   ],

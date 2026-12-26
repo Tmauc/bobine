@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@maxbotox/video/7455765936826502422",
       "start": 0,
       "end": 25.5,
-      "observed": "L'environnement (brume, eau, ciel, herbe) est poussé vers un bleu-cyan froid et saturé, tandis que le bonnet orange du sujet et quelques touches rousses ressortent nettement.",
+      "observed": "Tout est bleu et froid, sauf le bonnet orange.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
       "start": 0,
       "end": 36.8,
-      "observed": "Contraste soutenu avec des ombres denses, des rouges vifs et des blancs maîtrisés donnant un aspect argentique constant.",
+      "observed": "Les rouges sont vifs, les blancs restent calmes.",
       "confident": true
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@dangleberrries/video/7447149671790677256",
       "start": 0,
       "end": 13.5,
-      "observed": "Contraste élevé avec noirs denses et couleurs très marquées : rouges/orangés vifs (musée, veste, installation artistique), jaunes/ambre chauds (manège, lampadaire) face aux bleus et verts nocturnes.",
+      "observed": "Les rouges et les jaunes ressortent sur une nuit bleue et verte.",
       "confident": true
     }
   ],

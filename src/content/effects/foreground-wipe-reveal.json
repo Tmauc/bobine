@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
       "start": 0,
       "end": 0.6,
-      "observed": "Un tramway rouge traverse l'image de droite à gauche en premier plan, dévoilant la bannière de l'événement juste avant la coupe franche vers le sac.",
+      "observed": "Le tramway rouge s'en va et découvre la bannière.",
       "confident": true
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@howell.wakayama/video/7432554313957887248",
       "start": 8.7,
       "end": 10,
-      "observed": "Un pilier sombre couvre le bord gauche puis défile pour dévoiler l'allée et les statues, un cadrage similaire réapparaît à 14,7 s avec un tronc à droite.",
+      "observed": "Un pilier sombre glisse et laisse voir l'allée.",
       "confident": false
     }
   ],

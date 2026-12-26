@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
       "start": 6.3,
       "end": 36.8,
-      "observed": "Petit compteur numérique blanc affiché dans le coin supérieur droit, incrémenté de 26/34 à 34/34 à chaque nouveau plan.",
+      "observed": "Le compteur du coin avance d'un numéro à chaque plan, jusqu'à 34/34.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
       "start": 4.5,
       "end": 37.5,
-      "observed": "Un numéro blanc de type fraction (16/24 à 24/24) reste fixe en haut à droite et s'incrémente à chaque coupe franche (le 20/24 est absent ou noyé sur le panneau blanc).",
+      "observed": "Le numéro en haut à droite change avec l'image, jusqu'à 24/24.",
       "confident": true
     }
   ],

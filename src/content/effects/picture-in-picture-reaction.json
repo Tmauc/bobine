@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
       "start": 0,
       "end": 85,
-      "observed": "La vidéo verticale source occupe tout le fond 9:16 tandis qu'une fenêtre horizontale rectangulaire montre le commentateur face caméra en haut au centre pendant toute la durée de la vidéo.",
+      "observed": "La vidéo occupe tout l'écran, la personne qui réagit tient dans une vignette en haut.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
       "start": 0,
       "end": 69.5,
-      "observed": "La vidéo analysée occupe tout l'écran vertical en fond, tandis qu'une vignette rectangulaire en haut centre montre la personne qui commente.",
+      "observed": "La vignette du commentaire reste en haut pour ne pas cacher l'action.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
       "start": 0,
       "end": 56.5,
-      "observed": "L'écran vertical 9:16 affiche la webcam du présentateur en haut, la vidéo horizontale analysée au centre, et un espace noir inférieur pour les sous-titres.",
+      "observed": "Webcam en haut, vidéo au centre, sous-titres dans la bande noire.",
       "confident": true
     }
   ],

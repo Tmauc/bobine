@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@gakulange/video/7455298064207645953",
       "start": 0,
       "end": 10.3,
-      "observed": "Environ 7 à 8 pistes audio superposées mêlent impacts graves, risers métalliques, whooshs, clics photo et nappes inversées à chaque coupe.",
+      "observed": "Un grave, un frottement métallique, un souffle et un clic se superposent à chaque coupe.",
       "confident": true
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
       "start": 0,
       "end": 9.1,
-      "observed": "L’écoute et les pistes A2, A3, A7-A9 montrent des bruitages (vêtements), sons environnementaux superposés (vent, oiseaux, eau) et nappes montantes (risers) sous la musique.",
+      "observed": "Compte les pistes : vêtements, vent, eau, montées, puis la musique au-dessus.",
       "confident": true
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7452516051570543879",
       "start": 0,
       "end": 37.5,
-      "observed": "Deux pistes séparées (A2 Folly, A3 Folly 2) superposent des bruitages précis (pas, feu crépitant, douche, souffles) distincts du son caméra isolé sur A1.",
+      "observed": "Deux pistes de bruitages séparent les pas et le feu du son de la caméra.",
       "confident": true
     }
   ],

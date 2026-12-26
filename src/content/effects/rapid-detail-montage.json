@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@frames.ap/video/7433921308812954902",
       "start": 3,
       "end": 6.5,
-      "observed": "Enchaînement très rapide (0,5 à 1 s) de très gros plans de gestes techniques : bague d'objectif, crayon qui esquisse, molette mécanique et diaphragme d'objectif ancien.",
+      "observed": "Bague d'objectif, crayon, molette : un geste par plan.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
       "start": 9.1,
       "end": 11.8,
-      "observed": "Quatre plans fixes de détails architecturaux d'environ 0,5 s chacun se succèdent rapidement en coupes sèches (9.17 s, 9.67 s, 10.17 s, 10.67 s) avant un plan plus posé.",
+      "observed": "Quatre détails d'architecture, une demi-seconde chacun, puis un plan calme.",
       "confident": true
     }
   ],

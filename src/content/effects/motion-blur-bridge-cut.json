@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
       "start": 5.3,
       "end": 6.9,
-      "observed": "Entre un véhicule filmé de l'extérieur au crépuscule et un plan depuis l'habitacle de jour s'intercale 0,5 s de bitume noir filant à grande vitesse.",
+      "observed": "Une demi-seconde de bitume qui file relie la voiture vue de dehors à l'habitacle.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
       "start": 11.7,
       "end": 12.5,
-      "observed": "Entre les portes fermées fixes (11,5 s) et le train entrant (12,5 s), un bref plan sombre très flouté horizontalement (0,75 s) injecte de la vitesse dans la coupure.",
+      "observed": "Un plan flou très bref donne de l'élan au train qui arrive.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
       "start": 7.7,
       "end": 8.2,
-      "observed": "Un insert très bref (~0,25 s) filmé à l'horizontale avec fort flou de vitesse relie le plan fixe du ciel au travelling sur la clôture, dans le même sens de déplacement.",
+      "observed": "Le pont flou va dans le même sens que le plan suivant.",
       "confident": true
     }
   ],

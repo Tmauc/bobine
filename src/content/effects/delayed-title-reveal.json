@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
       "start": 0,
       "end": 5,
-      "observed": "Un premier plan fixe s’ouvre sans titre pendant 1,75 s sur le son ambiant seul, une enseigne s’allume vers 0,75 s avant l’apparition du titre.",
+      "observed": "Une enseigne s'allume, et le titre n'arrive qu'une seconde plus tard.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
       "start": 0,
       "end": 5.5,
-      "observed": "Plan large fixe d'un couple au bord de l'eau sans texte pendant 0,5 s, puis apparition progressive de la phrase d'accroche et du mot-clé rouge à 4 s.",
+      "observed": "Un couple au bord de l'eau, une phrase, puis le mot rouge à 4 s.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7436818179562704160",
       "start": 0,
       "end": 5,
-      "observed": "La vidéo démarre directement sur un plan vivant (un passant traverse le cadre) sans écran noir ni logo, avec titre incrusté dès 0,2 s.",
+      "observed": "Un passant traverse le cadre dès le début, le titre suit presque aussitôt.",
       "confident": true
     }
   ],

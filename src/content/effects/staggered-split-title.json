@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
       "start": 0.3,
       "end": 2.9,
-      "observed": "Trois groupes de mots apparaissent sèchement autour de la tête et de l'appareil photo centrés, à 0,33 s, 1,17 s et 2,33 s.",
+      "observed": "Trois groupes de mots se posent tour à tour autour de l'appareil photo.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@zidanzul/video/7437099123586731282",
       "start": 0.5,
       "end": 3.75,
-      "observed": "Le titre s'affiche en trois temps : heure à gauche (0,5 s), mention centrée en bas (0,75 s), complément à droite (1,0 s), encadrant le sujet central.",
+      "observed": "L'heure à gauche, la mention en bas, la suite à droite.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@julescathalapro/video/7435315023209057568",
       "start": 1,
       "end": 4.1,
-      "observed": "Quatre mots orange apparaissent tour à tour à des tailles et positions asymétriques dans le ciel autour du sujet.",
+      "observed": "Quatre mots orange se placent dans le ciel, autour de la personne.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
       "start": 0.6,
       "end": 35,
-      "observed": "Retour répété d'un même plan nocturne reconnaissable (silhouette munie d'une lampe torche dans la forêt sombre) à 0,7 s, 6,5 s et 34,0 s comme point d'ancrage.",
+      "observed": "La même silhouette à la lampe torche revient trois fois dans la forêt.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@_______mikii/video/7429984094580133127",
       "start": 1.9,
       "end": 14.5,
-      "observed": "Le même plan de la jeune femme lisant au lit revient trois fois (1,9 s, 3,9 s, 9,2 s), entrecoupé d'inserts variés (pages du livre, ordinateur vu de dessus, macro des yeux).",
+      "observed": "La lectrice revient trois fois, entre des détails de pages et d'écran.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
       "start": 0,
       "end": 4.8,
-      "observed": "Deux décors reviennent en écho : la cascade (rapproché à 0,0 s, plus large à 1,0 s) et la route fixe (course gauche à 0,4 s, droite à 4,2 s).",
+      "observed": "La cascade et la route reviennent, jamais tout à fait au même cadrage.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
       "start": 12.5,
       "end": 34.4,
-      "observed": "24 plans courts (0,75 à 1,5 s) en coupes franches, ponctués de feux changeant d'état : vert→jaune (26,2 s), piéton rouge→vert (30,0 s), jaune→rouge (33,8 s).",
+      "observed": "Les feux de circulation reviennent et changent de couleur à chaque fois.",
       "confident": true
     }
   ],

@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
       "start": 0,
       "end": 2.1,
-      "observed": "Un grand titre en majuscules blanches traverse le cadre à mi-hauteur en passant derrière la tête et les épaules du sujet détouré, certaines lettres étant masquées par les cheveux.",
+      "observed": "Les cheveux et les épaules cachent une partie des lettres.",
       "confident": true
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
       "start": 0,
       "end": 3.1,
-      "observed": "Le texte blanc centré reste fixe mais passe derrière l'homme au premier plan (1,7-3,0 s) et un cycliste (2,9 s), tout en restant devant le taxi rouge.",
+      "observed": "Le texte passe derrière l'homme et le cycliste, mais devant le taxi.",
       "confident": true
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
       "start": 0.1,
       "end": 4.5,
-      "observed": "Le mot SEOUL apparaît blanc centré (0,1 s), passe au rouge en grossissant légèrement (1,1 s), puis glisse visuellement derrière le chapeau du policier (1,4 à 4,5 s). Un chiffre rouge apparaît en bas à droite.",
+      "observed": "SEOUL devient rouge, puis glisse derrière le chapeau du policier.",
       "confident": true
     },
     {
@@ -65,7 +65,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
       "start": 0.8,
       "end": 5,
-      "observed": "Trois éléments apparaissent successivement en rythme sur le plan d'ouverture : « Daily Life » en haut derrière les bras levés du sujet, « in » à droite, puis « SEOUL » en rouge au premier plan.",
+      "observed": "« Daily Life » est derrière les bras, « SEOUL » est devant.",
       "confident": true
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
       "start": 0.2,
       "end": 2.2,
-      "observed": "Un titre bicolore apparaît mot par mot, à 1,8 s, l'objet en chute passe brièvement devant plusieurs lettres en les masquant partiellement avant la coupe au noir.",
+      "observed": "L'objet qui tombe passe devant les lettres.",
       "confident": true
     },
     {
@@ -81,7 +81,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
       "start": 0.67,
       "end": 6,
-      "observed": "Sur plusieurs plans (coureur, ventilateur, motard à casque à 5 s, piéton à 5,67 s), le compteur central disparaît proprement derrière le sujet au premier plan.",
+      "observed": "Le compteur disparaît derrière chaque personne qui passe.",
       "confident": true
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
       "start": 3.25,
       "end": 4.45,
-      "observed": "Le taxi rouge traversant de gauche à droite passe nettement devant les lettres jaunes du sous-titre, qui disparaissent progressivement derrière son capot et son toit.",
+      "observed": "Le taxi rouge efface les lettres jaunes en avançant.",
       "confident": true
     },
     {
@@ -97,7 +97,7 @@
       "url": "https://www.tiktok.com/@dangleberrries/video/7447149671790677256",
       "start": 0,
       "end": 1.4,
-      "observed": "Enorme titre manuscrit jaune « I'M OUT » occupant presque tout l'écran derrière un homme en capuche centré face caméra, qui se détache devant les lettres.",
+      "observed": "« I'M OUT » remplit l'écran derrière l'homme à capuche.",
       "confident": true
     }
   ],

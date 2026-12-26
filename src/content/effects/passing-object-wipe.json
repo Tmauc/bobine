@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
       "start": 10.5,
       "end": 13.2,
-      "observed": "Un avion lumineux détouré entre par la gauche (10,5 s), traverse tout l'écran en cachant la rue (11 à 12,75 s) et révèle derrière sa queue le plan dans les nuages (13 s).",
+      "observed": "L'avion traverse la rue, et les nuages apparaissent derrière sa queue.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
       "start": 7,
       "end": 16,
-      "observed": "Un avion détouré traverse l'écran avec du flou directionnel entre deux présentateurs sur la carte, puis plonge vers la destination avant le titre principal.",
+      "observed": "L'avion passe entre les deux présentateurs, puis plonge vers la carte.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
       "start": 12,
       "end": 29.5,
-      "observed": "Plusieurs phrases (« relationships between people. », « if two strangers even walk », « accidentally brush, », « between them. ») restent affichées sans interruption lors des changements de plans vidéo.",
+      "observed": "La phrase reste à l'écran pendant que le plan change derrière.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
       "start": 1.7,
       "end": 22.8,
-      "observed": "Enchaînement de plans variés (1,2 à 2,5 s) en coupes franches sans transition graphique, reliés par des phrases maintenues par-dessus les cuts, puis un plan final plus long (4,6 s).",
+      "observed": "Les phrases relient des plans très différents, jusqu'à un dernier plus long.",
       "confident": true
     }
   ],

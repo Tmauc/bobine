@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@karl_shakur/video/7453119763028610350",
       "start": 2.2,
       "end": 81.2,
-      "observed": "Groupes courts de 1 à 3 mots blancs sans empattement, centrés dans le bas de l'image et remplacés à chaque groupe prononcé.",
+      "observed": "Un à trois mots à la fois, remplacés dès que la voix avance.",
       "confident": true
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7442452385282133303",
       "start": 4.5,
       "end": 69.5,
-      "observed": "De courts groupes de 2 à 4 mots apparaissent au tiers inférieur en synchronisation avec la voix, sans fond opaque.",
+      "observed": "Le texte suit la voix au bas de l'image, sans fond.",
       "confident": true
     },
     {
@@ -58,7 +58,7 @@
       "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
       "start": 3.2,
       "end": 26.8,
-      "observed": "Sous-titres très courts de 1 à 3 mots, coupés net en synchronisation avec la voix off, avec passage occasionnel en majuscules pour accentuer un mot.",
+      "observed": "Un mot en majuscules marque l'accent de la voix.",
       "confident": true
     },
     {
@@ -66,7 +66,7 @@
       "url": "https://www.tiktok.com/@nolanontherun/video/7435912566787837217",
       "start": 4.9,
       "end": 8.9,
-      "observed": "Des phrases courtes s'affichent au rythme exact des voix chuchotées, apparaissant et disparaissant en coupe sèche, sans fond ni animation.",
+      "observed": "Les phrases apparaissent et disparaissent avec les voix chuchotées.",
       "confident": true
     },
     {
@@ -74,7 +74,7 @@
       "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
       "start": 0.5,
       "end": 3.9,
-      "observed": "Courtes lignes de dialogue centrées apparaissant sans animation en cut sec sur chaque prise de parole (0.5-1.2 s, 1.7-2.4 s, 3.2-3.9 s), sans fond ni contour épais.",
+      "observed": "Chaque réplique a sa ligne, sans animation.",
       "confident": true
     },
     {
@@ -82,7 +82,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7451765019315932421",
       "start": 10,
       "end": 85,
-      "observed": "Deux à quatre mots blancs s'affichent au centre-bas à chaque phrase du commentateur, se distinguant nettement des sous-titres jaunes d'origine placés juste en dessous.",
+      "observed": "Les mots blancs du commentaire restent distincts des sous-titres jaunes d'origine.",
       "confident": true
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
       "start": 1,
       "end": 17.6,
-      "observed": "Courtes séquences de 2 à 4 mots apparaissant en coupe franche au centre de l'image, synchronisées à la voix off.",
+      "observed": "Deux à quatre mots au centre, coupés avec la voix.",
       "confident": true
     },
     {
@@ -98,7 +98,7 @@
       "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
       "start": 7.1,
       "end": 9.7,
-      "observed": "Un mot ou duo de mots apparaît à la fois en jaune centré sur le bas du visage, en coupe sèche calée sur chaque syllabe.",
+      "observed": "Un ou deux mots jaunes à la fois, calés sur les syllabes.",
       "confident": true
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://www.tiktok.com/@michael.abroad/video/7449761930706685206",
       "start": 0.3,
       "end": 4.7,
-      "observed": "Deux courtes phrases espacées d'une pause sans texte, pivotées à 90 degrés dans le bas du cadre horizontal.",
+      "observed": "Deux phrases courtes, séparées par un vrai silence sans texte.",
       "confident": true
     }
   ],

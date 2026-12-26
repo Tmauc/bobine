@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
       "start": 0,
       "end": 5.3,
-      "observed": "Main actionnant le bouton d'une radio pendant un bruit de réglage, l'écran affiche un texte puis la voix passe en son radio.",
+      "observed": "Une main tourne le bouton d'une radio, puis la voix sort du haut-parleur.",
       "confident": true
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
       "start": 0,
       "end": 2.7,
-      "observed": "Ouverture de 2,7 s montrant la cabine puis le hublot, accompagnée d'une annonce d'avion filtrée façon haut-parleur juste avant le démarrage du rythme musical.",
+      "observed": "La cabine, le hublot et une annonce d'avion, juste avant la musique.",
       "confident": true
     }
   ],

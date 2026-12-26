@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@urboy.tmycinematic/video/7448047706745900306",
       "start": 0,
       "end": 1.5,
-      "observed": "Suite très rapide de plans de paysages, flous de mouvement et écrans noirs (environ 6 images par seconde) défilant derrière un titre fixe.",
+      "observed": "Paysages et noirs clignotent derrière un titre qui ne bouge pas.",
       "confident": true
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://www.tiktok.com/@tyron.shi/video/7443938893407210782",
       "start": 0,
       "end": 0.8,
-      "observed": "Quatre à cinq plans éclairs (0,1 à 0,2 s chacun) défilent dès la première image, coupés brusquement par une brève image noire (~0,1 s) avant le premier plan principal.",
+      "observed": "Quatre ou cinq plans éclairs, une image noire, puis le vrai début.",
       "confident": true
     }
   ],

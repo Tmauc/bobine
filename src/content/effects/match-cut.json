@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
       "start": 4,
       "end": 5.2,
-      "observed": "Trois portes de couleurs vives différentes (rouge, verte, bleue) cadrées exactement au centre du cadre s'enchaînent en coupes franches très rapides de 0,3 à 0,5 s chacune.",
+      "observed": "Trois portes, trois couleurs, toujours au centre.",
       "confident": true
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
       "start": 26,
       "end": 29.5,
-      "observed": "Trois plans successifs d'environ 1 s montrent le même motif visuel (personnes jouant autour d'une table) dans trois villes différentes, avec cadrages et distances similaires.",
+      "observed": "Des gens jouent autour d'une table, dans trois villes, au même cadrage.",
       "confident": true
     }
   ],

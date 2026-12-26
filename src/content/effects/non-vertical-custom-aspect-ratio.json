@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@_______mikii/video/7454131508341640455",
       "start": 0,
       "end": 14.5,
-      "observed": "La vidéo entière est cadrée en ratio horizontal compact proche du 4:3 plutôt qu'en 9:16 vertical ou 16:9 large.",
+      "observed": "Toute la vidéo est en format proche du 4:3.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@alone_travell/video/7455997819980123410",
       "start": 0,
       "end": 24.5,
-      "observed": "La vidéo entière adopte un ratio quasi carré légèrement horizontal (proche de 5:4 ou 4:3) plutôt que le 9:16 habituel.",
+      "observed": "L'image est presque carrée, un peu plus large que haute.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@andrewiwanicki/video/7449551357184380203",
       "start": 0,
       "end": 12.6,
-      "observed": "L'ensemble de la vidéo est encadré en ratio carré 1:1 au lieu du format vertical 9:16 habituel.",
+      "observed": "La vidéo est carrée du début à la fin.",
       "confident": true
     }
   ],

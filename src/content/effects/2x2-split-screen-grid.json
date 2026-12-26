@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
       "start": 0,
       "end": 4.7,
-      "observed": "Une grille 2×2 se construit case par case sur fond noir (0,0 s, 1,0 s, 2,0 s, 2,33 s), joue quatre scènes en parallèle, puis se vide case par case (4,25-4,6 s).",
+      "observed": "Regarde les cases se remplir une par une, puis se vider dans le même ordre.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
       "start": 7.66,
       "end": 9,
-      "observed": "Quatre clips vidéo apparaissent l'un après l'autre dans chaque quart de l'écran (haut gauche, haut droit, bas gauche, bas droit) en recouvrant progressivement le plan précédent jusqu'au split-screen complet.",
+      "observed": "Quatre plans arrivent coin après coin, jusqu'à couvrir l'image de départ.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
       "start": 46.5,
       "end": 48,
-      "observed": "Quatre plans distincts affichés simultanément en grille symétrique de quatre rectangles identiques séparés par de fines lignes.",
+      "observed": "Les quatre plans jouent ensemble, séparés par de fines lignes.",
       "confident": true
     }
   ],

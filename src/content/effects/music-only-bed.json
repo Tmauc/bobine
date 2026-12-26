@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
       "start": 0,
       "end": 19.8,
-      "observed": "La piste musicale vocale lente couvre la totalité du montage sans aucun bruit d’ambiance, les coupes visuelles tombant calmement autour des fins de phrases chantées.",
+      "observed": "Aucun bruit réel : les coupes attendent la fin des phrases chantées.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@alone_travell/video/7455997819980123410",
       "start": 0,
       "end": 24.5,
-      "observed": "Malgré le vent visible dans les herbes et feuillages, aucun bruit direct n'est présent : seule une musique instrumentale continue porte toute la vidéo.",
+      "observed": "Le vent agite les herbes, mais on n'entend que la musique.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@cinematicmemories/video/7421550360755571998",
       "start": 0,
       "end": 6.5,
-      "observed": "Une nappe synthétique grave, lente et réverbérée couvre toute la durée sans bruitages synchronisés, accompagnant les trois plans jusqu'à la coupure noire finale.",
+      "observed": "Une seule note grave et lente couvre les trois plans.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@garrettholtz/video/7428022414279216427",
       "start": 0,
       "end": 22.7,
-      "observed": "Une guitare acoustique douce joue régulièrement du début à la fin sans bruitage ni voix off, portant le rythme calme des coupes franches.",
+      "observed": "La guitare joue seule, du premier au dernier plan.",
       "confident": true
     }
   ],

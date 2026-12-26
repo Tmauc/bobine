@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
       "start": 5,
       "end": 15,
-      "observed": "Prénom de chaque membre en gros caractères blancs texturés près du sujet sur la carte, alternant gauche ou droite selon la position du personnage.",
+      "observed": "Le prénom se place à gauche ou à droite, selon la place de la personne.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
       "start": 17.2,
       "end": 20.7,
-      "observed": "Dans l'avion (17,25 s) puis à l'aéroport (19,25 s), le texte STARRING suivi du prénom apparaît à gauche, accompagné sur le second plan d'une flèche blanche courbe pointant la personne.",
+      "observed": "« STARRING » et un prénom, avec une flèche courbe sur le second plan.",
       "confident": true
     }
   ],

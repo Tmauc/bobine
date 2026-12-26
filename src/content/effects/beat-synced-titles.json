@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7426764994118683936",
       "start": 0.13,
       "end": 10.5,
-      "observed": "Chaque mot entre sur une note de piano isolée en intro, le drop lourd à 10,0 s déclenche aussitôt la bascule vers les coupes rapides.",
+      "observed": "Chaque mot arrive sur une note de piano. L'entrée de la musique, à 10 s, lance les coupes rapides.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@tonyolsenfilm/video/7439135174685674795",
       "start": 0,
       "end": 15.5,
-      "observed": "L'entrée de chaque mot du titre tombe sur les attaques de cuivres, puis la sortie du titre et les transitions suivent la pulsation du morceau.",
+      "observed": "Les mots du titre suivent les cuivres, et sa sortie suit le tempo.",
       "confident": true
     }
   ],

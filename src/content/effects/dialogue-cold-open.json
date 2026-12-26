@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
       "start": 0,
       "end": 4,
-      "observed": "Plan large fixe sur deux personnages assis (0.0-1.3 s), suivi de deux gros plans alternés (1.3-2.8 s et 2.8-4.0 s) portant une réplique courte avant la bascule musicale.",
+      "observed": "Un plan large, deux visages, une réplique, puis la musique.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@theanimemen/video/7447350092346035502",
       "start": 0,
       "end": 5,
-      "observed": "Courte scène jouée avec arrivée d'une feuille, insert lisible sur le message manuscrit, plan large de célébration collective, puis coupe nette vers l'intro.",
+      "observed": "Une feuille arrive, on lit le message, tout le monde fête la nouvelle, et l'intro commence.",
       "confident": true
     }
   ],

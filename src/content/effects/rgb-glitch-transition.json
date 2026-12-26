@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447978540882005270",
       "start": 1.33,
       "end": 1.73,
-      "observed": "Brève salve de séparation RVB, déplacement horizontal de bandes et traînées lumineuses au raccord, même principe de déchirure glitch répété entre 3,15 s et 3,35 s.",
+      "observed": "Des bandes se décalent et les couleurs se séparent pendant quelques images.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
       "start": 8.4,
       "end": 8.8,
-      "observed": "Un flash de traînées lumineuses radiales précède une image fortement déformée horizontalement avec décalage des canaux rouge, vert et bleu juste avant le premier plan nocturne.",
+      "observed": "Des traînées, une image tordue, puis le premier plan de nuit.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@kylenutt117/video/7439378642993548587",
       "start": 20.6,
       "end": 20.9,
-      "observed": "Sur la coupe à 20.7 s, deux images parasites s'insèrent : pixellisation en gros blocs carrés (20.67 s) puis stries horizontales noires avec découpe décalée de la silhouette (20.75 s).",
+      "observed": "Deux images abîmées à 20,7 s : de gros carrés, puis des rayures.",
       "confident": true
     }
   ],

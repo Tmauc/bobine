@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@georgethedop/video/7431937808132082976",
       "start": 0,
       "end": 11.5,
-      "observed": "Des franges colorées rouge, verte et bleue dédoublent les contours contrastés près des bords du cadre, particulièrement visibles sur les vues aériennes et plans rapides (0,2 s, 2,2 s, 7,5 s, 11 s).",
+      "observed": "Regarde les bords des vues aériennes : un liseré rouge et bleu double les contours.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
       "start": 0.5,
       "end": 2,
-      "observed": "Séparation nette des canaux rouge et cyan/bleu créant des franges colorées sur les bords et contours contrastés, très visible entre 0,6 et 1,6 s (plan forêt et vue aérienne).",
+      "observed": "Le liseré se voit bien sur la forêt, vers 1 s.",
       "confident": true
     }
   ],

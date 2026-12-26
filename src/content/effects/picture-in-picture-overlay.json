@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
       "start": 10.1,
       "end": 13.4,
-      "observed": "Sur le panorama aérien plein écran démarré à 9,25 s, une vidéo rectangulaire nette (sans bordure ni coins arrondis) apparaît brusquement au centre en cut sec et reste superposée.",
+      "observed": "Une vidéo nette apparaît au milieu du panorama.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
       "start": 15.5,
       "end": 16.3,
-      "observed": "À deux reprises (15,5 à 16,3 s et 19,5 à 20,1 s), un rectangle vidéo plus petit s'affiche nettement centré par-dessus un autre plan plein cadre.",
+      "observed": "À 15 s et à 19 s, un petit plan se pose au centre d'un autre.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@iam_arthur7/video/7421950608048950570",
       "start": 8,
       "end": 10,
-      "observed": "Sur un plan plein écran flou en train d'écrire, trois petites vignettes horizontales de la même action apparaissent successivement en escalier du haut vers le bas.",
+      "observed": "Trois vignettes descendent en escalier sur la main qui écrit.",
       "confident": true
     }
   ],

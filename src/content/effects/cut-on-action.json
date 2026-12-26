@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
       "start": 14,
       "end": 18.5,
-      "observed": "L'homme ouvre une fenêtre coulissante filmé de dos en silhouette, puis le montage coupe au milieu du geste vers un second angle latéral où il continue de faire coulisser la vitre.",
+      "observed": "La fenêtre commence à coulisser vue de dos et finit de s'ouvrir vue de côté.",
       "confident": true
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7453997403247578386",
       "start": 2.75,
       "end": 4,
-      "observed": "Un même geste (bras levé) passe d’un plan rapproché (2,75-3,0 s) à un plan plus large (3,75-4,0 s), relié par un bref flou vertical.",
+      "observed": "Le bras se lève de près et finit son geste de loin.",
       "confident": true
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://www.tiktok.com/@thecreatorscut/video/7453529405114305798",
       "start": 23,
       "end": 24.2,
-      "observed": "Un plan large suivant un cycliste vers la droite coupe brusquement en gros plan sur ses jambes et son pédalier, conservant exactement la même direction.",
+      "observed": "Un cycliste en large, puis ses jambes en gros plan, dans le même sens.",
       "confident": true
     },
     {
@@ -58,7 +58,7 @@
       "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
       "start": 4.6,
       "end": 5,
-      "observed": "Le geste brusque du bras au premier plan traverse le cut : la direction, la vitesse et le flou de mouvement se prolongent exactement dans le nouveau plan.",
+      "observed": "Le mouvement brusque du bras continue de l'autre côté de la coupe.",
       "confident": true
     },
     {
@@ -66,7 +66,7 @@
       "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
       "start": 94.5,
       "end": 95.8,
-      "observed": "La jeune femme recule et sort du point face à la mer, puis coupe en plein mouvement sur sa tête qui retombe sur l'oreiller du lit avec un bruit sourd.",
+      "observed": "Une femme bascule face à la mer, et sa tête retombe sur l'oreiller.",
       "confident": true
     },
     {
@@ -74,7 +74,7 @@
       "url": "https://www.tiktok.com/@nnghija/video/7437091512577461512",
       "start": 4.6,
       "end": 15,
-      "observed": "Sept plans successifs montrent le même cadrage centré où une seconde personne traverse de gauche à droite, saisit la main du sujet et l'entraîne hors champ à chaque coupe.",
+      "observed": "Dans sept lieux, une seconde personne traverse et entraîne la première par la main.",
       "confident": true
     },
     {
@@ -82,7 +82,7 @@
       "url": "https://www.tiktok.com/@efimmmmmm/video/7451329296133524758",
       "start": 17.6,
       "end": 18.2,
-      "observed": "Un plan descendant sur le pas franchissant le seuil coupe directement vers une contre-plongée montant sur un escalier mécanique, prolongeant la dynamique de marche.",
+      "observed": "Un pas passe le seuil, et l'escalator reprend l'élan.",
       "confident": true
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://www.tiktok.com/@sarasantiagoa/video/7541008217623497989",
       "start": 9,
       "end": 13,
-      "observed": "Sur les plans rapprochés, la personne regarde ou tourne la tête dans la même direction d'un plan à l'autre malgré le changement de lieu.",
+      "observed": "Le regard part du même côté dans les deux plans, malgré le changement de lieu.",
       "confident": false
     }
   ],

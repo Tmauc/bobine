@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
       "start": 0,
       "end": 7.4,
-      "observed": "Une accroche texte blanche de deux lignes reste figée dans le tiers supérieur pendant toute l'intro, puis disparaît d'un coup à la bascule.",
+      "observed": "Deux lignes restent en haut pendant toute l'intro, puis disparaissent d'un coup.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
       "start": 0,
       "end": 3.2,
-      "observed": "Deux lignes de texte blanc centrées énoncent le concept (pov: ...) pendant toute la séquence coulisses et disparaissent sèchement à la coupe sur le montage (3,2 s).",
+      "observed": "La phrase « pov » tient pendant les coulisses et part avec elles.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@julescathalapro/video/7435315023209057568",
       "start": 0,
       "end": 18.4,
-      "observed": "Phrase blanche d'accroche fixe dans la bande noire supérieure, présente sans animation de la première à la dernière image.",
+      "observed": "La phrase occupe la bande noire du haut, du début à la fin.",
       "confident": true
     }
   ],

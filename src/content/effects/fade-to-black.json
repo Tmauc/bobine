@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@juansalafilms/video/7438841161789361464",
       "start": 33.3,
       "end": 34,
-      "observed": "Assombrissement progressif simultané du dernier plan et du titre de fin vers le noir complet sur environ 0,7 s, accompagnant la résolution de la musique.",
+      "observed": "L'image et le titre s'assombrissent ensemble sur la dernière note.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@pintst0n3/video/7455929958720933128",
       "start": 11.5,
       "end": 12,
-      "observed": "Assombrissement fluide simultané de la dernière image et du texte de teaser jusqu'au noir total en environ 0,5 seconde.",
+      "observed": "L'annonce de fin disparaît avec l'image, en une demi-seconde.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@capcut_huutuyen77/video/7421217853325528327",
       "start": 17.75,
       "end": 18.4,
-      "observed": "L'image, le texte et l'indicateur REC s'assombrissent progressivement jusqu'au noir total en environ 0,5 seconde sur la fin du dernier plan.",
+      "observed": "Même le voyant REC s'éteint avec le reste.",
       "confident": true
     }
   ],

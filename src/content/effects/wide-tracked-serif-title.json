@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
       "start": 0,
       "end": 0.95,
-      "observed": "Le titre blanc centré en majuscules s'affiche fixement au milieu du plan d'ouverture en mouvement, puis disparaît en coupe franche avec le plan.",
+      "observed": "Le titre ne bouge pas et part avec le plan.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7423650508121967892",
       "start": 0,
       "end": 1.6,
-      "observed": "Mot unique NEPAL affiché en blanc fin et très espacé au centre du premier plan, statique jusqu'à la première coupe.",
+      "observed": "Un seul mot, NEPAL, avec beaucoup d'air entre les lettres.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
       "start": 0,
       "end": 3.1,
-      "observed": "« DAY AFTER DAY » centré sur le plan flou initial, coupé sec à l'ouverture des yeux, même typographie reprise au générique final sur fond noir (99,3 à 101,3 s).",
+      "observed": "Le même titre ouvre le film et revient au générique.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@aminohara92/video/7423705443932900613",
       "start": 31.2,
       "end": 34.2,
-      "observed": "Une ligne unique centrée, statique et très espacée apparaît en coupe franche sur le dernier plan mobile, puis tout coupe brutalement au noir.",
+      "observed": "Une ligne très espacée arrive d'un coup, puis tout devient noir.",
       "confident": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.tiktok.com/@peace_gates/video/7448594848635997447",
       "start": 1.2,
       "end": 2.5,
-      "observed": "Le nom de la ville apparaît en coupe franche au-dessus du sujet à contre-jour dans le parc et reste immobile jusqu'au changement de plan à 2,6 s.",
+      "observed": "Le nom de la ville reste au-dessus de la personne jusqu'à la coupe.",
       "confident": true
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://www.tiktok.com/@benematics/video/7436909826640235807",
       "start": 6.4,
       "end": 8.5,
-      "observed": "Un titre centré en lettres capitales blanches à empattements apparaît brusquement sur le plan calme et reste fixe jusqu'à la coupure.",
+      "observed": "Des capitales blanches se posent sur un plan calme.",
       "confident": true
     }
   ],

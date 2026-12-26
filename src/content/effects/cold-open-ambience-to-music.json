@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@juansalafilms/video/7438841161789361464",
       "start": 0,
       "end": 4.5,
-      "observed": "Pendant les 4,3 premières secondes, seul le son d'ambiance réel (voix/brouhaha) est audible sur le plan du titre, puis la musique démarre net à la coupe vers 4,4 s.",
+      "observed": "Quatre secondes de brouhaha seul, puis la musique entre sur la coupe.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
       "start": 3.5,
       "end": 31.8,
-      "observed": "Les sons ambiants et petites voix du début laissent place à une musique orchestrale ample exactement lors de la coupe de sortie du véhicule à 3,5 s.",
+      "observed": "La musique commence quand on sort du véhicule.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
       "start": 0,
       "end": 15.5,
-      "observed": "Une forte ambiance de foule couvre l'ouverture (0 à 8 s), se fond via une transition sonore montante, puis la guitare et la batterie entrent vers 15 s.",
+      "observed": "La foule s'entend huit secondes avant la guitare et la batterie.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
       "start": 25.8,
       "end": 36.8,
-      "observed": "Pendant vingt secondes seuls les bruits de rue accompagnent les plans, puis une chanson entre brusquement sur le dernier tiers.",
+      "observed": "Vingt secondes de rue sans musique, puis une chanson d'un coup.",
       "confident": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.tiktok.com/@simplyme_t/video/7443270380883545400",
       "start": 0,
       "end": 37.8,
-      "observed": "La vidéo démarre sur l'annonce réelle du train et son ambiance sonore (0 à 3,5 s), puis une musique rythmée entre franchement pour porter le montage avant de cohabiter avec les voix au café.",
+      "observed": "L'annonce du train ouvre le film, et la musique la remplace.",
       "confident": true
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
       "start": 1.6,
       "end": 22.8,
-      "observed": "Le bruit ambiant de rue s'interrompt net à la pression du doigt pour laisser place à une musique continue accompagnée d'une voix off grave et réverbérée.",
+      "observed": "Le doigt appuie, la rue se tait, la musique démarre.",
       "confident": true
     }
   ],

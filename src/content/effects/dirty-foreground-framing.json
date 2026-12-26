@@ -23,7 +23,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
       "start": 1,
       "end": 8.9,
-      "observed": "Des éléments végétaux hors focus occupent le bas du cadre (fleurs à 1 s, herbes à 8 s) pour créer un plan de profondeur devant le sujet.",
+      "observed": "Des fleurs, puis des herbes floues, occupent le bas du cadre devant la personne.",
       "confident": true
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
       "start": 4.5,
       "end": 16.5,
-      "observed": "Des éléments sombres ou flous au premier plan encadrent le sujet : encadrement intérieur de vitre (4,5-6,8 s) et lanterne floue (12,8-16,5 s).",
+      "observed": "Un bord de fenêtre, puis une lanterne floue, encadrent la scène.",
       "confident": true
     }
   ],

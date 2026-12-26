@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
       "start": 7.4,
       "end": 21.7,
-      "observed": "Au drop musical, l'image verticale plein écran 9:16 passe instantanément en format horizontal entouré d'épaisses bandes noires en haut et en bas.",
+      "observed": "À l'entrée de la musique, l'image pleine devient un bandeau horizontal.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
       "start": 0,
       "end": 11,
-      "observed": "Image paysage (environ 4:3) centrée verticalement avec deux larges bandes noires en haut et en bas pendant toute la durée de la vidéo verticale.",
+      "observed": "L'image reste au centre, entre deux bandes noires, du début à la fin.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
       "start": 5,
       "end": 8.4,
-      "observed": "Un extrait vidéo vertical est centré entre deux larges bandes noires latérales, à 8,0 secondes l'image centrale disparaît et laisse les colonnes de texte seules sur fond noir.",
+      "observed": "À 8 s, la vidéo du centre disparaît et le texte des côtés reste seul.",
       "confident": true
     }
   ],

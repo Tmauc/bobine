@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@lough/video/7417507642962169119",
       "start": 2.8,
       "end": 17.5,
-      "observed": "Des réactions vocales et bruits pris sur le vif (« Hey! Yeah! », cris, rires) percent ponctuellement par-dessus la guitare continue sans couper la musique.",
+      "observed": "Des cris et des rires passent au-dessus de la guitare, qui ne s'arrête pas.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jondrafilms/video/7432036728350838049",
       "start": 5.4,
       "end": 8.5,
-      "observed": "Des cris de joie réels captés sur le terrain percent brièvement au-dessus de la musique entraînante (vers 5.5 s et 8.0 s) sans interruption du morceau.",
+      "observed": "Vers 5 s et 8 s, des cris de joie couvrent brièvement la musique.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
       "start": 16.2,
       "end": 17.8,
-      "observed": "Les acclamations réelles du dernier plan (16.2-17.7 s) se superposent à la fin de la musique avant une coupure sèche au noir à 17.75 s.",
+      "observed": "Les acclamations du dernier plan recouvrent la fin du morceau, puis tout s'arrête.",
       "confident": true
     }
   ],

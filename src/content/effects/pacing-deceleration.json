@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7456237750350531858",
       "start": 0,
       "end": 12.4,
-      "observed": "La durée des plans augmente par paliers : 0,1 s entre 0 et 1,3 s, puis 0,2-0,3 s jusqu'à 4 s, avant de se stabiliser vers 0,4-0,5 s après le drop.",
+      "observed": "Les plans durent un dixième de seconde au départ, une demi-seconde à la fin.",
       "confident": true
     }
   ],

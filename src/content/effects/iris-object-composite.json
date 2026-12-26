@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@bygiuliapaie/video/7436150834271997240",
       "start": 1,
       "end": 1.9,
-      "observed": "Un bouchon d'objectif rond est incrusté à l'intérieur de l'iris ouvert, cils et point lumineux visibles par-dessus le bord.",
+      "observed": "Le bouchon est dans l'iris, mais les cils et le reflet passent devant.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
       "start": 0.6,
       "end": 1.25,
-      "observed": "Les lamelles dorées d'un diaphragme d'objectif apparaissent et se ferment en rotation directement à l'intérieur de la pupille lors du gros plan initial.",
+      "observed": "Un diaphragme doré se ferme à l'intérieur de la pupille.",
       "confident": true
     }
   ],

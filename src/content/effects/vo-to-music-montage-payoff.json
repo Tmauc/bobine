@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
       "start": 35,
       "end": 58.5,
-      "observed": "Après 35 s de narration et sous-titres continus, toute voix et tout texte s'effacent, les 23 dernières secondes enchaînent des plans de rue rythmés (~1 s) portés par la musique.",
+      "observed": "Après 35 s de voix, tout le texte disparaît et la musique porte la rue.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
       "start": 0,
       "end": 21.9,
-      "observed": "La vidéo enchaîne 5 secondes de dialogue filmé, 3,5 secondes d'extrait cadré sur noir, puis une bascule brutale à 8,5 secondes vers un montage musical de plans nocturnes rapides.",
+      "observed": "Cinq secondes de dialogue, un extrait encadré, puis le montage de nuit à 8,5 s.",
       "confident": true
     }
   ],

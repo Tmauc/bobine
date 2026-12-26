@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@iykezachariah/video/7456237750350531858",
       "start": 1.3,
       "end": 4.1,
-      "observed": "Malgré des coupes très rapides de 0,2-0,3 seconde, chaque silhouette sombre reste exactement au centre du cadre, évitant au regard de chercher le sujet d'un plan à l'autre.",
+      "observed": "Les coupes sont très rapides, mais la silhouette reste au centre : l'œil n'a pas à chercher.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@kirtcollin/video/7457314575596260615",
       "start": 0,
       "end": 11,
-      "observed": "Dans chacune des 10 bandes, l'horizon est à la même hauteur relative et le sujet principal est parfaitement centré à échelle proche.",
+      "observed": "Dans les dix bandes, l'horizon passe à la même hauteur.",
       "confident": true
     }
   ],

@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
       "start": 2,
       "end": 2.3,
-      "observed": "L'introduction vocale chantée se termine nettement et la batterie/voix rythmée démarre sur un drop précis synchronisé avec le cut passant du titre au premier plan de montage.",
+      "observed": "La batterie démarre sur la coupe entre le titre et le premier plan.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
       "start": 4.3,
       "end": 5.1,
-      "observed": "Un dialogue court coupe brusquement sur un bruit d'impact sec (4,6 s) qui déclenche instantanément le morceau musical et le premier changement de lieu.",
+      "observed": "Un dialogue est coupé par un choc, qui lance à la fois la musique et le changement de lieu.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@michael.abroad/video/7449045223134465302",
       "start": 0,
       "end": 13.8,
-      "observed": "Une nappe vocale tenue (0 à 5,8 s) installe la tension, puis une basse profonde entre exactement sur la coupe franche vers 5,8 s.",
+      "observed": "Une note tenue fait attendre près de six secondes, puis la basse entre sur la coupe.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@falcopunch/video/7451244446286482710",
       "start": 14.2,
       "end": 14.5,
-      "observed": "Le flash blanc et l'onde d'explosion se déclenchent exactement sur le drop de la musique et l'accentuation vocale du morceau.",
+      "observed": "Le flash blanc et l'explosion tombent sur l'entrée de la musique.",
       "confident": true
     }
   ],

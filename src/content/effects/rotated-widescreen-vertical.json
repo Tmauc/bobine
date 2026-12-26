@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7424837897439874311",
       "start": 0,
       "end": 21.8,
-      "observed": "Tous les plans sont cadrés en 16:9 horizontal puis tournés à 90° pour remplir intégralement l'écran vertical 9:16, sans bandes noires.",
+      "observed": "Tous les plans sont couchés pour remplir l'écran d'un téléphone.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@yu_xion/video/7446018800689892626",
       "start": 0,
       "end": 20.5,
-      "observed": "L'image et les titres sont orientés à 90° sens horaire dans un cadre 9:16, invitant à tourner le téléphone pour regarder en format large.",
+      "observed": "Le titre tourne avec l'image : il faut pencher le téléphone.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@michael.abroad/video/7449761930706685206",
       "start": 0,
       "end": 8.5,
-      "observed": "Plan tourné à l'horizontale pivoté à 90 degrés pour remplir tout l'écran vertical 9:16 sans bandes noires ni recadrage.",
+      "observed": "Un plan horizontal remplit l'écran vertical sans bandes ni recadrage.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@matthias.dangl/video/7437574395972914465",
       "start": 0,
       "end": 17.8,
-      "observed": "Des plans horizontaux 16:9 sont pivotés de 90° dans un conteneur vertical 9:16 plein écran, obligeant à tourner le téléphone.",
+      "observed": "Tourne ton téléphone pour voir la vidéo à l'endroit.",
       "confident": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.tiktok.com/@a.colacios/video/7454172674546240801",
       "start": 0,
       "end": 30,
-      "observed": "Série de plans horizontaux 16:9 pivotés de 90° dans un cadre vertical 9:16, avec titre aligné selon la même orientation.",
+      "observed": "Le titre suit la même rotation que les plans.",
       "confident": true
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://www.tiktok.com/@a.colacios/video/7454172285612723488",
       "start": 0,
       "end": 34.5,
-      "observed": "L’image entière est un cadre horizontal 16:9 pivoté de 90° dans le sens horaire afin de remplir pleinement l’écran vertical 9:16.",
+      "observed": "L'image entière est tournée d'un quart de tour.",
       "confident": true
     },
     {
@@ -72,7 +72,7 @@
       "url": "https://www.tiktok.com/@kamilsabathy/video/7454217819429883158",
       "start": 0,
       "end": 19.8,
-      "observed": "La totalité de la vidéo présente des plans paysage 16:9 pivotés à 90° dans le sens horaire pour remplir le format vertical 9:16.",
+      "observed": "Du début à la fin, les plans sont couchés sur le côté.",
       "confident": true
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
       "start": 3.2,
       "end": 18.3,
-      "observed": "Les seize plans horizontaux sont tournés à 90° antihoraire pour occuper tout l'écran vertical sans bandes noires ni recadrage, préservant la composition grand format d'origine.",
+      "observed": "Seize plans horizontaux gardent leur cadre d'origine.",
       "confident": true
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://www.tiktok.com/@focusvideaste/video/7423438370514210080",
       "start": 0,
       "end": 101.3,
-      "observed": "Le court-métrage 16:9 est pivoté à 90° dans un fichier vertical 9:16, encadré de fines bandes noires cinéma sur les bords haut et bas du film.",
+      "observed": "Le film est couché et garde ses fines bandes noires.",
       "confident": true
     }
   ],

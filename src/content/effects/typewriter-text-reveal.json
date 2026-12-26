@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@mariseki/video/7555157142278245640",
       "start": 3.75,
       "end": 7.5,
-      "observed": "Sous le titre principal, la mention « *the Switzerland of Japan » s'écrit lettre par lettre accompagnée d'un fin curseur vertical blanc avançant en fin de mot.",
+      "observed": "La seconde ligne s'écrit lettre par lettre, avec son curseur.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@frames.ap/video/7433921308812954902",
       "start": 0.25,
       "end": 2.75,
-      "observed": "Un titre blanc gras centré avec barre de curseur verticale s'affiche en alternance rapide avec le papier manuscrit sur un fond gris anthracite presque noir.",
+      "observed": "Le titre et son curseur alternent très vite avec le mot manuscrit.",
       "confident": true
     }
   ],

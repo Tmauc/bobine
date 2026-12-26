@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7450606958668795158",
       "start": 5,
       "end": 8.6,
-      "observed": "Une voix enregistrée avec timbre compressé et filtré façon haut-parleur est suivie d'une montée sonore qui débouche sur une basse marquée à l'entrée du montage musical.",
+      "observed": "Une voix de haut-parleur, une montée, puis la basse entre avec le montage.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
       "start": 2,
       "end": 34.4,
-      "observed": "Voix radio anglaise avec compte à rebours (2 à 11 s) sur piano, puis second extrait radio (« Liftoff… ») de 26,5 à 34,4 s sur la montée musicale.",
+      "observed": "Un compte à rebours radio sur un piano, puis un second extrait sur la montée de la musique.",
       "confident": true
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@jaysonrobertson/video/7444499861011057928",
       "start": 2.7,
       "end": 20.9,
-      "observed": "La musique rythmée démarre à la révélation (2,7 s), accompagne les coupes courtes, puis laisse place à une annonce cabine d'au revoir filtrée sur le plan aérien final (15,0 à 20,9 s).",
+      "observed": "À la fin, une annonce de cabine d'avion remplace la musique sur le plan aérien.",
       "confident": true
     }
   ],

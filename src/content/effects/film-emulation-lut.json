@@ -35,7 +35,7 @@
       "url": "https://www.tiktok.com/@nick.letrong/video/7453904108869717270",
       "start": 0,
       "end": 31.3,
-      "observed": "Rendu cinématographique chaud : ciels cyan-sarcelle, tons chair et lampadaires ambre-orangé saturés, noirs denses aux nuances olive chaudes sur l'ensemble des plans jour et nuit.",
+      "observed": "Compare le jour et la nuit : les ciels restent bleu-vert et les lampes orange.",
       "confident": true
     },
     {
@@ -43,7 +43,7 @@
       "url": "https://www.tiktok.com/@tarantinho_/video/7449482432492899606",
       "start": 0,
       "end": 6.9,
-      "observed": "Rendu pellicule contrasté mais doux : ombres légèrement teintées cyan/vert, lumières chaudes et couleurs saturées évoquant le film argentique.",
+      "observed": "Les ombres sont un peu vertes, les lumières chaudes, le contraste reste doux.",
       "confident": true
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
       "start": 0,
       "end": 27.3,
-      "observed": "Rendu homogène sur les douze plans : hautes lumières chaudes, verts légèrement décalés vers le teal, contraste doux et noirs subtilement adoucis.",
+      "observed": "Les douze plans gardent les mêmes verts et les mêmes noirs adoucis.",
       "confident": true
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
       "start": 0,
       "end": 5.8,
-      "observed": "Noirs légèrement relevés et teintés froid/bleu-vert, hautes lumières chaudes orangées et contraste adouci sur l'ensemble des plans.",
+      "observed": "Les noirs sont légèrement bleus, les lumières orangées.",
       "confident": true
     },
     {
@@ -67,7 +67,7 @@
       "url": "https://www.tiktok.com/@juansalafilms/video/7438841161789361464",
       "start": 0,
       "end": 34,
-      "observed": "Rendu mat sur toute la vidéo : noirs relevés, blancs crémeux légèrement dorés, ciels décalés vers le bleu-sarcelle/cyan, contraste doux et légère chaleur dans les hautes lumières.",
+      "observed": "Regarde les blancs : ils sont crème, jamais purs.",
       "confident": true
     }
   ],

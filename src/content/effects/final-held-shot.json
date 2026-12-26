@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@maxbotox/video/7455765936826502422",
       "start": 0,
       "end": 25.5,
-      "observed": "Six plans fixes sur trépied s'enchaînent en coupe franche toutes les 3 secondes environ (0 à 18,5 s), suivis d'un dernier plan maintenu près de 7 secondes.",
+      "observed": "Six plans de trois secondes, puis un dernier de presque sept.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@cam_snaps/video/7425131429438246165",
       "start": 0,
       "end": 15.5,
-      "observed": "Plans lisibles d'environ 1 à 1,5 seconde chacun, plus lents au centre, concluant sur un dernier plan large de 2,5 secondes pendant l'arrivée de la voix.",
+      "observed": "Le dernier plan large dure deux fois plus que les autres, pendant que la voix arrive.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
       "start": 12.5,
       "end": 13.2,
-      "observed": "Après près de 8 secondes de coupes à 0,25 s, le montage s'arrête nettement et tient environ 0,7 s sur un feu d'artifice en train d'éclore dans la nuit.",
+      "observed": "La rafale s'arrête sur un feu d'artifice qui s'ouvre.",
       "confident": true
     }
   ],

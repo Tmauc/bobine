@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7425636424143097121",
       "start": 0,
       "end": 40.5,
-      "observed": "Toute la vidéo 16:9 est entourée d'un fin cadre noir aux quatre angles nettement arrondis, évoquant une fenêtre de projection ou un tirage photo.",
+      "observed": "Un fin cadre noir aux coins ronds fait penser à une projection.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@maxbotox/video/7455765936826502422",
       "start": 0,
       "end": 25.5,
-      "observed": "Un fin cadre noir entoure l'ensemble de l'image avec les quatre coins nettement arrondis, visible de façon constante du début à la fin.",
+      "observed": "Regarde les quatre coins : ils restent arrondis sur tous les plans.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@dehancer/video/7433527082799385888",
       "start": 8.7,
       "end": 12.4,
-      "observed": "Séquence de quatre plans chauds encadrée dans un masque noir quasi carré à coins arrondis, centré sur le format 16:9.",
+      "observed": "Quatre plans chauds s'affichent dans une fenêtre presque carrée.",
       "confident": true
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://www.tiktok.com/@mvzfxfilms/video/7440963452098628894",
       "start": 0,
       "end": 34.4,
-      "observed": "Bordure noire continue encadrant l'image sur toute la vidéo avec quatre coins nettement arrondis, créant une fenêtre horizontale façon pellicule argentique.",
+      "observed": "La bordure noire ne change jamais.",
       "confident": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://www.tiktok.com/@julescathalapro/video/7435315023209057568",
       "start": 0,
       "end": 18.4,
-      "observed": "Plan horizontal inséré au centre d'un format vertical 9:16 noir, découpé par un rectangle aux coins fortement arrondis.",
+      "observed": "Une fenêtre horizontale aux coins très ronds flotte dans un écran vertical.",
       "confident": true
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7430885464502062369",
       "start": 0,
       "end": 36.8,
-      "observed": "Image horizontale encadrée d'une fine bordure noire uniforme avec quatre coins nettement arrondis, constante sur toute la vidéo.",
+      "observed": "La même bordure entoure chaque plan.",
       "confident": true
     },
     {
@@ -72,7 +72,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7428263236887153953",
       "start": 0,
       "end": 22.8,
-      "observed": "Une fine bordure noire aux coins arrondis entoure l'ensemble de l'image 16:9 du début à la fin de la vidéo.",
+      "observed": "Le cadre est assez fin pour ne pas gêner la lecture.",
       "confident": true
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7421887847600278816",
       "start": 0,
       "end": 31.5,
-      "observed": "Fine bordure noire entourant tout le format horizontal avec des coins nettement arrondis, créant un effet de diapositive ou de tirage photo tout au long de la vidéo.",
+      "observed": "Le bord noir donne l'air d'une diapositive.",
       "confident": true
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
       "start": 0,
       "end": 7.6,
-      "observed": "Bordure noire fine aux quatre coins arrondis enveloppant tout le format vertical 9:16, identique à la signature visuelle de la première vidéo.",
+      "observed": "Le même cadre, cette fois sur une vidéo verticale.",
       "confident": true
     },
     {
@@ -96,7 +96,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7449038508431265046",
       "start": 0,
       "end": 13.2,
-      "observed": "Une fine bordure noire aux angles arrondis encadre continuellement chaque quadrant de la grille 2×2 puis l'ensemble des plans plein écran jusqu'à la fin.",
+      "observed": "Chaque case de la grille a son cadre, puis les plans pleins aussi.",
       "confident": true
     },
     {
@@ -104,7 +104,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7427897897401716001",
       "start": 0,
       "end": 37.5,
-      "observed": "Chaque plan est inscrit dans un fin cadre noir à coins arrondis, conservé sur toute la durée de la vidéo, comme une diapositive ou un tirage photo.",
+      "observed": "Chaque plan ressemble à un tirage photo.",
       "confident": true
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://www.tiktok.com/@tyron.shi/video/7424298540895178015",
       "start": 0,
       "end": 9.3,
-      "observed": "Certains plans (0,0 s, 0,8 s, 1,7 s, 5,3 s, 8,0 s, 9,2 s) sont encadrés par un cadre noir 4:3 à coins arrondis alternant avec le plein écran.",
+      "observed": "Le cadre 4:3 aux coins ronds alterne avec le plein écran.",
       "confident": true
     },
     {
@@ -120,7 +120,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7436818179562704160",
       "start": 0,
       "end": 63.5,
-      "observed": "Une bordure noire fine à coins arrondis encadre toute l'image du début à la fin, évoquant une fenêtre pellicule ou diapositive.",
+      "observed": "Une bordure fine reste en place du début à la fin.",
       "confident": true
     },
     {
@@ -128,7 +128,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7444213942873853186",
       "start": 0,
       "end": 17,
-      "observed": "Une bordure noire fine à coins arrondis encadre toute l'image du début à la fin, créant un format vignette homogène.",
+      "observed": "Le cadre donne la même forme à tous les plans.",
       "confident": true
     },
     {
@@ -136,7 +136,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
       "start": 0,
       "end": 13.4,
-      "observed": "Les quatre coins de toute la vidéo sont masqués en noir arrondi de façon constante du début à la fin, isolant chaque plan comme une diapositive.",
+      "observed": "Seuls les coins sont masqués, le reste de l'image est intact.",
       "confident": true
     },
     {
@@ -144,7 +144,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
       "start": 0,
       "end": 58.5,
-      "observed": "Un discret cache noir arrondit légèrement les quatre angles du cadre 16:9 tout au long de la vidéo sans réduire sensiblement la surface utile.",
+      "observed": "L'arrondi est si léger qu'on le remarque à peine.",
       "confident": true
     },
     {
@@ -152,7 +152,7 @@
       "url": "https://www.tiktok.com/@frames.ap/video/7433921308812954902",
       "start": 0,
       "end": 9.5,
-      "observed": "Toute la vidéo 16:9 est entourée d'un masque noir à coins arrondis constant du début à la fin.",
+      "observed": "Le masque arrondi reste le même sur toute la vidéo.",
       "confident": true
     },
     {
@@ -160,7 +160,7 @@
       "url": "https://www.tiktok.com/@juansalafilms/video/7438841161789361464",
       "start": 0,
       "end": 34,
-      "observed": "Bordure noire continue formant un cadre aux quatre coins nettement arrondis (ratio proche 4:3) superposé à l'ensemble de la vidéo du début à la fin.",
+      "observed": "Le cadre est proche du 4:3, avec des coins bien ronds.",
       "confident": true
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://www.tiktok.com/@georgethedop/video/7437853915757956385",
       "start": 0,
       "end": 63,
-      "observed": "Fin cadre noir organique aux coins légèrement arrondis et imperceptiblement irréguliers encadrant toute la vidéo en format 16:9.",
+      "observed": "Les bords du cadre sont un peu irréguliers, comme découpés à la main.",
       "confident": true
     }
   ],

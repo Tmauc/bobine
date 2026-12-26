@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
       "start": 3,
       "end": 6.4,
-      "observed": "Trois bandes obliques révèlent le plan suivant de gauche à droite (3,0 à 4,2 s), puis cinq bandes parallèles convergent des bords vers le centre (5,6 à 6,4 s).",
+      "observed": "Trois bandes obliques dévoilent le plan suivant. Plus loin, cinq bandes se rejoignent au centre.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
       "start": 7.4,
       "end": 8.6,
-      "observed": "Quatre bandes horizontales inclinées dévoilent progressivement le plan sous-marin de bas en haut jusqu'à reconstituer l'image entière.",
+      "observed": "Quatre bandes penchées montent et reconstituent le plan sous l'eau.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@scoobafiles/video/7576709685273808141",
       "start": 8.92,
       "end": 9.17,
-      "observed": "Quatre fines bandes verticales du nouveau plan apparaissent puis s'élargissent latéralement en quelques images pour effacer la grille précédente et révéler le plan plein écran.",
+      "observed": "Quatre bandes fines s'élargissent jusqu'à effacer la grille.",
       "confident": true
     }
   ],

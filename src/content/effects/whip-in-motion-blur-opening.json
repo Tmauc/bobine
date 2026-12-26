@@ -25,7 +25,7 @@
       "url": "https://www.tiktok.com/@fundaysfilms/video/7449936574583672069",
       "start": 0,
       "end": 0.4,
-      "observed": "La vidéo démarre par un fort filé horizontal flou qui se stabilise brutalement en moins d'une demi-seconde sur le plan large fixe.",
+      "observed": "L'image file, puis s'arrête net sur le plan large.",
       "confident": true
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7441337828837051694",
       "start": 0,
       "end": 0.3,
-      "observed": "Le premier plan dure environ 0,3 seconde avec un fort flou de mouvement latéral qui lance immédiatement la cadence rapide.",
+      "observed": "Un tiers de seconde de flou lance la vidéo.",
       "confident": true
     }
   ],

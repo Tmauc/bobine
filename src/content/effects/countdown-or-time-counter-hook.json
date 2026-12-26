@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@reo_film/video/7557651358963240199",
       "start": 0,
       "end": 2.5,
-      "observed": "Plan fixe d'une personne tirant la corde d'une cloche de temple avec titre et décompte chiffré (4, 3, 2, 1) jusqu'à la coupe au noir.",
+      "observed": "Le décompte va de 4 à 1 pendant que quelqu'un tire la corde d'une cloche.",
       "confident": true
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7435677272067116320",
       "start": 0,
       "end": 1,
-      "observed": "Après un premier plan éclair de 0,33 s sans texte, le compteur « 0 seconds in : BANGKOK » apparaît au centre puis passe à « 1 » une seconde plus tard.",
+      "observed": "Le compteur commence à zéro sous le nom de la ville, puis avance chaque seconde.",
       "confident": true
     }
   ],

@@ -33,7 +33,7 @@
       "url": "https://www.tiktok.com/@mmpluie/video/7572662554644860181",
       "start": 0,
       "end": 7,
-      "observed": "Un plan ascendant continu fait glisser le premier plan vers le bas, dévoilant progressivement un second plan massif caché puis un ciel uni derrière la silhouette fixe.",
+      "observed": "Le premier plan descend et découvre une masse cachée, puis le ciel.",
       "confident": true
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://www.tiktok.com/@nolanontherun/video/7441800967017745697",
       "start": 3.1,
       "end": 4.1,
-      "observed": "Main et hautes herbes floues glissent en très gros plan devant l'objectif, découvrant progressivement le paysage net en arrière-plan lors d'un lent mouvement latéral.",
+      "observed": "Les herbes floues glissent et laissent voir le paysage.",
       "confident": true
     }
   ],

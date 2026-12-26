@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7444381316331719966",
       "start": 2.1,
       "end": 17.7,
-      "observed": "Un seul mot blanc centré en bas de l'image indique le chapitre en cours, persiste à travers plusieurs plans rapides puis change instantanément en cut au chapitre suivant.",
+      "observed": "Le mot en bas ne change qu'avec le chapitre, pas à chaque plan.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7454703490934377759",
       "start": 3.2,
       "end": 27.3,
-      "observed": "Le nom de chaque mois s'affiche fixe au centre exact du cadre et change sèchement en même temps que chaque coupe vidéo.",
+      "observed": "Le nom du mois reste au centre et change avec l'image.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@amryraw/video/7438282862329089302",
       "start": 26,
       "end": 29.3,
-      "observed": "En bas à gauche s'affiche « location : » en blanc suivi du nom de ville en rouge, actualisé à chaque coupe (Hong Kong, Bangkok, Seoul).",
+      "observed": "« location : » reste en place, seule la ville en rouge change.",
       "confident": true
     }
   ],

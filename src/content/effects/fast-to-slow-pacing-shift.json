@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@_______mikii/video/7429984094580133127",
       "start": 0,
       "end": 14.5,
-      "observed": "Sept coupes franches courtes (0,5 à 0,9 s) montrent les activités d'intérieur jusqu'à 4,7 s, puis le montage passe brusquement à deux plans tenus (4,5 s et 5,3 s).",
+      "observed": "Sept plans courts à l'intérieur, puis deux plans d'environ cinq secondes.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@benematics/video/7436909826640235807",
       "start": 0,
       "end": 8.5,
-      "observed": "Les 3,5 premières secondes enchaînent des plans frénétiques (0,1 à 0,4 s), suivies brusquement d'un plan large calme tenu 4,6 s jusqu'à la fin.",
+      "observed": "Trois secondes nerveuses, puis un seul plan large jusqu'à la fin.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@alexcisse_/video/7421456108402773281",
       "start": 0,
       "end": 12,
-      "observed": "Montage en deux temps net : 0 à 6,3 s en plans mobiles ultra-courts (~0,5 s), puis 6,3 à 12 s en plans quasi-fixes plus longs (1 à 1,4 s).",
+      "observed": "La première moitié va deux fois plus vite que la seconde.",
       "confident": true
     }
   ],

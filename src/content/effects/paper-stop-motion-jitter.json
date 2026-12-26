@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@georgebaker430/video/7414999818877013280",
       "start": 2,
       "end": 2.75,
-      "observed": "Le mot manuscrit ARTISTS sur papier déchiré reste centré tandis que quatre fonds annotés différents alternent en rafale (environ 3 images par variante).",
+      "observed": "Le mot ne bouge pas, le papier et les notes changent derrière.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@jps.visuals/video/7430878028458183968",
       "start": 2.2,
       "end": 2.9,
-      "observed": "Le mot manuscrit CREATING reste centré tandis que plusieurs prises rapides (soulignement, cercle, lumière variable) s'enchaînent en style stop-motion.",
+      "observed": "Le mot reste au centre pendant que la lumière et les traits changent.",
       "confident": true
     }
   ],

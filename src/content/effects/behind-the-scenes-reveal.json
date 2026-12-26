@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@sedyyfilms/video/7447585914961956098",
       "start": 0,
       "end": 3.2,
-      "observed": "La vidéo s'ouvre sur un clip brut filmé au smartphone montrant le trépied et l'auteur se préparant la nuit (0 à 3,2 s), avant de basculer d'un coup sur des images très soignées.",
+      "observed": "Trois secondes de coulisses au téléphone, de nuit, puis les images finies.",
       "confident": true
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://www.tiktok.com/@tonyolsenfilm/video/7440618577637526830",
       "start": 0,
       "end": 5,
-      "observed": "On voit la caméra sur trépied pointée vers la lune, puis le sujet qui pose, avant de révéler le plan téléobjectif final.",
+      "observed": "On voit la caméra braquée sur la lune, puis le plan qu'elle a filmé.",
       "confident": true
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
       "start": 0,
       "end": 6.4,
-      "observed": "Trois plans d'appareil photo (face, macro boîtier, écran arrière) précèdent le premier plan large de la scène finale.",
+      "observed": "Trois plans de l'appareil photo précèdent la scène terminée.",
       "confident": true
     }
   ],

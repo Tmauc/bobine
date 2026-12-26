@@ -34,7 +34,7 @@
       "url": "https://www.tiktok.com/@bygiuliapaie/video/7436150834271997240",
       "start": 1,
       "end": 1.9,
-      "observed": "Léger rapprochement continu sur l'œil ouvert entre 1,0 s et 1,9 s, agrandissant progressivement le bouchon centré avant la coupe.",
+      "observed": "L'œil grossit à peine, juste avant la coupe.",
       "confident": false
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://www.tiktok.com/@pintst0n3/video/7455271470994918664",
       "start": 30.5,
       "end": 35,
-      "observed": "Le plan d'arrière-plan zoome progressivement sur les lumières entre 30,5 et 35 s alors que le titre central et la signature restent parfaitement immobiles.",
+      "observed": "Les lumières se rapprochent, mais le titre ne bouge pas.",
       "confident": true
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://www.tiktok.com/@jaywontonn/video/7432063361854098730",
       "start": 5.5,
       "end": 9.2,
-      "observed": "Sur la réflexion distordue, l'image se rapproche du duo entre 6,0 et 7,5 s avec un léger flou directionnel de mouvement puis ralentit et se stabilise.",
+      "observed": "Le cadre s'approche du reflet des deux personnes, puis ralentit.",
       "confident": false
     }
   ],

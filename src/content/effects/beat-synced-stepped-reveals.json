@@ -24,7 +24,7 @@
       "url": "https://www.tiktok.com/@mikula.thome/video/7538872664509795606",
       "start": 1.4,
       "end": 9.5,
-      "observed": "Chaque apparition de bande, fenêtre ou coupe s'exécute exactement sur les coups de percussion sans interpolation fluide superflue.",
+      "observed": "Chaque bande s'ouvre d'un coup sur une percussion, sans glisser.",
       "confident": true
     }
   ],

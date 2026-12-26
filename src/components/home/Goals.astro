@@ -13,8 +13,11 @@ const routes = await listRoutes();
         <a class="goal-head" href={`/parcours/${slug}`}>
           <h3 class="big-link">{typeset(title)}</h3>
           <p>{text}</p>
-          <p class="goal-time">{minutes} min</p>
         </a>
+        <p class="goal-more">
+          <span>{minutes} min</span>
+          <a href={`/parcours/${slug}`}>Voir les {chapters.length} étapes et l’exercice</a>
+        </p>
         <ol class="track" aria-label={"Parcours " + title}>
           {chapters.map((clip) => (
             <li style={`--length:${clip.minutes}`} data-section={clip.section}>

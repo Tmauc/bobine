@@ -1,0 +1,17 @@
+---
+import Goals from "../../components/home/Goals.astro";
+import PageBand from "../../components/site/PageBand.astro";
+import Layout from "../../layouts/Layout.astro";
+export const prerender = true;
+---
+
+<Layout
+  title="Parcours pour apprendre DaVinci Resolve pas à pas"
+  description="Des suites de chapitres dans le bon ordre, selon la vidéo que tu veux faire, avec un exercice à la fin."
+>
+  <PageBand
+    title="Parcours"
+    text="Choisis la vidéo que tu veux faire. Le parcours te donne les chapitres dans l’ordre, puis un exercice."
+  />
+  <Goals />
+</Layout>

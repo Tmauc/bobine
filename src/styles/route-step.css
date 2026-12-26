@@ -1,0 +1,45 @@
+/* A chapter opened from a route: where the reader is, then the next step. */
+.route-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-5);
+  padding: var(--sp-3) var(--gut);
+  background: var(--surface);
+}
+.route-bar a {
+  text-decoration: underline;
+  text-decoration-color: var(--section);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+.route-last {
+  padding: var(--sp-7) var(--gut);
+  background: var(--section);
+  color: var(--on-flat);
+  font-size: clamp(2.75rem, 7vw, 9rem);
+}
+.route-last a:focus-visible {
+  outline-color: var(--on-flat);
+}
+.route-check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: var(--hit);
+  padding-inline: var(--sp-3);
+  border-radius: var(--radius);
+  background: var(--raised);
+  font-weight: 600;
+  cursor: pointer;
+}
+.route-check:has(:checked) {
+  background: var(--section);
+  color: var(--on-flat);
+}
+.route-check input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--on-flat);
+}

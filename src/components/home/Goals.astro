@@ -1,6 +1,6 @@
 ---
 import { typeset } from "../../lib/content/typeset";
-import { listRoutes } from "../../lib/path/routes";
+import { listRoutes, stepHref } from "../../lib/path/routes";
 import "../../styles/goals.css";
 const routes = await listRoutes();
 ---
@@ -18,7 +18,7 @@ const routes = await listRoutes();
         <ol class="track" aria-label={"Parcours " + title}>
           {chapters.map((clip) => (
             <li style={`--length:${clip.minutes}`} data-section={clip.section}>
-              <a href={clip.href}>{clip.title}</a>
+              <a href={stepHref(slug, clip.href)}>{clip.title}</a>
             </li>
           ))}
         </ol>

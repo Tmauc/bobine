@@ -1,6 +1,6 @@
 ---
 import { SITE_CONFIG } from "../../config/site";
-import { sections } from "../../config/navigation";
+import { headerLinks } from "../../config/navigation";
 import SiteMenu from "./SiteMenu.astro";
 interface Props {
   section?: string;
@@ -13,7 +13,7 @@ const { section } = Astro.props;
     {SITE_CONFIG.name}
   </a>
   <nav class="rubrics" aria-label="Rubriques">
-    {Object.entries(sections).map(([key, label]) => (
+    {Object.entries(headerLinks).map(([key, label]) => (
       <a
         href={"/" + key}
         data-section={key}

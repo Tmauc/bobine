@@ -1,11 +1,12 @@
 ---
 import PageBand from "../../components/site/PageBand.astro";
-import Still from "../../components/site/Still.astro";
+import ChapterArt from "../../components/chapter/ChapterArt.astro";
 import WorkshopList from "../../components/workshops/WorkshopList.astro";
 import Layout from "../../layouts/Layout.astro";
 import { typeset } from "../../lib/content/typeset";
 import { listWorkshops } from "../../lib/content/workshops";
-import { listRoutes, type Route } from "../../lib/path/routes";
+import { listRoutes, stepHref, type Route } from "../../lib/path/routes";
+import "../../styles/route-step.css";
 import "../../styles/route.css";
 export const prerender = true;
 interface Props {
@@ -64,12 +65,12 @@ const workshops = (await listWorkshops()).filter((item) => item.routes.includes(
       <ol class="route-list">
         {chapters.map((chapter, index) => (
           <li data-section={chapter.section}>
-            <a class="route-picture" href={chapter.href} tabindex="-1" aria-hidden="true">
-              <Still id={chapter.still} sizes="(max-width: 45rem) 100vw, 20rem" />
+            <a class="route-picture" href={stepHref(route.slug, chapter.href)} tabindex="-1" aria-hidden="true">
+              <ChapterArt chapter={chapter} sizes="(max-width: 45rem) 100vw, 20rem" />
             </a>
             <div>
               <h3>
-                <span>{index + 1}</span> <a href={chapter.href}>{chapter.title}</a>
+                <span>{index + 1}</span> <a href={stepHref(route.slug, chapter.href)}>{chapter.title}</a>
               </h3>
               <p>{typeset(chapter.role)}</p>
               <p class="route-meta">

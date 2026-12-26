@@ -1,13 +1,27 @@
 export const guides = { montage: "Montage", etalonnage: "Étalonnage" };
 /** Main rubrics, each with its own colour in tokens.css. */
-export const sections = { ...guides, effets: "Effets", labo: "Labo", agents: "Agents" };
+export const sections = {
+  parcours: "Parcours",
+  ...guides,
+  effets: "Effets",
+  labo: "Labo",
+  agents: "Agents",
+};
 export const references = {
-  ateliers: "Ateliers",
-  glossaire: "Glossaire",
-  createurs: "Créateurs",
-  ressources: "Ressources",
-  recherche: "Recherche",
   "gratuit-ou-studio": "Gratuit ou Studio",
+  glossaire: "Glossaire",
+  ateliers: "Ateliers",
+  ressources: "Ressources",
+  createurs: "Créateurs",
+  recherche: "Recherche",
+};
+const { agents, ...lessons } = sections;
+/** The header bar: what helps a human first, the agents last. */
+export const headerLinks = {
+  ...lessons,
+  "gratuit-ou-studio": references["gratuit-ou-studio"],
+  glossaire: references.glossaire,
+  agents,
 };
 export const information = {
   sources: "Sources",

@@ -1,17 +1,19 @@
 ---
 import type { Chapter } from "../../lib/content/guides";
-import Still from "../site/Still.astro";
+import ChapterArt from "./ChapterArt.astro";
 import "../../styles/next-chapter.css";
 interface Props {
   chapter: Chapter;
+  href?: string;
+  label?: string;
 }
-const { chapter } = Astro.props;
+const { chapter, href = chapter.href, label = "Chapitre suivant" } = Astro.props;
 ---
 
-<a class="next-chapter" href={chapter.href}>
-  <Still id={chapter.still} sizes="50vw" />
+<a class="next-chapter" href={href} data-section={chapter.section}>
+  <ChapterArt chapter={chapter} sizes="50vw" />
   <span class="next-text">
-    <span>Chapitre suivant</span>
+    <span>{label}</span>
     <span class="big-link">{chapter.title}</span>
   </span>
 </a>

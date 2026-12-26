@@ -3,6 +3,8 @@ import { getCollection } from "astro:content";
 import ChapterBand from "../../components/chapter/ChapterBand.astro";
 import MarginNotes from "../../components/chapter/MarginNotes.astro";
 import NextChapter from "../../components/chapter/NextChapter.astro";
+import RouteBar from "../../components/chapter/RouteBar.astro";
+import RouteEnd from "../../components/chapter/RouteEnd.astro";
 import Timeline from "../../components/chapter/Timeline.astro";
 import LabEmbed from "../../components/lab/LabEmbed.astro";
 import LinkGroups from "../../components/site/LinkGroups.astro";
@@ -13,6 +15,7 @@ import { renderChapter } from "../../lib/content/chapter";
 import { listChapters, type Chapter } from "../../lib/content/guides";
 import { siteLinks } from "../../lib/content/siteLinks";
 import { listWorkshops } from "../../lib/content/workshops";
+import { stepsOf } from "../../lib/path/routes";
 import { mentionsStudio } from "../../lib/studio/areas";
 import "../../styles/reading.css";
 export const prerender = true;
@@ -44,6 +47,11 @@ const links = (await siteLinks()).chapter.get(chapter.href);
 const studio = mentionsStudio(body)
   ? [{ href: "/gratuit-ou-studio", label: "Ce qui est gratuit, ce qui demande Studio" }]
   : [];
+const steps = await stepsOf(chapter.href);
+const routes = steps.map(({ route }) => ({
+  href: "/parcours/" + route.slug,
+  label: route.title,
+}));
 const workshops = (await listWorkshops())
   .filter((item) => item.chapters.includes(chapter.href))
   .map(({ href, title }) => ({ href, label: title }));
@@ -54,6 +62,9 @@ const workshops = (await listWorkshops())
   description={chapter.description}
   subject={{ heading: chapter.title, type: "TechArticle", modified: chapter.updated }}
 >
+  {steps.map((step) => (
+    <RouteBar step={step} />
+  ))}
   <ChapterBand chapter={chapter} />
   <article class="reading prose">
     {parts.map(({ id, title, blocks, notes }, index) => (
@@ -70,13 +81,21 @@ const workshops = (await listWorkshops())
   </article>
   <LinkGroups
     groups={[
+      { title: "Les parcours qui passent ici", links: routes },
       { title: "À faire en atelier", links: workshops },
       { title: "Effets liés à ce chapitre", links: links?.effects ?? [] },
       { title: "Les mots du chapitre", links: links?.terms ?? [] },
       { title: "Gratuit ou Studio", links: studio },
     ]}
   />
-  {next && <NextChapter chapter={next} />}
+  {steps.map((step) => (
+    <RouteEnd step={step} />
+  ))}
+  {next && (
+    <div id="guide-next">
+      <NextChapter chapter={next} />
+    </div>
+  )}
   {references.length > 0 && (
     <section class="chapter-sources pad">
       <h2>Sources du chapitre</h2>
@@ -85,3 +104,7 @@ const workshops = (await listWorkshops())
   )}
   <Timeline parts={parts} />
 </Layout>
+<script>
+  import { mountStep } from "../../lib/path/step";
+  mountStep();
+</script>

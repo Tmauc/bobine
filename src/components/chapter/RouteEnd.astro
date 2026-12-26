@@ -1,0 +1,36 @@
+---
+import { stepHref, type RouteStep } from "../../lib/path/routes";
+import NextChapter from "./NextChapter.astro";
+interface Props {
+  step: RouteStep;
+}
+const { route, number, total, chapter, next } = Astro.props.step;
+const home = "/parcours/" + route.slug;
+---
+
+<section
+  class="route-end"
+  data-path={route.slug}
+  data-key={chapter.key}
+  aria-label={"Suite du parcours " + route.title}
+  hidden
+>
+  <div class="route-bar">
+    <p>
+      Étape {number} sur {total} du parcours <a href={home}>{route.title}</a>
+    </p>
+    <label class="route-check">
+      <input type="checkbox" />
+      Lu <span class="sr-only">: {chapter.title}</span>
+    </label>
+  </div>
+  {next ? (
+    <NextChapter chapter={next} href={stepHref(route.slug, next.href)} label={`Étape ${number + 1} sur ${total}`} />
+  ) : (
+    <p class="route-last">
+      <a class="big-link" href={home + "#exercise-title"}>
+        L’exercice final
+      </a>
+    </p>
+  )}
+</section>

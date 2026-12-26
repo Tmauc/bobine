@@ -22,7 +22,8 @@ const path =
     .replace(/\.html$/, "")
     .replace(/\/$/, "") || "/";
 const section = path.split("/")[1];
-const card = section && section in sections ? section : "accueil";
+// Routes share the home card.
+const card = section && section in sections && section !== "parcours" ? section : "accueil";
 const origin = SITE_CONFIG.defaultSiteUrl;
 const fullTitle = title.includes(SITE_CONFIG.name) ? title : title + " | " + SITE_CONFIG.name;
 const twin = noindex ? undefined : markdownTwin(path);

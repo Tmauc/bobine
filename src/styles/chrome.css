@@ -66,9 +66,6 @@
   color: var(--on-flat);
   font-weight: 600;
 }
-.look-bar[hidden] {
-  display: none;
-}
 
 .site-footer {
   display: grid;
@@ -101,6 +98,11 @@
   text-underline-offset: 0.2em;
 }
 
+@media (max-width: 85rem) {
+  .rubrics a:is([href="/gratuit-ou-studio"], [href="/glossaire"]) {
+    display: none;
+  }
+}
 @media (max-width: 60rem) {
   .site-header {
     gap: var(--sp-2);

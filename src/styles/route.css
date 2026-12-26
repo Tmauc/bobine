@@ -71,7 +71,7 @@
   padding-block: var(--sp-4);
   border-top: 1px solid var(--rule);
 }
-.route-picture .still {
+.route-picture :is(.still, .art) {
   height: 7.5rem;
 }
 .route-list h3 {
@@ -94,27 +94,6 @@
   color: var(--muted);
   font-size: var(--fs-small);
 }
-.route-check {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-2);
-  min-height: var(--hit);
-  padding-inline: var(--sp-3);
-  border-radius: var(--radius);
-  background: var(--raised);
-  font-weight: 600;
-  cursor: pointer;
-}
-.route-check:has(:checked) {
-  background: var(--section);
-  color: var(--on-flat);
-}
-.route-check input {
-  width: 1.1rem;
-  height: 1.1rem;
-  accent-color: var(--on-flat);
-}
-
 .route-exercise {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
@@ -174,7 +153,7 @@
     justify-items: start;
   }
   .route-picture,
-  .route-picture .still {
+  .route-picture :is(.still, .art) {
     width: 100%;
   }
 }

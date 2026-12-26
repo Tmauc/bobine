@@ -14,7 +14,9 @@ const RECIPE_STATUS = {
 function clipLine({ author, url, start, observed, confident }: Clip) {
   const youtube = url.startsWith("https://youtu.be/");
   const at = start === null ? "" : " " + timecode(start);
-  const href = youtube && start !== null ? `${url}?t=${Math.floor(start)}` : url;
+  // A stored address may already carry a time: the clip start replaces it.
+  const href =
+    youtube && start !== null ? `${url.replace(/\?t=\d+$/, "")}?t=${Math.floor(start)}` : url;
   const doubt = confident === false ? " (observation incertaine)" : "";
   return `- [${author}${at}](${href})${observed ? " : " + observed : ""}${doubt}`;
 }

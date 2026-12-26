@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import { chapterSection } from "../../config/navigation";
 import { chapterStill } from "../../data/stills";
+import { byReadingOrder } from "./tracks";
 import { typeset } from "./typeset";
 
 const WORDS_PER_MINUTE = 200;
@@ -21,16 +22,18 @@ function describe({ data, body }: CollectionEntry<"chapters">) {
     still: chapterStill(data.guide, data.order),
   };
 }
-export type Chapter = ReturnType<typeof describe>;
+export type Chapter = ReturnType<typeof describe> & { number: number };
 
 /** The old glossary chapters redirect to /glossaire, see astro.config.mjs. */
 const RETIRED = "glossaire";
 
-/** Every chapter in reading order, montage first. */
+/** Every chapter in reading order, montage first. `number` is its place in its own guide. */
 export async function listChapters(): Promise<Chapter[]> {
   const entries = await getCollection("chapters");
-  return entries
+  const sorted = entries
     .filter(({ data }) => data.slug !== RETIRED)
     .map(describe)
-    .sort((a, b) => a.guide.localeCompare(b.guide) || a.order - b.order);
+    .sort(byReadingOrder);
+  const counts = { editing: 0, grading: 0 };
+  return sorted.map((chapter) => ({ ...chapter, number: ++counts[chapter.guide] }));
 }

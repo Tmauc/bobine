@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry, type CollectionKey } from "astro:content";
+import { byReadingOrder } from "../content/tracks";
 
 async function entries<K extends CollectionKey>(name: K) {
   const list: CollectionEntry<K>[] = await getCollection(name);
@@ -11,7 +12,7 @@ async function chapters() {
   const list = await getCollection("chapters");
   return list
     .map(({ id, data, body }) => ({ ...data, id, body: body ?? "" }))
-    .sort((a, b) => a.guide.localeCompare(b.guide) || a.order - b.order);
+    .sort(byReadingOrder);
 }
 
 /** Everything the machine side publishes, read from the content collections. */

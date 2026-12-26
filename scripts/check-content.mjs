@@ -5,6 +5,7 @@ import { marked } from "marked";
 import { schemas } from "../src/lib/content/schemas.ts";
 import { credits } from "../src/data/credits.ts";
 import { chapterSection, rootPages } from "../src/config/navigation.ts";
+import { trackRank } from "../src/lib/content/tracks.ts";
 
 const routes = new Set(["/", ...rootPages]);
 const indexes = {};
@@ -34,6 +35,7 @@ for (const [name, schema] of Object.entries(schemas)) {
       const section = chapterSection(data.guide);
       assert(id.startsWith(section + "/"), "Wrong guide: " + file);
       insert(orders, section + "/" + data.order);
+      trackRank(data);
       chapters.push({ file, body: match[2] });
     }
     if (data.slug) {

@@ -66,7 +66,7 @@ Dans le labo, monte la température puis la teinte et observe le nuage du vector
 
 ## 3. Raccorder la seconde caméra
 
-Affiche les deux angles côte à côte (*Split View > Selected Clips*), sur la même phrase si possible. Raccorde dans cet ordre : exposition, noirs et blancs à la parade, saturation, puis la joue. La méthode complète, avec ou sans charte, est dans [raccorder les plans](/etalonnage/raccorder-les-plans).
+Affiche les deux angles côte à côte (*Split Screen > Selected Clips*), sur la même phrase si possible. Raccorde dans cet ordre : exposition, noirs et blancs à la parade, saturation, puis la joue. La méthode complète, avec ou sans charte, est dans [raccorder les plans](/etalonnage/raccorder-les-plans).
 
 Le plan de trois quarts voit le côté ombré du visage : il peut rester un peu plus sombre. Ne les force pas à être identiques.
 

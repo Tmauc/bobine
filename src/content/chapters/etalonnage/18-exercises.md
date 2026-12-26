@@ -32,7 +32,7 @@ Choisis un plan avec une dominante nette. Compare : pipette automatique (à obse
 - **Réussite** : les neutres (mur gris, chemise blanche) s'alignent sur le graphe et à l'œil.
 
 ### 5. Raccorder deux caméras par groupes
-Monte une timeline avec 6 plans issus de deux caméras différentes. Regroupe chaque caméra (`Add into a New Group`), place le CST `IN` en `Group Pre-Clip`, équilibre chaque plan en `Clip` et pose le CST `OUT` en `Group Post-Clip`. [Chloé 5:20](https://youtu.be/WNyK-KSjyDQ?t=320) [Chloé 7:30](https://youtu.be/WNyK-KSjyDQ?t=450) [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100) [Chloé 3:20](https://youtu.be/sgxZY7C7Q6o?t=200) Compare deux plans avec `Split View > Selected Clips`. [Chloé 47:06](https://youtu.be/oANK-EZ4FaM?t=2826)
+Monte une timeline avec 6 plans issus de deux caméras différentes. Regroupe chaque caméra (`Add into a New Group`), place le CST `IN` en `Group Pre-Clip`, équilibre chaque plan en `Clip` et pose le CST `OUT` en `Group Post-Clip`. [Chloé 5:20](https://youtu.be/WNyK-KSjyDQ?t=320) [Chloé 7:30](https://youtu.be/WNyK-KSjyDQ?t=450) [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100) [Chloé 3:20](https://youtu.be/sgxZY7C7Q6o?t=200) Compare deux plans avec `Split Screen > Selected Clips`. [Chloé 47:06](https://youtu.be/oANK-EZ4FaM?t=2826)
 - **Réussite** : les raccords entre caméras ne sautent pas à la lecture.
 
 ### 6. Sauver un rush 8 bits Rec.709
@@ -44,7 +44,7 @@ Sur un même plan équilibré, compare trois méthodes sur des nœuds distincts 
 - **Réussite** : les couleurs gagnent en profondeur sans bruit sur les joues.
 
 ### 8. Look pellicule gratuit
-Dans un sandwich DWG, passe le `Output Gamma` du CST `OUT` sur **`Cineon Film Log`** et place derrière la LUT gratuite `Rec709 Kodak 2383 D65` [Chloé 10:40](https://youtu.be/NBIe2u5bczc?t=640) [Chloé 11:20](https://youtu.be/NBIe2u5bczc?t=680) ou, en flux `Rec.709`, `Rec709 Fujifilm 3513DI D65`. [Chloé 4:36](https://youtu.be/NBIe2u5bczc?t=276) [Chloé 6:00](https://youtu.be/NBIe2u5bczc?t=360) En variante, encapsule une LUT gratuite **ARRI LogC3 (log-to-log)** entre deux CST et dose-la via `Key Output > Gain`. [Chloé 4:20](https://youtu.be/aGkHzXs1RSk?t=260) [Chloé 8:00](https://youtu.be/aGkHzXs1RSk?t=480)
+Dans un sandwich DWG, passe le `Output Gamma` du CST `OUT` sur **`Cineon Film Log`** et place derrière la LUT gratuite `Rec709 Kodak 2383 D65` [Chloé 10:40](https://youtu.be/NBIe2u5bczc?t=640) [Chloé 11:20](https://youtu.be/NBIe2u5bczc?t=680) ou essaie `Rec709 Fujifilm 3513DI D65`, avec la même entrée `Cineon Film Log`. [Chloé 4:36](https://youtu.be/NBIe2u5bczc?t=276) [Chloé 6:00](https://youtu.be/NBIe2u5bczc?t=360) En variante, encapsule une LUT gratuite **ARRI LogC3 (log-to-log)** entre deux CST et dose-la via `Key Output > Gain`. [Chloé 4:20](https://youtu.be/aGkHzXs1RSk?t=260) [Chloé 8:00](https://youtu.be/aGkHzXs1RSk?t=480)
 - **Réussite** : noirs lisibles, pas d'écrêtage dû à une mauvaise courbe d'entrée.
 
 ### 9. Harmonie et séparation sujet/fond
@@ -76,7 +76,7 @@ Tu peux passer au niveau suivant si ton mini-film de la semaine 6 tient ces quat
 1. **Zéro correction en dehors de l'espace de travail** : tous tes ajustements vivent entre `IN` et `OUT`.
 2. **Continuité** : d'un plan à l'autre, la luminosité du visage varie peu et les noirs ne virent pas au vert puis au rose.
 3. **Sobriété** : un `Shift+D` montre une amélioration claire sans saturer la peau ni crier « filtre ».
-4. **Reproductibilité** : tu sauvegardes tes sauvegardes de timeline actives et tu sais retrouver un export identique le lendemain.
+4. **Reproductibilité** : tu gardes les sauvegardes de timeline actives et tu sais retrouver un export identique le lendemain.
 
 ## Contrôle
 

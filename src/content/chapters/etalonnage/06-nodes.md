@@ -52,7 +52,7 @@ Dans un récapitulatif, Chloé dit par lapsus que le `Post-Clip` arrive « avant
 
 Dans un live de questions-réponses (en **DaVinci Wide Gamut** manuel par « sandwich » CST [Chloé 50:00](https://youtu.be/oANK-EZ4FaM?t=3000) [Chloé 51:20](https://youtu.be/oANK-EZ4FaM?t=3080)), Chloé structure un plan de cette façon, c'est un exemple reproductible, pas une obligation :
 
-1. **`IN` (CST d'entrée)** : convertit la caméra vers *DaVinci Wide Gamut / Intermediate* [Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf). (Dans une autre masterclass, Chloé dit placer la réduction de bruit au début de son arbre [Chloé 58:40](https://youtu.be/K96rqXEQfjs?t=3520), mais à l'écran son nœud `DENOISE` se trouve juste *après* `01 IN`.)
+1. **`IN` (CST d'entrée)** : convertit la caméra vers *DaVinci Wide Gamut / Intermediate* [Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf). (Dans une autre masterclass, Chloé dit placer la réduction de bruit au début de son arbre [Chloé 58:40](https://youtu.be/K96rqXEQfjs?t=3520), mais à l'écran son nœud `DENOISE` se trouve juste *après* `01 IN`.)
 2. **Bloc parallèle 1** (même source pour deux branches) [Chloé 27:00](https://youtu.be/oANK-EZ4FaM?t=1620) :
    - Branche haute : **`BALANCE`** (exposition/contraste) → **`WB`** (balance des blancs).
    - Branche basse : **`DEN/SUB`** (densité et saturation soustractive, précédée au besoin d'un nœud de correction de lumière et d'un nœud de peau) [Chloé 28:20](https://youtu.be/oANK-EZ4FaM?t=1700).

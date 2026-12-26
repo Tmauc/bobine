@@ -42,7 +42,7 @@ Trois fonctions évitent de deviner de mémoire :
 
 ## Raccorder plusieurs caméras
 
-1. **Un espace de travail commun** : Chloé recommande d'amener toutes les caméras dans *DaVinci Wide Gamut / Intermediate* [Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf), ou, entre deux caméras proches, dans le log de la caméra principale (ex. une Sony convertie vers *Blackmagic Gen 5*) [Chloé 55:20](https://youtu.be/1M2uPbBnBoE?t=3320).
+1. **Un espace de travail commun** : Chloé recommande d'amener toutes les caméras dans *DaVinci Wide Gamut / Intermediate* [Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf), ou, entre deux caméras proches, dans le log de la caméra principale (ex. une Sony convertie vers *Blackmagic Gen 5*) [Chloé 55:20](https://youtu.be/1M2uPbBnBoE?t=3320).
 2. **Un groupe par caméra** : une Sony S-Log3 et une ARRI LogC3 n'ont ni le même gamut ni la même courbe [Chloé 1:40](https://youtu.be/sgxZY7C7Q6o?t=100). Si tu copies un arbre complet vers une autre caméra, change immédiatement le **CST d'entrée** [Chloé 24:20](https://youtu.be/K96rqXEQfjs?t=1460).
 3. **Caméras d'action (GoPro, drone)** : leurs optiques, leur contraste et leur rendu diffèrent fortement des caméras cinéma. Chloé conseille d'ajouter un léger **flou de mouvement** (*motion blur*) sur un plan GoPro qui n'est pas en mouvement (ex. hors drone) pour aider son intégration [Chloé 16:40](https://youtu.be/WmR_cruttHU?t=1000) [Chloé 20:40](https://youtu.be/WmR_cruttHU?t=1240).
 

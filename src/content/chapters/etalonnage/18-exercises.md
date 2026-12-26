@@ -20,7 +20,7 @@ Page **Color**, crée trois nœuds série (`Opt/Alt+S`), un nœud avant (`Shift+
 - **Réussite** : tu construis un arbre de 6 nœuds sans clic droit.
 
 ### 2. Sandwich de gestion couleur (DWG/DI)
-Configure `Project Settings > Color Management` sur `DaVinci YRGB` et `Timeline color space: DaVinci WG/Intermediate` ([Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf)). Pose un CST `IN` (caméra vers DWG/DI) et un CST `OUT` (DWG/DI vers Rec.709). [Chloé 11:40](https://youtu.be/MiMwtmvNKOc?t=700) [Chloé 14:20](https://youtu.be/MiMwtmvNKOc?t=860) Refais l'exercice en mode `DaVinci YRGB Color Managed` et vérifie les plans H.264 à la main. [Chloé 4:20](https://youtu.be/fmkjoH-M64A?t=260) [Chloé 4:40](https://youtu.be/fmkjoH-M64A?t=280)
+Configure `Project Settings > Color Management` sur `DaVinci YRGB` et `Timeline color space: DaVinci WG/Intermediate` ([Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf)). Pose un CST `IN` (caméra vers DWG/DI) et un CST `OUT` (DWG/DI vers Rec.709). [Chloé 11:40](https://youtu.be/MiMwtmvNKOc?t=700) [Chloé 14:20](https://youtu.be/MiMwtmvNKOc?t=860) Refais l'exercice en mode `DaVinci YRGB Color Managed` et vérifie les plans H.264 à la main. [Chloé 4:20](https://youtu.be/fmkjoH-M64A?t=260) [Chloé 4:40](https://youtu.be/fmkjoH-M64A?t=280)
 - **Réussite** : aucun double décodage ni plan resté gris.
 
 ### 3. Lire la forme d'onde (waveform) sans écrêter

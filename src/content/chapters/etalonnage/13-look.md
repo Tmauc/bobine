@@ -31,7 +31,7 @@ Pour structurer un cadre sans tout saturer, elle utilise la règle **60-30-10** 
 
 ## Contraste et densité avant les teintes
 
-Un bon contraste ancre l'image dans un espace de travail large comme DaVinci Wide Gamut / Intermediate, conçu par [Blackmagic](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf) pour encaisser ombres et hautes lumières sans écrêtage.
+Un bon contraste ancre l'image dans un espace de travail large comme DaVinci Wide Gamut / Intermediate, conçu par [Blackmagic](https://documents.blackmagicdesign.com/InformationNotes/DaVinci_Resolve_17_Wide_Gamut_Intermediate.pdf) pour encaisser ombres et hautes lumières sans écrêtage.
 
 - Dans `Primaries - Color Wheels`, Chloé place le **Pivot** à `0.336`, repère du gris moyen en DaVinci Wide Gamut. [Chloé 6:00](https://youtu.be/vvzI6IIMD0g?t=360) *(Valeur liée à cet espace précis, pas universelle.)*
 - Pour un contraste dense et naturel sans durcir artificiellement, elle ajoute un nœud vide en bout d'arbre, clique droit > `Composite Mode` > `Overlay`, puis baisse `Key` > `Key Output` > `Gain` entre **15 % et 20 %** (`0.150` à `0.200`). [Chloé 13:00](https://youtu.be/IwDWgUJqHCU?t=780) [Chloé 1:20](https://youtu.be/_bCYuwk5gfM?t=80)

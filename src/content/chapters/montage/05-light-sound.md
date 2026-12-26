@@ -10,9 +10,11 @@ level: 1
 updated: "2026-12-26"
 ---
 
+Avec une fenêtre, un carton blanc et un micro bien placé, tu peux déjà obtenir un visage qui a du relief et une voix qu'on comprend. Voici comment lire la lumière, la placer, puis enregistrer le son.
+
 ## Lire la lumière
 
-Quatre questions avant d'allumer quoi que ce soit : d'où vient-elle, est-elle dure ou douce, quelle est sa couleur, combien y en a-t-il ? Ce chapitre est du savoir général, sauf sources indiquées.
+Quatre questions avant d'allumer quoi que ce soit : d'où vient-elle, est-elle dure ou douce, quelle est sa couleur, combien y en a-t-il ?
 
 - **Lumière dure** (hard light) : source petite ou lointaine, ombres nettes. Soleil de midi, ampoule nue.
 - **Lumière douce** (soft light) : source grande et proche, ombres progressives. Fenêtre, ciel couvert, boîte à lumière.
@@ -64,7 +66,7 @@ Trente secondes de silence du lieu, sans parler ni bouger. Ce son comble les tro
 Pas, porte, moteur, annonce, vaisselle, eau, foule, déclic. Enregistre-les de près, séparément : ils serviront de bruitages. Principe des trois couches : [TikTok @ckstudiio](https://www.tiktok.com/@ckstudiio/video/7438672799604100398)
 
 ### Double système
-Son enregistré à part. Fais un **clap**, même avec les mains, pour synchroniser. Resolve peut aussi aligner par la forme d'onde.
+Son enregistré à part. Fais un **clap**, même avec les mains, pour synchroniser. Resolve peut aussi [aligner par la forme d'onde](/montage/organiser-et-derusher).
 
 ## Parler à la caméra
 
@@ -75,4 +77,4 @@ Son enregistré à part. Fais un **clap**, même avec les mains, pour synchronis
 
 ## Sauvegarde le soir même
 
-Règle **3-2-1** : trois copies, sur deux supports, dont une ailleurs. Ne formate une carte qu'après avoir ouvert plusieurs fichiers copiés.
+Copie chaque carte sur deux disques, et ne la formate qu'après avoir ouvert plusieurs fichiers sur chacun. Une troisième copie rejoindra un autre lieu : la règle **3-2-1** est expliquée dans [sauvegarder](/montage/sauvegarder-et-travailler-a-plusieurs).

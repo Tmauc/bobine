@@ -10,7 +10,7 @@ level: 1
 updated: "2026-12-26"
 ---
 
-La couverture (coverage) est l'ensemble des plans qui permettent de monter une scène sans trou. On ne sauve pas au montage un plan qui n'existe pas.
+La couverture (coverage) est l'ensemble des plans qui permettent de monter une scène sans trou. On ne sauve pas au montage un plan qui n'existe pas. Tu repartiras avec une recette de cinq plans et des listes prêtes à emporter sur place.
 
 ## La recette de base : cinq plans
 
@@ -64,7 +64,7 @@ Devanture, préparation, mains, vapeur, première bouchée, réaction, table à 
 Avant (doute), consigne, premier essai raté, gros plan des mains, regard de l'enseignant, réussite, bilan à chaud.
 
 ### Un entretien
-Plan principal, deuxième valeur, mains, écoute silencieuse, lieu vide, objets dont on parle, trente secondes de silence du lieu.
+Plan principal, deuxième valeur, mains, écoute silencieuse, lieu vide, objets dont on parle, trente secondes de silence du lieu. Le montage est dans [monter une interview](/montage/monter-une-interview).
 
 Demande de raconter au présent (« je passe la ligne, je ne sens plus mes jambes ») : ces phrases se placent partout. [Jack 9:00](https://youtu.be/SDOqpqRUH5M?t=540)
 

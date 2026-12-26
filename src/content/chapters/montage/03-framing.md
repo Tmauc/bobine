@@ -10,7 +10,7 @@ level: 1
 updated: "2026-12-26"
 ---
 
-Le cadre décide de ce que le spectateur sait et de la distance à laquelle il se tient. Une grande partie de ce chapitre est du vocabulaire classique de cinéma, les exemples de la collection TikTok sont signalés.
+Le cadre décide de ce que le spectateur sait et de la distance à laquelle il se tient. Avec ce chapitre, tu sauras nommer un plan, choisir sa taille, son angle et son mouvement, et enchaîner deux cadres sans gêner l'œil.
 
 ## Valeurs de plan (shot sizes)
 
@@ -116,4 +116,4 @@ Trace une ligne imaginaire entre deux personnes, ou le long d'un déplacement. R
 
 ## Cadrer pour plusieurs formats
 
-Si une version verticale est prévue, garde le sujet et les textes au centre et filme en 4K pour recadrer. Le recadrage automatique est décrit au chapitre Resolve.
+Si une version verticale est prévue, garde le sujet et les textes au centre et filme en 4K pour recadrer. Le recadrage est décrit dans [monter pour l'écran vertical](/montage/monter-pour-l-ecran-vertical).

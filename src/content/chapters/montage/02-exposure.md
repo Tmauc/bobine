@@ -10,11 +10,9 @@ level: 1
 updated: "2026-12-26"
 ---
 
-L'exposition est la quantité de lumière enregistrée. Trois réglages la contrôlent, et chacun change aussi l'aspect de l'image. En vidéo, l'un des trois est presque verrouillé : l'obturation.
+L'exposition est la quantité de lumière enregistrée. Trois réglages la contrôlent, et chacun change aussi l'aspect de l'image. Ce chapitre t'apprend à les régler dans l'ordre et à vérifier le résultat avant de filmer. En vidéo, l'un des trois est presque verrouillé : l'obturation.
 
 ![Triangle d'exposition : ouverture, obturation, ISO et leurs effets](diagram:exposure)
-
-Sauf mention contraire, ce chapitre relève du savoir général de prise de vue, pas de Jack.
 
 ## Les réglages
 
@@ -77,7 +75,7 @@ L'écran de la caméra ment : sa luminosité dépend de l'endroit où tu es.
 Le nombre d'images par seconde. Choisis la cadence du **projet** en premier, elle est difficile à changer ensuite. Dans Resolve, la cadence du projet ne se change plus dès qu'un fichier est dans le Media Pool. [Manuel Resolve 21, p. 144](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **24 ou 25** : récit, voyage, documentaire.
 - **50, 60 et plus** : seulement pour les plans que tu comptes ralentir.
-- **VFR** (cadence variable) : fréquente avec les téléphones, elle peut décaler le son ou faire saccader la lecture. Crée des proxys. [Jack 4:00](https://youtu.be/S9OYXrZ69rU?t=240)
+- **VFR** (cadence variable) : fréquente avec les téléphones, elle peut décaler le son ou faire saccader la lecture. Crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste). [Jack 4:00](https://youtu.be/S9OYXrZ69rU?t=240)
 
 ## Couleur à la prise de vue
 
@@ -86,7 +84,7 @@ Indique à la caméra ce qui est blanc. En kelvins : environ 3200 K pour une amp
 - **Règle** : verrouille-la. En automatique, la teinte dérive pendant le plan et complique l'étalonnage.
 
 ### Rec.709 et Log
-**Rec.709** est l'espace couleur standard des écrans : l'image est prête à montrer. Le **Log** enregistre une image grise et plate qui conserve plus de détails, à convertir ensuite.
+**Rec.709** est l'espace couleur standard des écrans : l'image est prête à montrer. Le **Log** enregistre une image grise et plate qui conserve plus de détails, à convertir ensuite. Les deux sont détaillés dans [comprendre l'image enregistrée](/etalonnage/comprendre-l-image-enregistree).
 - **Quand filmer en Log** : fort contraste, caméra 10 bits, temps pour étalonner.
 - **Quand l'éviter** : fichier 8 bits, faible lumière, livraison rapide.
 - **Erreur fréquente** : sous-exposer en Log, ce qui salit les ombres.
@@ -95,7 +93,7 @@ Indique à la caméra ce qui est blanc. En kelvins : environ 3200 K pour une amp
 **8 bits** donne 256 niveaux par couche, **10 bits** 1024. Le 10 bits évite les dégradés en escalier (**banding**). **4:2:2** garde deux fois plus d'informations de couleur que **4:2:0**, utile pour un fond vert.
 
 ### Codec et conteneur
-Le **codec** compresse (H.264, H.265, ProRes), le **conteneur** est la boîte (MP4, MOV). H.265 est léger à stocker mais lourd à lire : prévois des proxys.
+Le **codec** compresse (H.264, H.265, ProRes), le **conteneur** est la boîte (MP4, MOV). H.265 est léger à stocker mais lourd à lire.
 
 ## Réglages de départ
 

@@ -10,7 +10,7 @@ level: 1
 updated: "2026-12-26"
 ---
 
-Un montage n'est pas une suite de belles images. C'est une suite de décisions qui font ressentir quelque chose à quelqu'un. Ce chapitre donne les questions à se poser avant de toucher au logiciel, puis le chemin complet du tournage à l'export.
+Monter, c'est décider ce que quelqu'un va ressentir, plan après plan. Tu trouveras ici les quatre questions à régler avant d'ouvrir le logiciel, puis le chemin complet jusqu'à l'export.
 
 ![Les dix étapes, de l'intention à l'export](diagram:workflow)
 
@@ -42,7 +42,7 @@ Quand deux informations peuvent passer ensemble (une phrase et une action), supe
 ### Le contraste
 Si tout est épique, rien ne l'est. Un moment fort a besoin d'un moment calme avant lui. [Jack 7:00](https://youtu.be/YDOmFWMfZ4E?t=420)
 
-### La technique est un catalyseur
+### La technique amplifie
 Elle amplifie ce qui est raconté, elle ne le remplace pas. [Jack 1:00](https://youtu.be/YDOmFWMfZ4E?t=60)
 
 ## Travailler par passes
@@ -59,7 +59,7 @@ Faire une seule chose à la fois, sur toute la vidéo, puis passer à la suivant
 | 6. Couleur | Les plans vont-ils ensemble ? | Coupe |
 | 7. Finitions | Qu'est-ce qui cloche en plein écran ? | Tout le reste |
 
-**Pourquoi** : étalonner un plan que tu supprimeras ensuite est du temps perdu, et changer sans cesse de tâche fatigue.
+Étalonner un plan que tu supprimeras ensuite est du temps perdu, et changer sans cesse de tâche fatigue.
 
 ### V0, V1, V2
 La **V0** est un brouillon sans finitions, qui sert à juger l'histoire. Jack insiste sur cette étape avant la V1 sur un film de 1 h 30. [Jack 2:00](https://youtu.be/94zpDVGey-c?t=120) La **V1** est une version complète montrable. Les suivantes intègrent les retours.

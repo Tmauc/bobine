@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tes plans à main levée ne donneront plus le mal de mer, sans bords noirs, sans décor qui gondole, et avec le moins de cadre perdu possible.
+Tu vas calmer un plan à main levée en perdant le moins de cadre possible, sans bords noirs ni décor qui gondole.
 
-L'exemple est inventé : deux plans d'une randonnée. Le premier suit un ami sur un sentier en marchant. Le second est un panneau, filmé à l'arrêt, les mains un peu tremblantes. Ils ne demandent pas le même réglage.
+Prenons deux plans d'une randonnée. Le premier suit un ami sur un sentier en marchant. Le second est un panneau, filmé à l'arrêt, les mains un peu tremblantes. Ils ne demandent pas le même réglage.
 
 ![La stabilisation échange du cadre contre du calme](diagram:stabilizer-crop)
 
@@ -28,7 +28,7 @@ Au tournage, cadre un peu plus large que voulu. La stabilisation déplace et agr
 
 ## 2. Les réglages de l'Inspecteur
 
-Page **Edit**, sélectionne le clip, ouvre l'Inspecteur, section *Stabilization*. Choisis d'abord le mode, puis clique sur *Stabilize*. L'analyse lit le plan et applique la correction. La fonction n'est pas marquée « Studio Version Only » : elle est dans la version gratuite. [Manuel Resolve 21, p. 1247 et 1248](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Page **Edit**, sélectionne le clip, ouvre l'Inspecteur, section *Stabilization*. Choisis d'abord le mode, puis clique sur *Stabilize*. L'analyse lit le plan et applique la correction. La fonction est dans la version gratuite. [Manuel Resolve 21, p. 1247 et 1248](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 | Réglage | Ce qu'il change |
 |---|---|
@@ -39,7 +39,7 @@ Page **Edit**, sélectionne le clip, ouvre l'Inspecteur, section *Stabilization*
 | *Smooth* | Plus il est haut, plus le mouvement est lissé |
 | *Strength* | Dose la correction calculée, 0 l'annule |
 
-Après un changement de mode, de *Cropping Ratio* ou de *Smooth*, clique à nouveau sur *Stabilize* : le manuel l'exige. Fais de même après *Camera Lock*, pour être sûr de juger le bon résultat.
+Après un changement de mode, de *Cropping Ratio* ou de *Smooth*, clique à nouveau sur *Stabilize* , sinon l'image ne change pas. Fais de même après *Camera Lock*, pour être sûr de juger le bon résultat.
 
 ### Les trois modes, du plus complet au plus sage
 
@@ -49,7 +49,7 @@ Après un changement de mode, de *Cropping Ratio* ou de *Smooth*, clique à nouv
 
 ## 3. Les deux plans, pas à pas
 
-**Le sentier.** Mode *Perspective*, *Camera Lock* décoché, *Stabilize*. Lis le plan : les arbres ondulent sur les bords ? Passe en *Similarity* et relance. Le résultat flotte, comme sur un bateau ? Baisse *Strength* : une part de la marche revient et le plan redevient humain. Le manuel le dit, certains plans paraissent plus naturels avec une correction moins serrée. [Manuel Resolve 21, p. 1248](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+**Le sentier.** Mode *Perspective*, *Camera Lock* décoché, *Stabilize*. Lis le plan : les arbres ondulent sur les bords ? Passe en *Similarity* et relance. Le résultat flotte, comme sur un bateau ? Baisse *Strength* : une part de la marche revient et le plan paraît plus naturel. [Manuel Resolve 21, p. 1248](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 **Le panneau.** Coche *Camera Lock*, *Stabilize*. Le texte doit rester cloué. S'il respire ou penche, essaie *Similarity*.
 
@@ -87,7 +87,7 @@ Ne confonds pas avec *Color Stabilizer*, un effet [Studio](https://documents.bla
 | Le plan flotte | Correction trop serrée | Baisse *Strength* |
 | La tête sort du cadre | Cadrage trop serré au tournage | Moins de correction |
 
-## Avant de valider
+## Contrôle
 
 - [ ] J'ai décidé si le mouvement devait rester
 - [ ] Le plan a été relu en lecture, pas à l'arrêt

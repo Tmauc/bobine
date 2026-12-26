@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tes caméras et ton micro seront calés à l'image près, et tu auras un premier montage d'une heure de tournage en choisissant les angles pendant que tu regardes.
+Une fois les caméras et le micro calés à l'image près, tu montes en regardant : un clic, et l'angle change. C'est ce que tu vas mettre en place ici.
 
-L'exemple est inventé : une émission de cuisine à deux, trois caméras (large, visage, mains au-dessus du plan de travail) et un enregistreur audio posé sur la table.
+Prenons une émission de cuisine à deux, trois caméras (large, visage, mains au-dessus du plan de travail) et un enregistreur audio posé sur la table.
 
 ![Quatre fichiers lancés à des moments différents, alignés sur le même claquement de mains, puis une piste de montage qui passe d'un angle à l'autre](diagram:multicam-sync)
 
@@ -40,7 +40,7 @@ Le placement des caméras est dans [couverture d'une scène](/montage/couverture
 | *Angle Name* | Métadonnée *Angle* | Numéros, nom du fichier |
 | *Detect clips from same camera* | Coché si une caméra a produit plusieurs fichiers | Décoché |
 
-Le multicaméra de base n'est pas réservé à Studio. [Manuel Resolve 21, p. 1061 à 1063](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Tout cela se fait en version gratuite. [Manuel Resolve 21, p. 1061 à 1063](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 **Une caméra n'a pas de son ?** Pose un point d'entrée sur l'image du claquement dans chaque fichier, et choisis *In* dans *Angle Sync*.
 
@@ -58,7 +58,7 @@ Profites-en pour supprimer une piste inutile, ou pour changer l'ordre des angles
 ## 4. Couper pendant la lecture
 
 1. Crée une timeline et poses-y le clip multicaméra.
-2. Dans le menu de mode du viseur de gauche, choisis *Multicam*. Les angles s'affichent en mosaïque.
+2. Dans le menu de mode du viewer de gauche, choisis *Multicam*. Les angles s'affichent en mosaïque.
 3. Active **Video Only** : les coupes changent l'image et le son de l'enregistreur reste entier.
 4. Lance la lecture. Clique sur un angle, ou tape son numéro : Resolve coupe et bascule.
 
@@ -68,9 +68,9 @@ Profites-en pour supprimer une piste inutile, ou pour changer l'ordre des angles
 | Changer l'angle du morceau en cours, sans couper | Option + 1 à 9 | Alt + 1 à 9 |
 | Angle précédent ou suivant | Cmd + Maj + flèches | Ctrl + Maj + flèches |
 
-[Manuel Resolve 21, p. 1066 à 1069](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les raccourcis Windows se déduisent. Sur un clavier français, teste les chiffres avant de lancer une longue prise.
+[Manuel Resolve 21, p. 1066 à 1069](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Sur un clavier français, teste les chiffres avant de lancer une longue prise.
 
-Ne corrige rien pendant la passe. Une erreur ? Continue. Ensuite, place la tête de lecture sur le morceau fautif et fais **Option + clic** sur le bon angle. Pour ajuster le moment d'une coupe, repasse le viseur en *Source* et travaille comme sur n'importe quel raccord.
+Ne corrige rien pendant la passe. Une erreur ? Continue. Ensuite, place la tête de lecture sur le morceau fautif et fais **Option + clic** sur le bon angle. Pour ajuster le moment d'une coupe, repasse le viewer en *Source* et travaille comme sur n'importe quel raccord.
 
 **La mosaïque saccade ?** Affiche quatre cases au lieu de neuf, et crée des [proxys](/montage/un-montage-fluide-sur-une-machine-modeste) avant de commencer.
 
@@ -100,7 +100,7 @@ Une fois le montage figé, clic droit, *Flatten Multicam Clip* transforme chaque
 | Un angle noir | Caméra arrêtée à ce moment | Passe sur le large |
 | Une coupe à chaque phrase | Passe faite au réflexe | Supprime les coupes, garde les plans tenus |
 
-## Avant de resserrer
+## Contrôle
 
 - [ ] La synchro est juste au début et à la fin
 - [ ] Le son vient d'une seule source

@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu sauras avant de cliquer si ton ralenti sera propre, tu auras construit une rampe qui freine sur le bon geste, et tu sauras quoi changer quand l'image se déforme.
+Un calcul de dix secondes te dit si ton ralenti sera propre. Ensuite, tu construiras une rampe qui freine sur le bon geste, et tu sauras quoi changer quand l'image se déforme.
 
-L'exemple est inventé : un vélo traverse une flaque. Le plan dure 4 secondes, filmé à 50 images par seconde, dans une timeline à 25 images par seconde. On veut arriver vite, ralentir sur la gerbe d'eau, repartir.
+Prenons un vélo qui traverse une flaque. Le plan dure 4 secondes, filmé à 50 images par seconde, dans une timeline à 25 images par seconde. On veut arriver vite, ralentir sur la gerbe d'eau, repartir.
 
 ![Les images de la timeline à 100, 50 et 25 %, à partir d'un fichier filmé à 50 images par seconde](diagram:slowmo-frames)
 
@@ -29,11 +29,11 @@ Un ralenti reste net tant que chaque image de la timeline est une image réellem
 
 Sous cette limite, Resolve doit répéter, mélanger ou calculer des images. Si tu n'as pas encore tourné, c'est le moment de monter la cadence, et l'obturation avec : voir [exposition et réglages caméra](/montage/exposition-et-reglages-camera).
 
-Toutes les fonctions de ce chapitre sont dans la version gratuite, sauf *Speed Warp*, signalé plus bas. Le manuel ne les marque pas « Studio Version Only ».
+Tout se fait en version gratuite, sauf *Speed Warp*, signalé plus bas.
 
 ## 2. Une vitesse constante
 
-Commence par là : la moitié des ralentis n'ont pas besoin de rampe.
+Commence par là : beaucoup de ralentis n'ont pas besoin de rampe.
 
 1. Page **Edit**, clic droit sur le clip, *Change Clip Speed*.
 2. Tape **50** dans la vitesse.
@@ -97,7 +97,7 @@ Lis le segment lent en plein écran, deux fois. Puis avance image par image avec
 
 Un accéléré qui saute n'est pas une affaire d'*Optical Flow* : au-dessus de 100 %, Resolve jette des images, il n'en fabrique pas.
 
-## Avant de garder le ralenti
+## Contrôle
 
 - [ ] La vitesse respecte la limite, ou le défaut a été cherché image par image
 - [ ] Une seule rampe, sur le moment qui le mérite

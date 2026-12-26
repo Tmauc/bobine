@@ -10,9 +10,9 @@ level: 3
 updated: "2026-12-26"
 ---
 
-À la fin, tu sauras confier à un assistant IA les tâches longues et mécaniques d'un montage, relire ce qu'il a fait, et garder les choix qui font le film.
+Un assistant IA peut prendre les tâches longues et mécaniques d'un montage. À toi de relire ce qu'il a fait et de garder les choix qui font le film. Ce chapitre te dit quoi lui confier, comment le demander et où il se trompe.
 
-L'exemple est inventé : un reportage chez un maraîcher. Six heures d'images, trois heures de micro, un client qui veut quatre minutes.
+Imaginons un reportage chez un maraîcher. Six heures d'images, trois heures de micro, un client qui veut quatre minutes.
 
 ![Tu demandes, l'assistant exécute, tu vérifies](diagram:assistant-loop)
 
@@ -20,13 +20,13 @@ L'exemple est inventé : un reportage chez un maraîcher. Six heures d'images, t
 
 **DaVinci Resolve Studio**, version 21.1 ou plus récente. Blackmagic annonce l'intégration avec les assistants IA dans la note de mise à jour 21.1, et l'a étendue en 21.2.1 à la transcription, la suppression des silences, le rangement des clips et le rendu de timeline. Les notes de la version gratuite n'en parlent pas. Vérifié le 26 décembre 2026. [Blackmagic, mises à jour](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion)
 
-Il faut aussi un assistant compatible, en dehors de Resolve. Maxime, de la chaîne Pile et Face, utilise Claude ou ChatGPT et précise qu'il lui a fallu une formule payante. [Pile et Face 2:00](https://youtu.be/Qkd-ptRpqhc?t=120) Les offres changent : vérifie avant de payer.
+Il faut aussi un assistant compatible, en dehors de Resolve. Maxime, de Pile et Face, utilise Claude ou ChatGPT et précise qu'il lui a fallu une formule payante. [Pile et Face 2:00](https://youtu.be/Qkd-ptRpqhc?t=120) Les offres changent : vérifie avant de payer.
 
-La liaison passe par un protocole nommé **MCP**, qui permet à l'assistant d'agir dans le logiciel. Le manuel officiel que nous avons consulté ne décrit pas encore les menus de branchement : suis l'aide fournie avec ta version.
+La liaison passe par un protocole nommé **MCP**, qui permet à l'assistant d'agir dans le logiciel. Le manuel ne décrit pas encore les menus de branchement : suis l'aide fournie avec ta version. Pour donner à ton assistant les recettes et les repères de ce site, passe par la page [Agents](/agents).
 
 ## Ce que tu peux déléguer
 
-Ces cas viennent des essais de Maxime sur ses propres projets. Tes rushes donneront d'autres résultats.
+Ces constats viennent des essais de Maxime sur ses propres projets. Les tiens peuvent être différents.
 
 | Tâche | Son constat | Ta vérification |
 |---|---|---|
@@ -39,11 +39,11 @@ Ces cas viennent des essais de Maxime sur ses propres projets. Tes rushes donner
 
 [Pile et Face 2:40](https://youtu.be/Qkd-ptRpqhc?t=160) pour le rangement, [3:40](https://youtu.be/Qkd-ptRpqhc?t=220) pour la synchronisation, [5:00](https://youtu.be/Qkd-ptRpqhc?t=300) pour les thèmes, [7:40](https://youtu.be/Qkd-ptRpqhc?t=460) pour les reprises, [10:20](https://youtu.be/Qkd-ptRpqhc?t=620) pour les marqueurs.
 
-Côté durée, sur son projet : vingt à trente minutes pour la synchronisation. La transcription interne de Resolve lui a pris près de deux heures, contre quelques minutes avec un outil externe appliqué aux fichiers audio bruts. [Pile et Face 4:40](https://youtu.be/Qkd-ptRpqhc?t=280) et [6:00](https://youtu.be/Qkd-ptRpqhc?t=360) C'est un essai, sur sa machine.
+Côté durée, sur son projet : vingt à trente minutes pour la synchronisation. La transcription interne de Resolve lui a pris près de deux heures, contre quelques minutes avec un outil externe appliqué aux fichiers audio bruts. [Pile et Face 4:40](https://youtu.be/Qkd-ptRpqhc?t=280) et [6:00](https://youtu.be/Qkd-ptRpqhc?t=360)
 
 ## La méthode, en six pas
 
-1. **Protège le projet.** Duplique la timeline et garde une sauvegarde. Les rushes restent copiés ailleurs.
+1. **Protège le projet.** Duplique la timeline et garde une sauvegarde. Les rushs restent copiés ailleurs.
 2. **Donne le contexte** : à quoi sert la vidéo, pour qui, quelle durée. Maxime l'explique avant de demander un classement. [Pile et Face 5:40](https://youtu.be/Qkd-ptRpqhc?t=340)
 3. **Commence sans rien modifier** : demande un inventaire et une proposition.
 4. **Une tâche à la fois**, avec un résultat que tu peux contrôler.
@@ -55,7 +55,7 @@ Exemple de demande :
 ```
 Projet : reportage de 4 minutes sur un maraîcher, pour le site d'une coopérative.
 Ne modifie rien pour l'instant.
-Liste les rushes, propose un classement par thème et signale
+Liste les rushs, propose un classement par thème et signale
 les sons que tu n'as pas pu synchroniser, avec leur nom de fichier.
 ```
 
@@ -86,7 +86,7 @@ Avec Studio mais sans assistant externe, **IntelliSearch** cherche des personnes
 | Impossible de savoir ce qui a changé | Demande trop large, sans copie | Une tâche, une timeline dupliquée |
 | Un film plat | Structure laissée à l'assistant | Réécris l'[histoire](/montage/construire-l-histoire) toi-même |
 
-## Avant de livrer
+## Contrôle
 
 - [ ] La timeline d'origine est intacte
 - [ ] Les doutes signalés sont levés un par un

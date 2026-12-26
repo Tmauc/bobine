@@ -10,9 +10,9 @@ level: 2
 updated: "2026-12-26"
 ---
 
-À la fin, tu auras un film publicitaire de trente secondes et ses versions courtes, où l'on sait ce qu'on vend, pourquoi, et quoi faire ensuite.
+Trente secondes suffisent pour dire ce qu'on vend, pourquoi, et quoi faire ensuite. Tu vas monter ce film, le faire valider, puis en tirer des versions de 15 et 6 secondes.
 
-L'exemple est inventé : une gourde qui garde l'eau froide toute la journée. Tu l'as filmée sur une table, avec quelques plans d'une randonneuse.
+Prenons une gourde qui garde l'eau froide toute la journée. Tu l'as filmée sur une table, avec quelques plans d'une randonneuse.
 
 ![Un film de 30 secondes, puis ses versions de 15 et 6 secondes](diagram:commercial-cutdowns)
 
@@ -34,13 +34,13 @@ Google résume ses conseils pour YouTube en quatre points : retenir l'attention,
 | 20 à 25 s | Relier | Le visage au sommet |
 | 25 à 30 s | Demander | Produit, texte et voix : quoi faire, où |
 
-Ces temps sont notre proposition. Sur YouTube, le spectateur peut passer une annonce « skippable » après 5 secondes : la marque et la promesse doivent arriver avant. [Google, formats](https://support.google.com/google-ads/answer/2375464?hl=en)
+Ces temps sont une proposition, à adapter. Sur YouTube, le spectateur peut passer une annonce « skippable » après 5 secondes : la marque et la promesse doivent arriver avant. [Google, formats](https://support.google.com/google-ads/answer/2375464?hl=en)
 
 ## Monter le 30 secondes
 
 1. Nomme la timeline avec sa durée et place les six à huit plans indispensables.
 2. Cale la voix ou le texte, puis ajuste les images autour.
-3. Pour boucher un trou avec un plan trop court ou trop long : pose **I** et **O** sur la source et sur la timeline, puis **Shift+F11**. *Fit to Fill* change la vitesse du plan pour remplir exactement l'intervalle. [Manuel Resolve 21, p. 1009](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Ne l'utilise pas sur une personne qui parle.
+3. Pour boucher un trou avec un plan trop court ou trop long : pose **I** et **O** sur la source et sur la timeline, puis **Maj + F11**. *Fit to Fill* change la vitesse du plan pour remplir exactement l'intervalle. [Manuel Resolve 21, p. 1009](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Ne l'utilise pas sur une personne qui parle.
 4. Sur un plan fixe du produit, ajoute un léger zoom avec deux images clés sur *Zoom* dans l'Inspecteur. Dans la publicité qu'il décortique, Maxime monte jusqu'à 120 % : un exemple sur son plan, pas une règle. [Pile et Face 2:00](https://youtu.be/PxwzpxIFhq8?t=120)
 
 Au-delà de 100 %, vérifie la netteté, surtout sur l'étiquette.
@@ -53,11 +53,11 @@ La coupe franche suffit presque partout. Quand un objet traverse tout le cadre, 
 
 L'œil va vers la zone claire et nette. Sur un plan de plusieurs canettes, Maxime éclaire celle du centre, assombrit les autres et floute légèrement les fruits autour. [Pile et Face 11:20](https://youtu.be/PxwzpxIFhq8?t=680)
 
-Sur la page **Color**, sans Studio :
+Sur la page **Color**, en version gratuite :
 
 1. Ajoute une **Power Window** autour de la gourde et adoucis son bord.
 2. Remonte un peu la luminosité dans ce nœud.
-3. **Option+O** (Mac) ou **Alt+O** (Windows) crée un nœud extérieur (*Outside Node*), qui agit sur tout le reste.
+3. **Option + O** (Mac) ou **Alt + O** (Windows) crée un nœud extérieur (*Outside Node*), qui agit sur tout le reste.
 4. Assombris-le légèrement.
 5. Lance le suivi si la gourde bouge.
 
@@ -73,7 +73,7 @@ Le volume exigé dépend du diffuseur. Demande sa fiche technique avant de mixer
 
 ## Faire valider sans malentendu
 
-Envoie un export qui affiche le timecode à l'image : *Workspace > Data Burn-In*, puis ajoute le champ de timecode de la timeline. Le client écrit « à 00:12, la main cache le logo » au lieu de « vers le milieu ». [Manuel Resolve 21, p. 308 et 309](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Désactive cet affichage avant l'export final : il s'écrit dans le fichier. Cet outil ne demande pas Studio. [Blackmagic, tableau des fonctions](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf)
+Envoie un export qui affiche le timecode à l'image : *Workspace > Data Burn-In*, puis ajoute le champ de timecode de la timeline. Le client écrit « à 00:12, la main cache le logo » au lieu de « vers le milieu ». [Manuel Resolve 21, p. 308 et 309](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Désactive cet affichage avant l'export final : il s'écrit dans le fichier.
 
 Demande des retours groupés, d'une seule personne qui décide.
 
@@ -96,7 +96,7 @@ Ne compresse pas le 30 secondes en accélérant tout. Enlève des idées. Pour l
 | Texte illisible | Trop de mots, trop vite | Lis-le deux fois à voix haute |
 | Version 6 s incompréhensible | 30 s coupé au hasard | Reconstruis autour d'une image |
 
-## Avant de livrer
+## Contrôle
 
 - [ ] La promesse tient en une phrase et se voit
 - [ ] Marque et produit arrivent avant 5 secondes

@@ -1,0 +1,32 @@
+{
+  "slug": "contraste-sans-saturer",
+  "type": "couleur",
+  "name": "Contraste sans gonfler les couleurs",
+  "nameEn": "Luma-only contrast curve",
+  "summary": "Une courbe en S sur le seul canal Y renforce le contraste sans pousser la saturation.",
+  "when": "Ton image est plate mais ses couleurs sont déjà assez vives.",
+  "shooting": "",
+  "steps": [
+    "Page Color : crée un nœud réservé au contraste et ouvre la palette Curves en mode Custom.",
+    "Clique sur l'icône de liaison pour délier les canaux, liés par défaut, puis choisis Y (la luminance, c'est-à-dire la lumière seule).",
+    "Dessine une courbe en S douce : ombres un peu plus basses, lumières un peu plus hautes.",
+    "Règle la saturation sur un autre nœud."
+  ],
+  "avoid": "Laisser les canaux liés : monter le contraste monte aussi la saturation, et la peau tire vers l'orange.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7719184236330224927",
+      "start": 0,
+      "end": 29,
+      "observed": "La courbe Y seule est comparée à la courbe liée, qui sature en plus de contraster.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": ["anchored-tone-curve"]
+}

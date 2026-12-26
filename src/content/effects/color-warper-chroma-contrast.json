@@ -1,0 +1,32 @@
+{
+  "slug": "ecarter-des-couleurs-proches",
+  "type": "couleur",
+  "name": "Écarter deux couleurs trop proches",
+  "nameEn": "Color Warper chroma contrast",
+  "summary": "L'outil Push Points du Color Warper pousse des teintes voisines loin l'une de l'autre.",
+  "when": "Ton sujet se confond avec un décor de couleur proche, ou le plan paraît monochrome.",
+  "shooting": "",
+  "steps": [
+    "Page Color : ouvre la palette Color Warper et passe en mode Chroma - Luma.",
+    "Dans Tools, choisis Push Points : il repousse les points voisins de l'endroit où tu cliques.",
+    "Sur les deux grilles, repère où se groupent les couleurs de ton image et clique au cœur de ces zones.",
+    "Avance par petites touches et surveille le vectorscope, la peau et le ciel."
+  ],
+  "avoid": "Tirer trop fort : les dégradés de la peau et du ciel se cassent.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7718834388053609759",
+      "start": 0,
+      "end": 25,
+      "observed": "Sur un portrait, Push Points en Chroma - Luma élargit la trace du vectorscope.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

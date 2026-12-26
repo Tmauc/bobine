@@ -26,7 +26,7 @@ Tout se passe sur la page **Color**. Les valeurs données en exemple sont celles
 
 ### 1. ColorSlice (globale et par vecteur), la plus rapide
 Dans la version gratuite, depuis Resolve 19.
-- **Globale** : ouvre la palette **ColorSlice**. Monte **Sat** (exemple : `1.26`) et baisse **Sat.Balance** à **`-1.00`** pour reproduire une réponse soustractive proche du HSV [Chloé 6:20](https://youtu.be/IwDWgUJqHCU?t=380) [Chloé 6:40](https://youtu.be/IwDWgUJqHCU?t=400). Monte **Den** (exemple : `0.18`) pour ajouter de la densité pure [Chloé 7:00](https://youtu.be/IwDWgUJqHCU?t=420).
+- **Globale** : ouvre la palette **ColorSlice**. Monte **Sat** (exemple : `1.26`) et baisse **Sat.Balance** à **`-1.00`** pour reproduire une réponse soustractive proche du HSV [Chloé 6:20](https://youtu.be/IwDWgUJqHCU?t=380) [Chloé 6:40](https://youtu.be/IwDWgUJqHCU?t=400). Monte **Den** (exemple : `0.18`) pour ajouter de la densité pure [Chloé 7:00](https://youtu.be/IwDWgUJqHCU?t=420). Etienne Millet compare le curseur classique et ColorSlice sur le même plan : rouges et verts restent plus denses avec le second [TikTok @etienne.millet](https://www.tiktok.com/@etienne.millet/video/7621244384272583958).
 - **Par couleur** : choisis un vecteur (ex. `Cyan`). Active son icône **Highlight** pour vérifier la zone. Ajuste ensuite **Sat.** (icône goutte, exemple : `1.23`) et **Den.** (icône grille, exemple : `0.41`) [Chloé 10:20](https://youtu.be/IwDWgUJqHCU?t=620) [Chloé 11:40](https://youtu.be/IwDWgUJqHCU?t=700).
 
 Chloé préfère **ColorSlice** au HSV au quotidien par rapidité, et réserve la saturation classique aux styles qui demandent volontairement de la saturation lumineuse [Chloé 19:40](https://youtu.be/oANK-EZ4FaM?t=1180) [Chloé 20:40](https://youtu.be/oANK-EZ4FaM?t=1240).
@@ -37,7 +37,7 @@ Chloé préfère **ColorSlice** au HSV au quotidien par rapidité, et réserve l
 3. Clic droit > **Channels** > décoche **Channel 1** (teinte) et **Channel 3** (valeur) pour isoler **Channel 2** (saturation) [Chloé 5:00](https://youtu.be/IwDWgUJqHCU?t=300).
 4. Palette **Primaries - Color Wheels**, monte la roue maître **Gain** (exemple : `1.43`) [Chloé 5:20](https://youtu.be/IwDWgUJqHCU?t=320).
 
-Le rendu change avec l'espace de travail de ta timeline : juge à l'œil.
+Le rendu change avec l'espace de travail de ta timeline : juge à l'œil. Loris fait le même montage de canaux et dose avec `Gamma` et `Gain` [Loris 5:35](https://youtu.be/yzudpPNKZd4?t=335). Autre exemple avant conversion et LUT, avec `Gain` à `1.26` sur son plan [TikTok @_mightymad](https://www.tiktok.com/@_mightymad/video/7448413375924604206).
 
 ### 3. Courbes Hue vs Sat et Hue vs Lum (par teinte)
 Méthode que Chloé juge la moins pratique, à garder en secours si les autres techniques ne marchent pas. [Chloé 7:40](https://youtu.be/IwDWgUJqHCU?t=460) Palette **Curves** : sélectionne une teinte dans **Hue Vs Sat** pour augmenter sa saturation, puis la même teinte dans **Hue Vs Lum** pour abaisser sa luminosité [Chloé 8:40](https://youtu.be/IwDWgUJqHCU?t=520).

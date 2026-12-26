@@ -1,0 +1,32 @@
+{
+  "slug": "trouver-la-dominante-en-saturant",
+  "type": "couleur",
+  "name": "Saturer à fond pour trouver la dominante",
+  "nameEn": "Saturation white balance check",
+  "summary": "Un nœud provisoire très saturé grossit la couleur parasite pour la corriger plus facilement.",
+  "when": "La peau te paraît bizarre sans que tu saches de quel côté, et le plan n'a rien de gris neutre.",
+  "shooting": "",
+  "steps": [
+    "Page Color : ajoute un nœud provisoire en toute fin de chaîne.",
+    "Sur ce nœud, monte Saturation au maximum. Si le plan est sombre, relève un peu Gamma.",
+    "Retourne sur ton nœud de balance des blancs et corrige Temp et Tint jusqu'à calmer la couleur qui envahit tout.",
+    "Coupe le nœud provisoire avec Cmd+D (Ctrl+D), juge l'image normale, puis supprime ce nœud."
+  ],
+  "avoid": "Oublier le nœud provisoire avant l'export, ou neutraliser une ambiance voulue.",
+  "difficulty": 1,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "Loris",
+      "url": "https://youtu.be/yzudpPNKZd4?t=273",
+      "start": 273,
+      "end": 330,
+      "observed": "Il pousse la saturation, relève Gamma, corrige la balance sur la peau puis revient à la normale.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

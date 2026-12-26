@@ -30,16 +30,16 @@ Au tournage, cadre un peu plus large que voulu. La stabilisation déplace et agr
 
 Page **Edit**, sélectionne le clip, ouvre l'Inspecteur, section *Stabilization*. Choisis d'abord le mode, puis clique sur *Stabilize*. L'analyse lit le plan et applique la correction. La fonction n'est pas marquée « Studio Version Only » : elle est dans la version gratuite. [Manuel Resolve 21, p. 1247 et 1248](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
-| Réglage | Ce qu'il change | Relancer *Stabilize* ? |
-|---|---|---|
-| Mode | Le type de mouvement analysé | Oui |
-| *Camera Lock* | Vise un plan fixe, désactive *Cropping Ratio* et *Smooth* | Oui |
-| *Zoom* | Agrandit pour cacher les bords noirs | Non |
-| *Cropping Ratio* | Plus il est bas, plus la correction peut aller loin, et plus tu perds de cadre | Oui |
-| *Smooth* | Plus il est haut, plus le mouvement est lissé | Oui |
-| *Strength* | Dose la correction calculée, 0 l'annule | Non |
+| Réglage | Ce qu'il change |
+|---|---|
+| Mode | Le type de mouvement analysé |
+| *Camera Lock* | Vise un plan fixe, désactive *Cropping Ratio* et *Smooth* |
+| *Zoom* | Agrandit pour cacher les bords noirs |
+| *Cropping Ratio* | Plus il est bas, plus la correction peut aller loin, et plus tu perds de cadre |
+| *Smooth* | Plus il est haut, plus le mouvement est lissé |
+| *Strength* | Dose la correction calculée, 0 l'annule |
 
-Après avoir coché *Camera Lock* ou changé le mode, relance toujours l'analyse : tu es sûr de juger le bon résultat.
+Après un changement de mode, de *Cropping Ratio* ou de *Smooth*, clique à nouveau sur *Stabilize* : le manuel l'exige. Fais de même après *Camera Lock*, pour être sûr de juger le bon résultat.
 
 ### Les trois modes, du plus complet au plus sage
 

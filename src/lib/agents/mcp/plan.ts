@@ -66,7 +66,7 @@ function steps(input: Input<"plan_grade">): Step[] {
     people === true && [
       "Soigner la peau",
       "/etalonnage/la-peau",
-      "Contrôle les visages sur le vectorscope.",
+      "Contrôle les visages sur le vecteurscope.",
     ],
     [
       "Corrections locales",
@@ -81,7 +81,7 @@ function steps(input: Input<"plan_grade">): Step[] {
     edition === "studio" && [
       "Texture et bruit",
       "/etalonnage/texture",
-      "Réduction de bruit et grain en fin de chaîne.",
+      "Réduction de bruit juste après la conversion, grain en fin de chaîne.",
     ],
     ["Livrer", deliveryChapter, deliveryAction],
   ];

@@ -16,6 +16,7 @@ export const captions: Record<string, Definition> = {
     "close",
     {},
     (f) => {
+      f.fx({ exposure: 0.8 });
       const groups = ["Tu sais", "ce qui compte", "vraiment ?", "Le premier", "plan"];
       write(f.c, groups[index(f.t, groups.length)] ?? "", 480, 480, { size: 82 });
     },
@@ -84,12 +85,12 @@ export const captions: Record<string, Definition> = {
   ),
   "text-adaptive": define(
     "Le sous-titre change de hauteur d’un plan à l’autre pour rester dans une zone vide, sans jamais couvrir le visage.",
-    ["portrait", "dunes", "robot"],
+    ["rope", "dunes", "robot"],
     (f) => {
       const list: readonly (readonly [ShotName, string, number, number])[] = [
         ["robot", "Il lève la tête", 640, 484],
         ["dunes", "rien à l’horizon", 480, 150],
-        ["portrait", "et soudain", 480, 494],
+        ["rope", "et soudain", 480, 494],
       ];
       const entry = list[index(f.t, 3)];
       if (!entry) return;

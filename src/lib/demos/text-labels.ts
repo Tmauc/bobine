@@ -43,7 +43,7 @@ export const labels: Record<string, Definition> = {
   "text-hook": titled(
     "Une phrase d’accroche reste figée dans une bande noire en haut de l’image, pendant que la scène vit dessous.",
     "walk",
-    {},
+    { area: [0, 122, 960, 418], look: [0.4, 0.35] },
     (f) => {
       rect(f.c, black, 0, 0, 960, 122);
       write(f.c, "Je suis parti avec 20 euros", 480, 80, { size: 52 });

@@ -1,5 +1,5 @@
 import { black, circle, clip, layer, rect, white, yellow } from "./drawing";
-import { write } from "./lettering";
+import { measure, write } from "./lettering";
 import { define, type Definition } from "./model";
 import { ease, index, noise, out, wobble } from "./timing";
 
@@ -51,11 +51,14 @@ export const surfaces: Record<string, Definition> = {
         color: "#22201d",
         align: "left",
       } as const;
-      rect(f.c, yellow, 392, 236, 262 * out(f.t, 0.38, 0.6), 56);
+      const before = 130 + measure(f.c, "chercher le ", style);
+      const strong = { ...style, weight: 700 } as const;
+      const width = measure(f.c, "témoin", strong) + 20;
+      rect(f.c, yellow, before - 10, 236, width * out(f.t, 0.38, 0.6), 58);
       write(f.c, "Ce soir-là, personne n’avait vu", 130, 130, style);
       write(f.c, "la lumière s’éteindre. Il fallait", 130, 205, style);
       write(f.c, "chercher le", 130, 280, style);
-      write(f.c, "témoin", 402, 280, { ...style, weight: 700, size: 58 });
+      write(f.c, "témoin", before, 280, strong);
       write(f.c, "qui était resté sur le pont,", 130, 355, style);
       write(f.c, "seul, jusqu’au matin.", 130, 430, style);
     },
@@ -92,7 +95,6 @@ export const surfaces: Record<string, Definition> = {
       const x = 26 * wobble(f.time * 1.1);
       const y = 16 * wobble(f.time * 0.9, 5);
       c.translate(x, y);
-      rect(c, "#8a3f2d", 455, 250, 50, 150);
       for (const left of [70, 520]) {
         layer(c, () => {
           c.beginPath();

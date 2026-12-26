@@ -15,13 +15,14 @@ export const graphic: Record<string, Definition> = {
       const fold = snap(f.t, 0.42, 0.72);
       const shown = Math.floor(between(f.t, 0, 0.3) * 8 + 1);
       for (let i = 0; i < shown; i++) {
-        const y = 78 + i * 66;
-        write(f.c, "ENCORE", 480, y + (330 - y) * fold, {
-          size: 76 + 78 * fold,
-          color: black,
-          stretch: "ultra-expanded",
-          width: 940,
-        });
+        const y = 72 + i * 63;
+        for (const side of [-1, 1])
+          write(f.c, "ENCORE", 480 + side * 240 * (1 - fold), y + (330 - y) * fold, {
+            size: 72 + 76 * fold,
+            color: black,
+            stretch: "ultra-expanded",
+            width: 470 + 470 * fold,
+          });
       }
     },
     { duration: 2.6, poster: 0.38 },
@@ -85,8 +86,8 @@ export const graphic: Record<string, Definition> = {
         ["bon", 760, 250, 150],
         ["ne", 170, 330, 66],
         ["regarde", 330, 450, 92],
-        ["pas", 640, 400, 74],
-        ["en bas", 760, 505, 100],
+        ["pas", 668, 396, 74],
+        ["en bas", 742, 505, 100],
       ] as const;
       words.forEach(([text, x, y, size], i) => {
         const start = 0.04 + i * 0.13;

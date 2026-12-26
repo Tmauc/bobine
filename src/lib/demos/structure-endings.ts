@@ -31,10 +31,7 @@ export const endings: Record<string, Definition> = {
     "Juste après le temps fort, la dernière seconde coupe sur un plan calme et inattendu.",
     {
       length: 5.4,
-      cuts: [
-        ...run(["rope", "rocket", "robot", "junkyard"], 0, 0.9),
-        take("portrait", 3.6, { zoom: 1.3 }),
-      ],
+      cuts: [...run(["rope", "rocket", "robot", "junkyard"], 0, 0.9), take("forest", 3.6)],
       sounds: [music(0, 3.6)],
       notes: [{ from: 3.6, to: 5.4, text: "Chute, sans musique" }],
       poster: 0.75,

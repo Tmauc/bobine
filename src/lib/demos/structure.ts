@@ -1,3 +1,4 @@
+import { black, rect, white } from "./drawing";
 import { edit } from "./edit";
 import { write } from "./lettering";
 import type { Definition, Frame } from "./model";
@@ -9,7 +10,8 @@ import { parts } from "./structure-parts";
 const wideThenClose = { look: [0.41, 0.5] } as const;
 
 function tag(f: Frame, text: string, height: number) {
-  write(f.c, text, 28, height - 26, { size: 44, align: "left" });
+  rect(f.c, white, 0, height - 66, 148, 66);
+  write(f.c, text, 24, height - 18, { size: 42, align: "left", color: black });
 }
 
 /** The order of the shots carries the idea. */
@@ -95,14 +97,14 @@ export const demos: Record<string, Definition> = {
     },
   ),
   "structure-action": edit(
-    "Une seule action découpée en cinq plans courts, vus de plus ou moins loin : la descente, la corde, les bottes, le sol, l’arrivée.",
+    "Une seule action découpée en cinq plans courts, vus de plus ou moins loin : la descente en large, la descente de plus près, les bottes au sol, la corde, l’arrivée.",
     {
       length: 5,
       cuts: [
         take("descent", 0, { push: 0 }),
-        take("rope", 1),
-        take("descent", 2, { at: 0.8, zoom: 2.2, push: 0 }),
-        take("landing", 3, { push: 0 }),
+        take("descent", 1, { at: 0.5, zoom: 2.4, push: 0 }),
+        take("landing", 2, { push: 0, zoom: 1.9, look: [0.7, 0.6] }),
+        take("landing", 3, { at: 0.9, push: 0 }),
         take("landing", 4, { at: 2, push: 0 }),
       ],
       poster: 0.3,

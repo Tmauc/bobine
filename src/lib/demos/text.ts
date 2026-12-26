@@ -1,4 +1,4 @@
-import { yellow } from "./drawing";
+import { red, yellow } from "./drawing";
 import { type Lettering, write } from "./lettering";
 import { define, type Definition } from "./model";
 import { animated } from "./text-animated";
@@ -20,6 +20,7 @@ export const demos: Record<string, Definition> = {
     "forest",
     {},
     (f) => {
+      f.fx({ exposure: 0.7 });
       const style = { size: 40, face: "text", weight: 500 } as const;
       if (f.t > 0.12) write(f.c, "trois jours dans la", 480, 170, style);
       if (f.t > 0.26) write(f.c, "Brume", 480, 320, { size: 196, stretch: "expanded" });
@@ -53,6 +54,7 @@ export const demos: Record<string, Definition> = {
     "city",
     { look: [0.3, 0.4] },
     (f) => {
+      f.fx({ exposure: 0.58 });
       line(
         f,
         250,
@@ -80,24 +82,23 @@ export const demos: Record<string, Definition> = {
     (f) => {
       const view = { zoom: 1.02 };
       f.shot("portrait", view);
-      const x = 480 + 240 * (1 - out(f.t, 0.05, 0.5)) - 26 * f.t;
-      write(f.c, "PANIQUE", x, 285, { size: 214, stretch: "semi-expanded", color: yellow });
+      const x = 480 + 240 * (1 - out(f.t, 0.05, 0.5)) - 12 * f.t;
+      write(f.c, "PANIQUE", x, 270, { size: 168, stretch: "semi-expanded", color: yellow });
       f.shot("portrait", { ...view, mask: "portrait" });
     },
     { duration: 3.4, poster: 0.7 },
   ),
   "text-blend": titled(
-    "Le titre jaune semble imprimé dans l’image : les zones sombres du décor traversent les lettres.",
-    "forest",
-    { zoom: 1.1 },
+    "Le titre rouge semble peint sur le sable : les ombres et les rides de la dune traversent les lettres.",
+    "dunes",
+    { zoom: 1.12, look: [0.5, 0.75] },
     (f) => {
-      const solid = 1 - ease(f.t, 0.25, 0.5);
-      const style = { size: 230, stretch: "semi-expanded", color: yellow } as const;
+      const style = { size: 218, stretch: "semi-expanded", color: red } as const;
       f.c.globalCompositeOperation = "multiply";
-      write(f.c, "FORÊT", 480, 400, style);
+      write(f.c, "SABLE", 480, 486, style);
       f.c.globalCompositeOperation = "source-over";
-      f.c.globalAlpha = solid;
-      write(f.c, "FORÊT", 480, 400, style);
+      f.c.globalAlpha = 1 - ease(f.t, 0.25, 0.5);
+      write(f.c, "SABLE", 480, 486, style);
     },
   ),
   "text-fade": titled(
@@ -105,6 +106,7 @@ export const demos: Record<string, Definition> = {
     "dunes",
     {},
     (f) => {
+      f.fx({ exposure: 0.68 });
       f.c.globalAlpha = ease(f.t, 0.12, 0.62) * f.strength;
       write(f.c, "Loin d’ici", 480, 240, { size: 128 });
     },

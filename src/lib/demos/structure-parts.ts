@@ -37,8 +37,11 @@ export const parts: Record<string, Definition> = {
         take("dunes", 4.3),
       ],
       sounds: [music(0, 6)],
-      overlay: (f, [, , w, h], cut) => {
-        if (cut === 0) write(f.c, "La dernière ville", w / 2, h / 2 + 24, { size: 82 });
+      overlay: (f, area, cut) => {
+        if (cut > 0) return;
+        f.fx({ exposure: 0.6 }, area);
+        const [, , w, h] = area;
+        write(f.c, "La dernière ville", w / 2, h / 2 + 24, { size: 82 });
       },
       poster: 0.15,
     },
@@ -48,7 +51,9 @@ export const parts: Record<string, Definition> = {
     {
       length: 4.8,
       cuts: run(["forest", "city", "junkyard", "cliffs"], 0, 1.2),
-      overlay: (f, [, , w, h]) => {
+      overlay: (f, area) => {
+        f.fx({ exposure: 0.6 }, area);
+        const [, , w, h] = area;
         write(f.c, "On est partis sans plan", w / 2, h / 2 + 22, { size: 68 });
       },
       notes: [{ from: 0, to: 4.8, text: "Un seul titre sur quatre plans" }],
@@ -62,15 +67,17 @@ export const parts: Record<string, Definition> = {
       cuts: [
         take("walk", 0, { push: 0 }),
         take("walk", 2.8, { at: 0.8, push: 0 }),
-        ...[3.6, 3.7, 3.8, 3.9, 4].map((start) =>
-          take("walk", start, { at: 1.6 + (start > 3.6 ? (start - 3.6) * -1.5 : 0), push: 0 }),
+        take("walk", 3.6, { at: 1.6, push: 0, hold: true }),
+        ...[1.4, 1.25, 1.1, 0.95, 0.8].map((at, i) =>
+          take("walk", 4.7 + i * 0.12, { at, push: 0, hold: true }),
         ),
-        take("walk", 5.6, { at: 1, push: 0 }),
+        take("walk", 5.3, { at: 0.8, push: 0 }),
       ],
       sounds: [voice(2.9, 7.2)],
       notes: [
         { from: 0, to: 2.8, text: "Extrait entier" },
-        { from: 2.8, to: 7.4, text: "Analyse commentée" },
+        { from: 3.6, to: 4.7, text: "Arrêt" },
+        { from: 4.7, to: 5.3, text: "Retour" },
       ],
       poster: 0.2,
     },

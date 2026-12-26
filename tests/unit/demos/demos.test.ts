@@ -5,7 +5,7 @@ import { allDemos, findDemo } from "../../../src/lib/demos/catalog";
 import { shots } from "../../../src/lib/demos/media";
 import type { Definition } from "../../../src/lib/demos/model";
 import { frameAt, frameRate } from "../../../src/lib/demos/playback";
-import { level } from "../../../src/lib/demos/timeline";
+import { level } from "../../../src/lib/demos/level";
 import { peak } from "../../../src/lib/demos/waves";
 import effectMap from "./effect-map.json";
 import { record } from "./recorder";

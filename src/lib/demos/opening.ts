@@ -29,8 +29,12 @@ export const demos: Record<string, Definition> = {
     {
       length: 5,
       cuts: [take("dunes", 0), take("junkyard", 4.2)],
-      overlay: (f, [, , w, h]) => {
-        f.c.globalAlpha = ease(f.time, 1.5, 1.9) - ease(f.time, 3.6, 4);
+      overlay: (f, area) => {
+        const show = ease(f.time, 1.5, 1.9) - ease(f.time, 3.6, 4);
+        if (show <= 0) return;
+        f.fx({ exposure: 1 - 0.3 * show }, area);
+        const [, , w, h] = area;
+        f.c.globalAlpha = show;
         write(f.c, "Sable", w / 2, h / 2 + 46, { size: 150, stretch: "expanded" });
       },
       notes: [
@@ -64,9 +68,12 @@ export const demos: Record<string, Definition> = {
       length: 5.4,
       cuts: [take("dunes", 0), take("cliffs", 1.5), ...run(["bridge", "city", "rope", "robot"], 3)],
       sounds: [music(0, 5.4)],
-      overlay: (f, [, , w, h], cut) => {
+      overlay: (f, area, cut) => {
         const text = ["72 heures", "au bord de l’eau"][cut];
-        if (text) write(f.c, text, w / 2, h / 2 + 30, { size: 92 });
+        if (!text) return;
+        f.fx({ exposure: 0.65 }, area);
+        const [, , w, h] = area;
+        write(f.c, text, w / 2, h / 2 + 30, { size: 92 });
       },
       poster: 0.12,
     },

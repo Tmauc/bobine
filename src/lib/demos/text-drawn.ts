@@ -64,13 +64,13 @@ export const drawn: Record<string, Definition> = {
       const show = out(f.t, 0.08, 0.26);
       layer(f.c, () => {
         f.c.globalAlpha = show;
-        write(f.c, "Thom", 90, 120, { size: 88, align: "left" });
+        write(f.c, "Thom", 44, 118, { size: 74, align: "left" });
         f.c.globalAlpha = ease(f.t, 0.55, 0.7);
-        write(f.c, "pilote", 94, 166, { size: 34, face: "text", weight: 600, align: "left" });
+        write(f.c, "pilote", 46, 162, { size: 34, face: "text", weight: 600, align: "left" });
       });
       const arrow: readonly Stroke[] = [
-        ["M212 196C226 246 262 262 306 236", 135],
-        ["M276 224L310 234L292 266", 74],
+        ["M150 190C166 244 212 262 274 236", 135],
+        ["M244 224L278 234L260 266", 74],
       ];
       sketch(f.c, arrow, between(f.t, 0.26, 0.52), yellow, 8);
     },

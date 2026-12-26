@@ -1,3 +1,4 @@
+import { level } from "./level";
 import { black, clip, green, layer, magenta, rect, red, white, yellow } from "./drawing";
 import { write } from "./lettering";
 import type { ShotName } from "./media";
@@ -9,6 +10,8 @@ export interface Cut extends View {
   /** Without a shot, the screen stays black. */
   shot?: ShotName;
   start: number;
+  /** Freezes the clip on its first picture. */
+  hold?: boolean;
   /** Zoom gained per second. */
   push?: number;
 }
@@ -41,23 +44,11 @@ const colors: Record<Track, string> = {
   Ambiance: green,
   Effets: red,
 };
-const gutter = 112;
+const gutter = 124;
 const right = 944;
 const rulerHeight = 38;
 const filmHeight = 58;
 const soundHeight = 44;
-
-export function level(sound: Sound, time: number) {
-  if (time < sound.start || time >= sound.end) return 0;
-  const { gain } = sound;
-  if (!gain?.length) return 1;
-  const next = gain.findIndex(([at]) => at > time);
-  const after = gain[next];
-  const before = gain[next === -1 ? gain.length - 1 : next - 1];
-  if (!before) return after?.[1] ?? 1;
-  if (!after) return before[1];
-  return before[1] + ((after[1] - before[1]) * (time - before[0])) / (after[0] - before[0]);
-}
 
 export function cutIndex(cuts: readonly Cut[], time: number) {
   return Math.max(
@@ -100,11 +91,13 @@ function filmstrip(f: Frame, sequence: Sequence, y: number, x: (time: number) =>
 
 function soundClip(f: Frame, sound: Sound, y: number, x: (time: number) => number) {
   const { c, time } = f;
+  const heard =
+    time >= sound.start && (time < sound.end || (f.t === 1 && time <= sound.end + 1e-6));
   const from = x(sound.start);
   const width = x(sound.end) - from - 2;
   const perPixel = (sound.end - sound.start) / (width + 2);
   layer(c, () => {
-    c.globalAlpha = time >= sound.start && time < sound.end ? 1 : 0.5;
+    c.globalAlpha = heard ? 1 : 0.5;
     rect(c, colors[sound.track], from, y, width, soundHeight);
     c.fillStyle = black;
     for (let left = 2; left < width - 2; left += 4) {

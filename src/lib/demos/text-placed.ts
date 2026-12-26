@@ -14,7 +14,7 @@ export const placed: Record<string, Definition> = {
     (f) => {
       f.fx({ exposure: 0.8 });
       if (f.t > 0.1) write(f.c, "il a", 130, 170, { size: 84 });
-      if (f.t > 0.32) write(f.c, "tout", 820, 280, { size: 122, color: yellow });
+      if (f.t > 0.32) write(f.c, "tout", 822, 280, { size: 100, color: yellow });
       if (f.t > 0.54) write(f.c, "vu", 130, 420, { size: 122 });
     },
   ),
@@ -24,7 +24,7 @@ export const placed: Record<string, Definition> = {
     {},
     (f) => {
       f.c.globalAlpha = ease(f.t, 0.12, 0.35);
-      write(f.c, "Merci d’avoir regardé", 610, 120, { size: 56 });
+      write(f.c, "Merci d’avoir regardé", 640, 120, { size: 47 });
       f.c.globalAlpha = ease(f.t, 0.72, 0.98);
       rect(f.c, black);
     },

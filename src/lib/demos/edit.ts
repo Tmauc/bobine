@@ -17,7 +17,7 @@ function program(f: Frame, cuts: readonly Cut[], area: Area) {
   f.shot(cut.shot, {
     ...cut,
     area,
-    at: (cut.at ?? 0) + elapsed,
+    at: (cut.at ?? 0) + (cut.hold ? 0 : elapsed),
     zoom: (cut.zoom ?? 1) + (cut.push ?? 0.015) * elapsed,
   });
 }

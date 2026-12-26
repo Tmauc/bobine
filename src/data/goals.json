@@ -122,6 +122,10 @@
         "role": "Ranger tes réglages dans des nœuds et des groupes, avant de régler quoi que ce soit."
       },
       {
+        "chapter": "grading/20",
+        "role": "Savoir quelle roue ouvre comme un diaphragme avant de toucher aux primaires."
+      },
+      {
         "chapter": "grading/7",
         "role": "Régler contraste, balance des blancs et saturation."
       },

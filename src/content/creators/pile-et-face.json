@@ -1,0 +1,9 @@
+{
+  "slug": "pile-et-face",
+  "name": "Pile et Face",
+  "role": "Vidéaste",
+  "platforms": ["https://www.youtube.com/@Pileetface"],
+  "bio": "Maxime, qui tient la chaîne Pile et Face, montre le tournage, le montage et l'étalonnage sous DaVinci Resolve sur ses propres projets.",
+  "teaches": ["Interview", "Documentaire", "Montage", "Son", "Étalonnage"],
+  "sourcesNote": "Les liens des chapitres renvoient au passage étudié. Sa chaîne propose aussi des formations payantes, qui n'ont pas été utilisées."
+}

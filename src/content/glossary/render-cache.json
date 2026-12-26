@@ -3,6 +3,7 @@
   "term": "Cache de rendu",
   "termEn": "Render cache",
   "definition": "Fichiers temporaires que Resolve calcule pour lire en temps réel des passages chargés en effets ou en étalonnage. Une barre rouge au-dessus de la timeline signale ce qui n'est pas encore calculé, bleue ce qui l'est. Le cache occupe de la place et se vide depuis le menu Playback.",
+  "example": "La barre rouge au-dessus de la timeline passe au bleu après quelques secondes de calcul.",
   "related": ["optimized-media", "proxy"],
   "sources": []
 }

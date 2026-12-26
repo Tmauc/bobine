@@ -3,6 +3,7 @@
   "term": "Bibliothèque de projets",
   "termEn": "Project library",
   "definition": "Base de données où Resolve range tous les projets et leurs réglages, séparée des fichiers médias qui restent sur les disques. La sauvegarder régulièrement, et toujours avant une mise à jour majeure, protège des mois de travail.",
+  "example": "Tu sauvegardes ta bibliothèque de projets avant d'installer la nouvelle version majeure.",
   "related": ["project-backup", "media-offline", "powergrade"],
   "sources": []
 }

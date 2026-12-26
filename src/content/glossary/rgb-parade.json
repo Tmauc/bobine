@@ -3,6 +3,7 @@
   "term": "Parade RVB",
   "termEn": "RGB parade",
   "definition": "Scope qui affiche côte à côte trois formes d'onde, une pour le rouge, une pour le vert, une pour le bleu. Sur une zone qui devrait être grise ou blanche, les trois doivent être à la même hauteur. Si le bleu dépasse, l'image tire vers le bleu.",
+  "example": "Sur le mur blanc, le bleu dépasse du rouge et du vert, donc ton image tire vers le bleu.",
   "related": ["waveform", "white-balance", "vectorscope"],
   "sources": []
 }

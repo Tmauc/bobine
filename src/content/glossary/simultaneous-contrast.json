@@ -3,6 +3,7 @@
   "term": "Relativité des couleurs",
   "termEn": "Simultaneous contrast",
   "definition": "Phénomène de perception où une couleur ou une luminosité paraît différente selon ce qui l'entoure. Une main semble plus sombre devant une feuille blanche que devant un fond noir, alors que les scopes indiquent la même valeur. L'œil et les mesures se complètent.",
+  "example": "Tu éclaircis ton sujet parce qu'il paraît sombre devant un mur blanc, puis la forme d'onde montre qu'il était déjà bien exposé.",
   "related": ["chromatic-adaptation", "waveform"],
   "sources": []
 }

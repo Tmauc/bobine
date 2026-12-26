@@ -3,6 +3,7 @@
   "term": "Rec.709",
   "termEn": "ITU-R BT.709",
   "definition": "Recommandation de l'UIT qui fixe les paramètres de la télévision haute définition : couleurs primaires, point blanc D65, codage. C'est l'espace standard de la vidéo SDR, du web à la télévision. Ses couleurs primaires sont les mêmes que celles de l'espace sRGB des ordinateurs.",
+  "example": "Ton étalonnage pour le web sort en Rec.709, comme la grande majorité des vidéos en ligne.",
   "related": ["rec-2020", "bt-1886", "sdr"],
   "sources": ["web-88805fce3999"]
 }

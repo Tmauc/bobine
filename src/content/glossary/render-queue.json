@@ -3,6 +3,7 @@
   "term": "File de rendu",
   "termEn": "Render queue",
   "definition": "Liste des exports en attente sur la page Deliver. On y ajoute plusieurs travaux, version web, master, format vertical, puis on les lance d'un coup. Chaque travail garde ses propres réglages.",
+  "example": "Tu ajoutes ta version web, ton master et ton format vertical, puis tu lances tout avant d'aller dormir.",
   "related": ["deliver-page", "deliverables", "master"],
   "sources": []
 }

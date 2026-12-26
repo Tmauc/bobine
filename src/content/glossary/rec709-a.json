@@ -3,6 +3,7 @@
   "term": "Rec.709-A",
   "termEn": "Rec.709-A",
   "definition": "Réglage d'export de Resolve, ajouté en version 16.2.2, pensé pour que les lecteurs Apple affichent la même image que le visualiseur. Hors de l'univers Apple, il peut assombrir les noirs, donc on teste le fichier sur les appareils du public avant de livrer.",
+  "example": "Ton export paraît correct dans QuickTime mais ses noirs sont trop sombres sur un autre appareil.",
   "related": ["gamma-shift", "nclc-tags"],
   "sources": ["web-aaa247fc824f"]
 }

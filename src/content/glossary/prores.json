@@ -3,6 +3,7 @@
   "term": "ProRes",
   "termEn": "Apple ProRes",
   "definition": "Famille de codecs intermédiaires d'Apple, faciles à lire en montage et robustes à l'étalonnage. Les variantes vont de ProRes Proxy à ProRes 4444 XQ, le 422 HQ étant courant pour un master. Les fichiers sont lourds : compte plusieurs dizaines de gigaoctets par heure en HD.",
+  "example": "Tu exportes ton master en ProRes 422 HQ et tu vois ton disque se remplir vite.",
   "related": ["dnxhr", "intermediate-codec", "master"],
   "sources": []
 }

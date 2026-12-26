@@ -3,6 +3,7 @@
   "term": "Micro canon",
   "termEn": "Shotgun microphone",
   "definition": "Micro très directionnel qui capte surtout ce qui se trouve dans son axe et atténue les côtés. Placé sur une perche juste hors du cadre, il donne une voix naturelle. Il doit rester proche et bien orienté vers la bouche, sinon c'est la pièce qui domine. Dans un intérieur qui résonne, un hypercardioïde donne souvent une voix plus naturelle.",
+  "example": "Tu tiens la perche juste hors du cadre, le micro canon braqué sur la bouche de ton invité.",
   "related": ["lavalier", "field-recorder", "room-tone"],
   "sources": []
 }

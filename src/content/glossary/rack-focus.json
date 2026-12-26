@@ -3,6 +3,7 @@
   "term": "Bascule de point",
   "termEn": "Rack focus",
   "definition": "Changement de mise au point pendant le plan, d'un sujet à un autre situé à une autre distance. Le regard du spectateur suit la zone nette. L'effet est plus marqué avec une grande ouverture et une longue focale, qui réduisent la profondeur de champ.",
+  "example": "Dans un plan où une main tient une clé devant un visage flou, le point glisse de la clé vers le visage.",
   "related": ["focus", "depth-of-field"],
   "sources": []
 }

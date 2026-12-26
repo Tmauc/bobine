@@ -3,6 +3,7 @@
   "term": "Sélection",
   "termEn": "Selects",
   "definition": "Timeline ou chutier qui ne contient que les meilleurs moments tirés des rushs, après le dérushage. On monte ensuite à partir de cette réserve plutôt que de toute la matière. Elle se combine bien avec le montage en pancake.",
+  "example": "Après le dérushage, tu gardes un chutier avec seulement les bons moments et tu montes à partir de là.",
   "related": ["culling", "pancake-editing", "bin"],
   "sources": []
 }

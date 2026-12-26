@@ -3,6 +3,7 @@
   "term": "PQ",
   "termEn": "Perceptual quantizer, SMPTE ST 2084",
   "definition": "Courbe de transfert HDR qui code des luminosités absolues jusqu'à 10 000 nits, en suivant la sensibilité de l'œil. Chaque valeur du signal correspond à une luminosité précise. Elle est utilisée par le HDR10 et le Dolby Vision, et définie dans la recommandation BT.2100.",
+  "example": "Ton fichier HDR10 en PQ affiche la même luminosité sur deux écrans capables de la montrer.",
   "related": ["hdr", "hlg", "eotf", "nit"],
   "sources": []
 }

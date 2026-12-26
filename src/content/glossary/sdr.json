@@ -3,6 +3,7 @@
   "term": "SDR",
   "termEn": "Standard dynamic range",
   "definition": "Vidéo à plage dynamique standard, celle de la télévision et du web classiques. En étalonnage de référence, le blanc est affiché à 100 nits, en Rec.709 avec un gamma de 2,4. La plupart des vidéos en ligne sont encore livrées en SDR.",
+  "example": "La plupart de tes spectateurs regardent sur un écran SDR, donc c'est la version que tu livres d'abord.",
   "related": ["hdr", "rec-709", "nit"],
   "sources": ["web-78a2324d36ef", "web-023d287db969"]
 }

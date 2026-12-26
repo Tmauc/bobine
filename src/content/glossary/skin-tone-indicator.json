@@ -3,6 +3,7 @@
   "term": "Ligne de peau",
   "termEn": "Skin tone indicator",
   "definition": "Repère tracé sur le vecteurscope, en direction de 10 à 11 heures, le long duquel se regroupent les teintes de peau humaines quelle que soit la carnation. D'une personne à l'autre, c'est surtout la luminosité qui change, pas la teinte. Dans Resolve, il s'active dans les options du vecteurscope.",
+  "example": "Tu étalonnes deux invités de carnations différentes: leurs nuages tombent sur la même ligne, seule la luminosité change.",
   "related": ["vectorscope", "skin-tone", "hue"],
   "sources": []
 }

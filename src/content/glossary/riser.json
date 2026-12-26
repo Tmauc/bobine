@@ -3,6 +3,7 @@
   "term": "Montée sonore",
   "termEn": "Riser",
   "definition": "Effet sonore qui monte en hauteur ou en intensité pendant quelques secondes pour annoncer un moment fort. Il crée une attente que résout un impact ou une coupe sèche. Coupé juste avant son sommet, il laisse un silence qui surprend.",
+  "example": "Une montée sonore s'élève avant la révélation et tu la coupes juste avant son sommet pour surprendre.",
   "related": ["sound-effects", "whoosh", "drop"],
   "sources": []
 }

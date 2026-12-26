@@ -3,6 +3,7 @@
   "term": "Réverbération",
   "termEn": "Reverb",
   "definition": "Persistance du son dans un espace après l'arrêt de la source, due aux réflexions sur les murs. Une pièce nue en produit beaucoup, une pièce meublée peu. Au montage, une réverbération ajoutée sur la dernière note d'une musique la fait résonner, plus élégant qu'une coupe sèche.",
+  "example": "Sur la dernière note de ta musique, tu ajoutes de la réverbération pour qu'elle s'éteigne au lieu d'être coupée net.",
   "related": ["audio-fade", "low-pass-filter"],
   "sources": []
 }

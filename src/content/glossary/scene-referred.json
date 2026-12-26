@@ -3,6 +3,7 @@
   "term": "Référencé scène",
   "termEn": "Scene-referred",
   "definition": "Se dit d'un signal dont les valeurs décrivent la lumière de la scène filmée, comme les courbes log des caméras ou l'espace linéaire d'ACES. On travaille dans cet espace avant de convertir vers l'affichage. Les outils y réagissent comme une vraie modification de lumière.",
+  "example": "Tu étalonnes en log et monter l'exposition réagit comme si tu avais ouvert le diaphragme.",
   "related": ["display-referred", "log-profile", "linear-light"],
   "sources": []
 }

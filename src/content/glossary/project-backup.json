@@ -3,6 +3,7 @@
   "term": "Sauvegarde de projet",
   "termEn": "Project backup",
   "definition": "Copie automatique et périodique du projet faite par Resolve, en plus de l'enregistrement courant. Elle permet de revenir à l'état d'il y a une heure après une erreur ou un retour client. Les options se trouvent dans les préférences, rubrique d'enregistrement et de chargement des projets.",
+  "example": "Tu as supprimé une timeline sans le vouloir et tu récupères l'état du projet d'il y a une heure.",
   "related": ["project-library", "backup-3-2-1"],
   "sources": []
 }

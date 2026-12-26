@@ -58,7 +58,12 @@ function unsupported(requested: string) {
 
 function decodeName(value: string | null) {
   const encoded = /^=\?base64\?(.*)\?=$/.exec(value ?? "")?.[1];
-  return encoded === undefined ? value : atob(encoded);
+  if (encoded === undefined) return value;
+  try {
+    return atob(encoded);
+  } catch {
+    return null;
+  }
 }
 
 function checkModern(headers: Headers, message: Message) {

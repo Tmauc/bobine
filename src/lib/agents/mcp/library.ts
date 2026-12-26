@@ -13,7 +13,10 @@ export async function collection<N extends CollectionName>(read: Read, name: N) 
 
 /** The Markdown twin of a page, from its address, its path or the path of its .md file. */
 export async function page(read: Read, address: string) {
-  const path = new URL(address, "https://site.invalid").pathname.replace(/\.md$/, "");
+  const url = URL.parse(address, "https://site.invalid");
+  if (!url) return null;
+  // A path starting with two slashes would name another host.
+  const path = url.pathname.replace(/^\/+/, "/").replace(/\.md$/, "");
   const clean = path === "/index" ? "/" : path.replace(/(.)\/$/, "$1");
   return read(markdownPath(clean));
 }

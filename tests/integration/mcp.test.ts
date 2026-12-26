@@ -5,7 +5,9 @@ import { buildDocs } from "../../src/lib/agents/docs";
 import { loadLibrary } from "../../src/lib/agents/library";
 import { renderDoc } from "../../src/lib/agents/markdown";
 import { inputs } from "../../src/lib/agents/mcp/inputs";
+import { getPage } from "../../src/lib/agents/mcp/lookup";
 import { planGrade } from "../../src/lib/agents/mcp/plan";
+import { rank } from "../../src/lib/agents/mcp/rank";
 import { handleMcp } from "../../src/lib/agents/mcp/server";
 import { markdownPath } from "../../src/lib/agents/urls";
 
@@ -104,6 +106,7 @@ describe("MCP protocol", () => {
       [await modern("tools/list", {}, { "mcp-method": "tools/call" }), 400, -32020],
       [await modern("tools/call", { name: "search" }, { "mcp-name": "other" }), 400, -32020],
       [await modern("tools/list", {}, { "mcp-protocol-version": "2025-06-18" }), 400, -32020],
+      [await modern("tools/call", { name: "search" }, { "mcp-name": "=?base64?*?=" }), 400, -32020],
       [await modern("nothing/here"), 404, -32601],
       [await modern("tools/call", { name: "rm" }, { "mcp-name": "rm" }), 200, -32602],
       [
@@ -132,6 +135,25 @@ describe("MCP tools", () => {
     const feature = await call("get_resolve_feature", { name: "Magic Mask" });
     expect(feature.text).toMatch(/studio.*[\s\S]*p\. 3339/);
     expect((await call("get_resolve_feature", { name: "zzzz" })).text).toContain("N'en déduis pas");
+  });
+
+  it("answers an address that is not one of its pages", async () => {
+    for (const page of ["http://[", "https://a//evil.example/x", "/nothing"])
+      expect((await call("get_page", { page })).text, page).toContain("Page inconnue");
+    const asked: string[] = [];
+    await getPage((path) => Promise.resolve((asked.push(path), null)), {
+      page: "https://a//evil.example/x",
+    });
+    expect(asked).toEqual(["/evil.example/x.md"]);
+  });
+
+  it("matches the start of words whatever the accents, plurals and small words", () => {
+    const texts = ["Étalonner", "La\ncoupe en J", "Découper", "Mon ton"];
+    const found = (query: string) => rank(texts, query, (text) => [[text, 1]]);
+    expect(found("etalonner")).toEqual(["Étalonner"]);
+    expect(found("les coupes")).toEqual(["La\ncoupe en J"]);
+    expect(found("mon ton")).toEqual([]);
+    expect(found("tons")).toEqual([]);
   });
 
   it("returns checklists written in the chapters", async () => {

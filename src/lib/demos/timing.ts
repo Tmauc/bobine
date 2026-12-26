@@ -32,6 +32,14 @@ export function decay(t: number, start: number, end: number) {
 export function index(t: number, count: number) {
   return Math.min(count - 1, Math.floor(unit(t) * count));
 }
+/** Follows keyframes `[position, ...values]`, smoothly from one to the next. */
+export function track(t: number, keys: readonly (readonly [number, number, number])[]) {
+  const next = keys.find(([at]) => at > t) ?? keys.at(-1);
+  const last = keys.findLast(([at]) => at <= t) ?? next;
+  if (!last || !next) return [0, 0] as const;
+  const x = last === next ? 1 : ease(t, last[0], next[0]);
+  return [last[1] + (next[1] - last[1]) * x, last[2] + (next[2] - last[2]) * x] as const;
+}
 /** Stable pseudo random value between 0 and 1. */
 export function noise(seed: number) {
   const x = Math.sin(seed * 127.1 + 311.7) * 43758.5453;

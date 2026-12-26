@@ -3,6 +3,7 @@ import type { ShotName } from "./media";
 import { define, type Definition, type Frame, type View } from "./model";
 import { cuts } from "./transition-cuts";
 import { covers } from "./transition-covers";
+import { fades } from "./transition-fades";
 import { shapes } from "./transition-shapes";
 import { decay, noise, pulse, snap } from "./timing";
 import { rect, white } from "./drawing";
@@ -108,8 +109,8 @@ export const demos: Record<string, Definition> = {
     ["forest"],
     ["dunes"],
     (t, _side, strength) => {
-      const burn = decay(t, 0.5, 0.85) * strength;
-      return { exposure: 1 + burn * 5, lift: [burn * 0.6, burn * 0.56, burn * 0.5], glow: burn };
+      const burn = decay(t, 0.5, 0.8) * strength;
+      return { exposure: 1 + burn * 1.6, lift: [burn * 0.5, burn * 0.47, burn * 0.42], glow: burn };
     },
     0.56,
   ),
@@ -129,6 +130,7 @@ export const demos: Record<string, Definition> = {
     { duration: 2.4, poster: 0.47 },
   ),
   ...covers,
+  ...fades,
   ...shapes,
   ...cuts,
 };

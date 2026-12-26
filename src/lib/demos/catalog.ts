@@ -2,6 +2,8 @@ import type { Definition } from "./model";
 
 const families = {
   transition: () => import("./transition"),
+  image: () => import("./image"),
+  grade: () => import("./grade"),
 };
 
 function isFamily(key: string): key is keyof typeof families {

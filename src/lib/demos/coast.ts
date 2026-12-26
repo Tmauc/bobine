@@ -5,7 +5,7 @@ function shape(c: Context, color: string, path: string) {
   c.fill(new Path2D(path));
 }
 
-export function coast(c: Context, scene: number, t: number) {
+export function coast(c: Context, scene: number, t: number, flip = scene % 2 === 1) {
   const [sky, far, sea, island, sun] =
     [
       ["#ff976a", "#d44c44", "#ffca72", "#532938", "#fff1b1"],
@@ -15,15 +15,15 @@ export function coast(c: Context, scene: number, t: number) {
     ][scene % 4] ?? [];
   if (!sky || !far || !sea || !island || !sun) return;
   rect(c, sky);
-  circle(c, sun, scene % 2 ? 282 : 668, 193, 113);
+  circle(c, sun, flip ? 282 : 668, 193, 113);
   shape(c, far, "M0 233Q92 231 127 195T229 168L283 225L352 228L389 269Q510 274 563 312L0 314Z");
   rect(c, sea, 0, 311, 960, 230);
   for (let i = 0; i < 17; i++) {
-    const x = (scene % 2 ? 282 : 668) + 28 * Math.sin(i * 22 + t * 5);
+    const x = (flip ? 282 : 668) + 28 * Math.sin(i * 22 + t * 5);
     rect(c, sun, x - 54, 318 + i * 13, 110 + 50 * Math.cos(i * 13 + t * 4), 5);
   }
   layer(c, () => {
-    if (scene % 2) {
+    if (flip) {
       c.translate(960, 0);
       c.scale(-1, 1);
     }

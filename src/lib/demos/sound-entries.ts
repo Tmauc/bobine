@@ -93,4 +93,17 @@ export const entries: Record<string, Definition> = {
       poster: 0.5,
     },
   ),
+  "sound-reaction": edit(
+    "L’annonce se termine et l’image passe à l’homme qui l’a entendue. Pas de musique sur cette coupe, seulement le lieu. Elle n’entre qu’une seconde plus tard, quand son regard baisse.",
+    {
+      length: 4.2,
+      cuts: [take("celia", 0), take("close", 1.7)],
+      sounds: [voice(0.1, 1.5), ambience(0, 4.2, [[0, 0.3]]), music(2.7, 4.2)],
+      notes: [
+        { from: 1.7, to: 2.7, text: "Sans musique" },
+        { from: 2.7, to: 4.2, text: "Il encaisse" },
+      ],
+      poster: 0.7,
+    },
+  ),
 };

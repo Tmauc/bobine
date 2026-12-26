@@ -2,6 +2,7 @@ import { clip, cyan, rect, red, white, yellow } from "./drawing";
 import { measure, write } from "./lettering";
 import type { Definition } from "./model";
 import { between, decay, ease, out, snap } from "./timing";
+import { warped } from "./text-warped";
 import { titled } from "./titles";
 
 /** Titles whose letters move, fill or change. */
@@ -91,4 +92,5 @@ export const animated: Record<string, Definition> = {
     },
     { poster: 0.42 },
   ),
+  ...warped,
 };

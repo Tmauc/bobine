@@ -39,7 +39,7 @@ test("no demo flashes more than three times per second", async ({ playwright, ba
   );
   const results = (await Promise.all(run)).flat();
   await Promise.all(browsers.map((browser) => browser.close()));
-  expect(results).toHaveLength(236);
+  expect(results).toHaveLength(239);
   if (process.env.FLASH_REPORT)
     console.log(JSON.stringify(results.toSorted((a, b) => b.changes - a.changes)));
   expect(results.filter(({ changes }) => changes > maxChanges)).toEqual([]);

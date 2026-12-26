@@ -1,6 +1,6 @@
 ---
 title: "Les corrections locales"
-description: "Les corrections locales (secondaries, ou secondaires) modifient une zone précise de l'image : visage, ciel, vêtement, arrière-plan . Elles affinent une bonne correction…"
+description: "Les corrections locales (secondaries) modifient une zone précise de l'image : visage, ciel, vêtement, arrière-plan. Elles affinent une bonne correction primaire."
 slug: "les-corrections-locales"
 guide: "grading"
 track: "Sculpter"

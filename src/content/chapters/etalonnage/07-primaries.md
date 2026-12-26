@@ -37,6 +37,8 @@ Les quatre sont dans la version gratuite, palette HDR comprise [Manuel Resolve 2
 
 Ne corrige pas systématiquement une dominante si elle traduit l'intention du chef opérateur (nuit bleue, intérieur chaud) [Chloé 23:40](https://youtu.be/oANK-EZ4FaM?t=1420). En documentaire ou en reportage, vise des gris et des blancs neutres sur la forme d'onde RGB.
 
+Pour débusquer une dominante que tu sens sans la nommer, la fiche [saturer à fond](/effets/trouver-la-dominante-en-saturant) donne une astuce de diagnostic.
+
 La pipette automatique se règle sur un point que tu dis blanc [Manuel Resolve 21, p. 3181](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). Chloé la déconseille : elle donne souvent un départ bancal [Chloé 2:20](https://youtu.be/1fTauVWpZQw?t=140). D'autres calent les deux extrêmes avec les pipettes de **Lift** (un noir neutre) et de **Gain** (un blanc neutre) [TikTok @creatorsergeant](https://www.tiktok.com/@creatorsergeant/video/7417080358270815494). Cela ne marche que si ces points sont vraiment neutres. Trois méthodes à la main :
 
 1. **`Temp` et `Tint`** : dans **Primaries, Color Wheels** (plus rapide selon Chloé) ou **HDR** (mathématiques plus fines), rapproche d'abord rouge et bleu avec `Temp`, puis ajuste le vert/magenta avec `Tint` [Chloé 3:00](https://youtu.be/1fTauVWpZQw?t=180).

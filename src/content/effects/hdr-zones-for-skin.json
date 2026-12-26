@@ -1,0 +1,33 @@
+{
+  "slug": "regler-les-zones-hdr-sur-un-visage",
+  "type": "couleur",
+  "name": "Ajuster la zone Highlight à un visage",
+  "nameEn": "HDR zones tuned for skin",
+  "summary": "Tu déplaces le seuil de la zone Highlight des roues HDR pour qu'elle couvre vraiment la peau.",
+  "when": "La roue Highlight ne touche que de petits éclats, pas le visage.",
+  "shooting": "",
+  "steps": [
+    "Page Color : ouvre la palette HDR et affiche le panneau des zones avec son graphe.",
+    "Repère sur l'histogramme du graphe où se trouve la peau.",
+    "Sélectionne la zone Highlight et baisse Min Range jusqu'à inclure la joue et le front (exemple sur son plan : de 1,50 à 0,76).",
+    "Augmente un peu Falloff pour une transition douce (exemple : de 0,20 à 0,34).",
+    "Reviens aux roues et règle Exposure sur Highlight."
+  ],
+  "avoid": "Garder un Falloff trop sec : une frontière apparaît sur le visage.",
+  "difficulty": 2,
+  "mustHave": 1,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7716595393550863647",
+      "start": 0,
+      "end": 46,
+      "observed": "Min Range passe de 1,50 à 0,76 et Falloff de 0,20 à 0,34 pour que Highlight agisse sur le visage.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "recolorer-un-objet-sans-teinter-les-blancs",
+  "type": "couleur",
+  "name": "Recolorer un objet sans teinter les blancs",
+  "nameEn": "Chroma Warp object recolor",
+  "summary": "Chroma Warp déplace la couleur d'un objet pendant qu'une épingle protège les gris et les blancs.",
+  "when": "Changer la couleur d'une voiture, d'un vêtement ou d'un accessoire sans dessiner de masque.",
+  "shooting": "",
+  "steps": [
+    "Page Color : sur un nœud neuf, ouvre Color Warper > Chroma Warp.",
+    "Choisis Add Stroke (Point to Point), clique l'objet dans le Viewer puis fais glisser vers la nouvelle couleur.",
+    "Choisis Add Pin Point et pose une épingle sur le point blanc, le petit cercle au centre du diagramme.",
+    "Si d'autres zones changent, baisse Chroma Range (exemple sur son plan : 0,030).",
+    "Lis le plan en entier pour repérer les débordements."
+  ],
+  "avoid": "Oublier l'épingle au centre : les routes, les murs et les nuages prennent la teinte.",
+  "difficulty": 2,
+  "mustHave": 2,
+  "studioOnly": false,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7718072000689884429",
+      "start": 0,
+      "end": 27,
+      "observed": "Une voiture passe du vert au rouge pendant que les bâtiments gris restent gris.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

@@ -32,6 +32,15 @@ Chloé préfère la forme d'onde, surtout pour débuter, parce qu'elle conserve 
 3. Bascule vers **Vectorscope** pour contrôler les couleurs. Ouvre le menu d'options (trois points ou icône de réglages) et coche **Show Skin Tone Indicator** (ligne de teinte de peau) et **Show 2X Zoom** [Manuel Resolve 21, p. 3157](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Chloé 11:20](https://youtu.be/YyjhW5eXYa8?t=680).
 4. Pour une balance précise sur une zone neutre, passe en **Parade** afin de séparer nettement le rouge, le vert et le bleu.
 
+## Quatre réglages qui changent la lecture
+
+Darren Mostyn les montre à la suite [Darren Mostyn 0:24](https://youtu.be/e4sCVGFoHlM?t=24). Ils sont tous en version gratuite.
+
+- **Viser un point** : coche **Display Qualifier Focus** dans le menu d'options, mets le viewer en mode **Qualifier** et survole le visage. Un cercle montre où tombe ce pixel dans le scope [Manuel Resolve 21, p. 3150](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf). En forme d'onde, garde **Y** seul et décoche **Colorize** pour le voir nettement.
+- **Zoomer dans les noirs** : `Option` / `Alt` + molette grossit le graphe, cliquer-glisser avec la molette le déplace [Manuel Resolve 21, p. 3154](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [Darren Mostyn 1:23](https://youtu.be/e4sCVGFoHlM?t=83).
+- **Lumière et couleurs ensemble** : passe la parade en **YRGB**.
+- **Trois vectorscopes** : affiche quatre scopes et règle trois vectorscopes sur **Low**, **Mid** et **High** (ombres, tons moyens, hautes lumières), le quatrième sur l'image entière [Darren Mostyn 3:33](https://youtu.be/e4sCVGFoHlM?t=213) [Manuel Resolve 21, p. 3155](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf).
+
 ## Repères utiles (et ce qui n'est pas une règle)
 
 En vidéo SDR 10 bits, l'échelle va de **`0`** (noir pur) à **`1023`** (blanc maximal), soit **`0` à `100 IRE`** en unité analogique normalisée. C'est l'échelle des scopes de Resolve. Un fichier en plage vidéo, lui, range son noir au code 64 et son blanc au code 940 [ITU BT.709](https://www.itu.int/rec/R-REC-BT.709-6-201506-I/en). Chloé rappelle de garder les noirs juste au-dessus de `0` et les blancs sous `1023` pour ne pas perdre de détail [Chloé 11:20](https://youtu.be/K96rqXEQfjs?t=680) [Chloé 11:40](https://youtu.be/K96rqXEQfjs?t=700). Cette limite vaut pour une image SDR déjà convertie. Un Log non converti occupe d'autres niveaux, donnés dans [comprendre l'image enregistrée](/etalonnage/comprendre-l-image-enregistree), et le [HDR](/etalonnage/hdr-comprendre-avant-de-livrer) se lit en nits.

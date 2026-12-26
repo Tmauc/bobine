@@ -1,0 +1,33 @@
+{
+  "slug": "unifier-un-teint-de-peau",
+  "type": "couleur",
+  "name": "Unifier un teint de peau",
+  "nameEn": "Skin Color Compressor",
+  "summary": "Color Compressor rapproche les rougeurs et les reflets d'une même couleur de peau choisie.",
+  "when": "Un visage a des écarts de teinte entre les joues, le nez et le front, ou des éclairages mélangés.",
+  "shooting": "",
+  "steps": [
+    "Page Color : sur un premier nœud, isole la peau avec le Qualifier et vérifie avec Highlight.",
+    "Ajoute un second nœud et pose-lui Resolve FX Color > Color Compressor (réservé à Studio).",
+    "Dans Target Color, prélève à la pipette une zone de peau réussie. Le créateur saisit Hue 21°, Saturation 5 % et Brightness 100 % sur son plan.",
+    "Relie la sortie alpha bleue du premier nœud à l'entrée bleue du second.",
+    "Monte Compress Hue petit à petit : à 0,5 les teintes ont fait la moitié du chemin vers la cible."
+  ],
+  "avoid": "Monter Compress Hue jusqu'à 1 : toute la peau prend la même couleur et paraît en plastique.",
+  "difficulty": 3,
+  "mustHave": 1,
+  "studioOnly": true,
+  "recipeStatus": "tutorial",
+  "tutorials": [
+    {
+      "author": "resolvedtools",
+      "url": "https://www.tiktok.com/@resolvedtools/video/7714724523735518494",
+      "start": 0,
+      "end": 36,
+      "observed": "Color Compressor réglé en HSB sur un nœud qui reçoit l'alpha bleu d'un Qualifier de peau.",
+      "confident": true
+    }
+  ],
+  "examples": [],
+  "related": []
+}

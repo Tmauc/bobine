@@ -18,7 +18,7 @@ test("follows a route from step to step and ticks a chapter from its end", async
   await expect(bar).toContainText(`Étape 1 sur ${total} : ${first}`);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     "href",
-    SITE_CONFIG.defaultSiteUrl + href.split("?")[0],
+    SITE_CONFIG.defaultSiteUrl + href.replace(/\?.*/, ""),
   );
   await page.getByRole("checkbox", { name: /^Lu/ }).check();
   await expect(page.locator(".next-chapter:visible")).toHaveCount(1);

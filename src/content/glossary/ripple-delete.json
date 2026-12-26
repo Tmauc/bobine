@@ -3,6 +3,7 @@
   "term": "Suppression avec décalage",
   "termEn": "Ripple delete",
   "definition": "Suppression d'un clip ou d'une portion de timeline qui referme automatiquement le trou en avançant tout ce qui suit. Elle évite de déplacer les clips un par un. Attention aux pistes non verrouillées, qui se décalent aussi.",
+  "example": "Tu supprimes un silence de trois secondes et toute la suite recule d'autant.",
   "related": ["timeline", "trim-edit", "track"],
   "sources": []
 }

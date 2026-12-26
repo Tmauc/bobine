@@ -3,6 +3,7 @@
   "term": "Définition",
   "termEn": "Resolution",
   "definition": "Nombre de pixels d'une image en largeur et en hauteur : 1920 par 1080 pour la HD, 3840 par 2160 pour l'Ultra HD. Filmer dans une définition plus grande que celle de la timeline laisse de la marge pour recadrer. Le mot résolution est souvent employé dans le même sens.",
+  "example": "Un rush en 3840 × 2160 dans une timeline HD se recadre deux fois sans perte.",
   "related": ["ultra-hd", "punch-in", "aspect-ratio"],
   "sources": []
 }

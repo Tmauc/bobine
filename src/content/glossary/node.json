@@ -3,6 +3,7 @@
   "term": "Nœud",
   "termEn": "Node",
   "definition": "Étape de traitement de la page Color ou de Fusion. Chaque nœud reçoit l'image, la modifie et la transmet au suivant. Garder une seule fonction par nœud, balance, contraste, peau, look, permet de corriger un réglage sans tout refaire.",
+  "example": "Un nœud pour la balance, un deuxième pour le contraste, un troisième pour la peau.",
   "related": ["node-tree", "serial-node", "parallel-node"],
   "sources": []
 }

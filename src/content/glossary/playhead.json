@@ -3,6 +3,7 @@
   "term": "Tête de lecture",
   "termEn": "Playhead",
   "definition": "Trait vertical qui indique la position actuelle sur la timeline. L'image affichée dans le visualiseur est celle qu'il traverse. Les touches J, K et L le font reculer, s'arrêter et avancer, plus vite à chaque appui.",
+  "example": "Tu places la tête de lecture sur la porte qui claque, puis tu coupes là.",
   "related": ["timeline", "in-out-points", "marker"],
   "sources": []
 }

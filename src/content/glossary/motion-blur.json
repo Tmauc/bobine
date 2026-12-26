@@ -3,6 +3,7 @@
   "term": "Flou de mouvement",
   "termEn": "Motion blur",
   "definition": "Traînée que laisse un objet en mouvement pendant le temps d'exposition de chaque image. Il dépend de la vitesse d'obturation. Un léger flou rend le mouvement naturel, son absence le fait saccader. On peut en ajouter au montage, mais le résultat reste moins naturel qu'au tournage.",
+  "example": "À 1/50 s, la main qui salue laisse une traînée. À 1/1000 s, elle est figée.",
   "related": ["shutter-speed", "shutter-180-rule", "whip-pan"],
   "sources": []
 }

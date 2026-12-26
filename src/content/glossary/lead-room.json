@@ -3,6 +3,7 @@
   "term": "Espace de regard",
   "termEn": "Lead room, nose room",
   "definition": "Espace laissé dans le cadre du côté où la personne regarde ou se déplace. Il donne la sensation qu'elle a de la place pour avancer. Un visage collé au bord vers lequel il regarde crée une gêne, qu'on peut utiliser volontairement.",
+  "example": "Un cycliste roule vers la droite : tu le places à gauche du cadre.",
   "related": ["rule-of-thirds", "headroom"],
   "sources": []
 }

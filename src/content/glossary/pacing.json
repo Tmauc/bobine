@@ -3,6 +3,7 @@
   "term": "Rythme",
   "termEn": "Pacing",
   "definition": "Alternance de tension et de repos dans un montage, qui dépend de la durée des plans, du son, des informations et des silences. Rythme ne veut pas dire vitesse : une suite de plans tous rapides paraît aussi monotone qu'une suite de plans tous lents.",
+  "example": "Cinq plans très courts, puis un plan de quatre secondes pour respirer.",
   "related": ["climax", "cross-cutting", "retention"],
   "sources": []
 }

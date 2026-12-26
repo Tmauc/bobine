@@ -3,6 +3,7 @@
   "term": "Filtre ND",
   "termEn": "Neutral density filter",
   "definition": "Filtre gris neutre vissé ou intégré à l'objectif, qui retire de la lumière sans changer les couleurs. Il permet de garder une obturation au double de la cadence et une grande ouverture en plein soleil. Un ND8 retire 3 diaphs, un ND64 en retire 6.",
+  "example": "En plein soleil, un ND64 te laisse rester à 1/50 s sans image brûlée.",
   "related": ["shutter-180-rule", "aperture", "stop"],
   "sources": []
 }

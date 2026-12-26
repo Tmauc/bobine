@@ -3,6 +3,7 @@
   "term": "Premier montage",
   "termEn": "Rough cut",
   "definition": "Version où la structure du récit est en place mais pas encore affinée : durées approximatives, transitions provisoires, son brut. Elle sert à juger l'histoire et à recueillir des retours avant d'entrer dans le détail. Selon les équipes, on l'appelle V0 ou V1.",
+  "example": "L'histoire tient en six minutes, les coupes accrochent encore et la musique est provisoire.",
   "related": ["assembly", "fine-cut", "picture-lock"],
   "sources": []
 }

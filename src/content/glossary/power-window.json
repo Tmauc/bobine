@@ -3,6 +3,7 @@
   "term": "Power Window",
   "termEn": "Power Window",
   "definition": "Masque géométrique de la page Color, cercle, rectangle, polygone, courbe ou dégradé, qui limite l'action d'un nœud à une zone. Son bord s'adoucit pour rester invisible et le suivi lui fait épouser le mouvement du sujet. Classique pour éclaircir un visage ou assombrir les bords.",
+  "example": "Un ovale doux sur le visage, pour l'éclaircir sans toucher au mur.",
   "related": ["tracking", "secondary-correction", "vignette"],
   "sources": []
 }

@@ -3,6 +3,7 @@
   "term": "Correction primaire",
   "termEn": "Primary correction",
   "definition": "Réglage qui agit sur toute l'image à la fois : exposition, noirs, blancs, balance des blancs, contraste, saturation. C'est là que se fait l'essentiel du travail. Les corrections locales viennent ensuite, pour les détails.",
+  "example": "Tu règles d'abord exposition et balance des blancs sur toute l'image.",
   "related": ["secondary-correction", "lift", "gain", "offset"],
   "sources": []
 }

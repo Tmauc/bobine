@@ -3,6 +3,7 @@
   "term": "Sélecteur de couleur",
   "termEn": "Qualifier",
   "definition": "Outil qui crée un masque en sélectionnant une plage de teinte, de saturation et de luminance, par exemple une peau ou un ciel. Le mode Highlight montre à l'écran la zone sélectionnée. Sur des fichiers 8 bits compressés, le masque devient souvent troué ou crénelé.",
+  "example": "Tu cliques sur le ciel pour le sélectionner, puis tu fonces seulement le bleu.",
   "related": ["secondary-correction", "power-window", "matte"],
   "sources": []
 }

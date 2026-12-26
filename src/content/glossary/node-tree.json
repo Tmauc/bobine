@@ -3,6 +3,7 @@
   "term": "Arbre de nœuds",
   "termEn": "Node tree",
   "definition": "Enchaînement des nœuds d'un plan, de la conversion d'entrée jusqu'à la sortie. L'ordre compte : un réglage placé avant un autre change ce que ce dernier reçoit. Un arbre type va de la conversion aux primaires, puis aux corrections locales, au look et à la texture.",
+  "example": "Conversion, puis primaires, puis visage, puis look : tu lis l'arbre de gauche à droite.",
   "related": ["node", "serial-node", "color-space-transform"],
   "sources": []
 }

@@ -52,7 +52,7 @@ C'est un réglage de volume, sans aucune dynamique : les passages les plus forts
 3. Choisis le préréglage *De-Hiss* (souffle), ou *De-Rumble* (grondement).
 4. Coche *Listen to Noise Only* : tu n'entends que ce qui est retiré.
 5. Si tu reconnais des syllabes, baisse *Sensitivity* ou *Threshold*.
-6. Décoche, réécoute la voix. [Manuel Resolve 21, p. 4122](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+6. Décoche, réécoute la voix. [Manuel Resolve 21, p. 4121 et 4122](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 **La voix sonne métallique ou sous l'eau ?** Réduction trop forte : baisse *Dry/Wet*.
 
@@ -75,8 +75,8 @@ Un compresseur réduit l'écart entre les sons forts et faibles. Il ne règle pa
 2. Active *Compressor*.
 3. Ratio entre **2,5:1** et **3:1**, les valeurs que le manuel dit courantes pour les dialogues. [Manuel Resolve 21, p. 4020](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 4. Lis le passage le plus fort et baisse *Threshold* jusqu'à voir une réduction sur les seuls pics.
-5. Rattrape le volume perdu avec *Make Up Gain*.
-6. Active *Limiter* pour bloquer les pics restants.
+5. Rattrape le volume perdu avec *Makeup Gain*.
+6. Active *Limiter* pour bloquer les pics restants. [Manuel Resolve 21, p. 4022](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Tu préfères partir d'un réglage tout fait ? Le menu des préréglages de la fenêtre en propose. [Manuel Resolve 21, p. 4018](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Maxime les essaie un par un et compare. [Pile et Face 10:41](https://youtu.be/X7E95hAIJ3M?t=641) **La voix est plate et fatigante ?** Trop de compression : remonte *Threshold*.
 
@@ -99,7 +99,7 @@ L'ordre par défaut d'une tranche est effets, *Dynamics*, puis *EQ*. [Manuel Res
 2. Dans *Project Settings*, *General Options*, règle *Target Loudness level* sur **−14 LUFS**. Les LUFS mesurent le volume perçu. [Manuel Resolve 21, p. 4135](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 3. Lis toute la vidéo, voix et musique, et regarde la valeur *Integrated* du mètre de sonie. [Manuel Resolve 21, p. 4136](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 4. Ajuste les faders, puis recommence la mesure.
-5. Vérifie que le mètre *Control Room* n'indique pas plus de **−1 dBTP** en vrai pic (*true peak*). [Manuel Resolve 21, p. 4134](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+5. Vérifie que le mètre *Control Room* n'indique pas plus de **−1 dBTP** en vrai pic (*true peak*), un repère tiré de la norme EBU R 128. [Manuel Resolve 21, p. 4134](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Le manuel donne −14 LUFS pour YouTube. [Manuel Resolve 21, p. 4044](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) YouTube ne publie pas ce chiffre dans son aide : prends-le comme un usage. Pour la télévision ou un festival, la cible change : voir [livrer](/etalonnage/livrer-web-client-festival).
 
@@ -110,7 +110,7 @@ Le manuel donne −14 LUFS pour YouTube. [Manuel Resolve 21, p. 4044](https://do
 | Voix métallique | Réduction de bruit trop forte | Baisse *Dry/Wet* |
 | Souffle qui enfle entre les phrases | Compression ou Leveler qui remonte le bruit | Réduis-les, ou traite le bruit avant |
 | Le « avant » sonne déjà traité | *Effects In* seul | Désactive aussi Leveler, Dynamics et EQ |
-| Saturation dans les éclats | Trop de gain après compression | Baisse *Make Up Gain*, limiteur actif |
+| Saturation dans les éclats | Trop de gain après compression | Baisse *Makeup Gain*, limiteur actif |
 | La voix se noie sous la musique | Musique trop forte | Baisse la musique plutôt que de pousser la voix |
 
 ## Contrôle

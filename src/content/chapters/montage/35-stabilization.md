@@ -72,7 +72,7 @@ Ne confonds pas avec *Color Stabilizer*, un effet [Studio](https://documents.bla
 
 ## Ce que le stabilisateur ne répare pas
 
-- **Le flou de bougé.** Une image floue reste floue, et le flou qui continue dans un plan devenu calme se remarque davantage. Studio peut en réduire une partie : clic droit sur le clip dans le Media Pool, **AI Tools > Remove Motion Blur**. Le calcul crée un nouveau fichier et peut prendre jusqu'à une minute par seconde de vidéo. [Manuel Resolve 21, p. 471 à 472](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [TikTok @resolvedtools](https://www.tiktok.com/@resolvedtools/video/7712493811045371167)
+- **Le flou de bougé.** Une image floue reste floue, et le flou qui continue dans un plan devenu calme se remarque davantage. Studio peut en réduire une partie : télécharge d'abord le modèle *Motion DeBlur* dans *DaVinci Resolve > Extras Download Manager*, puis clic droit sur le clip dans le Media Pool, **AI Tools > Remove Motion Blur**. Le calcul crée un nouveau fichier et peut prendre jusqu'à une minute par seconde de vidéo. [Manuel Resolve 21, p. 471 à 472](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) [TikTok @resolvedtools](https://www.tiktok.com/@resolvedtools/video/7712493811045371167)
 - **La gelée.** Si les verticales ondulent à cause des vibrations, essaie *Translation* avec une force plus faible. Si elles ondulent encore, raccourcis le plan.
 - **Un plan trop long.** Deux secondes calmes dans un plan agité valent mieux que dix secondes corrigées à fond. Coupe.
 

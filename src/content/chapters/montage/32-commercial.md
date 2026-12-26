@@ -40,7 +40,7 @@ Ces temps sont une proposition, à adapter. Sur YouTube, le spectateur peut pass
 
 1. Nomme la timeline avec sa durée et place les six à huit plans indispensables.
 2. Cale la voix ou le texte, puis ajuste les images autour.
-3. Pour boucher un trou avec un plan trop court ou trop long : pose **I** et **O** sur la source et sur la timeline, puis **Maj + F11**. *Fit to Fill* change la vitesse du plan pour remplir exactement l'intervalle. [Manuel Resolve 21, p. 1009](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Ne l'utilise pas sur une personne qui parle.
+3. Pour boucher un trou avec un plan trop court ou trop long : pose **I** et **O** sur la source et sur la timeline, puis **Maj + F11**. *Fit to Fill* change la vitesse du plan pour remplir exactement l'intervalle. [Manuel Resolve 21, p. 990 et 1009](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Ne l'utilise pas sur une personne qui parle.
 4. Sur un plan fixe du produit, ajoute un léger zoom avec deux images clés sur *Zoom* dans l'Inspecteur. Dans la publicité qu'il décortique, Maxime monte jusqu'à 120 % : un exemple sur son plan, pas une règle. [Pile et Face 2:06](https://youtu.be/PxwzpxIFhq8?t=126)
 
 Au-delà de 100 %, vérifie la netteté, surtout sur l'étiquette.

@@ -24,7 +24,7 @@ Pour le reste, vois la [couverture d'un entretien](/montage/couverture-d-une-sce
 
 ## 1. Réunir les angles et le son
 
-Avec plusieurs caméras, réunis les plans et le son du micro dans un **clip multicaméra** (multicam), aligné d'après le son. Il se fait en version gratuite. [Manuel Resolve 21, p. 1061](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les réglages sont dans [monter à plusieurs caméras](/montage/monter-a-plusieurs-cameras). Pose ensuite ce clip dans une nouvelle timeline.
+Avec plusieurs caméras, réunis les plans et le son du micro dans un **clip multicaméra** (multicam), aligné d'après le son. Il se fait en version gratuite. [Manuel Resolve 21, p. 1061 et 1062](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Les réglages sont dans [monter à plusieurs caméras](/montage/monter-a-plusieurs-cameras). Pose ensuite ce clip dans une nouvelle timeline.
 
 Avec une seule caméra et un son séparé, une [synchronisation](/montage/organiser-et-derusher) suffit.
 
@@ -61,7 +61,7 @@ Une limite : ne colle jamais deux bouts de phrases pour faire dire une chose qui
 3. Recommence dans l'ordre de ta feuille.
 4. Resserre. Sélectionne un morceau inutile et appuie sur **Suppr** (**Fn + Retour arrière** sur un portable Mac) : le trou se referme.
 
-[Manuel Resolve 21, p. 912 et 913](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+[Manuel Resolve 21, p. 904, 933 et 1014](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Ferme les yeux et écoute. Tu dois entendre une personne qui pense, avec ses respirations. Garde le silence qui suit « J'ai failli arrêter ». Pour les enchaînements, reprends les [coupes en J et en L](/montage/le-rythme).
 
@@ -77,7 +77,7 @@ Une coupe dans un même plan fait sauter la tête. Choisis selon la situation.
 | Petite coupe, tête presque immobile | Smooth Cut |
 | Rien de tout cela | Laisser la coupe franche, assumée |
 
-**Changer d'angle.** Sur la page Edit, choisis *Multicam* dans le menu de mode du viewer source. Sélectionne le bouton *Video Only* pour garder le son du micro. Lance la lecture et clique sur un angle : la coupe se crée. **Option + clic** (Mac) ou **Alt + clic** (Windows) change l'angle du morceau en cours sans ajouter de coupe. [Manuel Resolve 21, p. 1066](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+**Changer d'angle.** Sur la page Edit, choisis *Multicam* dans le menu de mode du viewer source. Sélectionne le bouton *Video Only* pour garder le son du micro. Lance la lecture et clique sur un angle : la coupe se crée. **Option + clic** (Mac) ou **Alt + clic** (Windows) change l'angle du morceau en cours sans ajouter de coupe. [Manuel Resolve 21, p. 1066 et 1067](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 **Smooth Cut.** Ce raccord fabrique des images intermédiaires entre deux positions proches. Sur la page Cut, place la tête de lecture sur la coupe et clique sur *Smooth Cut*. Réduis ensuite sa durée d'une seconde à 2 à 6 images, comme le conseille le manuel. Il échoue si le fond ou la personne bougent beaucoup. [Manuel Resolve 21, p. 778](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) Il s'appuie désormais sur Speed Warp, [une fonction Studio](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_Features.pdf). En version gratuite, essaie-le avant de compter dessus.
 

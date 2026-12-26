@@ -54,7 +54,7 @@ Dans l'exemple : la vidéo s'ouvre à quatre heures du matin, devant le four. On
 
 Dans Resolve, deux façons de fabriquer un bloc :
 
-- **Couleur** : sélectionne les clips d'un bloc, clic droit, *Clip Color*. [Manuel Resolve 21, p. 924](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+- **Couleur** : sélectionne les clips d'un bloc, clic droit, *Clip Color*. [Manuel Resolve 21, p. 1052](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 - **Clip composé** (compound clip) : sélectionne, clic droit, *New Compound Clip*, nomme le bloc. Il se déplace d'un seul geste et se décompose si besoin. [Manuel Resolve 21, p. 1077](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 Les autres outils de récit, boucles ouvertes et contrepoint, sont dans [construire l'histoire](/montage/construire-l-histoire).
@@ -67,7 +67,7 @@ Avant chaque passe, duplique la timeline : clic droit dessus dans le Media Pool,
 2. **V1, la structure** : déplace et supprime des blocs entiers. Ne peaufine aucune coupe.
 3. **V2, le rythme** : resserre à l'intérieur des blocs, avec [le rythme](/montage/le-rythme).
 
-Pour voir le plan sans la timeline, pose un marqueur nommé au début de chaque bloc. Puis, dans l'index de montage (Edit Index), filtre avec *Show Markers* et exporte la liste en `.csv`. Imprimée, elle se réorganise au stylo. [Manuel Resolve 21, p. 829](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Pour voir le plan sans la timeline, pose un marqueur nommé au début de chaque bloc. Puis, dans l'index de montage (Edit Index), filtre avec *Show Markers* et exporte la liste en `.csv`. Imprimée, elle se réorganise au stylo. [Manuel Resolve 21, p. 829 et 830](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 
 ## 7. Raconter ce qu'on n'a pas filmé
 

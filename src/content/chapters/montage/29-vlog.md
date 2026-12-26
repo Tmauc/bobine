@@ -70,7 +70,7 @@ Deux ou trois morceaux dont tu as les droits, chacun pour un moment précis. Cou
 Pour que la musique baisse seule sous ta voix, Resolve a un effet de piste, le **Ducker** :
 
 1. Page Fairlight, mets les voix sur une piste et la musique sur une autre.
-2. Sur la piste **musique**, ouvre le Ducker.
+2. Sélectionne la piste **musique**, ouvre l'*Inspector*, onglet *Audio*, et active **Ducker**.
 3. Dans **Source**, choisis la piste des voix.
 4. Règle **Duck Amount** à l'oreille. Le réglage d'origine est de 2,7 dB, et le manuel situe la plage courante entre 2 et 5 dB. [Manuel Resolve 21, p. 799 et 800](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
 

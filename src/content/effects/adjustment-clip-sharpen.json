@@ -7,10 +7,10 @@
   "when": "Appliquer un réglage commun à toute une séquence sans tout refaire.",
   "shooting": "",
   "steps": [
-    "Page Edit : ouvre Effects > Effects et glisse un Adjustment Clip sur la piste V2.",
+    "Page Edit : ouvre Effects, catégorie Effects, et glisse un Adjustment Clip sur la piste V2.",
     "Étire-le du début à la fin de ta séquence au-dessus des plans V1.",
-    "Ouvre cet Adjustment Clip dans Color ou ajoute un effet OpenFX comme Sharpen.",
-    "Règle l'intensité légèrement pour unifier le rendu sans dupliquer les effets sur chaque clip."
+    "Ouvre la page Color sur cet Adjustment Clip et va dans la palette Blur, mode Sharpen.",
+    "Descends un peu Radius sous 0,50 pour unifier le rendu. Le Resolve FX Sharpen, lui, est réservé à Studio."
   ],
   "avoid": "Empiler trop d'effets lourds dessus et oublier quels plans sont affectés.",
   "difficulty": 1,

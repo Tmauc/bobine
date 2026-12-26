@@ -9,8 +9,8 @@
   "steps": [
     "Page Edit : si le mouvement est filmé, coupe au pic de flou avec Blade (B).",
     "Sinon, pose un Adjustment Clip de 6 à 12 images à cheval sur la coupe en V2.",
-    "Ajoute Effects > Open FX > Directional Blur et règle Angle (0° horizontal, 90° vertical).",
-    "Anime Blur Strength avec des keyframes : 0 au bord, 0,5 à 0,6 sur la coupe, 0 à la sortie.",
+    "Ajoute Effects > Open FX > Directional Blur et règle Blur Angle (0° horizontal, 90° vertical).",
+    "Anime Blur Strength avec des keyframes : 0 au bord, fort sur la coupe (vers 0,5 pour commencer), 0 à la sortie.",
     "Lisse les keyframes en Ease In/Out et ajoute un son Whoosh sous la coupe."
   ],
   "avoid": "Enchaîner trop de filés d'affilée jusqu'à donner le tournis au spectateur.",

@@ -7,7 +7,7 @@
   "when": "Rendre une voix off ou un face caméra compréhensible sans le son.",
   "shooting": "Enregistre une voix claire et proche du micro pour faciliter la découpe et la transcription.",
   "steps": [
-    "Sur la page Edit, lance Timeline > Create Subtitles from Audio en Studio, ou place des clips Text+ manuellement.",
+    "Sur la page Edit, place des clips Text+ à la main. En Studio, Timeline > Create Subtitles from Audio prépare des sous-titres automatiques.",
     "Limite chaque bloc à 1 à 4 mots pour une lecture rapide.",
     "Désactive l'arrière-plan et active un léger Drop Shadow noir dans l'Inspector pour assurer le contraste.",
     "Ajuste chaque coupe sur la forme d'onde de la voix sans ajouter de fondu.",
@@ -16,7 +16,7 @@
   "avoid": "Afficher trop de mots par ligne ou décaler les coupes de la parole.",
   "difficulty": 1,
   "mustHave": 3,
-  "studioOnly": true,
+  "studioOnly": false,
   "recipeStatus": "tutorial",
   "tutorials": [
     {

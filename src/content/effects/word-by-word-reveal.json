@@ -8,7 +8,7 @@
   "shooting": "",
   "steps": [
     "Sur la page Edit, écris d'abord la phrase complète dans Text+ pour figer la position finale de chaque mot.",
-    "Pour éviter tout décalage latéral, duplique le clip dans Fusion et révèle chaque mot avec un masque Rectangle animé en coupe sèche.",
+    "Pour éviter tout décalage, ouvre le clip dans la page Fusion, branche un masque Rectangle sur le Text+ et élargis-le d'un coup à chaque mot avec des keyframes.",
     "Pour des lignes empilées, place un Text+ par ligne sur V2 à V4 et décale leurs points d'entrée sur les pics audio.",
     "Ajoute un léger Drop Shadow si le fond est clair."
   ],

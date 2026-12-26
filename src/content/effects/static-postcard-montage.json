@@ -10,7 +10,7 @@
     "Page Edit, sélectionne des plans stables avec un léger mouvement interne (passants, eau, vent).",
     "Pose-les bout à bout sur V1 sans ajouter de transition ni de keyframes dans Transform.",
     "Ajuste la durée entre 3 et 6 s (clic droit > Change Clip Duration pour une cadence uniforme).",
-    "Active Video > Stabilization dans l'Inspector si un plan tremble légèrement."
+    "Si un plan tremble, ouvre Stabilization dans l'Inspector et clique sur Stabilize."
   ],
   "avoid": "Ajouter des zooms artificiels ou enchaîner deux cadrages fixes trop proches.",
   "difficulty": 1,

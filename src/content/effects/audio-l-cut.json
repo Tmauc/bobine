@@ -7,8 +7,8 @@
   "when": "Prolonger une sonnerie, une ambiance ou une réplique au-delà de la coupe.",
   "shooting": "Laisse tourner le micro quelques secondes de plus sur le son clé si tu peux.",
   "steps": [
-    "Page Edit, sélectionne uniquement la piste audio du premier plan (Alt+clic ou désactive Linked Selection).",
-    "Tire son bord droit vers la droite pour le prolonger sous le plan suivant ou sous du noir.",
+    "Page Edit : fais Alt+clic (Option sur Mac) sur le son du premier plan, puis glisse-le sur une piste libre s'il doit passer sous un autre son.",
+    "Tire son bord droit vers la droite pour le prolonger sous le plan suivant ou sous du noir. Il faut de la matière après son point de sortie.",
     "Vérifie dans le Mixer qu'il ne gêne pas les sons du plan qui arrive.",
     "Ajoute un fondu de sortie avec la poignée blanche pour conclure en douceur."
   ],

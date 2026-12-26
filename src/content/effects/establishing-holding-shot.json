@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : place un plan large stable en tête de la piste V1, sans transition ni zoom.",
     "Ajuste sa durée entre 3,5 et 5 secondes selon le phrasé musical.",
-    "Si le cadre bouge légèrement, active Inspector > Video > Stabilization (mode Perspective ou Translation).",
+    "Si le cadre bouge, ouvre Inspector > Stabilization, choisis Translation ou Perspective, puis clique sur Stabilize.",
     "Pose un titre Text+ discret sur V2 dans la zone libre si nécessaire, puis coupe sec sur la suite."
   ],
   "avoid": "Choisir un plan totalement figé sans espace libre ni vie à l'image.",

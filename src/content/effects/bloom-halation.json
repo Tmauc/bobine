@@ -8,10 +8,10 @@
   "shooting": "Optionnel : visse un filtre diffusion type Black Pro-Mist 1/8 ou 1/4 devant l'objectif.",
   "steps": [
     "Page Color : ajoute un nœud en fin de chaîne.",
-    "Ouvre Effects et glisse Glow sur ce nœud.",
-    "Monte Shine Threshold autour de 0,75 pour cibler les zones claires.",
-    "Passe Composite Mode sur Screen ou Soft Light.",
-    "Teinte légèrement en orange chaud et garde Blend entre 0,15 et 0,25."
+    "Ouvre Effects et glisse Glow (Resolve FX Light) sur ce nœud.",
+    "Règle Shine Threshold pour ne toucher que les zones claires. Commence vers 0,75 et ajuste.",
+    "Laisse Composite Type sur Screen, le réglage par défaut.",
+    "Teinte en orange chaud avec Color Filter et dose le mélange avec Global Blend, vers 0,2 pour commencer."
   ],
   "avoid": "Baisser trop le seuil : les visages et toute l'image deviennent laiteux.",
   "difficulty": 1,

@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : pour une version simple, coupe avec Blade (B) quand l'objet remplit presque tout le cadre.",
     "Pour une fusion masquée, place le plan A sur V2 et le plan B sur V1 sous lui.",
-    "Ouvre le plan A dans la page Fusion et ajoute un nœud Polygon relié à l'entrée masque de MediaIn1.",
+    "Ouvre le plan A dans la page Fusion et branche un nœud Polygon sur l'entrée masque de MediaIn1. Ce qui est dans le masque reste visible.",
     "Anime la bordure du masque image par image (keyframes) pour suivre le bord de l'objet qui passe, avec Soft Edge léger (0,01 à 0,03).",
     "Si le mouvement est régulier, tu peux aussi aider le suivi avec Planar Tracker dans Fusion."
   ],

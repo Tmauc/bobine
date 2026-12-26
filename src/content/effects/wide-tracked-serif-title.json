@@ -9,7 +9,7 @@
   "steps": [
     "Sur la page Edit, place un Text+ sur V2 au-dessus du plan d'ouverture ou de fin.",
     "Choisis une police serif fine en majuscules et centre le texte.",
-    "Dans l'onglet Title, augmente Tracking entre 1,15 et 1,4 selon la police choisie.",
+    "Dans l'Inspector du Text+, augmente Tracking. Essaie entre 1,15 et 1,4 selon la police.",
     "Ajoute un léger Drop Shadow si besoin et coupe le titre sec avec le plan."
   ],
   "avoid": "Trop espacer une phrase longue jusqu'à perdre la lecture.",

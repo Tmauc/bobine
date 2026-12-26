@@ -7,11 +7,11 @@
   "when": "Expliquer un détail de cadrage, un trajet ou un geste à l'écran.",
   "shooting": "",
   "steps": [
-    "Page Edit : coupe le plan à l'instant voulu et fige la portion via Change Clip Speed > Freeze Frame.",
-    "Ouvre ce clip figé dans la page Fusion.",
+    "Page Edit : coupe le plan à l'instant voulu et fige la portion avec Change Clip Speed, case Freeze Frame.",
+    "Fais un clic droit sur ce clip figé, crée un Compound Clip, puis ouvre-le dans la page Fusion.",
     "Ajoute un nœud Paint entre MediaIn et MediaOut.",
-    "Choisis l'outil Stroke ou PolylineStroke, choisis une couleur vive (ex. jaune) et trace ton trait.",
-    "Anime le paramètre Write On Start/End par keyframes de 0 à 1 pour le dessiner à l'écran."
+    "Choisis l'outil Stroke ou PolylineStroke, prends une couleur vive comme le jaune et trace ton trait.",
+    "Anime la plage Write On du trait avec des keyframes, de 0 à 1, pour le dessiner à l'écran."
   ],
   "avoid": "Tracer trop de lignes en même temps ou choisir une couleur invisible sur le fond.",
   "difficulty": 2,

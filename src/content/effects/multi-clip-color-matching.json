@@ -7,10 +7,10 @@
   "when": "Rendre une suite de plans issue d'une même scène visuelle.",
   "shooting": "Garde la balance des blancs manuelle d'une prise à l'autre quand c'est possible.",
   "steps": [
-    "Page Color : choisis un plan de référence bien exposé et ouvre Workspace > Video Scopes (Parade et Waveform).",
+    "Page Color : choisis un plan de référence bien exposé et ouvre Workspace > Video Scopes > On (Parade et Waveform).",
     "Sélectionne les autres plans, fais clic droit sur le plan de référence et clique Shot Match to This Clip.",
     "Affine ensuite chaque plan avec Offset, Temp et Contrast en comparant les hauteurs dans Waveform et Parade.",
-    "Copie un nœud de look commun avec la Gallery (Grab Still) ou un clic molette, ou place-le en mode Timeline Node."
+    "Pour un look commun, place-le dans le graphe de nœuds Timeline ou dans le Post-Clip d'un groupe. Le clic molette copie tout l'étalonnage et écraserait tes corrections."
   ],
   "avoid": "Se fier à l'œil seul sans vérifier les Scopes.",
   "difficulty": 2,

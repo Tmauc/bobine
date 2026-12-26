@@ -9,7 +9,7 @@
   "steps": [
     "Page Edit : coupe ton clip en deux avec Blade (B) au moment où tu veux révéler l'étalonnage.",
     "Page Color : laisse la première partie brute, sans effet ni conversion.",
-    "Sur la seconde partie, ajoute Effects > Color Space Transform sur un nœud.",
+    "Sur la seconde partie, ajoute un nœud et glisse Color Space Transform (Resolve FX Color) dessus.",
     "Renseigne Input Color Space et Input Gamma selon ta caméra, puis Rec.709 et Gamma 2.4 en sortie.",
     "Ajoute un nœud avant la CST pour régler exposition, balance des blancs et contraste."
   ],

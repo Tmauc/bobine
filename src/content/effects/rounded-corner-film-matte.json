@@ -7,10 +7,10 @@
   "when": "Unifier des plans variés ou évoquer un tirage photo et la pellicule.",
   "shooting": "",
   "steps": [
-    "Page Edit : place un Solid Color noir (Effects > Generators) sur une piste au-dessus du montage.",
-    "Ouvre ce clip dans Fusion et ajoute un nœud Rectangle branché en masque sur le noir.",
-    "Coche Invert sur le Rectangle, règle Width et Height vers 0,94 à 0,97 et Corner Radius vers 0,04 à 0,08.",
-    "Optionnel : ajoute un léger Displace pour des bords irréguliers, ou étends le cache sur toute la timeline."
+    "Page Edit : glisse une Fusion Composition (Effects) sur une piste au-dessus du montage et ouvre-la dans la page Fusion.",
+    "Ajoute un nœud Background noir, relie-le à MediaOut1, puis branche un nœud Rectangle sur son entrée masque.",
+    "Coche Invert sur le Rectangle, puis pars de Width et Height vers 0,95 et Corner Radius vers 0,05.",
+    "Reviens en Edit et étire la composition sur les plans voulus."
   ],
   "avoid": "Un arrondi trop large qui mange les bords utiles et les sous-titres.",
   "difficulty": 1,

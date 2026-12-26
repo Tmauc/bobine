@@ -7,7 +7,7 @@
   "when": "Séparer le sujet du décor et unifier une série de plans.",
   "shooting": "Privilégie l'heure dorée, l'heure bleue ou des lumières chaudes face à un ciel froid.",
   "steps": [
-    "Page Color : crée un premier nœud (Alt+S) et équilibre l'exposition et le contraste avec Primaries > Color Wheels (Contrast à 1.1, Pivot à 0.435).",
+    "Page Color : crée un premier nœud (Alt+S, Option sur Mac) et équilibre l'exposition et le contraste avec Primaries > Color Wheels. Contrast vers 1,1 est un point de départ.",
     "Crée un second nœud et tire doucement Lift vers le bleu-cyan pour refroidir les ombres.",
     "Dans le même nœud, pousse Gamma et Gain vers l'ambre ou l'orange chaud sans saturer excessivement.",
     "Ouvre Curves > Hue vs Hue et décale les bleus du ciel vers le cyan si besoin.",

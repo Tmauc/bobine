@@ -8,7 +8,7 @@
   "shooting": "",
   "steps": [
     "Sur la page Edit, place un Text+ en couleur vive sur V2.",
-    "Ouvre Inspector > Video > Composite Mode et sélectionne Multiply.",
+    "Dans l'Inspector, ouvre l'onglet Settings, section Composite, et passe Composite Mode sur Multiply.",
     "Ajuste la couleur ou Opacity si le contraste avec le fond devient trop faible, puis coupe sec sur le plan."
   ],
   "avoid": "Appliquer Multiply sur un fond noir, ce qui fait disparaître les lettres.",

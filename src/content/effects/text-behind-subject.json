@@ -7,15 +7,15 @@
   "when": "Créer un effet de profondeur sur un titre d'ouverture avec un sujet visible.",
   "shooting": "Détache bien le sujet d'un fond simple ou contrasté pour faciliter le détourage.",
   "steps": [
-    "Sur la page Edit, place le clip vidéo sur V1, le titre Text+ sur V2 et duplique le clip vidéo sur V3.",
-    "Sélectionne le clip sur V3 et ouvre la page Color.",
-    "Isole le sujet avec Magic Mask en version Studio, ou avec un masque Polygon animé sur la page Fusion en version gratuite.",
-    "Reviens sur la page Edit pour ajuster la position du Text+ sur V2 et la douceur du contour autour de 1 à 2 px."
+    "Sur la page Edit, place le clip sur V1, le titre Text+ sur V2 et une copie du clip sur V3.",
+    "En version gratuite, ouvre le clip V3 dans la page Fusion, branche un nœud Polygon sur l'entrée masque de MediaIn1 et anime-le autour du sujet.",
+    "En Studio, tu peux plutôt isoler le sujet avec Magic Mask sur la page Color. Fais alors un clic droit dans le Node Editor, Add Alpha Output, et relie la sortie clé du nœud à cette sortie.",
+    "Reviens sur la page Edit, place le texte derrière le sujet et adoucis le bord du masque."
   ],
   "avoid": "Détourer un fond chargé ou des cheveux flous aux bords instables.",
   "difficulty": 3,
   "mustHave": 3,
-  "studioOnly": true,
+  "studioOnly": false,
   "recipeStatus": "tutorial",
   "tutorials": [
     {

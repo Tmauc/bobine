@@ -10,7 +10,7 @@
     "Page Edit : sélectionne le premier plan sur V1 et ouvre Inspector > Video > Transform.",
     "Pose une keyframe de Zoom à 1,0 sur l'image 0, puis une seconde à 1,20 ou 1,25 entre 10 et 15 images plus loin.",
     "Ouvre l'éditeur de courbes (icône courbe sur le clip) et adoucis l'arrivée (Ease Out).",
-    "Si le mouvement paraît sec, ajoute un léger flou de mouvement dans Fusion (Transform > Settings > Motion Blur).",
+    "Si le mouvement paraît sec, refais le zoom dans la page Fusion avec un nœud Transform, keyframes sur Size, puis Settings > Motion Blur. Un zoom fait dans l'Inspector Edit ne crée pas ce flou.",
     "Synchronise un son d'impact grave sur A2 au départ, suivi d'un riser montant."
   ],
   "avoid": "Pousser le zoom trop loin et dégrader la netteté de l'image.",

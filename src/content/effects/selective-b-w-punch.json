@@ -10,7 +10,7 @@
     "Page Edit : découpe la durée exacte avec Blade (B), ou pose un Adjustment Clip juste sous le texte.",
     "Sélectionne ce segment et passe dans la page Color.",
     "Dans Primaries > Color Wheels, descends Saturation de 50 à 0.",
-    "Monte légèrement Contrast vers 1.15 et ajuste Lift/Gain pour garder de bons noirs."
+    "Monte un peu Contrast, vers 1,15 pour commencer, et ajuste Lift et Gain pour garder de bons noirs."
   ],
   "avoid": "Faire durer l'effet trop longtemps ou oublier d'ajouter du contraste.",
   "difficulty": 1,

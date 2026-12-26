@@ -11,7 +11,7 @@
     "Ajoute deux points de vitesse (Speed Point) autour de la portion à accélérer.",
     "Monte la vitesse du segment central entre 400 % et 800 %.",
     "Ouvre Retime Curve sur le clip et lisse les courbes de vitesse.",
-    "Si le mouvement paraît sec, règle Retime Process sur Optical Flow ou ajoute Directional Blur en Fusion."
+    "Si l'accélération paraît saccadée, ajoute un Directional Blur. Retime Process sur Optical Flow n'aide que les portions ralenties."
   ],
   "avoid": "Accélérer un plan déjà saccadé ou laisser des changements de vitesse anguleux.",
   "difficulty": 2,

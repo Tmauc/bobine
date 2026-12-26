@@ -8,7 +8,7 @@
   "shooting": "Filme le même sujet centré en plan large puis en plan serré sans changer d'axe.",
   "steps": [
     "Page Edit : place le plan large pendant 0,5 à 1,5 seconde en tête de V1.",
-    "Active View > Show Safe Area (ou des repères) pour vérifier l'alignement du sujet.",
+    "Affiche les repères avec View > Safe Area pour vérifier l'alignement du sujet.",
     "Pose juste après un plan beaucoup plus serré du même sujet, sans changer d'axe.",
     "Ajuste Position et Zoom dans Inspector > Transform pour garder le repère aligné.",
     "Coupe avec Blade (B) sur un geste précis ou sur le premier mot de la voix off."

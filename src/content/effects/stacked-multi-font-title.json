@@ -10,7 +10,7 @@
     "Sur la page Edit, empile un clip Text+ par ligne sur V2 à V4 pour contrôler chaque style.",
     "Crée un contraste clair entre un petit surtitre ou sous-titre et un grand mot principal.",
     "Resserre l'ensemble avec Position Y et joue sur deux couleurs ou deux polices complémentaires.",
-    "Si besoin, anime une entrée courte en Scale ou Position sur 3 à 5 images."
+    "Si besoin, anime une entrée courte en Zoom ou Position sur 3 à 5 images."
   ],
   "avoid": "Empiler deux polices trop proches qui manquent de contraste.",
   "difficulty": 1,

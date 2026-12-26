@@ -460,5 +460,24 @@
     "modifications": "Normalized to -16 LUFS from wind woosh loop.ogg (5.96s loop), encoded to M4A AAC and Opus",
     "accessed": "2026-12-26",
     "attribution": "SketchMan3, CC0 1.0 via OpenGameArt"
+  },
+  {
+    "id": "share-cards",
+    "files": [
+      "/og/accueil.jpg",
+      "/og/montage.jpg",
+      "/og/etalonnage.jpg",
+      "/og/effets.jpg",
+      "/og/labo.jpg",
+      "/og/agents.jpg"
+    ],
+    "title": "Tears of Steel, stills cropped into the share cards of this site",
+    "author": "Blender Foundation (Mango Open Movie Project)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Tears_of_Steel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "modifications": "Cropped to 1200x630 with the site name and a section title on flat colour",
+    "accessed": "2026-12-26",
+    "attribution": "(CC) Blender Foundation | mango.blender.org"
   }
 ]

@@ -1,6 +1,7 @@
 ---
 import { SITE_CONFIG } from "../config/site";
 import { DEFAULT_LOCALE } from "../i18n/registry";
+import { sections } from "../config/navigation";
 import SiteFooter from "../components/site/SiteFooter.astro";
 import SiteHeader from "../components/site/SiteHeader.astro";
 import displayFont from "@fontsource-variable/anybody/files/anybody-latin-standard-normal.woff2?url";
@@ -20,6 +21,7 @@ const path =
     .replace(/\.html$/, "")
     .replace(/\/$/, "") || "/";
 const section = path.split("/")[1];
+const card = section && section in sections ? section : "accueil";
 const origin = SITE_CONFIG.defaultSiteUrl;
 const fullTitle = title.includes(SITE_CONFIG.name) ? title : title + " | " + SITE_CONFIG.name;
 const twin = noindex ? undefined : markdownTwin(path);
@@ -50,7 +52,10 @@ const json = buildSiteJsonLd(origin, DEFAULT_LOCALE, path, fullTitle, descriptio
         <meta property="og:description" content={description} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="fr_FR" />
-        <meta property="og:image" content={origin + "/og/fr.png"} />
+        <meta property="og:image" content={`${origin}/og/${card}.jpg`} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
         <script
           type="application/ld+json"
           set:html={JSON.stringify(json).replaceAll("<", "\\u003c")}

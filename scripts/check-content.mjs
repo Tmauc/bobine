@@ -103,7 +103,9 @@ for (const credit of credits) {
   for (const file of credit.files) {
     insert(media, file);
     assert(
-      /^\/media\/[\w./-]+$/.test(file) && !file.includes("..") && existsSync("public" + file),
+      /^\/(?:media|og)\/[\w./-]+$/.test(file) &&
+        !file.includes("..") &&
+        existsSync("public" + file),
       "Missing media: " + file,
     );
   }
@@ -111,7 +113,6 @@ for (const credit of credits) {
 for (const file of globSync(
   "public/**/*.{avif,jpg,jpeg,png,gif,webp,mp4,webm,mov,m4a,opus,ogg,wav,mp3}",
 )) {
-  if (file === "public/og/fr.png") continue;
   assert(media.has(file.slice(6)), "Missing credit: " + file);
 }
 for (const file of globSync("public/media/**/*")) {

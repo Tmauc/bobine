@@ -33,7 +33,7 @@ Chloé préfère la forme d'onde, surtout pour débuter, parce qu'elle conserve 
 
 ## Repères utiles (et ce qui n'est pas une règle)
 
-En vidéo SDR 10 bits, l'échelle va de **`0`** (noir pur) à **`1023`** (blanc maximal), soit **`0` à `100 IRE`** en unité analogique normalisée. Chloé rappelle de garder les noirs juste au-dessus de `0` et les blancs sous `1023` pour ne pas perdre de détail [Chloé 11:20](https://youtu.be/K96rqXEQfjs?t=680) [Chloé 11:40](https://youtu.be/K96rqXEQfjs?t=700). Cette limite concerne un signal SDR affiché, en Log ou en HDR, le signal occupe d'autres plages de valeurs.
+En vidéo SDR 10 bits, l'échelle va de **`0`** (noir pur) à **`1023`** (blanc maximal), soit **`0` à `100 IRE`** en unité analogique normalisée. C'est l'échelle des scopes de Resolve. Un fichier en plage vidéo, lui, range son noir au code 64 et son blanc au code 940 [ITU BT.709](https://www.itu.int/rec/R-REC-BT.709-6-201506-I/en). Chloé rappelle de garder les noirs juste au-dessus de `0` et les blancs sous `1023` pour ne pas perdre de détail [Chloé 11:20](https://youtu.be/K96rqXEQfjs?t=680) [Chloé 11:40](https://youtu.be/K96rqXEQfjs?t=700). Cette limite concerne un signal SDR affiché, en Log ou en HDR, le signal occupe d'autres plages de valeurs.
 
 Sur le vecteurscope, deux lectures complètent les niveaux :
 - **La ligne de peau** (*skin tone indicator*, vers 10 h, 11 h / 123°) repère le couloir chromatique du sang sous la peau, quelle que soit la carnation. L'amas du visage s'aligne le long de cette ligne.

@@ -1,6 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { createGradeTransform, LOOK_LIMITS, type RGB } from "../../src/lib/grade";
-import { average, describeGap, FAULTS, gap, solve } from "../../src/lib/lab/match/model";
+import {
+  average,
+  describeGap,
+  describeMatch,
+  FAULTS,
+  gap,
+  solve,
+} from "../../src/lib/lab/match/model";
 
 const grey: RGB = [0.6, 0.63, 0.6];
 const skin: RGB = [0.7, 0.59, 0.52];
@@ -20,6 +27,20 @@ describe("shot matching", () => {
         expect(level).toBeLessThanOrEqual(1.6);
       }
       expect(Math.abs(answer.temperature)).toBeLessThan(LOOK_LIMITS.temperature[1]);
+    }
+  });
+  it("says when the original difference is back, rounding of the picture included", () => {
+    const wanted: RGB = [0.55, 0.57, 0.56];
+    const byte = (colour: RGB): RGB => [
+      Math.round(colour[0] * 255) / 255,
+      Math.round(colour[1] * 255) / 255,
+      Math.round(colour[2] * 255) / 255,
+    ];
+    for (const { look } of FAULTS) {
+      const spoiled = byte(createGradeTransform(look)(grey));
+      const solved = createGradeTransform(solve(look))(spoiled);
+      expect(describeMatch(wanted, solved, grey)).toBe("Écart d’origine retrouvé");
+      expect(describeMatch(wanted, spoiled, grey)).not.toBe("Écart d’origine retrouvé");
     }
   });
   it("names each fault from what is measured", () => {

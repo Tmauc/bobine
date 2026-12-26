@@ -10,7 +10,16 @@ import {
 } from "../../grade";
 import { part, parts, press, readShared, writeShared } from "../dom";
 import { mountPanel } from "../panel";
-import { AREAS, average, describeGap, FAULTS, gap, solve, type Patch } from "./model";
+import {
+  AREAS,
+  average,
+  describeGap,
+  describeMatch,
+  FAULTS,
+  gap,
+  solve,
+  type Patch,
+} from "./model";
 
 const PATCHES = ["grey", "skin"] as const satisfies readonly Patch[];
 
@@ -92,7 +101,11 @@ async function start(root: HTMLElement): Promise<void> {
       const colour = average(samples[patch], look);
       row.style.setProperty("--wanted", css(wanted[patch]));
       row.style.setProperty("--current", css(colour));
-      part(row, "b", HTMLElement).textContent = describeGap(gap(wanted[patch], colour));
+      part(row, "b", HTMLElement).textContent = describeMatch(
+        wanted[patch],
+        colour,
+        untouched[patch],
+      );
       part(row, "small", HTMLElement).textContent =
         "Écart entre les plans d’origine : " +
         describeGap(gap(wanted[patch], untouched[patch])).toLowerCase();

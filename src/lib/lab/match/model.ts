@@ -78,3 +78,12 @@ export function describeGap({ level, colour, angle }: ReturnType<typeof gap>): s
   const tint = colour < 0.5 ? "même couleur" : `${points(colour)} vers ${hueName(angle)}`;
   return `${light}, ${tint}`;
 }
+
+/** The exercise ends when the plans differ as they did before the fault, not when they match. */
+export function describeMatch(wanted: RGB, current: RGB, untouched: RGB): string {
+  const left = gap(untouched, current);
+  // Half a point, the threshold under which describeGap already reads "the same".
+  return Math.abs(left.level) < 0.5 && left.colour < 0.5
+    ? "Écart d’origine retrouvé"
+    : describeGap(gap(wanted, current));
+}

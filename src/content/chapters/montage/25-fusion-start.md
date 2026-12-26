@@ -78,7 +78,7 @@ L'astuce : remettre le plan par-dessus le texte, mais seulement là où se trouv
 
 ## Revenir au montage
 
-Clique sur la page **Edit**. Le plan porte un badge Fusion et montre le titre. [Manuel Resolve 21, p. 1320](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf)
+Clique sur la page **Edit**. Le plan porte un badge Fusion et montre le titre. [Manuel Resolve 21, p. 1320](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21_Reference_Manual.pdf) S'il saccade, vois [un montage fluide](/montage/un-montage-fluide-sur-une-machine-modeste).
 
 ## Erreurs fréquentes
 

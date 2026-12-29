@@ -16,7 +16,7 @@
   },
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build && pnpm run test:dist",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 _=astro astro build && pnpm run test:dist",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
     "typecheck": "ASTRO_TELEMETRY_DISABLED=1 astro check && tsc --noEmit",
     "lint": "ASTRO_TELEMETRY_DISABLED=1 astro sync && eslint .",

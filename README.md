@@ -40,3 +40,7 @@ Les nouvelles rubriques se déclarent dans `src/config/navigation.ts`. Le plan d
 ## Avant publication
 
 Remplace les valeurs d’attente de `src/config/site.ts` pour le domaine, l’éditeur et le contact. Le nom public se change à cet endroit. Le nom du paquet détermine les noms du Worker et de D1, avec un test de cohérence. Configure l’identifiant D1 dans `cloudflare.config.ts`, les secrets et les mentions légales. Régénère la carte de partage avec `pnpm run og:generate`. Fais valider les sources, les droits et les indications de version du logiciel.
+
+## Licence
+
+Le code est sous [licence MIT](LICENSE). La licence ne couvre ni les textes des guides (`src/content`), ni les images et vidéos de Mauc (`public/media`, `public/og`) : tous droits réservés. Les images et sons de tiers gardent leur licence, indiquée dans `src/data/asset-credits.json`, et les polices la leur, dans `public/licenses`.

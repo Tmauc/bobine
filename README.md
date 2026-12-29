@@ -15,7 +15,7 @@ Le rendu statique fonctionne sans compte ni secret Cloudflare. Pour ouvrir l’a
 
 ## Contenu
 
-Consulte [le modèle et les exemples](docs/content-model.md). Les six collections de `src/content` sont validées par les schémas Zod de `src/lib/content/schemas.ts`. Un chapitre utilise le Markdown, les autres fiches du JSON. Les chemins relatifs sans extension servent d’identifiants. Le slug français donne l’URL publique.
+Consulte [le modèle et les exemples](docs/content-model.md). Les neuf collections de `src/content`, déclarées dans `src/content.config.ts`, sont validées par les schémas Zod de `src/lib/content/schemas.ts`. Un chapitre utilise le Markdown, les autres fiches du JSON. Les chemins relatifs sans extension servent d’identifiants. Le slug français donne l’URL publique.
 
 L’import initial est facultatif. Il accepte le chemin du book et celui de son index de métadonnées. Il crée uniquement les fichiers absents. Une correction se fait dans le dépôt, sans réimport.
 
@@ -37,9 +37,11 @@ Les textes de l’interface sont dans les dictionnaires i18n et les gabarits. L�
 
 Les nouvelles rubriques se déclarent dans `src/config/navigation.ts`. Le plan de site et les chemins admis par la mesure d’audience sont produits par `src/lib/content/paths.ts`.
 
-## Avant publication
+## Identité et publication
 
-Remplace les valeurs d’attente de `src/config/site.ts` pour le domaine, l’éditeur et le contact. Le nom public se change à cet endroit. Le nom du paquet détermine les noms du Worker et de D1, avec un test de cohérence. Configure l’identifiant D1 dans `cloudflare.config.ts`, les secrets et les mentions légales. Régénère la carte de partage avec `pnpm run og:generate`. Fais valider les sources, les droits et les indications de version du logiciel.
+Le site est en ligne sur [bobine.mauc.ai](https://bobine.mauc.ai). Le domaine, le nom public, l’éditeur et le contact se changent dans `src/config/site.ts`. Le nom du paquet détermine les noms du Worker et de D1, avec un test de cohérence. L’identifiant D1 est dans `cloudflare.config.ts`.
+
+Si le nom ou l’identité visuelle change, régénère la carte de partage avec `pnpm run og:generate` et relis les mentions légales. Avant chaque publication, lance `pnpm run check:full` et fais valider les nouvelles sources, les droits et les indications de version du logiciel.
 
 ## Licence
 
